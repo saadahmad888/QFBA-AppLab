@@ -1,0 +1,293 @@
+doctype html
+html(lang="en")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        link(rel="preconnect", href="https://fonts.googleapis.com")
+        link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin)
+        link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        
+        noscript
+            link(rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap")
+
+        link(rel="stylesheet", href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        //- link(rel="stylesheet", href="assets/css/app.min.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        noscript
+            link(rel="stylesheet", href="assets/_css/app.css")
+            //- link(rel="stylesheet", href="assets/css/app.min.css")
+        title Bootstrap | SCSS PUG
+    body
+        include ../partials/_header
+        .main
+            section 
+                .container
+                    .bread-crumb
+                        ul 
+                            li  
+                                img.img-fluid(src="assets/images/home-icon.svg", alt="home")                
+                            li.in-active  
+                                a(href="#") Home               
+                            li.disable  
+                                | | Training               
+                            li.existing-page  
+                                | | Open calendar courses               
+                    .open-calendar-courses
+                        .row 
+                            .col-lg-6 
+                                h3 
+                                    |Open calendar courses 
+                                p 
+                                    | This stands out as a distinctive credential tailored for professionals in the fields of accounting and financial management within business settings. Attaining the CMA certification validates your proficiency in crucial areas such as financial planning, analysis, control, decision support, and professional ethics. These skills are highly sought after by thriving organizations and their financial team leaders.
+                                P 
+                                    | This certification not only enhances your expertise but also positions you as a valuable asset capable of driving strategic financial growth and informed decision-making within an organization. In order to enhance this methodology, we develop scientific and methodical tools to deliver these processes in a better way and at a higher level. The following section highlights those four phases in some detail.                 
+                            .col-lg-6
+                                .slider-container
+                                    .slide 
+                                        img.img-fluid(src="assets/images/open-calendar-slide1.png", alt="slide1")
+                                        .slide-content
+                                            h5 
+                                                |Professional Banker Certificate by Chartered Institute
+                                            p 
+                                                |Earning the CMA not only signifies your dedication to professional development but also enhances your value within your current organization. Additionally, it serves as a pivotal factor in expanding your career potential. 
+                                            .date-and-time
+                                                .date-time-content
+                                                    .date.d-flex.align-items-center.mb-2  
+                                                        img(src="assets/images/white-calendar.svg", alt="calendar")
+                                                        h6.mb-0  
+                                                            |04/11/2024 - 06/11/2024
+                                                    .time.d-flex.align-items-center  
+                                                        img(src="assets/images/small-clock.svg", alt="clock")
+                                                        h6.mb-0  
+                                                            |09:00 - 16:00
+                                                .purchase 
+                                                    a(href="#").purchase-btn
+                                                        |purchase 
+                                    .slide 
+                                        img.img-fluid(src="assets/images/open-calendar-slide1.png", alt="slide1")
+                                        .slide-content
+                                            h5 
+                                                |Professional Banker Certificate by Chartered Institute
+                                            p 
+                                                |Earning the CMA not only signifies your dedication to professional development but also enhances your value within your current organization. Additionally, it serves as a pivotal factor in expanding your career potential. 
+                                            .date-and-time
+                                                .date-time-content
+                                                    .date.d-flex.align-items-center.mb-2  
+                                                        img(src="assets/images/white-calendar.svg", alt="calendar")
+                                                        h6.mb-0  
+                                                            |04/11/2024 - 06/11/2024
+                                                    .time.d-flex.align-items-center  
+                                                        img(src="assets/images/small-clock.svg", alt="clock")
+                                                        h6.mb-0  
+                                                            |09:00 - 16:00
+                                                .purchase 
+                                                    a(href="#").purchase-btn
+                                                        |purchase 
+                                    .slide 
+                                        img.img-fluid(src="assets/images/open-calendar-slide1.png", alt="slide1")
+                                        .slide-content
+                                            h5 
+                                                |Professional Banker Certificate by Chartered Institute
+                                            p 
+                                                |Earning the CMA not only signifies your dedication to professional development but also enhances your value within your current organization. Additionally, it serves as a pivotal factor in expanding your career potential. 
+                                            .date-and-time
+                                                .date-time-content
+                                                    .date.d-flex.align-items-center.mb-2  
+                                                        img(src="assets/images/white-calendar.svg", alt="calendar")
+                                                        h6.mb-0  
+                                                            |04/11/2024 - 06/11/2024
+                                                    .time.d-flex.align-items-center  
+                                                        img(src="assets/images/small-clock.svg", alt="clock")
+                                                        h6.mb-0  
+                                                            |09:00 - 16:00
+                                                .purchase 
+                                                    a(href="#").purchase-btn
+                                                        |purchase 
+                                    
+            section
+                .container 
+                    .training-programs 
+                        .training-heading 
+                            h3 
+                                |Training programs 
+                            .reset-btn
+                                a(href="#") 
+                                    img.img-fluid(src="assets/images/reset-icon.svg", alt="reset-icon")
+                                    |Reset Filter
+                        .filters
+                            .name-input.search
+                                .name-input-wrapper.position-relative
+                                    .name-content
+                                        .name-icon
+                                            img(src="assets/images/search-icon.svg", alt="search")
+                                        input.name-input(type="text" placeholder="Searching for courses you are looking for !")
+                            .name-input.calendar
+                                .name-input-wrapper.position-relative
+                                    .name-content
+                                        .name-icon
+                                            img(src="assets/images/blue-calendar.svg", alt="calendar")
+                                        input.name-input(type="text" placeholder="13 Nov 2024 to 16 Nov 2024 ")
+                            .name-input.frame
+                                .name-input-wrapper.position-relative
+                                    .name-content
+                                        .name-icon
+                                            img(src="assets/images/frame.svg", alt="frame")
+                                        select.name-input
+                                            option(value="" disabled selected) Certified Type
+                                            option(value="type1") Certified Type 1
+                                            option(value="type2") Certified Type 2
+                                            option(value="type3") Certified Type 3
+                            .name-input.knowledge
+                                .name-input-wrapper.position-relative
+                                    .name-content
+                                        .name-icon
+                                            img(src="assets/images/knowledge.svg", alt="knowledge")
+                                        select.name-input
+                                            option(value="" disabled selected) Knowledge Area
+                                            option(value="type1") Certified Type 1
+                                            option(value="type2") Certified Type 2
+                                            option(value="type3") Certified Type 3
+                            .name-input.language
+                                .name-input-wrapper.position-relative
+                                    .name-content
+                                        .name-icon
+                                            img(src="assets/images/language.svg", alt="language")
+                                        select.name-input
+                                            option(value="" disabled selected) Language
+                                            option(value="type1") English
+                                            option(value="type2") Arabic
+                        
+                        include ../mixins/_card
+                        .all-trainings 
+                            .cards-wrapper
+                                +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                +card("assets/images/management.jpg", "Certified Management Accountant (CMA) Preparation", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                +card("assets/images/banker1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                            
+                                +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                +card("assets/images/management.jpg", "Certified Management Accountant (CMA) Preparation", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                +card("assets/images/banker1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                            
+                                +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                +card("assets/images/management.jpg", "Certified Management Accountant (CMA) Preparation", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                +card("assets/images/banker1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                        .pagination 
+                            a(href="#").back-btn
+                                i.fa.fa-angle-left.light-arrow
+                                |Back 
+                            a(href="#").active-number
+                                |1 
+                            a(href="#").in-active-number
+                                |2 
+                            a(href="#").in-active-number
+                                |3 
+                            a(href="#").in-active-number
+                                |... 
+                            a(href="#").in-active-number
+                                |5 
+                            a(href="#").next-btn
+                                |Next 
+                                i.fa.fa-angle-right.light-arrow
+            section
+                .container 
+                    .transforming-futures 
+                        .transforming-heading 
+                            h3 
+                                |Transforming Futures with Unmatched Training Impact
+                            p 
+                                |This emphasizes the broad reach, exceptional performance, and life-changing potential of the programs, reflecting the impressive metrics showcased.
+                        .transforming-lists
+                            .transforming-item-wrapper 
+                                .transforming-item 
+                                    .transforming-icon 
+                                        img(src="assets/images/double-tick.svg", alt="double-tick")
+                                    .transforming-content 
+                                        h6.mb-0 
+                                            |379
+                                        p.mb-0 
+                                            |Participants in professional certifications programs
+                                .transforming-item 
+                                    .transforming-icon 
+                                        img(src="assets/images/double-tick.svg", alt="double-tick")
+                                    .transforming-content 
+                                        h6.mb-0 
+                                            |95%
+                                        p.mb-0 
+                                            |Average satisfaction rate
+                                .transforming-item 
+                                    .transforming-icon 
+                                        img(src="assets/images/double-tick.svg", alt="double-tick")
+                                    .transforming-content 
+                                        h6.mb-0 
+                                            |4070
+                                        p.mb-0 
+                                            |Trainees from various programs
+                            
+                                .transforming-item 
+                                    .transforming-icon 
+                                        img(src="assets/images/certified-icon.svg", alt="certified")
+                                    .transforming-content 
+                                        h6.mb-0 
+                                            |872
+                                        p.mb-0 
+                                            |Training days
+                                .transforming-item 
+                                    .transforming-icon 
+                                        img(src="assets/images/clock-icon.svg", alt="clock")
+                                    .transforming-content 
+                                        h6.mb-0 
+                                            |95%
+                                        p.mb-0 
+                                            |Average satisfaction rate
+                                .transforming-item 
+                                    .transforming-icon 
+                                        img(src="assets/images/double-tick.svg", alt="double-tick")
+                                    .transforming-content 
+                                        h6.mb-0 
+                                            |4070
+                                        p.mb-0 
+                                            |Trainees from various programs
+                            
+                                .transforming-item 
+                                    .transforming-icon 
+                                        img(src="assets/images/sign-icon.svg", alt="sign")
+                                    .transforming-content 
+                                        h6.mb-0 
+                                            |379
+                                        p.mb-0 
+                                            |Participants in professional certifications programs
+                                .transforming-item 
+                                    .transforming-icon 
+                                        img(src="assets/images/double-tick.svg", alt="double-tick")
+                                    .transforming-content 
+                                        h6.mb-0 
+                                            |95%
+                                        p.mb-0 
+                                            |Average satisfaction rate
+                                
+        
+        
+        include ../partials/_footer
+        script(src='assets/js/vendor/jquery-3.6.3.min.js')
+
+        script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
+        script(src='assets/js/header.js')
+        script(src='assets/js/openCalendar.js')
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')
+        script(type="importmap" defer).
+            {
+                "imports": {
+                    "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+                    "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+                }
+            }
+        script(type="module" defer).
+            import * as bootstrap from 'bootstrap'
+            new bootstrap.Popover(document.getElementById('popoverButton'))
+
+        script.
+            $(function(){
+                $('[data-bs-toggle="tooltip"]').tooltip();
+            })

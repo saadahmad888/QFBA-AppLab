@@ -1,0 +1,22 @@
+//font-family: "Roboto", sans-serif;
+
+@font-face {
+    font-family: 'Paralucent';
+    src: url('../../../assets/fonts/Paralucent-Regular.woff2') format('woff2'),
+         url('../../../assets/fonts/Paralucent-Regular.woff') format('woff');
+    font-weight: 400; /* Regular weight */
+    font-style: normal; /* Normal style */
+  }
+  
+  @font-face {
+    font-family: 'Paralucent';
+    src: url('../../../assets/fonts/Paralucent-Bold.woff2') format('woff2'),
+         url('../../../assets/fonts/Paralucent-Bold.woff') format('woff');
+    font-weight: 700; /* Bold weight */
+    font-style: normal;
+  }
+  
+
+:root {
+    --primary-font: "Paralucent", sans-serif;
+} 

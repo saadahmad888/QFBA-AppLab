@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;display=swap">
+    </noscript>
+    <link rel="stylesheet" href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');">
+    <noscript>
+      <link rel="stylesheet" href="assets/_css/app.css">
+    </noscript>
+    <title>Bootstrap | SCSS PUG</title>
+  </head>
+  <body>
+    <header class="container-header">
+      <div class="header-content d-flex justify-content-between align-items-center">
+        <div class="logo"><img class="img-fulid" src="assets/images/logo.svg" alt="logo"></div>
+        <div class="search-user">    
+          <div class="search-bar">
+            <div class="search-input-wrapper position-relative">
+              <div class="search-content">
+                <div class="search-icon round-blue-btn"><i class="fa-solid fa-magnifying-glass"></i></div>
+                <input class="search-input" type="text" placeholder="What are you searching for?">
+              </div>
+            </div>
+          </div>
+          <div class="users">
+            <ul class="list-unstyled d-flex justify-content-between align-items-center"> 
+              <li>
+                <div class="lang-switcher"><a class="lang-ar round-blue-btn" href="#">Ar</a><a class="lang-en round-blue-btn d-none" href="#">En </a></div>
+              </li>
+              <li> 
+                <div class="accessibility round-blue-btn"> <a href="#">T </a></div>
+              </li>
+              <li>
+                <div class="user-profile"> <img src="assets/images/user-profile.png" alt="user-profile"></div>
+              </li>
+              <li> <a href="#"><i class="fa fa-angle-up light-arrow"> </i></a></li>
+            </ul>
+          </div>
+        </div>
+        <button class="nav-toggler round-blue-btn d-lg-none"><i class="fa-solid fa-bars"></i></button>
+      </div>
+      <div class="mobile-box position-absolute d-none"> 
+        <div class="search-user">    
+          <div class="search-bar">
+            <div class="search-input-wrapper position-relative">
+              <div class="search-content">
+                <div class="search-icon round-blue-btn"><i class="fa-solid fa-magnifying-glass"></i></div>
+                <input class="search-input" type="text" placeholder="What are you searching for?">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="users mt-3">
+          <ul class="list-unstyled d-flex align-items-center"> 
+            <li>
+              <div class="lang-switcher"><a class="lang-ar round-blue-btn" href="#">Ar</a><a class="lang-en round-blue-btn d-none" href="#">En </a></div>
+            </li>
+            <li> 
+              <div class="accessibility round-blue-btn"> <a href="#">T </a></div>
+            </li>
+            <li>
+              <div class="user-profile"> <img src="assets/images/user-profile.png" alt="user-profile"></div>
+            </li>
+            <li> <a href="#"><i class="fa fa-angle-up light-arrow"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <div class="sub-header">
+      <ul> 
+        <li> <a href="#" id="dropdownLink">Training <i class="fa fa-angle-down light-arrow"> </i></a>
+          <div class="dropdown-menu dropdown-menu-end">
+            <ul>
+              <li> <a href="#">Open Calendar programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
+              <li> <a href="#">National Development programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
+              <li> <a href="#">Custom courses<i class="fa-solid fa-arrow-right-long"></i></a></li>
+            </ul>
+          </div>
+        </li>
+        <li> <a href="#">Nothumbria University<i class="fa fa-angle-down light-arrow"></i></a></li>
+        <li> <a href="#">Media center <i class="fa fa-angle-down light-arrow"></i></a></li>
+        <li> <a href="#">Contact us</a></li>
+      </ul>
+    </div>
+    <div class="main">
+      <section> 
+        <div class="container">
+          <div class="bread-crumb">
+            <ul> 
+              <li> <img class="img-fluid" src="assets/images/home-icon.svg" alt="home"></li>
+              <li class="in-active"> <a href="#">Home               </a></li>
+              <li class="disable">
+                 | Training               </li>
+              <li class="existing-page">
+                 | Open calendar courses               </li>
+            </ul>
+          </div>
+          <div class="open-calendar-courses">
+            <div class="row"> 
+              <div class="col-lg-6"> 
+                <h3>
+                   Open calendar courses </h3>
+                <p>
+                   This stands out as a distinctive credential tailored for professionals in the fields of accounting and financial management within business settings. Attaining the CMA certification validates your proficiency in crucial areas such as financial planning, analysis, control, decision support, and professional ethics. These skills are highly sought after by thriving organizations and their financial team leaders.</p>
+                <P>
+                   This certification not only enhances your expertise but also positions you as a valuable asset capable of driving strategic financial growth and informed decision-making within an organization. In order to enhance this methodology, we develop scientific and methodical tools to deliver these processes in a better way and at a higher level. The following section highlights those four phases in some detail.                 </P>
+              </div>
+              <div class="col-lg-6">
+                <div class="slider-container">
+                  <div class="slide"> <img class="img-fluid" src="assets/images/open-calendar-slide1.png" alt="slide1">
+                    <div class="slide-content">
+                      <h5>
+                         Professional Banker Certificate by Chartered Institute</h5>
+                      <p>
+                         Earning the CMA not only signifies your dedication to professional development but also enhances your value within your current organization. Additionally, it serves as a pivotal factor in expanding your career potential. </p>
+                      <div class="date-and-time">
+                        <div class="date-time-content">
+                          <div class="date d-flex align-items-center mb-2"> <img src="assets/images/white-calendar.svg" alt="calendar">
+                            <h6 class="mb-0">
+                               04/11/2024 - 06/11/2024</h6>
+                          </div>
+                          <div class="time d-flex align-items-center"> <img src="assets/images/small-clock.svg" alt="clock">
+                            <h6 class="mb-0">
+                               09:00 - 16:00</h6>
+                          </div>
+                        </div>
+                        <div class="purchase"> <a class="purchase-btn" href="#">purchase </a></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="slide"> <img class="img-fluid" src="assets/images/open-calendar-slide1.png" alt="slide1">
+                    <div class="slide-content">
+                      <h5>
+                         Professional Banker Certificate by Chartered Institute</h5>
+                      <p>
+                         Earning the CMA not only signifies your dedication to professional development but also enhances your value within your current organization. Additionally, it serves as a pivotal factor in expanding your career potential. </p>
+                      <div class="date-and-time">
+                        <div class="date-time-content">
+                          <div class="date d-flex align-items-center mb-2"> <img src="assets/images/white-calendar.svg" alt="calendar">
+                            <h6 class="mb-0">
+                               04/11/2024 - 06/11/2024</h6>
+                          </div>
+                          <div class="time d-flex align-items-center"> <img src="assets/images/small-clock.svg" alt="clock">
+                            <h6 class="mb-0">
+                               09:00 - 16:00</h6>
+                          </div>
+                        </div>
+                        <div class="purchase"> <a class="purchase-btn" href="#">purchase </a></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="slide"> <img class="img-fluid" src="assets/images/open-calendar-slide1.png" alt="slide1">
+                    <div class="slide-content">
+                      <h5>
+                         Professional Banker Certificate by Chartered Institute</h5>
+                      <p>
+                         Earning the CMA not only signifies your dedication to professional development but also enhances your value within your current organization. Additionally, it serves as a pivotal factor in expanding your career potential. </p>
+                      <div class="date-and-time">
+                        <div class="date-time-content">
+                          <div class="date d-flex align-items-center mb-2"> <img src="assets/images/white-calendar.svg" alt="calendar">
+                            <h6 class="mb-0">
+                               04/11/2024 - 06/11/2024</h6>
+                          </div>
+                          <div class="time d-flex align-items-center"> <img src="assets/images/small-clock.svg" alt="clock">
+                            <h6 class="mb-0">
+                               09:00 - 16:00</h6>
+                          </div>
+                        </div>
+                        <div class="purchase"> <a class="purchase-btn" href="#">purchase </a></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="container"> 
+          <div class="training-programs"> 
+            <div class="training-heading"> 
+              <h3>
+                 Training programs </h3>
+              <div class="reset-btn"><a href="#"> <img class="img-fluid" src="assets/images/reset-icon.svg" alt="reset-icon">Reset Filter</a></div>
+            </div>
+            <div class="filters">
+              <div class="name-input search">
+                <div class="name-input-wrapper position-relative">
+                  <div class="name-content">
+                    <div class="name-icon"><img src="assets/images/search-icon.svg" alt="search"></div>
+                    <input class="name-input" type="text" placeholder="Searching for courses you are looking for !">
+                  </div>
+                </div>
+              </div>
+              <div class="name-input calendar">
+                <div class="name-input-wrapper position-relative">
+                  <div class="name-content">
+                    <div class="name-icon"><img src="assets/images/blue-calendar.svg" alt="calendar"></div>
+                    <input class="name-input" type="text" placeholder="13 Nov 2024 to 16 Nov 2024 ">
+                  </div>
+                </div>
+              </div>
+              <div class="name-input frame">
+                <div class="name-input-wrapper position-relative">
+                  <div class="name-content">
+                    <div class="name-icon"><img src="assets/images/frame.svg" alt="frame"></div>
+                    <select class="name-input">
+                      <option value="" disabled selected>Certified Type</option>
+                      <option value="type1">Certified Type 1</option>
+                      <option value="type2">Certified Type 2</option>
+                      <option value="type3">Certified Type 3</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+              <div class="name-input knowledge">
+                <div class="name-input-wrapper position-relative">
+                  <div class="name-content">
+                    <div class="name-icon"><img src="assets/images/knowledge.svg" alt="knowledge"></div>
+                    <select class="name-input">
+                      <option value="" disabled selected>Knowledge Area</option>
+                      <option value="type1">Certified Type 1</option>
+                      <option value="type2">Certified Type 2</option>
+                      <option value="type3">Certified Type 3</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+              <div class="name-input language">
+                <div class="name-input-wrapper position-relative">
+                  <div class="name-content">
+                    <div class="name-icon"><img src="assets/images/language.svg" alt="language"></div>
+                    <select class="name-input">
+                      <option value="" disabled selected>Language</option>
+                      <option value="type1">English</option>
+                      <option value="type2">Arabic</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="all-trainings"> 
+              <div class="cards-wrapper">
+                            <div class="card">
+                              <div class="card-image"><img src="assets/images/anti-money1.jpg" alt="Certified Anti-Money Laundering Specialist">
+                                <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                              </div>
+                              <div class="card-content">
+                                <h3 class="card-title">Certified Anti-Money Laundering Specialist</h3>
+                                <p class="card-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
+                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                  <h6 class="mb-0">
+                                     04/11/2024 - 06/11/2024</h6>
+                                </div>
+                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                  <h6 class="mb-0">
+                                     09:00 - 16:00</h6>
+                                </div><a class="view-more-btn" href="#">
+                                    View more</a>
+                              </div>
+                            </div>
+                            <div class="card">
+                              <div class="card-image"><img src="assets/images/management.jpg" alt="Certified Management Accountant (CMA) Preparation">
+                                <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                              </div>
+                              <div class="card-content">
+                                <h3 class="card-title">Certified Management Accountant (CMA) Preparation</h3>
+                                <p class="card-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
+                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                  <h6 class="mb-0">
+                                     04/11/2024 - 06/11/2024</h6>
+                                </div>
+                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                  <h6 class="mb-0">
+                                     09:00 - 16:00</h6>
+                                </div><a class="view-more-btn" href="#">
+                                    View more</a>
+                              </div>
+                            </div>
+                            <div class="card">
+                              <div class="card-image"><img src="assets/images/banker1.jpg" alt="Certified Anti-Money Laundering Specialist">
+                                <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                              </div>
+                              <div class="card-content">
+                                <h3 class="card-title">Certified Anti-Money Laundering Specialist</h3>
+                                <p class="card-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
+                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                  <h6 class="mb-0">
+                                     04/11/2024 - 06/11/2024</h6>
+                                </div>
+                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                  <h6 class="mb-0">
+                                     09:00 - 16:00</h6>
+                                </div><a class="view-more-btn" href="#">
+                                    View more</a>
+                              </div>
+                            </div>
+                            <div class="card">
+                              <div class="card-image"><img src="assets/images/anti-money1.jpg" alt="Certified Anti-Money Laundering Specialist">
+                                <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                              </div>
+                              <div class="card-content">
+                                <h3 class="card-title">Certified Anti-Money Laundering Specialist</h3>
+                                <p class="card-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
+                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                  <h6 class="mb-0">
+                                     04/11/2024 - 06/11/2024</h6>
+                                </div>
+                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                  <h6 class="mb-0">
+                                     09:00 - 16:00</h6>
+                                </div><a class="view-more-btn" href="#">
+                                    View more</a>
+                              </div>
+                            </div>
+                            <div class="card">
+                              <div class="card-image"><img src="assets/images/management.jpg" alt="Certified Management Accountant (CMA) Preparation">
+                                <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                              </div>
+                              <div class="card-content">
+                                <h3 class="card-title">Certified Management Accountant (CMA) Preparation</h3>
+                                <p class="card-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
+                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                  <h6 class="mb-0">
+                                     04/11/2024 - 06/11/2024</h6>
+                                </div>
+                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                  <h6 class="mb-0">
+                                     09:00 - 16:00</h6>
+                                </div><a class="view-more-btn" href="#">
+                                    View more</a>
+                              </div>
+                            </div>
+                            <div class="card">
+                              <div class="card-image"><img src="assets/images/banker1.jpg" alt="Certified Anti-Money Laundering Specialist">
+                                <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                              </div>
+                              <div class="card-content">
+                                <h3 class="card-title">Certified Anti-Money Laundering Specialist</h3>
+                                <p class="card-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
+                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                  <h6 class="mb-0">
+                                     04/11/2024 - 06/11/2024</h6>
+                                </div>
+                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                  <h6 class="mb-0">
+                                     09:00 - 16:00</h6>
+                                </div><a class="view-more-btn" href="#">
+                                    View more</a>
+                              </div>
+                            </div>
+                            <div class="card">
+                              <div class="card-image"><img src="assets/images/anti-money1.jpg" alt="Certified Anti-Money Laundering Specialist">
+                                <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                              </div>
+                              <div class="card-content">
+                                <h3 class="card-title">Certified Anti-Money Laundering Specialist</h3>
+                                <p class="card-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
+                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                  <h6 class="mb-0">
+                                     04/11/2024 - 06/11/2024</h6>
+                                </div>
+                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                  <h6 class="mb-0">
+                                     09:00 - 16:00</h6>
+                                </div><a class="view-more-btn" href="#">
+                                    View more</a>
+                              </div>
+                            </div>
+                            <div class="card">
+                              <div class="card-image"><img src="assets/images/management.jpg" alt="Certified Management Accountant (CMA) Preparation">
+                                <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                              </div>
+                              <div class="card-content">
+                                <h3 class="card-title">Certified Management Accountant (CMA) Preparation</h3>
+                                <p class="card-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
+                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                  <h6 class="mb-0">
+                                     04/11/2024 - 06/11/2024</h6>
+                                </div>
+                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                  <h6 class="mb-0">
+                                     09:00 - 16:00</h6>
+                                </div><a class="view-more-btn" href="#">
+                                    View more</a>
+                              </div>
+                            </div>
+                            <div class="card">
+                              <div class="card-image"><img src="assets/images/banker1.jpg" alt="Certified Anti-Money Laundering Specialist">
+                                <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                              </div>
+                              <div class="card-content">
+                                <h3 class="card-title">Certified Anti-Money Laundering Specialist</h3>
+                                <p class="card-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
+                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                  <h6 class="mb-0">
+                                     04/11/2024 - 06/11/2024</h6>
+                                </div>
+                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                  <h6 class="mb-0">
+                                     09:00 - 16:00</h6>
+                                </div><a class="view-more-btn" href="#">
+                                    View more</a>
+                              </div>
+                            </div>
+              </div>
+            </div>
+            <div class="pagination"> <a class="back-btn" href="#"><i class="fa fa-angle-left light-arrow"></i>Back </a><a class="active-number" href="#">1 </a><a class="in-active-number" href="#">2 </a><a class="in-active-number" href="#">3 </a><a class="in-active-number" href="#">... </a><a class="in-active-number" href="#">5 </a><a class="next-btn" href="#">Next <i class="fa fa-angle-right light-arrow"></i></a></div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="container"> 
+          <div class="transforming-futures"> 
+            <div class="transforming-heading"> 
+              <h3>
+                 Transforming Futures with Unmatched Training Impact</h3>
+              <p>
+                 This emphasizes the broad reach, exceptional performance, and life-changing potential of the programs, reflecting the impressive metrics showcased.</p>
+            </div>
+            <div class="transforming-lists">
+              <div class="transforming-item-wrapper"> 
+                <div class="transforming-item"> 
+                  <div class="transforming-icon"> <img src="assets/images/double-tick.svg" alt="double-tick"></div>
+                  <div class="transforming-content"> 
+                    <h6 class="mb-0">
+                       379</h6>
+                    <p class="mb-0">
+                       Participants in professional certifications programs</p>
+                  </div>
+                </div>
+                <div class="transforming-item"> 
+                  <div class="transforming-icon"> <img src="assets/images/double-tick.svg" alt="double-tick"></div>
+                  <div class="transforming-content"> 
+                    <h6 class="mb-0">
+                       95%</h6>
+                    <p class="mb-0">
+                       Average satisfaction rate</p>
+                  </div>
+                </div>
+                <div class="transforming-item"> 
+                  <div class="transforming-icon"> <img src="assets/images/double-tick.svg" alt="double-tick"></div>
+                  <div class="transforming-content"> 
+                    <h6 class="mb-0">
+                       4070</h6>
+                    <p class="mb-0">
+                       Trainees from various programs</p>
+                  </div>
+                </div>
+                <div class="transforming-item"> 
+                  <div class="transforming-icon"> <img src="assets/images/certified-icon.svg" alt="certified"></div>
+                  <div class="transforming-content"> 
+                    <h6 class="mb-0">
+                       872</h6>
+                    <p class="mb-0">
+                       Training days</p>
+                  </div>
+                </div>
+                <div class="transforming-item"> 
+                  <div class="transforming-icon"> <img src="assets/images/clock-icon.svg" alt="clock"></div>
+                  <div class="transforming-content"> 
+                    <h6 class="mb-0">
+                       95%</h6>
+                    <p class="mb-0">
+                       Average satisfaction rate</p>
+                  </div>
+                </div>
+                <div class="transforming-item"> 
+                  <div class="transforming-icon"> <img src="assets/images/double-tick.svg" alt="double-tick"></div>
+                  <div class="transforming-content"> 
+                    <h6 class="mb-0">
+                       4070</h6>
+                    <p class="mb-0">
+                       Trainees from various programs</p>
+                  </div>
+                </div>
+                <div class="transforming-item"> 
+                  <div class="transforming-icon"> <img src="assets/images/sign-icon.svg" alt="sign"></div>
+                  <div class="transforming-content"> 
+                    <h6 class="mb-0">
+                       379</h6>
+                    <p class="mb-0">
+                       Participants in professional certifications programs</p>
+                  </div>
+                </div>
+                <div class="transforming-item"> 
+                  <div class="transforming-icon"> <img src="assets/images/double-tick.svg" alt="double-tick"></div>
+                  <div class="transforming-content"> 
+                    <h6 class="mb-0">
+                       95%</h6>
+                    <p class="mb-0">
+                       Average satisfaction rate</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <footer>
+      <div class="footer-content">
+        <div class="container"> 
+          <div class="row"> 
+            <div class="col-lg-5"> 
+              <div class="footer-logo"><img class="img-fulid" src="assets/images/white-logo.svg" alt="logo"></div>
+              <div class="social-icons d-flex"> 
+                <div class="facebook icon-style"> <a href="#"> <i class="fa-brands fa-facebook"></i></a></div>
+                <div class="twitter icon-style"> <a href="#"><i class="fa-brands fa-x-twitter"></i></a></div>
+                <div class="instagram icon-style"> <a href="#"><i class="fa-brands fa-instagram"></i></a></div>
+                <div class="send icon-style"><a href="#"> <i class="fa-solid fa-paper-plane"></i></a></div>
+                <div class="whatsapp icon-style"> <a href="#"><i class="fa-brands fa-whatsapp"></i></a></div>
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <div class="news-form"> 
+                <h5>
+                   Subscribe to our News letter </h5>
+                <div class="name-input">
+                  <div class="name-input-wrapper position-relative">
+                    <div class="name-content">
+                      <div class="name-icon"><i class="fa-regular fa-user"></i></div>
+                      <input class="name-input" type="text" placeholder="Type your name">
+                    </div>
+                  </div>
+                </div>
+                <div class="row"> 
+                  <div class="col-sm-6">
+                    <div class="name-input">
+                      <div class="name-input-wrapper position-relative">
+                        <div class="name-content">
+                          <div class="name-icon"><i class="fa-regular fa-envelope"></i></div>
+                          <input class="name-input" type="text" placeholder="Email">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="name-input">
+                      <div class="name-input-wrapper position-relative">
+                        <div class="name-content">
+                          <div class="name-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                          <input class="name-input" type="text" placeholder="70960409">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div><a class="subscribe-btn" href="#">Subscribe <i class="fa-solid fa-arrow-right-long"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="row mt-5">   
+            <div class="col-lg-5"> 
+              <div class="row quick-links">
+                <div class="col-sm-6">  
+                  <ul> 
+                    <li> <a class="training" href="#">Training Programs </a></li>
+                    <li> <a href="#">Degree Programs </a></li>
+                    <li> <a href="#">Certification Programs </a></li>
+                    <li> <a href="#">Custom Programs </a></li>
+                    <li> <a href="#">National Development Programs </a></li>
+                    <li> <a href="#">Become a Trainer </a></li>
+                  </ul>
+                </div>
+                <div class="col-sm-6">  
+                  <ul> 
+                    <li> <a class="university" href="#">University Programs </a></li>
+                    <li> <a href="#">Application Process & Timelines </a></li>
+                    <li> <a href="#">Academic studies </a></li>
+                    <li> <a href="#">Educate a student </a></li>
+                    <li> <a href="#">Student facilities </a></li>
+                    <li> <a href="#">Gallery </a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-7 map-content">
+              <h6>
+                 Location Details</h6>
+              <div class="map">
+                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3606.6203241996714!2d51.43357777610557!3d25.316957326838246!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45dc0081f3ec05%3A0x69ad6ca3ae13928e!2sDoha%20International%20Family%20Institute%20(DIFI)!5e0!3m2!1sen!2sqa!4v1727171306958!5m2!1sen!2sqa" width="100%" height="192" style="border: 0px; border-radius: 22px; max-width: 100%; font-size: 19.5px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="sub-footer">    
+      <div class="sub-footer-content container">
+        <p class="mb-0">© QFBA - Qatar Finance and Business Academy. All rights reserved</p>
+      </div>
+    </div>
+    <script src="assets/js/vendor/jquery-3.6.3.min.js"></script>
+    <script async src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js" crossorigin="anonymous"></script>
+    <script src="assets/js/header.js"></script>
+    <script src="assets/js/openCalendar.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    <script type="importmap" defer>
+      {
+          "imports": {
+              "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+              "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+          }
+      }
+    </script>
+    <script type="module" defer>
+      import * as bootstrap from 'bootstrap'
+      new bootstrap.Popover(document.getElementById('popoverButton'))
+      
+    </script>
+    <script>
+      $(function(){
+          $('[data-bs-toggle="tooltip"]').tooltip();
+      })
+    </script>
+  </body>
+</html>

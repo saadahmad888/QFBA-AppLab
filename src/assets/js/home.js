@@ -1,61 +1,99 @@
 
   // for slick slider in hero section
   $(document).ready(function () {
-    $('.pages-list').slick({
-        slidesToShow: 4, // Number of items visible on large screens
-        slidesToScroll: 1, // Number of items to scroll on arrow click
-        infinite: true, // Enable infinite scrolling
-        arrows: true, // Display navigation arrows
-        prevArrow: $('.prev-arrow'),
-        nextArrow: $('.next-arrow'),
-        responsive: [
-            {
-                breakpoint: 1024, // Medium screens (e.g., tablets)
-                settings: {
-                    slidesToShow: 3, // Show 3 items
-                }
-            },
-            {
-                breakpoint: 768, // Small screens (e.g., landscape phones)
-                settings: {
-                    slidesToShow: 2, // Show 2 items
-                }
-            },
-            {
-                breakpoint: 576, // Extra small screens (e.g., portrait phones)
-                settings: {
-                    slidesToShow: 1, // Show 1 item
-                }
-            }
-        ]
+    // Main slider (content display)
+    $('.slider-for').slick({
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        arrows: false, // No arrows for main slider
+        fade: true, // Fade effect
+        asNavFor: '.slider-nav' // Link with navigation slider
     });
+
+    // Navigation slider (thumbnails or navigation dots)
+    $('.slider-nav').slick({
+        slidesToShow: 4, // Show 4 items at a time
+        slidesToScroll: 1,
+        infinite: false, // Do not loop items
+        dots: false,
+        arrows: true,
+        focusOnSelect: true,
+        asNavFor: '.slider-for',
+        responsive: [
+          {
+            breakpoint: 1440, // Large screens
+            settings: {
+              slidesToShow: 3,
+            },
+          },
+          {
+            breakpoint: 992, // Medium screens
+            settings: {
+              slidesToShow: 2,
+            },
+          },
+          {
+            breakpoint: 576, // Small screens
+            settings: {
+              slidesToShow: 1,
+            },
+          },
+        ],
+      });
+      
 });
+
+
+
+// const ulElement = document.querySelector('ul.slick-dots');
+
+// // Create a new enclosing element
+// const enclosingElement = document.createElement('div');
+
+// // Add a class or id to the new enclosing element (optional)
+// enclosingElement.classList.add('wrapper');
+
+// // Move the <ul> inside the new enclosing element
+// ulElement.parentNode.insertBefore(enclosingElement, ulElement);
+// enclosingElement.appendChild(ulElement);
 
 
 
 // js for couting section
-document.addEventListener("DOMContentLoaded", () => {
-  const countingElements = document.querySelectorAll(".counting-content h3");
+document.addEventListener("DOMContentLoaded", function () {
+    const counters = document.querySelectorAll(".counting-content h3");
 
-  countingElements.forEach((element) => {
-      const originalText = element.textContent.trim(); 
-      const digits = [...originalText]; 
-      let index = 0;
+    // Function to animate the counter character-by-character
+    const animateCounter = (element, fullText) => {
+        let currentIndex = 0;
+        const updateCounter = () => {
+            if (currentIndex <= fullText.length) {
+                element.textContent = fullText.substring(0, currentIndex);
+                currentIndex++;
+                setTimeout(updateCounter, 300); // Adjust the speed of animation
+            }
+        };
+        updateCounter();
+    };
 
-      setInterval(() => {
-          element.textContent = digits.slice(0, index + 1).join("");
+    // Intersection Observer to trigger animation on scroll
+    const observer = new IntersectionObserver(
+        (entries, observerInstance) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    const target = entry.target;
+                    const fullText = target.textContent.trim(); // Get the full text
+                    animateCounter(target, fullText);
+                    observerInstance.unobserve(target); // Stop observing after animation
+                }
+            });
+        },
+        { threshold: 0.5 } // Trigger when 50% of the element is in the viewport
+    );
 
-          if (index === digits.length - 1) {
-              setTimeout(() => {
-                  element.textContent = digits.slice(0, -1 - (digits.length - 1 - index)).join("");
-                  index = (index + 1) % digits.length; 
-              }, 800); 
-          } else {
-              index = (index + 1) % digits.length; 
-          }
-      }, 800);
-  });
+    counters.forEach((counter) => observer.observe(counter));
 });
+
 
 //features images scrolling bar
 document.addEventListener("DOMContentLoaded", () => {

@@ -1,4 +1,6 @@
-.view-more-btn{
+.primary-btn{
+        display: inline-block;
+        text-align: center;
         background-color: $primary;
         border: none;
         padding: 10px 20px;
@@ -10,10 +12,15 @@
     }
 }
 
-.attend-btn{
+.secondary-btn{
+    display: inline-block;
+    text-align: center;
     background-color: $orange;
     border: none;
     padding: 10px 20px;
     border-radius: 32px;
     color: $white;
+    &.secondary-btn-large{
+        width: 322px !important;
+    }
 }

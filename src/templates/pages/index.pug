@@ -24,42 +24,107 @@ html(lang="en")
         .main 
             section 
                 .hero 
-                    .container
-                        .hero-content   
-                            h1.text-center 
-                                |Empowering Qatar's Financial Leadears
-                            p.text-center   
-                                |We offer top certified credentials and specialized training
-                                br 
-                                |programs  in the financial sector.
-                            button
-                                |Start your journey 
-                                i.fa-solid.fa-arrow-right-long
-                        //- .pages-carousel
-                        //-     .arrow-icon.prev-arrow
-                        //-         a(href="#")
-                        //-             i.fa.fa-angle-left.light-arrow
-                        //-     ul.pages-list
-                        //-         li.active-page.text-center
-                        //-             | Northumbria University
-                        //-         li.inactive-page.text-center
-                        //-             | Training Programs
-                        //-         li.inactive-page.text-center
-                        //-             | National Development Programs
-                        //-         li.inactive-page.text-center
-                        //-             | Custom Programs
-                        //-     .arrow-icon.next-arrow
-                        //-         a(href="#")
-                        //-             i.fa.fa-angle-right.light-arrow
+                    .slider-content
+                        .slider-for
+                            .slide(style="background:url('../../assets/images/hero-img.jpg');background-size:cover;")
+                                .container
+                                    h1.text-center Empowering Qatar's Financial Leaders
+                                    p.text-center 
+                                        | We offer top certified credentials and specialized training
+                                        br
+                                        | programs in the financial sector.
+                                    a(href="#").primary-btn.hero-btn 
+                                        | Start your journey
+                                        i.fa-solid.fa-arrow-right-long
+                            .slide(style="background:url('../../assets/images/hero-img.jpg');background-size:cover;")
+                                .container
+                                    h1.text-center Training Programs
+                                    p.text-center 
+                                        | Enhance your skills with specialized programs for the financial sector.
+                                    a(href="#").primary-btn.hero-btn 
+                                        | Start your journey
+                                        i.fa-solid.fa-arrow-right-long
+                            .slide(style="background:url('../../assets/images/hero-img.jpg');background-size:cover;")
+                                .container
+                                    h1.text-center National Development Programs
+                                    p.text-center 
+                                        | Join national-level training initiatives tailored for growth.
+                                    a(href="#").primary-btn.hero-btn 
+                                        | Start your journey
+                                        i.fa-solid.fa-arrow-right-long
+                            .slide(style="background:url('../../assets/images/hero-img.jpg');background-size:cover;")
+                                .container
+                                    h1.text-center Custom Programs
+                                    p.text-center 
+                                        | Tailored training solutions designed for your unique needs.
+                                    a(href="#").primary-btn.hero-btn 
+                                        | Start your journey
+                                        i.fa-solid.fa-arrow-right-long
+                            .slide(style="background:url('../../assets/images/hero-img.jpg');background-size:cover;")
+                                .container
+                                    h1.text-center New Slide
+                                    p.text-center 
+                                        | Tailored training solutions designed for your unique needs.
+                                    a(href="#").primary-btn.hero-btn 
+                                        | Start your journey
+                                        i.fa-solid.fa-arrow-right-long
+                        .container
+                            .slider-nav
+                                .nav-item Northumbria University
+                                .nav-item Training Programs
+                                .nav-item National Development Programs
+                                .nav-item Custom Programs
+                                .nav-item New Slide
+
+            section 
+                //- .hero 
+                //-     .slider-content
+                //-         .slider-for
+                //-             .slide(style="background:url('../../assets/images/hero-img.jpg');background-size:cover;")
+                //-                 .container
+                //-                     h1.text-center Empowering Qatar's Financial Leaders
+                //-                     p.text-center 
+                //-                         | We offer top certified credentials and specialized training
+                //-                         br
+                //-                         | programs in the financial sector.
+                //-                     a(href="#").primary-btn.hero-btn 
+                //-                         | Start your journey
+                //-                         i.fa-solid.fa-arrow-right-long
+                //-             .slide(style="background:url('../../assets/images/hero-img.jpg');background-size:cover;")
+                //-                 .container
+                //-                     h1.text-center Training Programs
+                //-                     p.text-center 
+                //-                         | Enhance your skills with specialized programs for the financial sector.
+                //-                     a(href="#").primary-btn.hero-btn 
+                //-                         | Start your journey
+                //-                         i.fa-solid.fa-arrow-right-long
+                //-             .slide(style="background:url('../../assets/images/hero-img.jpg');background-size:cover;")
+                //-                 .container
+                //-                     h1.text-center National Development Programs
+                //-                     p.text-center 
+                //-                         | Join national-level training initiatives tailored for growth.
+                //-                     a(href="#").primary-btn.hero-btn 
+                //-                         | Start your journey
+                //-                         i.fa-solid.fa-arrow-right-long
+                //-             .slide(style="background:url('../../assets/images/hero-img.jpg');background-size:cover;")
+                //-                 .container
+                //-                     h1.text-center Custom Programs
+                //-                     p.text-center 
+                //-                         | Tailored training solutions designed for your unique needs.
+                //-                     a(href="#").primary-btn.hero-btn 
+                //-                         | Start your journey
+                //-                         i.fa-solid.fa-arrow-right-long
+                        .border-animation
+
             section 
                 .explore-courses 
                     .container
                         .courses-wrapper  
                             .row    
                                 .col-md-5   
-                                    h4 
+                                    h2.h2.fs-white 
                                         |Transform Your 
-                                        span|Future 
+                                        span.h2.fs-orange|Future 
                                         br
                                         |Explore Courses 
                                 .col-md-7 
@@ -67,22 +132,22 @@ html(lang="en")
                                         |Join a student body shaping tomorrow by enrolling in one of our innovative degree programs.
                             .counting-wrapper    
                                 .counting-content   
-                                    h3 
+                                    h3.h3.fs--1.fs-white 
                                         |1042 +
                                     p 
                                         |Social Proof Lorem Ipsum Dolar sit amen lit Lorem ipsum sit.
                                 .counting-content   
-                                    h3 
+                                    h3.h3.fs--1.fs-white 
                                         |962 +
                                     p 
                                         |Social Proof Lorem Ipsum Dolar sit amen lit Lorem ipsum sit.
                                 .counting-content   
-                                    h3 
+                                    h3.h3.fs--1.fs-white 
                                         |32 +
                                     p 
                                         |Social Proof Lorem Ipsum Dolar sit amen lit Lorem ipsum sit.
                                 .counting-content   
-                                    h3 
+                                    h3.h3.fs--1.fs-white 
                                         |50 +
                                     p 
                                         |Social Proof Lorem Ipsum Dolar sit amen lit Lorem ipsum sit.
@@ -90,7 +155,7 @@ html(lang="en")
                 .featured-training
                     .training-content.d-flex.justify-content-between.align-items-center.container   
                         .training-heading
-                            h3  
+                            h2.h2.fs-secondary  
                                 |Featured Training Courses
                         include ../partials/_viewMore
                     include ../mixins/_card
@@ -109,7 +174,7 @@ html(lang="en")
                      .container
                         .row    
                             .col-md-6 
-                                h3 
+                                h2.h2.fs-dark 
                                     |Custom programs
                                 p 
                                     |At QFBA, we believe that our work goes well beyond training. Therefore, in the design and delivery of QFBA educational programs, we focus on both education and training. Through in-depth research in education and a vast experience in training, we can deliver quality programs and excellent techniques in both public and professional training.
@@ -190,7 +255,7 @@ html(lang="en")
                                         |University Programmes 
                                         i.fa-solid.fa-arrow-right-long
                             .together-content 
-                                h2  
+                                h2.h2.fs-white.fs--2  
                                     | Together We Can Take On Tommorow!
                                 p 
                                     |With more than 135 years of educational excellence, Northumbria University is one of the largest and oldest public universities in the UK with a student strength of over 35,000. Its programmes are internationally recognized and accredited by some of th... 
@@ -200,7 +265,7 @@ html(lang="en")
                                     |Get in touch 
                                     i.fa-solid.fa-arrow-right-long
                         .awards 
-                            h5 
+                            h5
                                 |Awards
                             ul 
                                 li 
@@ -216,7 +281,7 @@ html(lang="en")
                     .latest-news
                         .latest-news-content
                             .latest-news-heading 
-                                h4 
+                                h2.h2.fs-primary 
                                     |Latest News 
                                 p 
                                     |Stay tuned for comprehensive coverage and balanced reporting
@@ -312,10 +377,10 @@ html(lang="en")
                     .container
                         .upcoming-events-content
                                 .upcoming-events-heading 
-                                    h4 
-                                        |Latest News 
+                                    h2.h2.fs-white  
+                                        |Upcoming Events 
                                     p 
-                                        |Stay tuned for comprehensive coverage and balanced reporting
+                                        |Latest headlines, trending stories, and important events from around the university. 
                                 .see-all 
                                     a(href="#")
                                         |See All
@@ -326,7 +391,7 @@ html(lang="en")
                                     .nu-label 
                                         |NU
                                  .event-content     
-                                    h5  
+                                    h3.h3.fs-dark1  
                                         | IF Qatar Dialogues 2023 Review 
                                     p.mb-0 
                                         |Doha, Qatar 
@@ -341,7 +406,7 @@ html(lang="en")
                                                 |09:00 - 16:00
                                     .event-btns
                                         include ../partials/_viewMore
-                                        a(href="#").attend-btn
+                                        a(href="#").secondary-btn
                                             |Attend 
                             .event-item 
                                  img.img-fluid(src="assets/images/event2.png", alt="events")
@@ -349,7 +414,7 @@ html(lang="en")
                                     .qfba-label 
                                         |QFBA
                                  .event-content     
-                                    h5  
+                                    h3.h3.fs-dark1  
                                         | Qatar Tourism hosts massive Indian!
                                     p.mb-0 
                                         |Doha, Qatar 
@@ -364,7 +429,7 @@ html(lang="en")
                                                 |09:00 - 16:00
                                     .event-btns
                                         include ../partials/_viewMore
-                                        a(href="#").attend-btn
+                                        a(href="#").secondary-btn
                                             |Attend 
                             .event-item 
                                  img.img-fluid(src="assets/images/event2.png", alt="events")
@@ -372,7 +437,7 @@ html(lang="en")
                                     .nu-label 
                                         |NU
                                  .event-content     
-                                    h5  
+                                    h3.h3.fs-dark1  
                                         | Essex experts secure £500,000 grant 
                                     p.mb-0 
                                         |Doha, Qatar 
@@ -387,13 +452,13 @@ html(lang="en")
                                                 |09:00 - 16:00
                                     .event-btns
                                         include ../partials/_viewMore
-                                        a(href="#").attend-btn
+                                        a(href="#").secondary-btn
                                             |Attend 
             section 
                 .container 
                     .about-qfba 
                         .sponsers
-                            h5 
+                            h3.h3.fs--2.fs-secondary 
                                 |Sponser's & Parternship
                             .all-sponsers-logo
                                 .sponser-logo.left(data-animate="down")  
@@ -403,7 +468,7 @@ html(lang="en")
                                 .sponser-logo.left(data-animate="down")  
                                     img(src="assets/images/sponser3.png", alt="sponser")
                         .about-content 
-                            h5 
+                            h3.h3.fs--2.fs-secondary 
                                 |About QFBA 
                             p 
                                 |Qatar Finance and Business Academy, founded in 2009, specializes in offering training and professional development programs for the Qatari financial sector. It also offers its students a set of the top certified worldwide credentials in the financial and banking sectors, and it excels at offering four types of programs: certification programs, national development programs, tailor-made programs, and Degree programs in collaboration with Northumbria University. 
@@ -416,7 +481,7 @@ html(lang="en")
                             img(src="assets/images/about1.png", alt="about-1")
                             img.large-img(src="assets/images/about2.png", alt="about-2")
                         .sponsers
-                            h5 
+                            h3.h3.fs--2.fs-secondary 
                                 |Academic & Partern's
                             .all-sponsers-logo
                                 .sponser-logo.right(data-animate="up") 

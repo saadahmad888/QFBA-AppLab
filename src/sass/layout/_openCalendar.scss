@@ -1,14 +1,3 @@
-h3{
-    color: $secondary;
-    font-size: 36px;
-    font-weight: 600;
-    @include media-breakpoint-down(lg){
-        font-size: 30px;
-    }
-    @include media-breakpoint-down(md){
-        font-size: 26px;
-    }
-}
 //bread crumb style
 .bread-crumb{
     ul{
@@ -94,29 +83,13 @@ ul{
                     justify-content: space-between;
                     @include media-breakpoint-down(md){
                         flex-direction: column;
-                        .purchase{
-                            margin-top: 10px;
-                            .purchase-btn{
-                                width: 222px !important;
-                            }
+                        .secondary-btn-large{
+                            width: 222px;
                         }
                     }
                     img{
                         margin-inline-end: 8px;
                         width: auto;
-                    }
-                    .purchase{
-                        .purchase-btn{
-                            display: flex;
-                            width: 322px;
-                            color: $white;
-                            padding: 16px 49.572px;
-                            justify-content: center;
-                            align-items: center;
-                            flex: 1 0 0;
-                            border-radius: 32px;
-                            background-color: $orange;
-                        }
                     }
                 }
             }
@@ -181,7 +154,7 @@ ul{
         margin-bottom: 32px;
         .name-input {
             .name-input-wrapper{
-                .name-icon{
+                .filters-icon{
                     top: 40% !important;
                 }
             }

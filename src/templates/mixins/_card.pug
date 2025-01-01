@@ -1,18 +1,25 @@
 mixin card(image, title, description)
     .card
-        .card-image
-            img(src=image, alt=title)
-            .bulb-icon 
-                img(src="assets/images/bulb-icon.svg", alt="bulb-icon")
-        .card-content
-            h3.h3.fs-primary.card-title #{title}
-            p.card-description #{description}
-            .date.d-flex.align-items-center.mb-2  
-                img(src="assets/images/calendar.svg", alt="calendar")
-                h6.mb-0  
-                    |04/11/2024 - 06/11/2024
-            .time.d-flex.align-items-center  
-                img(src="assets/images/time.svg", alt="time")
-                h6.mb-0  
-                    |09:00 - 16:00
-            include ../partials/_viewMore 
+        .bulb-icon 
+            img(src="assets/images/bulb-icon.svg", alt="bulb-icon")
+        .card-details
+            .card-image
+                img(src=image, alt=title)
+                
+            .card-content
+                h3.h3.fs-primary.card-title #{title}
+                p.card-description #{description}
+                .date.d-flex.align-items-center.mb-2  
+                    img(src="assets/images/calendar.svg", alt="calendar")
+                    h6.mb-0  
+                        |04/11/2024 - 06/11/2024
+                .time.d-flex.align-items-center  
+                    img(src="assets/images/time.svg", alt="time")
+                    h6.mb-0  
+                        |09:00 - 16:00
+                .sci
+                    ul 
+                        li
+                            a(href="#").primary-btn Read More  
+                        li
+                            a(href="#").secondary-btn Attend  

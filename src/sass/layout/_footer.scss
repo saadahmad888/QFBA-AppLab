@@ -18,9 +18,7 @@ footer{
                 background-color:#D0D0C8;
                 margin-inline-end: 10px;
                 margin-top: 53px;
-                a{
-                    color: #181A1B;
-                }
+                color: #181A1B;
             }
         }
         .news-form{
@@ -73,6 +71,7 @@ footer{
                     color: $white;
                     font-size: 18px;
                     font-weight: 300;
+                    font-style: normal;
                 }
             }
         }
@@ -84,6 +83,7 @@ footer{
                 color: $white;
                 font-size: 20px;
                 font-weight: 600;
+                margin-bottom: 22px;
             }
             .map{
                 border: 16px solid #23408E;
@@ -135,3 +135,35 @@ footer{
     font-weight: 100;
     padding: 21px 0;
 }
+
+//phone input with flag
+#phone-input{
+    padding-left: 104px !important;
+}
+.iti {
+    position: relative;
+    width: 100%;
+  }
+  
+  .iti__flag-container {
+    position: absolute;
+    top: 8px;
+    bottom: 0;
+    left: 8px !important;
+    display: flex;
+    align-items: center;
+    z-index: 10; /* Ensure it's above other elements */
+    cursor: pointer;
+    width: 97px;
+    height: 40px;
+    margin-inline-end: 8px;
+  }
+  .iti__selected-flag{
+    border-radius: 32px;
+  }
+  .iti__country-name{
+    color: gray;
+  }
+  .iti--separate-dial-code .iti__selected-dial-code{
+    color: $secondary;
+  }

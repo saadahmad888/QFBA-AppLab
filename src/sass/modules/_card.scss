@@ -4,59 +4,85 @@
     height: 479px;
     border-radius: 20px;
     border: 1px solid #ddd;
-    border-radius: 8px;
     overflow: hidden;
     text-align: center;
     box-shadow: 0px 12px 44px 2px rgba(180, 174, 174, 0.18);
-    transition: transform 0.3s ease;
+    transition: transform 0.5s ease;
+    cursor: pointer;
 
-    &:hover {
-        transform: translateY(-5px);
-        border-radius: 20px;
-        .card-image img{
-            transform: scale(1); 
-            // height: 90%;
+    .bulb-icon{
+        img{
+            width: auto;
+            padding: 9px;
         }
-        .bulb-icon{
-            img{
-                height: auto;
-                fill: $orange !important;
-            }
-        }
-        .card-content{
-            // padding-top: 0;
-            .primary-btn{
-                margin-top: 20px;
-                display: inline-block;
-                opacity: 1;
+        position: absolute;
+        border: 1px solid #fff;
+        border-radius: 50px;
+        width: 50px;
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        top: 20px;
+        left: 20px;
+        z-index: 11;
+    }
+
+    .card-details{
+        transition: 0.5s;
+    }
+    .sci{
+        transform: translateY(40px);
+        opacity: 0;
+        transition: 0.5s;
+        ul{
+            display: flex;
+            li{
+                margin-inline-end: 12px;
             }
         }
     }
+    &:hover .sci{
+        transform: translateY(15px);
+        opacity: 1;
+    }
+    &:hover .card-details{
+        transform: translateY(-25px);
+        transition: 0.5s;
+    }
+
+    // &:hover {
+    //     transform: translateY(-2px);
+    //     border-radius: 20px;
+    //     .card-image img{
+    //         transform: scale(1); 
+    //         // height: 90%;
+    //     }
+    //     .bulb-icon{
+    //         img{
+    //             height: auto;
+    //             fill: $orange !important;
+    //         }
+    //     }
+    //     .card-content{
+    //         // padding-top: 0;
+    //         .primary-btn{
+    //             margin-top: 20px;
+    //             display: inline-block;
+    //             opacity: 1;
+    //         }
+    //     }
+    // }
 
     .card-image {
         overflow: hidden;
+        height: 266px;
         img {
             width: 100%;
             height: auto;
             display: block;
             transform: scale(1.1);
             transition: transform 0.3s ease, height 0.3s ease;
-        }
-        .bulb-icon{
-            img{
-                width: auto;
-                padding: 9px;
-            }
-            position: absolute;
-            border: 1px solid #fff;
-            border-radius: 50px;
-            width: 50px;
-            height: 50px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            top: 20px;
-            left: 20px;
         }
     }
 
@@ -70,6 +96,7 @@
             h6{
                 font-size: 16px;
                 font-weight: 500;
+                font-size: medium;
             }
             img{
                 margin-inline-end: 8px;
@@ -79,10 +106,10 @@
             font-size: 18px;
             color: #091126;
         }
-        .primary-btn{
-            display: none;
-            opacity: 0;
-            transition: opacity 0.3s ease;
-        }
+        // .primary-btn{
+        //     display: none;
+        //     opacity: 0;
+        //     transition: opacity 0.3s ease;
+        // }
     }
 }

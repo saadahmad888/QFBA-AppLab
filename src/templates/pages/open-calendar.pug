@@ -18,18 +18,18 @@ html(lang="en")
         noscript
             link(rel="stylesheet", href="assets/_css/app.css")
             //- link(rel="stylesheet", href="assets/css/app.min.css")
-        title Bootstrap | SCSS PUG
+        title QFBA | Open Calendar
     body
         include ../partials/_header
         .main
             section 
                 .container
                     .bread-crumb
-                        ul 
-                            li  
-                                img.img-fluid(src="assets/images/home-icon.svg", alt="home")                
-                            li.in-active  
-                                a(href="#") Home               
+                        ul               
+                            li.enable 
+                                a(href="#") 
+                                    img.img-fluid(src="assets/images/home-icon.svg", alt="home")
+                                    |Home               
                             li.disable  
                                 | | Training               
                             li.existing-page  
@@ -134,17 +134,17 @@ html(lang="en")
                                         .name-icon.filters-icon
                                             img(src="assets/images/frame.svg", alt="frame")
                                         select.name-input
-                                            option(value="" disabled selected) Certified Type
-                                            option(value="type1") Certified Type 1
-                                            option(value="type2") Certified Type 2
-                                            option(value="type3") Certified Type 3
+                                            option.d-none(value="", disabled, selected) Certificate Type
+                                            option(value="all") All
+                                            option(value="certificate") Certificate
+                                            option(value="non-certificate") None - Certificate
                             .name-input.knowledge
                                 .name-input-wrapper.position-relative
                                     .name-content
                                         .name-icon.filters-icon
                                             img(src="assets/images/knowledge.svg", alt="knowledge")
                                         select.name-input
-                                            option(value="" disabled selected) Knowledge Area
+                                            option.d-none(value="" disabled selected) Knowledge Area
                                             option(value="type1") Certified Type 1
                                             option(value="type2") Certified Type 2
                                             option(value="type3") Certified Type 3
@@ -154,24 +154,24 @@ html(lang="en")
                                         .name-icon.filters-icon
                                             img(src="assets/images/language.svg", alt="language")
                                         select.name-input
-                                            option(value="" disabled selected) Language
+                                            option.d-none(value="" disabled selected) Language
                                             option(value="type1") English
                                             option(value="type2") Arabic
                         
                         include ../mixins/_card
                         .all-trainings 
                             .cards-wrapper
-                                +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-                                +card("assets/images/management.jpg", "Certified Management Accountant (CMA) Preparation", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-                                +card("assets/images/banker1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist")
+                                +card("assets/images/management.jpg", "Certified Management Accountant (CMA) Preparation")
+                                +card("assets/images/banker1.jpg", "Certified Anti-Money Laundering Specialist")
                             
-                                +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-                                +card("assets/images/management.jpg", "Certified Management Accountant (CMA) Preparation", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-                                +card("assets/images/banker1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist")
+                                +card("assets/images/management.jpg", "Certified Management Accountant (CMA) Preparation")
+                                +card("assets/images/banker1.jpg", "Certified Anti-Money Laundering Specialist")
                             
-                                +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-                                +card("assets/images/management.jpg", "Certified Management Accountant (CMA) Preparation", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-                                +card("assets/images/banker1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist")
+                                +card("assets/images/management.jpg", "Certified Management Accountant (CMA) Preparation")
+                                +card("assets/images/banker1.jpg", "Certified Anti-Money Laundering Specialist")
                         .pagination 
                             a(href="#").back-btn
                                 i.fa.fa-angle-left.light-arrow

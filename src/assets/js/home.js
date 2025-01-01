@@ -1,49 +1,62 @@
 
   // for slick slider in hero section
-  $(document).ready(function () {
-    // Main slider (content display)
-    $('.slider-for').slick({
-        slidesToShow: 1,
-        slidesToScroll: 1,
-        arrows: false, // No arrows for main slider
-        fade: true, // Fade effect
-        asNavFor: '.slider-nav' // Link with navigation slider
-    });
+$(document).ready(function () {
+  const sliderFor = $('.slider-for');
+  const sliderNav = $('.slider-nav');
+  const progressBar = $('<div class="progress"></div>');
 
-    // Navigation slider (thumbnails or navigation dots)
-    $('.slider-nav').slick({
-        slidesToShow: 4, // Show 4 items at a time
-        slidesToScroll: 1,
-        infinite: false, // Do not loop items
-        dots: false,
-        arrows: true,
-        focusOnSelect: true,
-        asNavFor: '.slider-for',
-        responsive: [
-          {
-            breakpoint: 1440, // Large screens
-            settings: {
-              slidesToShow: 3,
-            },
-          },
-          {
-            breakpoint: 992, // Medium screens
-            settings: {
-              slidesToShow: 2,
-            },
-          },
-          {
-            breakpoint: 576, // Small screens
-            settings: {
-              slidesToShow: 1,
-            },
-          },
-        ],
-      });
-      
+  $('.progress-bar').append(progressBar);
+
+  // Initialize the main slider
+  sliderFor.slick({
+    slidesToShow: 1,
+    slidesToScroll: 1,
+    arrows: false,
+    fade: true,
+    autoplay: true,
+    autoplaySpeed: 2000,
+    asNavFor: null, // Disable automatic syncing
+  });
+
+  // Initialize the navigation slider
+  sliderNav.slick({
+    slidesToShow: 4,
+    slidesToScroll: 1,
+    infinite: false,
+    dots: false,
+    arrows: true,
+    focusOnSelect: true,
+    asNavFor: null, // Disable automatic syncing
+    responsive: [
+      { breakpoint: 1440, settings: { slidesToShow: 3, slidesToScroll: 1 } },
+      { breakpoint: 992, settings: { slidesToShow: 2, slidesToScroll: 1 } },
+      { breakpoint: 576, settings: { slidesToShow: 1, slidesToScroll: 1 } },
+    ],
+  });
+
+  // Custom sync logic
+  sliderFor.on('beforeChange', function (event, slick, currentSlide, nextSlide) {
+    sliderNav.find('.nav-item').removeClass('slick-current');
+    sliderNav
+      .find(`.nav-item:nth-child(${nextSlide + 1})`)
+      .addClass('slick-current');
+    progressBar.css('width', '0%');
+  });
+
+  sliderFor.on('afterChange', function () {
+    progressBar.css('width', '100%');
+  });
+
+  sliderNav.on('click', '.nav-item', function () {
+    const index = $(this).index();
+    sliderFor.slick('slickGoTo', index);
+  });
+
+  // Start the progress bar animation
+  progressBar.css('width', '100%');
 });
 
-
+  
 
 // const ulElement = document.querySelector('ul.slick-dots');
 
@@ -60,58 +73,261 @@
 
 
 // js for couting section
-document.addEventListener("DOMContentLoaded", function () {
-    const counters = document.querySelectorAll(".counting-content h3");
+$(document).ready(function () {
+  function animateCounter(element, targetCount, duration) {
+      const startCount = 0;
+      const increment = Math.ceil(targetCount / (duration / 50)); // Update every 50ms
+      let currentCount = startCount;
 
-    // Function to animate the counter character-by-character
-    const animateCounter = (element, fullText) => {
-        let currentIndex = 0;
-        const updateCounter = () => {
-            if (currentIndex <= fullText.length) {
-                element.textContent = fullText.substring(0, currentIndex);
-                currentIndex++;
-                setTimeout(updateCounter, 300); // Adjust the speed of animation
-            }
-        };
-        updateCounter();
-    };
+      const counterInterval = setInterval(() => {
+          currentCount += increment;
+          if (currentCount >= targetCount) {
+              clearInterval(counterInterval);
+              currentCount = targetCount;
+              element.text(currentCount + " +"); // Add the "+" after completion
+          } else {
+              element.text(currentCount); // Update without the "+"
+          }
+      }, 50);
+  }
 
-    // Intersection Observer to trigger animation on scroll
-    const observer = new IntersectionObserver(
-        (entries, observerInstance) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                    const target = entry.target;
-                    const fullText = target.textContent.trim(); // Get the full text
-                    animateCounter(target, fullText);
-                    observerInstance.unobserve(target); // Stop observing after animation
-                }
-            });
-        },
-        { threshold: 0.5 } // Trigger when 50% of the element is in the viewport
-    );
-
-    counters.forEach((counter) => observer.observe(counter));
+  // Trigger animation when elements are in view
+  $('.counting-content h3').each(function () {
+      const element = $(this);
+      const targetCount = parseInt(element.data('count'), 10);
+      animateCounter(element, targetCount, 2000); // Duration: 2000ms
+  });
 });
+
+
+
 
 
 //features images scrolling bar
-document.addEventListener("DOMContentLoaded", () => {
-  const wrapper = document.querySelector(".cards-wrapper");
-  const scrollbar = document.querySelector(".slider-border .scrollbar");
-  const sliderBorder = document.querySelector(".slider-border");
+// document.addEventListener("DOMContentLoaded", () => {
+//   const wrapper = document.querySelector(".cards-wrapper");
+//   const scrollbar = document.querySelector(".slider-border .scrollbar");
+//   const sliderBorder = document.querySelector(".slider-border");
 
-  wrapper.addEventListener("scroll", () => {
-      const maxScrollLeft = wrapper.scrollWidth - wrapper.clientWidth; 
-      const scrollPosition = wrapper.scrollLeft; 
-      const sliderBorderWidth = sliderBorder.offsetWidth; 
+//   wrapper.addEventListener("scroll", () => {
+//       const maxScrollLeft = wrapper.scrollWidth - wrapper.clientWidth; 
+//       const scrollPosition = wrapper.scrollLeft; 
+//       const sliderBorderWidth = sliderBorder.offsetWidth; 
 
-      const maxTranslate = sliderBorderWidth - 185; 
-      const translateX = (scrollPosition / maxScrollLeft) * maxTranslate;
+//       const maxTranslate = sliderBorderWidth - 185; 
+//       const translateX = (scrollPosition / maxScrollLeft) * maxTranslate;
 
-      scrollbar.style.transform = `translateX(${translateX}px)`;
+//       scrollbar.style.transform = `translateX(${translateX}px)`;
+//   });
+// });
+$(document).ready(function() {
+  var $slider = $('.slider');
+  var $progressBar = $('.progress');
+  var $progressBarLabel = $( '.slider__label' );
+  
+  $slider.on('beforeChange', function(event, slick, currentSlide, nextSlide) {   
+    var calc = ( (nextSlide) / (slick.slideCount-1) ) * 100;
+    
+    $progressBar
+      .css('background-size', calc + '% 100%')
+      .attr('aria-valuenow', calc );
+    
+    $progressBarLabel.text( calc + '% completed' );
   });
+  
+  $slider.slick({
+    slidesToShow: 4.5,
+    slidesToScroll: 1,
+    arrows: false,
+    autoplay: true,
+    speed: 400,
+    responsive: [
+      {
+        breakpoint: 1440, 
+        settings: {
+          slidesToShow: 3,
+        },
+      },
+      {
+        breakpoint: 992,
+        settings: {
+          slidesToShow: 2,
+        },
+      },
+      {
+        breakpoint: 576, 
+        settings: {
+          slidesToShow: 1,
+        },
+      },
+    ],
+  });  
 });
+
+//national-development section circle slider
+
+    
+// Core
+function initCarousel( options ) {
+	function CustomCarousel( options ) {
+		this.init( options );
+		this.addListeners();
+		return this;
+	}
+  
+  CustomCarousel.prototype.setSlide = function (slideN) {
+    const totalSlides = this.slidesN; // Total number of slides
+    const forwardButton = this.node.querySelector('.circle-btn span:nth-child(2)'); // Span for the next slide number
+    const backwardButton = this.node.querySelector('.circle-btn span:nth-child(3)'); // Span for the previous slide number
+
+    this.slides[this.activeN].classList.remove('active');
+    if (this.dots[this.activeN]) this.dots[this.activeN].classList.remove('active');
+
+    this.prevN = this.activeN;
+    this.activeN = slideN;
+    if (this.activeN < 0) this.activeN = totalSlides - 1;
+    else if (this.activeN >= totalSlides) this.activeN = 0;
+
+    this.slides[this.activeN].classList.add('active');
+    if (this.dots[this.activeN]) this.dots[this.activeN].classList.add('active');
+
+    // Update the slide numbers
+    const currentSlideNumber = this.activeN + 1; // 1-based index
+    const nextSlideNumber = (this.activeN + 1) % totalSlides + 1; // Wrap around
+    const prevSlideNumber = (this.activeN - 1 + totalSlides) % totalSlides + 1; // Wrap around backward
+
+    forwardButton.textContent = nextSlideNumber.toString().padStart(2, '0');
+    backwardButton.textContent = prevSlideNumber.toString().padStart(2, '0');
+
+    this.rotate();
+};
+
+	CustomCarousel.prototype.init = function ( options ) {
+		this.node        = options.node;
+		this.node.slider = this;
+		this.slides      = this.node.querySelector( '.slides-N' ).children;
+		this.slidesN     = this.slides.length;
+		this.pagination  = this.node.querySelector( '.pagination-N' );
+		this.pagTransf   = 'translate( -50%, -50% )';
+		this.dots        = this.pagination.children;
+		this.dotsN       = this.dots.length;
+		this.step        = -360/this.dotsN;
+		this.angle       = -90;
+		this.next        = this.node.querySelector( '.next-N' );
+		this.prev        = this.node.querySelector( '.prev-N' );
+		this.activeN     = options.activeN || 0;
+		this.prevN       = this.activeN;
+		this.speed       = options.speed || 300;
+		this.autoplay    = false;
+		this.autoplayId  = null;
+
+		this.setSlide( this.activeN );
+		this.arrangeDots();
+		this.pagination.style.transitionDuration = this.speed +'ms';
+		if ( this.autoplay ) this.startAutoplay();
+	}
+
+	CustomCarousel.prototype.addListeners = function () {
+		var slider = this;
+
+		if ( this.next ) {
+			this.next.addEventListener( 'click', function() {
+				slider.setSlide( slider.activeN + 1 );
+			});
+		}
+
+		if ( this.prev ) {
+			this.prev.addEventListener( 'click', function() {
+				slider.setSlide( slider.activeN - 1 );
+			});
+		}
+
+		for ( var i = 0; i < this.dots.length; i++ ) {		
+			this.dots[i].addEventListener( 'click', function( i ) {
+				return function() { slider.setSlide( i ); }
+			}( i ));
+		}
+
+		if ( this.autoplay ) {
+			this.node.addEventListener( 'mouseenter', function() {
+				slider.stopAutoplay();
+			});
+
+			this.node.addEventListener( 'mouseleave', function() {
+				slider.startAutoplay();
+			});
+		}
+	};
+
+	CustomCarousel.prototype.setSlide = function ( slideN ) {
+		this.slides[ this.activeN ].classList.remove( 'active' );
+		if ( this.dots[ this.activeN ] ) this.dots[ this.activeN ].classList.remove( 'active' );
+
+		this.prevN = this.activeN;
+		this.activeN = slideN;
+		if ( this.activeN < 0 ) this.activeN = this.slidesN -1;
+		else if ( this.activeN >= this.slidesN ) this.activeN = 0;
+
+		this.slides[ this.activeN ].classList.toggle( 'active' );	
+		if ( this.dots[ this.activeN ] ) this.dots[ this.activeN ].classList.toggle( 'active' );
+
+		this.rotate();
+	};
+
+	CustomCarousel.prototype.rotate = function () {
+		if ( this.activeN < this.dotsN ) {
+			this.angle += function ( dots, next, prev, step ) {
+				var inc, half = dots/2;
+				if( prev > dots ) prev = dots - 1;
+				if( Math.abs( inc = next - prev ) <= half ) return step * inc;
+				if( Math.abs( inc = next - prev + dots ) <= half ) return step * inc;
+				if( Math.abs( inc = next - prev - dots ) <= half ) return step * inc;
+			}( this.dotsN, this.activeN, this.prevN, this.step )
+
+			this.pagination.style.transform = this.pagTransf +'rotate('+ this.angle +'deg)';
+		}
+	};
+
+	CustomCarousel.prototype.startAutoplay = function () {
+		var slider = this;
+
+		this.autoplayId = setInterval( function(){
+			slider.setSlide( slider.activeN + 1 );
+		}, this.autoplay );
+	};
+
+	CustomCarousel.prototype.stopAutoplay = function () {
+		clearInterval( this.autoplayId );
+	};
+
+	CustomCarousel.prototype.arrangeDots = function () {
+		for ( var i = 0; i < this.dotsN; i++ ) {
+			this.dots[i].style.transform = 'rotate('+ 360/this.dotsN * i +'deg)';
+		}
+	};
+	
+	return new CustomCarousel( options );
+}
+
+
+// Init
+var plugins = {
+	customCarousel: document.querySelectorAll( '.circle-carousel-N' )
+}
+
+document.addEventListener( 'DOMContentLoaded', function() {
+	if( plugins.customCarousel.length ) {
+		for ( var i = 0; i < plugins.customCarousel.length; i++ ) {
+			var carousel = initCarousel({
+				node: plugins.customCarousel[i],
+				speed: plugins.customCarousel[i].getAttribute( 'data-speed' ),
+				autoplay: plugins.customCarousel[i].getAttribute( 'data-autoplay' )
+			});
+		}
+	}
+});
+
+
 
 //sponser logo 
 document.addEventListener("DOMContentLoaded", () => {

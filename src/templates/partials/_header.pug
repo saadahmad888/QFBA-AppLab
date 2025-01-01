@@ -1,8 +1,9 @@
 header.container-header
-    .header-content.d-flex.justify-content-between.align-items-center
+    .header-content.d-flex.justify-content-start.align-items-start.align-items-lg-center.d-flex.flex-column.flex-lg-row
         .logo
+          a(href="#") 
             img.img-fulid(src="assets/images/logo.svg", alt="logo")
-        .search-user     
+        .search-user.d-flex.flex-column.flex-lg-row     
           .search-bar
               .search-input-wrapper.position-relative
                   .search-content
@@ -21,65 +22,161 @@ header.container-header
                 li 
                     .accessibility.round-blue-btn 
                         a(href="#")
-                                | T 
-                li
-                  .user-profile 
+                                | A 
+                li.flex-shrink-0.dropdown
+                  a(href="#").d-block.link-dark.text-decoration-none.dropdown-toggle#dropdownUser2(data-bs-toggle="dropdown")
                     img(src="assets/images/user-profile.png", alt="user-profile")
-                li 
-                  a(href="#")
-                    i.fa.fa-angle-up.light-arrow 
-        button.nav-toggler.round-blue-btn.d-lg-none
-            i.fa-solid.fa-bars
-    .mobile-box.position-absolute.d-none 
-      .search-user     
-          .search-bar
-              .search-input-wrapper.position-relative
-                  .search-content
-                      .search-icon.round-blue-btn
-                          i.fa-solid.fa-magnifying-glass
-                      input.search-input(type="text" placeholder="What are you searching for?")
-      .users.mt-3
-        ul.list-unstyled.d-flex.align-items-center 
-            li
-                .lang-switcher
-                    a.lang-ar.round-blue-btn(href="#") Ar
-                    a.lang-en.round-blue-btn.d-none(href="#") En 
+                    i.fa.fa-angle-down.light-arrow.toggle-icon
+                  .dropdown-menu.text-small.shadow.register-user(area-labelledby="dropdownUser2")
+                    div
+                      .dropdown-header.d-flex.justify-content-between.align-items-center.p-0
+                        img(src="assets/images/logo.svg", alt="Logo", class="logo")
+                        a(href="#").text-dark  
+                          i.fa.fa-times.close-icon.cursor-pointer#closeDropdown
+                    div.register-form
+                      h6.register-heading 
+                        |Welcome !
+                      span.register-content 
+                        |Please login back with your credentials.
+                      div.register-inputs
+                        .name-input
+                          .name-input-wrapper.position-relative
+                              .name-content
+                                  .name-icon
+                                      i.fa-regular.fa-user
+                                  input.name-input(type="text" placeholder="Type your name")
+                        .name-input
+                          .name-input-wrapper.position-relative
+                              .name-content
+                                  .name-icon
+                                      i.fa-regular.fa-envelope
+                                  input.name-input(type="text" placeholder="Email")
+                        //- .name-input
+                        //-   .name-input-wrapper.position-relative
+                        //-       .name-content
+                        //-           .name-content
+                        //-               input#phone-input.name-input(type="tel" placeholder="70960409")
+                      div
+                        button.secondary-btn.w-100(type="button") Register
 
-
-            li 
-                .accessibility.round-blue-btn 
+                //-   .user-profile 
+                //-     img(src="assets/images/user-profile.png", alt="user-profile")
+                //- li 
+                //-   a(href="#")
+                //-     i.fa.fa-angle-up.light-arrow 
+        #accordionExample.accordion.w-100.d-lg-none
+          .accordion-item
+            h2.accordion-header
+              a.accordion-button(href="#")
+                | About Us
+            //- #collapseOne.accordion-collapse.collapse(data-bs-parent='#accordionExample')
+            //-   .accordion-body
+            //-     strong This is the first item&apos;s accordion body.
+            //-     |  It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It&apos;s also worth noting that just about any HTML can go within the 
+            //-     code .accordion-body
+            //-     | , though the transition does limit overflow.
+          .accordion-item
+            h2.accordion-header
+              button.accordion-button.collapsed(type='button' data-bs-toggle='collapse' data-bs-target='#collapseTwo' aria-expanded='false' aria-controls='collapseTwo')
+                | Training
+            #collapseTwo.accordion-collapse.collapse(data-bs-parent='#accordionExample')
+              .accordion-body
+                ul 
+                  li  
+                    a(href="open-calendar.html")
+                      |  Open calendar programmes
                     a(href="#")
-                            | T 
-            li
-              .user-profile 
-                img(src="assets/images/user-profile.png", alt="user-profile")
-            li 
-              a(href="#")
-                i.fa.fa-angle-up.light-arrow
+                      |  National development programmes
+                    a(href="#")
+                      |  Custom programmes
+          .accordion-item
+            h2.accordion-header
+              button.accordion-button.collapsed(type='button' data-bs-toggle='collapse' data-bs-target='#collapseThree' aria-expanded='false' aria-controls='collapseThree')
+                | Northumbria University
+            #collapseThree.accordion-collapse.collapse(data-bs-parent='#accordionExample')
+              .accordion-body
+                ul 
+                  li  
+                    a(href="open-calendar.html")
+                      |  Open calendar programmes
+                    a(href="#")
+                      |  National development programmes
+                    a(href="#")
+                      |  Custom programmes
+          .accordion-item
+            h2.accordion-header
+              button.accordion-button.collapsed(type='button' data-bs-toggle='collapse' data-bs-target='#collapseFour' aria-expanded='false' aria-controls='collapseFour')
+                | Media center
+            #collapseFour.accordion-collapse.collapse(data-bs-parent='#accordionExample')
+              .accordion-body
+                ul 
+                  li  
+                    a(href="open-calendar.html")
+                      |  Open calendar programmes
+                    a(href="#")
+                      |  National development programmes
+                    a(href="#")
+                      |  Custom programmes
+          .accordion-item
+            h2.accordion-header
+             a.accordion-button.collapsed( href="#")
+                | Contact us
+            
+
+    button.nav-toggler.round-blue-btn.d-lg-none.position-absolute
+        i.fa-solid.fa-bars.text-white
+    //- .mobile-box.position-absolute.d-none 
+    //-   .search-user     
+    //-       .search-bar
+    //-           .search-input-wrapper.position-relative
+    //-               .search-content
+    //-                   .search-icon.round-blue-btn
+    //-                       i.fa-solid.fa-magnifying-glass
+    //-                   input.search-input(type="text" placeholder="What are you searching for?")
+    //-   .users.mt-3
+    //-     ul.list-unstyled.d-flex.align-items-center 
+    //-         li
+    //-             .lang-switcher
+    //-                 a.lang-ar.round-blue-btn(href="#") Ar
+    //-                 a.lang-en.round-blue-btn.d-none(href="#") En 
+
+
+    //-         li 
+    //-             .accessibility.round-blue-btn 
+    //-                 a(href="#")
+    //-                         | T 
+    //-         li
+    //-           .user-profile 
+    //-             img(src="assets/images/user-profile.png", alt="user-profile")
+    //-         li 
+    //-           a(href="#")
+    //-             i.fa.fa-angle-up.light-arrow
          
 
 
 .sub-header
   ul 
-    li 
+    li.outerLi 
+      a(href="#") About us
+    li.outerLi 
       a(href="#", id="dropdownLink") Training 
         i.fa.fa-angle-down.light-arrow 
       .dropdown-menu.dropdown-menu-end
-        ul
+        ul(style="")
           li 
-            a(href="#") Open Calendar programmes
+            a(href="open-calendar.html") Open Calendar programmes
               i.fa-solid.fa-arrow-right-long
           li 
             a(href="#") National Development programmes
               i.fa-solid.fa-arrow-right-long
           li 
-            a(href="#") Custom courses
+            a(href="#") Custom programmes
               i.fa-solid.fa-arrow-right-long
-    li 
+    li.outerLi 
       a(href="#") Nothumbria University
         i.fa.fa-angle-down.light-arrow
-    li 
+    li.outerLi 
       a(href="#") Media center 
         i.fa.fa-angle-down.light-arrow
-    li 
+    li.outerLi 
       a(href="#") Contact us

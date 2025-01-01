@@ -31,8 +31,51 @@ document.addEventListener('DOMContentLoaded', () => {
     dropdown.style.display = dropdown.style.display === 'block' ? 'none' : 'block';
   });
 
-  $(".nav-toggler").on("click", function(){
+  // $(".nav-toggler").on("click", function(){
 
-    $(".mobile-box").toggleClass("d-none");
+  //   $(".mobile-box").toggleClass("d-none");
 
-  })
+  // })
+
+
+//toggele icon
+document.addEventListener("DOMContentLoaded", function () {
+  const dropdownToggle = document.querySelector("#dropdownUser2");
+  const closeIcon = document.querySelector("#closeDropdown");
+
+  dropdownToggle.addEventListener("click", function () {
+    toggleIcon(this);
+  });
+
+  closeIcon.addEventListener("click", function () {
+    // Trigger the dropdown toggle to close
+    dropdownToggle.click();
+  });
+
+  function toggleIcon(toggleElement) {
+    const icon = toggleElement.querySelector(".toggle-icon");
+
+    if (icon.classList.contains("fa-angle-down")) {
+      // Replace with up arrow
+      icon.classList.remove("fa-angle-down");
+      icon.classList.add("fa-angle-up");
+    } else {
+      // Replace with down arrow
+      icon.classList.remove("fa-angle-up");
+      icon.classList.add("fa-angle-down");
+    }
+  }
+});
+
+
+//phone input with flag
+document.addEventListener('DOMContentLoaded', () => {
+  const phoneInput = document.querySelector('#phone-input');
+
+  // Initialize intl-tel-input
+  window.intlTelInput(phoneInput, {
+    initialCountry: "qa", // Default country
+    separateDialCode: true, // Separate dial code from the number
+    utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
+  });
+});

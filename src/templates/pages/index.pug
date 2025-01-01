@@ -9,6 +9,7 @@ html(lang="en")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         
         noscript
             link(rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap")
@@ -18,7 +19,7 @@ html(lang="en")
         noscript
             link(rel="stylesheet", href="assets/_css/app.css")
             //- link(rel="stylesheet", href="assets/css/app.min.css")
-        title Bootstrap | SCSS PUG
+        title Qatar Finance and Business Academy
     body
         include ../partials/_header
         .main 
@@ -60,21 +61,22 @@ html(lang="en")
                                     a(href="#").primary-btn.hero-btn 
                                         | Start your journey
                                         i.fa-solid.fa-arrow-right-long
-                            .slide(style="background:url('assets/images/hero-img.jpg');background-size:cover;")
-                                .container
-                                    h1.text-center New Slide
-                                    p.text-center 
-                                        | Tailored training solutions designed for your unique needs.
-                                    a(href="#").primary-btn.hero-btn 
-                                        | Start your journey
-                                        i.fa-solid.fa-arrow-right-long
+                            //- .slide(style="background:url('assets/images/hero-img.jpg');background-size:cover;")
+                            //-     .container
+                            //-         h1.text-center New Slide
+                            //-         p.text-center 
+                            //-             | Tailored training solutions designed for your unique needs.
+                            //-         a(href="#").primary-btn.hero-btn 
+                            //-             | Start your journey
+                            //-             i.fa-solid.fa-arrow-right-long
                         .container
                             .slider-nav
-                                .nav-item.active Northumbria University
+                                .nav-item Northumbria University
                                 .nav-item Training Programs
                                 .nav-item National Development Programs
                                 .nav-item Custom Programs
-                                .nav-item New Slide
+                                //- .nav-item New Slide
+                    .progress-bar
 
             section 
                 //- .hero 
@@ -132,23 +134,23 @@ html(lang="en")
                                         |Join a student body shaping tomorrow by enrolling in one of our innovative degree programs.
                             .counting-wrapper    
                                 .counting-content   
-                                    h3.h3.fs--1.fs-white 
-                                        |1042 +
+                                    h3.h3.fs--1.fs-white(data-count="1042")  
+                                        |0
                                     p 
                                         |Social Proof Lorem Ipsum Dolar sit amen lit Lorem ipsum sit.
                                 .counting-content   
-                                    h3.h3.fs--1.fs-white 
-                                        |962 +
+                                    h3.h3.fs--1.fs-white(data-count="962") 
+                                        |0
                                     p 
                                         |Social Proof Lorem Ipsum Dolar sit amen lit Lorem ipsum sit.
                                 .counting-content   
-                                    h3.h3.fs--1.fs-white 
-                                        |32 +
+                                    h3.h3.fs--1.fs-white(data-count="32")  
+                                        |0
                                     p 
                                         |Social Proof Lorem Ipsum Dolar sit amen lit Lorem ipsum sit.
                                 .counting-content   
-                                    h3.h3.fs--1.fs-white 
-                                        |50 +
+                                    h3.h3.fs--1.fs-white(data-count="50")  
+                                        |0
                                     p 
                                         |Social Proof Lorem Ipsum Dolar sit amen lit Lorem ipsum sit.
             section 
@@ -158,17 +160,44 @@ html(lang="en")
                             h2.h2.fs-secondary  
                                 |Featured Training Courses
                         include ../partials/_viewMore
+                        //- include ../mixins/_card
+                        //- section.cards-slider-container
+                        //-     .slider-cards
+                        //-         .slide
+                        //-             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                        //-         .slide
+                        //-             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                        //-         .slide
+                        //-             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                        //-         .slide
+                        //-             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                        //-         .slide
+                        //-             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                        //-     .slider-border.container
+                        //-         .scrollbar
                     include ../mixins/_card
-                    section.cards-slider-container
-                            .cards-wrapper
-                                .cards-container
-                                    +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-                                    +card("assets/images/management.jpg", "Certified Management Accountant (CMA) Preparation", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-                                    +card("assets/images/banker1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-                                    +card("assets/images/management2.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-                                    +card("assets/images/anti-money.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-                            .slider-border.container
-                                .scrollbar
+                    section.freature-training
+                            .content
+                                .slider
+                                    div
+                                        +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist")
+                                    div
+                                        +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist")
+                                    div
+                                        +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist")
+                                    div
+                                        +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist")
+                                    div
+                                        +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist")
+                                    div
+                                        +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist")
+                                    div
+                                        +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist")
+                                    div
+                                        +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist")
+                            .container
+                                .progress(role="progressbar" aria-valuemin="0" aria-valuemax="100")
+                                    span.slider__label.sr-only
             section 
                 .custom-programs
                      .container
@@ -201,7 +230,137 @@ html(lang="en")
                                  img(src="assets/images/qfc-icon.svg", alt="bank")
                                 li.client 
                                  img(src="assets/images/dukhan-bank.svg", alt="bank")
+
             section 
+                .national-development 
+                    .container 
+                        .row 
+                            .col-12.p-0
+                                .round-slide
+                                    .container-N 
+                                        .circle-carousel-N(data-speed="2000")(data-autoplay="2500")
+                                            .slides-N
+                                                .slide-N
+                                                    .slide-content
+                                                        h5 Tawjeeh 
+                                                        p The Certified Career Counselor Program "Tawjeeh" is an initiative launched by the Civil Service and Government Development Bureau in an academic partnership with Qatar 
+                                                        a(href="#") View more 
+                                                .slide-N
+                                                    .slide-content
+                                                        h5 Train the Trainer 
+                                                        p The TOT National Development Program aims at cultivating a new genration of trainers within the financial sector. This intiative specifically targets Qatari nationals who hav... 
+                                                        a(href="#") View more
+                                                .slide-N
+                                                    .slide-content
+                                                        h5 Kawader Malia 
+                                                        p Kawader Malia Program is a three month long development program designed for Qatari fresh graduates, within the spectrum of the financial industry. The program equips recent... 
+                                                        a(href="#") View more
+                                                .slide-N
+                                                    .slide-content
+                                                        h5 Future Assets 
+                                                        p Future Assests program is a summer enrichment program designed by QFBA for high school students and recent high school graduates who are Qataries and children of Q...
+                                                        a(href="#") View more
+                                                .slide-N
+                                                    .slide-content
+                                                        h5 Tawjeeh 
+                                                        p The Certified Career Counselor Program "Tawjeeh" is an initiative launched by the Civil Service and Government Development Bureau in an academic partnership with Qatar 
+                                                        a(href="#") View more
+                                                .slide-N
+                                                    .slide-content
+                                                        h5 Train the Trainer 
+                                                        p The TOT National Development Program aims at cultivating a new genration of trainers within the financial sector. This intiative specifically targets Qatari nationals who hav... 
+                                                        a(href="#") View more
+                                                .slide-N
+                                                    .slide-content
+                                                        h5 Kawader Malia 
+                                                        p Kawader Malia Program is a three month long development program designed for Qatari fresh graduates, within the spectrum of the financial industry. The program equips recent... 
+                                                        a(href="#") View more
+                                                .slide-N
+                                                    .slide-content
+                                                        h5 Future Assets 
+                                                        p Future Assests program is a summer enrichment program designed by QFBA for high school students and recent high school graduates who are Qataries and children of Q...
+                                                        a(href="#") View more
+                                                .slide-N
+                                                    .slide-content
+                                                        h5 Tawjeeh 
+                                                        p The Certified Career Counselor Program "Tawjeeh" is an initiative launched by the Civil Service and Government Development Bureau in an academic partnership with Qatar 
+                                                        a(href="#") View more 
+                                                .slide-N
+                                                    .slide-content
+                                                        h5 Future Assets 
+                                                        p Future Assests program is a summer enrichment program designed by QFBA for high school students and recent high school graduates who are Qataries and children of Q...
+                                                        a(href="#") View more
+                                                        
+                                            .pagination-N-holder
+                                                .circle-heading
+                                                    p National Development 
+                                                    h6 Programs
+                                                .pagination-N 
+                                                    .item-N
+                                                        .dot-N
+                                                            span 
+                                                                img(src="assets/images/taubia-logo.png", alt="taubia")
+                                                    .item-N
+                                                        .dot-N
+                                                            span
+                                                                img(src="assets/images/masraf-logo.png", alt="masraf")
+                                                    .item-N
+                                                        .dot-N
+                                                            span
+                                                                img(src="assets/images/kawader-logo.png", alt="kawader")
+                                                    .item-N
+                                                        .dot-N
+                                                            span
+                                                                img(src="assets/images/asol-logo.png", alt="asol")
+                                                    .item-N
+                                                        .dot-N
+                                                            span
+                                                                img(src="assets/images/taubia-logo.png", alt="taubia")
+                                                    .item-N
+                                                        .dot-N
+                                                            span
+                                                                img(src="assets/images/masraf-logo.png", alt="masraf")
+                                                    .item-N
+                                                        .dot-N
+                                                            span
+                                                                img(src="assets/images/kawader-logo.png", alt="kawader")
+                                                    .item-N
+                                                        .dot-N
+                                                            span
+                                                                img(src="assets/images/asol-logo.png", alt="asol")
+                                                    .item-N
+                                                        .dot-N
+                                                            span
+                                                                img(src="assets/images/taubia-logo.png", alt="asol")
+                                                    .item-N
+                                                        .dot-N
+                                                            span
+                                                                img(src="assets/images/asol-logo.png", alt="asol")
+                                            .circle-btn
+                                                a.next-N(href='javascript:void(0);' tabindex='-1' aria-label='Statistics Next')
+                                                    i.fas.fa-angle-up
+                                                    span.visually-hidden Next
+                                                //- span 01
+                                                //- span 02 
+                                                a.prev-N(href='javascript:void(0);' tabindex='-1' aria-label='Statistics Previous')
+                                                    i.fas.fa-angle-down
+                                                    span.visually-hidden Previous 
+                //- .card
+                //-     .content
+                //-         //- .imgBx
+                //-         img(src='assets/images/anti-money1.jpg')
+                //-         .contentBx
+                //-             h3
+                //-                 | Certified Anti-Money Laundering Specialist
+                //-                 br
+                //-                 span Happy Birthday
+                //-     ul.sci
+                //-         li
+                //-             a(href='') happy
+                //-         li
+                //-             a(href='') birth
+                //-         li
+                //-             a(href='') day
                 .university-programs
                     .container
                         .uni-logo 
@@ -258,7 +417,7 @@ html(lang="en")
                                 h2.h2.fs-white.fs--2  
                                     | Together We Can Take On Tommorow!
                                 p 
-                                    |With more than 135 years of educational excellence, Northumbria University is one of the largest and oldest public universities in the UK with a student strength of over 35,000. Its programmes are internationally recognized and accredited by some of th... 
+                                    |With more than 135 years of educational excellence, Northumbria University is one of the largest and oldest public universities in the UK with a student strength of over 35,000. Its programmes are internationally recognized by some of th... 
                                 p 
                                     |For queries, feedback or assistance Contact QFBA-NU Support
                                 a(href="#").get-in-touch-btn 
@@ -285,7 +444,7 @@ html(lang="en")
                                     |Latest News 
                                 p 
                                     |Stay tuned for comprehensive coverage and balanced reporting
-                            .see-all 
+                            .see-all.w-25.d-flex.justify-content-end  
                                 a(href="#")
                                     |See All 
                         .news-items.d-flex
@@ -381,7 +540,7 @@ html(lang="en")
                                         |Upcoming Events 
                                     p 
                                         |Latest headlines, trending stories, and important events from around the university. 
-                                .see-all 
+                                .see-all.w-25.d-flex.justify-content-end 
                                     a(href="#")
                                         |See All
                         .events-list 
@@ -501,6 +660,7 @@ html(lang="en")
         script(src='assets/js/header.js')
         script(src='assets/js/home.js')
         script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
         script(type="importmap" defer).
             {
                 "imports": {

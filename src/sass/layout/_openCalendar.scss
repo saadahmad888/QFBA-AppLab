@@ -5,7 +5,10 @@
         column-gap: 8px;
         font-size: 18px;
         font-weight: 500;
-        .in-active{
+        .enable{
+            img{
+                padding-inline-end: 8px;
+            }
             a{
                 color: $primary;
             }
@@ -158,6 +161,12 @@ ul{
                     top: 40% !important;
                 }
             }
+            select option{
+                border-bottom: 1px solid white !important;
+                // background-color: red !important;
+                text-align: left !important;
+                direction: ltr;
+            }
         }
         @include media-breakpoint-down(xxl){
             flex-wrap: wrap;
@@ -242,6 +251,9 @@ ul{
         i{
             margin-inline-end: 8px;
         }
+        &:hover{
+            background-color: #E9E9E9;
+        }
     }
     .next-btn{
         color: #313131;
@@ -250,6 +262,9 @@ ul{
         border: 1px solid #E9E9E9;
         i{
             margin-inline-start: 8px;
+        }
+        &:hover{
+            background-color: #E9E9E9;
         }
     }
     .active-number{
@@ -275,6 +290,9 @@ ul{
         border: 1px solid #E9E9E9;
         border-radius: 50%;
         color: #313131;
+        &:hover{
+            background-color: #E9E9E9;
+        }
     }
 }
 

@@ -1,0 +1,165 @@
+doctype html
+html(lang="en")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        link(rel="preconnect", href="https://fonts.googleapis.com")
+        link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin)
+        link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        
+        noscript
+            link(rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap")
+
+        link(rel="stylesheet", href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        //- link(rel="stylesheet", href="assets/css/app.min.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        noscript
+            link(rel="stylesheet", href="assets/_css/app.css")
+            //- link(rel="stylesheet", href="assets/css/app.min.css")
+        title QFBA | Open Calendar Detials
+    body
+        include ../partials/_header
+        .main
+            section 
+                .container
+                    .bread-crumb
+                        ul 
+                            li.enable 
+                                a(href="#") 
+                                    img.img-fluid(src="assets/images/home-icon.svg", alt="home")
+                                    |Home              
+                            li.disable  
+                                | | Training               
+                            li.enable
+                                a(href="#")   
+                                    | | Open calendar courses               
+                            li.existing-page  
+                                | | Professional Banker...                
+                .container 
+                    .open-calendar-details
+                        .professional-banker
+                            .banker-details.left-content 
+                                h2.h2.fs-white 
+                                    |Professional Banker Certificate by Chartered Banker Institute
+                                p.p.fs--light-white 
+                                    | The Diploma in International Financial Reporting Standards (DipIFR) enhances your understanding of IFRS, focusing on core concepts and principles for effective global application. It builds on your existing technical expertise and practical experience from country-specific accounting qualifications. By combining theory with practice, DipIFR provides a comprehensive grasp of IFRS, making it essential for professionals navigating international financial reporting.             
+                                .content-details 
+                                    span.blue-muted-badge
+                                        img.img-fluid(src="assets/images/certified-icon.svg", alt="certified")
+                                        |Certified course
+                                    span.blue-muted-badge
+                                        img.img-fluid(src="assets/images/stack.svg", alt="stack")
+                                        |Duration:
+                                        strong 
+                                            |30 
+                                        | Sessions
+                                    span.blue-muted-badge
+                                        img.img-fluid(src="assets/images/clock-icon.svg", alt="clock")
+                                        |3 Hour session
+                        .left-content
+                            .course-info 
+                                .course-heading.d-flex.align-items-center 
+                                    .heading-icon
+                                        img.img-fluid(src="assets/images/knowledge.svg", alt="knowledge")
+                                    h2.h2.fs-secondary
+                                            |Course Information
+                                .course-info-content 
+                                    p.p.fs--gray 
+                                        |This qualification includes a single course, Foundations of Responsible Banking, designed to enhance learners' knowledge and skills in banking. It covers core banking principles, current industry shifts, and how banks adapt to evolving customer expectations in a competitive landscape.
+                                    p.p.fs--gray 
+                                        |The eLearning emphasises responsible, sustainable banking and professionalism in today’s context, enabling learners to apply these concepts to support their bank's strategy, excel at work, and better serve customers and communities.
+                                    p.p.fs--gray 
+                                        |Ideal for global bank employees, this introductory certificate is especially valuable for newcomers seeking to deepen their understanding of the banking business and earn a recognized professional credential.
+                            .target-audience 
+                                .target-heading.d-flex.align-items-center
+                                    .heading-icon.bg-blue
+                                        img.img-fluid(src="assets/images/target.svg", alt="target")
+                                    h2.h2.fs-white
+                                            |Target Audience
+                                .target-content.mb-2 
+                                    .accounts 
+                                        ul 
+                                            li.mb-2 Accountants 
+                                            li Auditors
+                                    .finance 
+                                        ul 
+                                            li.mb-2 Financial Managers 
+                                            li Financial Analysts
+                                .member 
+                                    ul 
+                                        li Members of Audit Committees of listed companies in Stock Exchange
+                            .objective-gain
+                                .objective-heading.d-flex.align-items-center 
+                                    .heading-icon
+                                        img.img-fluid(src="assets/images/objective.svg", alt="objective")
+                                    h2.h2.fs-secondary.mb-0
+                                            |What is the objective i gain ?
+                                .objective-content
+                                    p.p.fs--gray.mt-3.mb-0 
+                                        |After completing this course 
+                                    ul.mt-4 
+                                        li.d-flex.align-items-center 
+                                            .heading-icon
+                                                img(src="assets/images/check-icon.svg", alt="check")
+                                            p.p.fs--gray.mb-0 
+                                                |Understand and explain the structure of the international professional and conceptual framework for financial reporting.
+                                        li.d-flex.align-items-center 
+                                            .heading-icon
+                                                img(src="assets/images/check-icon.svg", alt="check")
+                                            p.p.fs--gray.mb-0 
+                                                |Apply relevant international financial reporting standards to important elements of financial statements.
+                                        li.d-flex.align-items-center 
+                                            .heading-icon
+                                                img(src="assets/images/check-icon.svg", alt="check")
+                                            p.p.fs--gray.mb-0 
+                                                |Identify and apply disclosure requirements for presenting financial statements and notes.
+                                        li.d-flex.align-items-center 
+                                            .heading-icon
+                                                img(src="assets/images/check-icon.svg", alt="check")
+                                            p.p.fs--gray.mb-0 
+                                                |Prepare group financial statements (excluding group cash flows) that include subsidiaries, associates, and joint arrangements.
+                                .examination
+                                    .examination-heading.d-flex.align-items-center 
+                                        .heading-icon
+                                            img(src="assets/images/blue-clock.svg", alt="clock" style="fill: black;")
+                                        h2.h2.fs-secondary.mb-0
+                                                |Examination  
+                                    .examintaion-content    
+                                        p.p.fs--white 
+                                            |Exam: PMP Certificate
+                                        p.p.fs-sm.fs--light-white 
+                                            |The exam is tailored to industry standards, aiming to enhance professional growth and align with the objectives of Qatar National Vision 2030. For details on registration, eligibility criteria, and preparation resources, visit the QFBA official website. 
+                                        hr
+                        .right-content
+                            .buy-now-form 
+                                img.img-fluid(src="assets/images/banker1.jpg", alt="banker")
+
+                        
+
+
+        
+        
+        include ../partials/_footer
+        script(src='assets/js/vendor/jquery-3.6.3.min.js')
+
+        script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
+        script(src='assets/js/header.js')
+        script(src='assets/js/openCalendar.js')
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')
+        script(type="importmap" defer).
+            {
+                "imports": {
+                    "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+                    "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+                }
+            }
+        script(type="module" defer).
+            import * as bootstrap from 'bootstrap'
+            new bootstrap.Popover(document.getElementById('popoverButton'))
+
+        script.
+            $(function(){
+                $('[data-bs-toggle="tooltip"]').tooltip();
+            })

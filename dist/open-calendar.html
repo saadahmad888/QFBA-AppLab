@@ -16,13 +16,13 @@
     <noscript>
       <link rel="stylesheet" href="assets/_css/app.css">
     </noscript>
-    <title>Bootstrap | SCSS PUG</title>
+    <title>QFBA | Open Calendar</title>
   </head>
   <body>
     <header class="container-header">
-      <div class="header-content d-flex justify-content-between align-items-center">
-        <div class="logo"><img class="img-fulid" src="assets/images/logo.svg" alt="logo"></div>
-        <div class="search-user">    
+      <div class="header-content d-flex justify-content-start align-items-start align-items-lg-center d-flex flex-column flex-lg-row">
+        <div class="logo"><a href="#"> <img class="img-fulid" src="assets/images/logo.svg" alt="logo"></a></div>
+        <div class="search-user d-flex flex-column flex-lg-row">    
           <div class="search-bar">
             <div class="search-input-wrapper position-relative">
               <div class="search-content">
@@ -37,67 +37,114 @@
                 <div class="lang-switcher"><a class="lang-ar round-blue-btn" href="#"> <img class="img-fulid" src="assets/images/Ain.svg" alt="Ain"></a><a class="lang-en round-blue-btn d-none" href="#">En </a></div>
               </li>
               <li> 
-                <div class="accessibility round-blue-btn"> <a href="#">T </a></div>
+                <div class="accessibility round-blue-btn"> <a href="#">A </a></div>
               </li>
-              <li>
-                <div class="user-profile"> <img src="assets/images/user-profile.png" alt="user-profile"></div>
+              <li class="flex-shrink-0 dropdown"><a class="d-block link-dark text-decoration-none dropdown-toggle" href="#" id="dropdownUser2" data-bs-toggle="dropdown"><img src="assets/images/user-profile.png" alt="user-profile"><i class="fa fa-angle-down light-arrow toggle-icon"></i></a>
+                <div class="dropdown-menu text-small shadow register-user" area-labelledby="dropdownUser2">
+                  <div>
+                    <div class="dropdown-header d-flex justify-content-between align-items-center p-0"><img class="logo" src="assets/images/logo.svg" alt="Logo"><a class="text-dark" href="#"> <i class="fa fa-times close-icon cursor-pointer" id="closeDropdown"></i></a></div>
+                  </div>
+                  <div class="register-form">
+                    <h6 class="register-heading">
+                       Welcome !</h6><span class="register-content">
+                       Please login back with your credentials.</span>
+                    <div class="register-inputs">
+                      <div class="name-input">
+                        <div class="name-input-wrapper position-relative">
+                          <div class="name-content">
+                            <div class="name-icon"><i class="fa-regular fa-user"></i></div>
+                            <input class="name-input" type="text" placeholder="Type your name">
+                          </div>
+                        </div>
+                      </div>
+                      <div class="name-input">
+                        <div class="name-input-wrapper position-relative">
+                          <div class="name-content">
+                            <div class="name-icon"><i class="fa-regular fa-envelope"></i></div>
+                            <input class="name-input" type="text" placeholder="Email">
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div>
+                      <button class="secondary-btn w-100" type="button">Register</button>
+                    </div>
+                  </div>
+                </div>
               </li>
-              <li> <a href="#"><i class="fa fa-angle-up light-arrow"> </i></a></li>
             </ul>
           </div>
         </div>
-        <button class="nav-toggler round-blue-btn d-lg-none"><i class="fa-solid fa-bars"></i></button>
-      </div>
-      <div class="mobile-box position-absolute d-none"> 
-        <div class="search-user">    
-          <div class="search-bar">
-            <div class="search-input-wrapper position-relative">
-              <div class="search-content">
-                <div class="search-icon round-blue-btn"><i class="fa-solid fa-magnifying-glass"></i></div>
-                <input class="search-input" type="text" placeholder="What are you searching for?">
+        <div class="accordion w-100 d-lg-none" id="accordionExample">
+          <div class="accordion-item">
+            <h2 class="accordion-header"><a class="accordion-button" href="#">About Us</a></h2>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">Training</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseTwo" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open calendar programmes</a><a href="#"> National development programmes</a><a href="#"> Custom programmes</a></li>
+                </ul>
               </div>
             </div>
           </div>
-        </div>
-        <div class="users mt-3">
-          <ul class="list-unstyled d-flex align-items-center"> 
-            <li>
-              <div class="lang-switcher"><a class="lang-ar round-blue-btn" href="#">Ar</a><a class="lang-en round-blue-btn d-none" href="#">En </a></div>
-            </li>
-            <li> 
-              <div class="accessibility round-blue-btn"> <a href="#">T </a></div>
-            </li>
-            <li>
-              <div class="user-profile"> <img src="assets/images/user-profile.png" alt="user-profile"></div>
-            </li>
-            <li> <a href="#"><i class="fa fa-angle-up light-arrow"></i></a></li>
-          </ul>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">Northumbria University</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseThree" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open calendar programmes</a><a href="#"> National development programmes</a><a href="#"> Custom programmes</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">Media center</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseFour" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open calendar programmes</a><a href="#"> National development programmes</a><a href="#"> Custom programmes</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><a class="accordion-button collapsed" href="#">Contact us</a></h2>
+          </div>
         </div>
       </div>
+      <button class="nav-toggler round-blue-btn d-lg-none position-absolute"><i class="fa-solid fa-bars text-white"></i></button>
     </header>
     <div class="sub-header">
       <ul> 
-        <li> <a href="#" id="dropdownLink">Training <i class="fa fa-angle-down light-arrow"> </i></a>
+        <li class="outerLi"> <a href="#">About us</a></li>
+        <li class="outerLi"> <a href="#" id="dropdownLink">Training <i class="fa fa-angle-down light-arrow"> </i></a>
           <div class="dropdown-menu dropdown-menu-end">
             <ul>
-              <li> <a href="#">Open Calendar programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
+              <li> <a href="open-calendar.html">Open Calendar programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
               <li> <a href="#">National Development programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
-              <li> <a href="#">Custom courses<i class="fa-solid fa-arrow-right-long"></i></a></li>
+              <li> <a href="#">Custom programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
             </ul>
           </div>
         </li>
-        <li> <a href="#">Nothumbria University<i class="fa fa-angle-down light-arrow"></i></a></li>
-        <li> <a href="#">Media center <i class="fa fa-angle-down light-arrow"></i></a></li>
-        <li> <a href="#">Contact us</a></li>
+        <li class="outerLi"> <a href="#">Nothumbria University<i class="fa fa-angle-down light-arrow"></i></a></li>
+        <li class="outerLi"> <a href="#">Media center <i class="fa fa-angle-down light-arrow"></i></a></li>
+        <li class="outerLi"> <a href="#">Contact us</a></li>
       </ul>
     </div>
     <div class="main">
       <section> 
         <div class="container">
           <div class="bread-crumb">
-            <ul> 
-              <li> <img class="img-fluid" src="assets/images/home-icon.svg" alt="home"></li>
-              <li class="in-active"> <a href="#">Home               </a></li>
+            <ul>              
+              <li class="enable"> <a href="#"> <img class="img-fluid" src="assets/images/home-icon.svg" alt="home">Home               </a></li>
               <li class="disable">
                  | Training               </li>
               <li class="existing-page">
@@ -214,10 +261,10 @@
                   <div class="name-content">
                     <div class="name-icon filters-icon"><img src="assets/images/frame.svg" alt="frame"></div>
                     <select class="name-input">
-                      <option value="" disabled selected>Certified Type</option>
-                      <option value="type1">Certified Type 1</option>
-                      <option value="type2">Certified Type 2</option>
-                      <option value="type3">Certified Type 3</option>
+                      <option class="d-none" value="" disabled selected>Certificate Type</option>
+                      <option value="all">All</option>
+                      <option value="certificate">Certificate</option>
+                      <option value="non-certificate">None - Certificate</option>
                     </select>
                   </div>
                 </div>
@@ -227,7 +274,7 @@
                   <div class="name-content">
                     <div class="name-icon filters-icon"><img src="assets/images/knowledge.svg" alt="knowledge"></div>
                     <select class="name-input">
-                      <option value="" disabled selected>Knowledge Area</option>
+                      <option class="d-none" value="" disabled selected>Knowledge Area</option>
                       <option value="type1">Certified Type 1</option>
                       <option value="type2">Certified Type 2</option>
                       <option value="type3">Certified Type 3</option>
@@ -240,7 +287,7 @@
                   <div class="name-content">
                     <div class="name-icon filters-icon"><img src="assets/images/language.svg" alt="language"></div>
                     <select class="name-input">
-                      <option value="" disabled selected>Language</option>
+                      <option class="d-none" value="" disabled selected>Language</option>
                       <option value="type1">English</option>
                       <option value="type2">Arabic</option>
                     </select>
@@ -251,165 +298,219 @@
             <div class="all-trainings"> 
               <div class="cards-wrapper">
                             <div class="card">
-                              <div class="card-image"><img src="assets/images/anti-money1.jpg" alt="Certified Anti-Money Laundering Specialist">
-                                <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
-                              </div>
-                              <div class="card-content">
-                                <h3 class="h3 fs-primary card-title">Certified Anti-Money Laundering Specialist</h3>
-                                <p class="card-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
-                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
-                                  <h6 class="mb-0">
-                                     04/11/2024 - 06/11/2024</h6>
+                              <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                              <div class="card-details">
+                                <div class="card-image"><img src="assets/images/anti-money1.jpg" alt="Certified Anti-Money Laundering Specialist"></div>
+                                <div class="card-content">
+                                  <h3 class="h3 fs-primary card-title">Certified Anti-Money Laundering Specialist</h3>
+                                  <p class="card-description"></p>
+                                  <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                    <h6 class="mb-0">
+                                       04/11/2024 - 06/11/2024</h6>
+                                  </div>
+                                  <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                    <h6 class="mb-0">
+                                       09:00 - 16:00</h6>
+                                  </div>
+                                  <div class="sci">
+                                    <ul> 
+                                      <li><a class="primary-btn" href="#">Read More  </a></li>
+                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                    </ul>
+                                  </div>
                                 </div>
-                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
-                                  <h6 class="mb-0">
-                                     09:00 - 16:00</h6>
-                                </div><a class="primary-btn" href="#">
-                                    View more</a>
                               </div>
                             </div>
                             <div class="card">
-                              <div class="card-image"><img src="assets/images/management.jpg" alt="Certified Management Accountant (CMA) Preparation">
-                                <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
-                              </div>
-                              <div class="card-content">
-                                <h3 class="h3 fs-primary card-title">Certified Management Accountant (CMA) Preparation</h3>
-                                <p class="card-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
-                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
-                                  <h6 class="mb-0">
-                                     04/11/2024 - 06/11/2024</h6>
+                              <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                              <div class="card-details">
+                                <div class="card-image"><img src="assets/images/management.jpg" alt="Certified Management Accountant (CMA) Preparation"></div>
+                                <div class="card-content">
+                                  <h3 class="h3 fs-primary card-title">Certified Management Accountant (CMA) Preparation</h3>
+                                  <p class="card-description"></p>
+                                  <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                    <h6 class="mb-0">
+                                       04/11/2024 - 06/11/2024</h6>
+                                  </div>
+                                  <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                    <h6 class="mb-0">
+                                       09:00 - 16:00</h6>
+                                  </div>
+                                  <div class="sci">
+                                    <ul> 
+                                      <li><a class="primary-btn" href="#">Read More  </a></li>
+                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                    </ul>
+                                  </div>
                                 </div>
-                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
-                                  <h6 class="mb-0">
-                                     09:00 - 16:00</h6>
-                                </div><a class="primary-btn" href="#">
-                                    View more</a>
                               </div>
                             </div>
                             <div class="card">
-                              <div class="card-image"><img src="assets/images/banker1.jpg" alt="Certified Anti-Money Laundering Specialist">
-                                <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
-                              </div>
-                              <div class="card-content">
-                                <h3 class="h3 fs-primary card-title">Certified Anti-Money Laundering Specialist</h3>
-                                <p class="card-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
-                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
-                                  <h6 class="mb-0">
-                                     04/11/2024 - 06/11/2024</h6>
+                              <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                              <div class="card-details">
+                                <div class="card-image"><img src="assets/images/banker1.jpg" alt="Certified Anti-Money Laundering Specialist"></div>
+                                <div class="card-content">
+                                  <h3 class="h3 fs-primary card-title">Certified Anti-Money Laundering Specialist</h3>
+                                  <p class="card-description"></p>
+                                  <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                    <h6 class="mb-0">
+                                       04/11/2024 - 06/11/2024</h6>
+                                  </div>
+                                  <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                    <h6 class="mb-0">
+                                       09:00 - 16:00</h6>
+                                  </div>
+                                  <div class="sci">
+                                    <ul> 
+                                      <li><a class="primary-btn" href="#">Read More  </a></li>
+                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                    </ul>
+                                  </div>
                                 </div>
-                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
-                                  <h6 class="mb-0">
-                                     09:00 - 16:00</h6>
-                                </div><a class="primary-btn" href="#">
-                                    View more</a>
                               </div>
                             </div>
                             <div class="card">
-                              <div class="card-image"><img src="assets/images/anti-money1.jpg" alt="Certified Anti-Money Laundering Specialist">
-                                <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
-                              </div>
-                              <div class="card-content">
-                                <h3 class="h3 fs-primary card-title">Certified Anti-Money Laundering Specialist</h3>
-                                <p class="card-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
-                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
-                                  <h6 class="mb-0">
-                                     04/11/2024 - 06/11/2024</h6>
+                              <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                              <div class="card-details">
+                                <div class="card-image"><img src="assets/images/anti-money1.jpg" alt="Certified Anti-Money Laundering Specialist"></div>
+                                <div class="card-content">
+                                  <h3 class="h3 fs-primary card-title">Certified Anti-Money Laundering Specialist</h3>
+                                  <p class="card-description"></p>
+                                  <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                    <h6 class="mb-0">
+                                       04/11/2024 - 06/11/2024</h6>
+                                  </div>
+                                  <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                    <h6 class="mb-0">
+                                       09:00 - 16:00</h6>
+                                  </div>
+                                  <div class="sci">
+                                    <ul> 
+                                      <li><a class="primary-btn" href="#">Read More  </a></li>
+                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                    </ul>
+                                  </div>
                                 </div>
-                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
-                                  <h6 class="mb-0">
-                                     09:00 - 16:00</h6>
-                                </div><a class="primary-btn" href="#">
-                                    View more</a>
                               </div>
                             </div>
                             <div class="card">
-                              <div class="card-image"><img src="assets/images/management.jpg" alt="Certified Management Accountant (CMA) Preparation">
-                                <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
-                              </div>
-                              <div class="card-content">
-                                <h3 class="h3 fs-primary card-title">Certified Management Accountant (CMA) Preparation</h3>
-                                <p class="card-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
-                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
-                                  <h6 class="mb-0">
-                                     04/11/2024 - 06/11/2024</h6>
+                              <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                              <div class="card-details">
+                                <div class="card-image"><img src="assets/images/management.jpg" alt="Certified Management Accountant (CMA) Preparation"></div>
+                                <div class="card-content">
+                                  <h3 class="h3 fs-primary card-title">Certified Management Accountant (CMA) Preparation</h3>
+                                  <p class="card-description"></p>
+                                  <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                    <h6 class="mb-0">
+                                       04/11/2024 - 06/11/2024</h6>
+                                  </div>
+                                  <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                    <h6 class="mb-0">
+                                       09:00 - 16:00</h6>
+                                  </div>
+                                  <div class="sci">
+                                    <ul> 
+                                      <li><a class="primary-btn" href="#">Read More  </a></li>
+                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                    </ul>
+                                  </div>
                                 </div>
-                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
-                                  <h6 class="mb-0">
-                                     09:00 - 16:00</h6>
-                                </div><a class="primary-btn" href="#">
-                                    View more</a>
                               </div>
                             </div>
                             <div class="card">
-                              <div class="card-image"><img src="assets/images/banker1.jpg" alt="Certified Anti-Money Laundering Specialist">
-                                <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
-                              </div>
-                              <div class="card-content">
-                                <h3 class="h3 fs-primary card-title">Certified Anti-Money Laundering Specialist</h3>
-                                <p class="card-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
-                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
-                                  <h6 class="mb-0">
-                                     04/11/2024 - 06/11/2024</h6>
+                              <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                              <div class="card-details">
+                                <div class="card-image"><img src="assets/images/banker1.jpg" alt="Certified Anti-Money Laundering Specialist"></div>
+                                <div class="card-content">
+                                  <h3 class="h3 fs-primary card-title">Certified Anti-Money Laundering Specialist</h3>
+                                  <p class="card-description"></p>
+                                  <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                    <h6 class="mb-0">
+                                       04/11/2024 - 06/11/2024</h6>
+                                  </div>
+                                  <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                    <h6 class="mb-0">
+                                       09:00 - 16:00</h6>
+                                  </div>
+                                  <div class="sci">
+                                    <ul> 
+                                      <li><a class="primary-btn" href="#">Read More  </a></li>
+                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                    </ul>
+                                  </div>
                                 </div>
-                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
-                                  <h6 class="mb-0">
-                                     09:00 - 16:00</h6>
-                                </div><a class="primary-btn" href="#">
-                                    View more</a>
                               </div>
                             </div>
                             <div class="card">
-                              <div class="card-image"><img src="assets/images/anti-money1.jpg" alt="Certified Anti-Money Laundering Specialist">
-                                <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
-                              </div>
-                              <div class="card-content">
-                                <h3 class="h3 fs-primary card-title">Certified Anti-Money Laundering Specialist</h3>
-                                <p class="card-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
-                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
-                                  <h6 class="mb-0">
-                                     04/11/2024 - 06/11/2024</h6>
+                              <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                              <div class="card-details">
+                                <div class="card-image"><img src="assets/images/anti-money1.jpg" alt="Certified Anti-Money Laundering Specialist"></div>
+                                <div class="card-content">
+                                  <h3 class="h3 fs-primary card-title">Certified Anti-Money Laundering Specialist</h3>
+                                  <p class="card-description"></p>
+                                  <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                    <h6 class="mb-0">
+                                       04/11/2024 - 06/11/2024</h6>
+                                  </div>
+                                  <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                    <h6 class="mb-0">
+                                       09:00 - 16:00</h6>
+                                  </div>
+                                  <div class="sci">
+                                    <ul> 
+                                      <li><a class="primary-btn" href="#">Read More  </a></li>
+                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                    </ul>
+                                  </div>
                                 </div>
-                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
-                                  <h6 class="mb-0">
-                                     09:00 - 16:00</h6>
-                                </div><a class="primary-btn" href="#">
-                                    View more</a>
                               </div>
                             </div>
                             <div class="card">
-                              <div class="card-image"><img src="assets/images/management.jpg" alt="Certified Management Accountant (CMA) Preparation">
-                                <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
-                              </div>
-                              <div class="card-content">
-                                <h3 class="h3 fs-primary card-title">Certified Management Accountant (CMA) Preparation</h3>
-                                <p class="card-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
-                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
-                                  <h6 class="mb-0">
-                                     04/11/2024 - 06/11/2024</h6>
+                              <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                              <div class="card-details">
+                                <div class="card-image"><img src="assets/images/management.jpg" alt="Certified Management Accountant (CMA) Preparation"></div>
+                                <div class="card-content">
+                                  <h3 class="h3 fs-primary card-title">Certified Management Accountant (CMA) Preparation</h3>
+                                  <p class="card-description"></p>
+                                  <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                    <h6 class="mb-0">
+                                       04/11/2024 - 06/11/2024</h6>
+                                  </div>
+                                  <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                    <h6 class="mb-0">
+                                       09:00 - 16:00</h6>
+                                  </div>
+                                  <div class="sci">
+                                    <ul> 
+                                      <li><a class="primary-btn" href="#">Read More  </a></li>
+                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                    </ul>
+                                  </div>
                                 </div>
-                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
-                                  <h6 class="mb-0">
-                                     09:00 - 16:00</h6>
-                                </div><a class="primary-btn" href="#">
-                                    View more</a>
                               </div>
                             </div>
                             <div class="card">
-                              <div class="card-image"><img src="assets/images/banker1.jpg" alt="Certified Anti-Money Laundering Specialist">
-                                <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
-                              </div>
-                              <div class="card-content">
-                                <h3 class="h3 fs-primary card-title">Certified Anti-Money Laundering Specialist</h3>
-                                <p class="card-description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
-                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
-                                  <h6 class="mb-0">
-                                     04/11/2024 - 06/11/2024</h6>
+                              <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                              <div class="card-details">
+                                <div class="card-image"><img src="assets/images/banker1.jpg" alt="Certified Anti-Money Laundering Specialist"></div>
+                                <div class="card-content">
+                                  <h3 class="h3 fs-primary card-title">Certified Anti-Money Laundering Specialist</h3>
+                                  <p class="card-description"></p>
+                                  <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                    <h6 class="mb-0">
+                                       04/11/2024 - 06/11/2024</h6>
+                                  </div>
+                                  <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                    <h6 class="mb-0">
+                                       09:00 - 16:00</h6>
+                                  </div>
+                                  <div class="sci">
+                                    <ul> 
+                                      <li><a class="primary-btn" href="#">Read More  </a></li>
+                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                    </ul>
+                                  </div>
                                 </div>
-                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
-                                  <h6 class="mb-0">
-                                     09:00 - 16:00</h6>
-                                </div><a class="primary-btn" href="#">
-                                    View more</a>
                               </div>
                             </div>
               </div>
@@ -513,13 +614,7 @@
           <div class="row"> 
             <div class="col-lg-5"> 
               <div class="footer-logo"><img class="img-fulid" src="assets/images/white-logo.svg" alt="logo"></div>
-              <div class="social-icons d-flex"> 
-                <div class="facebook icon-style"> <a href="#"> <i class="fa-brands fa-facebook"></i></a></div>
-                <div class="twitter icon-style"> <a href="#"><i class="fa-brands fa-x-twitter"></i></a></div>
-                <div class="instagram icon-style"> <a href="#"><i class="fa-brands fa-instagram"></i></a></div>
-                <div class="send icon-style"><a href="#"> <i class="fa-solid fa-paper-plane"></i></a></div>
-                <div class="whatsapp icon-style"> <a href="#"><i class="fa-brands fa-whatsapp"></i></a></div>
-              </div>
+              <div class="social-icons d-flex"> <a class="facebook icon-style" href="#"> <i class="fa-brands fa-facebook"></i></a><a class="twitter icon-style" href="#"> <i class="fa-brands fa-x-twitter"></i></a><a class="instagram icon-style" href="#"> <i class="fa-brands fa-instagram"></i></a><a class="send icon-style" href="#"><i class="fa-solid fa-paper-plane"> </i></a><a class="whatsapp icon-style" href="#"> <i class="fa-brands fa-whatsapp"></i></a></div>
             </div>
             <div class="col-lg-7">
               <div class="news-form"> 
@@ -548,8 +643,9 @@
                     <div class="name-input">
                       <div class="name-input-wrapper position-relative">
                         <div class="name-content">
-                          <div class="name-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
-                          <input class="name-input" type="text" placeholder="70960409">
+                          <div class="name-content">
+                            <input class="name-input" id="phone-input" type="tel" placeholder="70960409">
+                          </div>
                         </div>
                       </div>
                     </div>
@@ -587,7 +683,7 @@
               <h6>
                  Location Details</h6>
               <div class="map">
-                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3606.6203241996714!2d51.43357777610557!3d25.316957326838246!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45dc0081f3ec05%3A0x69ad6ca3ae13928e!2sDoha%20International%20Family%20Institute%20(DIFI)!5e0!3m2!1sen!2sqa!4v1727171306958!5m2!1sen!2sqa" width="100%" height="192" style="border: 0px; border-radius: 22px; max-width: 100%; font-size: 19.5px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3606.2517833265038!2d51.52278907605733!3d25.32933082633485!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45c4b07fcd658d%3A0x4200a41eb0d28471!2sQatar%20Finance%20and%20Business%20Academy!5e0!3m2!1sen!2s!4v1735479243469!5m2!1sen!2s" width="100%" height="192" style="border: 0px; border-radius: 22px; max-width: 100%; font-size: 19.5px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
             </div>
           </div>
         </div>

@@ -221,7 +221,7 @@ ul{
             .card {
                 flex: 1 1 calc(33.33% - 26px); 
                 max-width: calc(33.33% - 26px);
-                margin-bottom: 32px;
+                // margin-bottom: 32px;
     
                 @include media-breakpoint-down(xl) {
                     flex: 1 1 calc(50% - 26px); 
@@ -239,6 +239,7 @@ ul{
 
 //pagination
 .pagination{
+    margin-top: 32px;
     display: flex;
     justify-content: center;
     align-items: center;

@@ -73,7 +73,7 @@ $(document).ready(function () {
 
 
 // js for couting section
-$(document).ready(function () {
+$(document).ready(function () { 
   function animateCounter(element, targetCount, duration) {
       const startCount = 0;
       const increment = Math.ceil(targetCount / (duration / 50)); // Update every 50ms
@@ -91,16 +91,33 @@ $(document).ready(function () {
       }, 50);
   }
 
-  // Trigger animation when elements are in view
-  $('.counting-content h3').each(function () {
-      const element = $(this);
-      const targetCount = parseInt(element.data('count'), 10);
-      animateCounter(element, targetCount, 2000); // Duration: 2000ms
+  // Function to check if an element is in the viewport
+  function isInViewport(element) {
+      const elementTop = element.offset().top;
+      const elementBottom = elementTop + element.outerHeight();
+      const viewportTop = $(window).scrollTop();
+      const viewportBottom = viewportTop + $(window).height();
+      return elementBottom > viewportTop && elementTop < viewportBottom;
+  }
+
+  let animationTriggered = false; // Prevent multiple animations
+
+  $(window).on('scroll', function () {
+      if (!animationTriggered) {
+          const countingWrapper = $('.counting-wrapper');
+
+          if (isInViewport(countingWrapper)) {
+              animationTriggered = true; // Ensure animation runs only once
+
+              $('.counting-content h3').each(function () {
+                  const element = $(this);
+                  const targetCount = parseInt(element.data('count'), 10);
+                  animateCounter(element, targetCount, 2000); // Duration: 2000ms
+              });
+          }
+      }
   });
 });
-
-
-
 
 
 //features images scrolling bar

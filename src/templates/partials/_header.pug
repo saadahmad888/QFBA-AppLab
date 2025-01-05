@@ -12,17 +12,27 @@ header.container-header
                       input.search-input(type="text" placeholder="What are you searching for?")
           .users
             ul.list-unstyled.d-flex.justify-content-between.align-items-center 
-                li
-                    .lang-switcher
-                        a.lang-ar.round-blue-btn(href="#") 
-                          img.img-fulid(src="assets/images/Ain.svg", alt="Ain")
-                        a.lang-en.round-blue-btn.d-none(href="#") En 
+                li.lang-switcher
+                  a.lang-ar.round-blue-btn(href="#") 
+                    img.img-fulid(src="assets/images/Ain.svg", alt="Ain")
+                  a.lang-en.round-blue-btn.d-none(href="#") En 
 
 
-                li 
-                    .accessibility.round-blue-btn 
-                        a(href="#")
-                                | A 
+                li.flex-shrink-0.dropdown.font-sizing 
+                  a(href="#").font-close.accessibility.round-blue-btn.dropdown-toggle(data-bs-toggle="dropdown")
+                    img(src="assets/images/font-select-closed.svg", alt="font-close") 
+                  a(href="#").font-open.d-none.accessibility.round-blue-btn.dropdown-toggle(data-bs-toggle="dropdown")
+                    img(src="assets/images/font-select-open.svg", alt="font-open") 
+                  .dropdown-menu.text-small.font-sizes
+                    .d-flex.justify-content-center.align-items-center 
+                      a(href="#").font-minus
+                         img(src="assets/images/font-minus.svg", alt="font-minus")
+                      a(href="#")
+                         img(src="assets/images/font-plus.svg", alt="font-plus")
+                    .d-flex.justify-content-center.align-items-center
+                      a(href="#")
+                          img(src="assets/images/font-refresh.svg", alt="font-refresh")
+                        
                 li.flex-shrink-0.dropdown
                   a(href="#").d-block.link-dark.text-decoration-none.dropdown-toggle#dropdownUser2(data-bs-toggle="dropdown")
                     img(src="assets/images/user-profile.png", alt="user-profile")

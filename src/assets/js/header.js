@@ -14,6 +14,23 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+document.addEventListener('DOMContentLoaded', () => {
+    const fontSwitcher = document.querySelector('.font-sizing');
+    const fontClose = fontSwitcher.querySelector('.font-close');
+    const fontOpen = fontSwitcher.querySelector('.font-open');
+  
+    fontSwitcher.addEventListener('click', (e) => {
+      e.preventDefault();
+      if (!fontClose.classList.contains('d-none')) {
+        fontClose.classList.add('d-none');
+        fontOpen.classList.remove('d-none');
+      } else {
+        fontClose.classList.remove('d-none');
+        fontOpen.classList.add('d-none');
+      }
+    });
+  });
   
 
   document.addEventListener("DOMContentLoaded", () => {

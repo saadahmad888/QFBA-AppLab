@@ -1,5 +1,5 @@
 body {
-	font-family: 'Paralucent', Arial, sans-serif;
+	font-family: 'Paralucent', sans-serif;
   }  
 
 .container-header{
@@ -112,8 +112,10 @@ header {
 		border-radius: 43px;
 		border: 0.5px solid rgba(1, 27, 112, 0.20);
 		background: rgba(239, 242, 255, 0.50);
-		font-size: 16px;
+		font-size: 18px;
+		font-weight: 500;
 		height: 56px;
+		font-style: normal;
 		&::placeholder {
 		  color: #888;
 		}
@@ -126,6 +128,24 @@ header {
 		transform: translateY(-50%);
 		color: #fff; 
 	  }
+	}
+  }
+
+  .font-sizing{
+	.font-sizes{
+		background-color: transparent;
+		border: none;
+		inset: 0px -55px auto auto !important;
+		.font-minus{
+			margin-inline-end: 26px;
+		}
+		a{
+			background-color: #F5F5EF;
+			width: 46px;
+			height: 46px;
+			border-radius: 50%;
+			column-gap: 26px;
+		}
 	}
   }
 
@@ -285,8 +305,8 @@ header {
   }
 
 .round-blue-btn{
-	width:40px;
-	height: 40px;
+	width: 46px;
+	height: 46px;
 	border-radius: 50%;
 	display: flex;
 	justify-content: center;

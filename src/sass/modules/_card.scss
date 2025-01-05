@@ -1,7 +1,7 @@
 .card {
     position: relative;
     width: 424px;
-    height: 479px;
+    height: 487px;
     border-radius: 20px;
     border: 1px solid #ddd;
     overflow: hidden;
@@ -89,14 +89,16 @@
     .card-content {
         padding: 24px 40px;
         text-align: left;
+        height: 221px;
         .card-title {
-            margin-bottom: 24px;
+            margin-bottom: 16px;
+            line-height: 30px;
         }
         .date, .time{
             h6{
                 font-size: 16px;
-                font-weight: 500;
-                font-size: medium;
+                font-weight: 600;
+                font-style: medium;
             }
             img{
                 margin-inline-end: 8px;
@@ -105,6 +107,8 @@
         .card-description {
             font-size: 18px;
             color: #091126;
+            font-weight: 300;
+            line-height: 26px;
         }
         // .primary-btn{
         //     display: none;

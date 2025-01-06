@@ -1,42 +1,43 @@
 //font-family: "Roboto", sans-serif;
 
-@font-face {
-    font-family: 'Paralucent';
-    src: url('../../../assets/fonts/Paralucent-Regular.woff2') format('woff2'),
-         url('../../../assets/fonts/Paralucent-Regular.woff') format('woff');
-    font-weight: 400; /* Regular weight */
-    font-style: normal; /* Normal style */
-  }
+
   
   @font-face {
     font-family: 'Paralucent';
-    src: url('../../../assets/fonts/Paralucent-Bold.otf') format('otf'),
-         url('../../../assets/fonts/Paralucent-Bold.otf') format('otf');
-    font-weight: 700; /* Bold weight */
-    font-style: bold;
+    src: url('../../assets/fonts/Paralucent-Bold.ttf');
+    src: url('../../assets/fonts/Paralucent-Bold.otf') format('otf');
+    font-weight: 600; /* Bold weight */
+    font-style: normal;
   }
   @font-face {
     font-family: 'Paralucent';
-    src: url('../../../assets/fonts/fonnts.com-Paralucent-Light.otf') format('otf');
+    src: url('../../assets/fonts/Paralucent-Light.ttf');
+    src: url('../../assets/fonts/Paralucent-Light.otf') format('otf');
     font-weight: 300; 
-    font-style: light;
+    font-style: normal;
   }
+
   @font-face {
     font-family: 'Paralucent';
-    src: url('../../../assets/fonts/fonnts.com-Paralucent-Thin.otf') format('otf');
-    font-weight: 400; 
-    font-style: thin;
-  }
-  @font-face {
-    font-family: 'Paralucent';
-    src: url('../../../assets/fonts/fonnts.com-Paralucent-Medium.otf') format('otf');
+    src: url('../../assets/fonts/Paralucent-DemiBold.ttf');
+    src: url('../../assets/fonts/Paralucent-DemiBold.otf') format('otf');
     font-weight: 500; 
-    font-style: medium;
+    font-style: normal;
   }
+  @font-face {
+    font-family: 'Paralucent';
+    src: url('../../assets/fonts/ParalucentText-Book.ttf');
+    src: url('../../assets/fonts/ParalucentText-Book.otf') format('otf');
+    font-weight: 400; 
+    font-style: normal;
+  }
+  
   
 
 :root {
-    --primary-font: "Paralucent", sans-serif;
+  --primary-font: "Paralucent", sans-serif;
 } 
+
+// $paralucent:var(--primary-font);
 
 

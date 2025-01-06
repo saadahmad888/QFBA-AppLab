@@ -19,7 +19,7 @@ $(document).ready(function () {
   });
 
   // Initialize the navigation slider
-  sliderNav.slick({
+  $('.slider-nav').slick({
     slidesToShow: 4,
     slidesToScroll: 1,
     infinite: false,

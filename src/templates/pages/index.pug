@@ -6,6 +6,7 @@ html(lang="en")
         link(rel="preconnect", href="https://fonts.googleapis.com")
         link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin)
         link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdn.jsdelivr.net/foundation/5.5.0/css/foundation.css")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
@@ -665,10 +666,12 @@ html(lang="en")
         script(src='assets/js/vendor/jquery-3.6.3.min.js')
 
         script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
-        script(src='assets/js/header.js')
-        script(src='assets/js/home.js')
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js')
         script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')
         script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
+        script(src='assets/js/header.js')
+        script(src='assets/js/home.js')
+      
         script(type="importmap" defer).
             {
                 "imports": {

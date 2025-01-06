@@ -11855,40 +11855,34 @@ textarea.form-control-lg {
 /*b5 end ---------------------------------------------------------------------------------------------------------------------*/
 @font-face {
   font-family: "Paralucent";
-  src: url("../../../assets/fonts/Paralucent-Regular.woff2") format("woff2"), url("../../../assets/fonts/Paralucent-Regular.woff") format("woff");
-  font-weight: 400; /* Regular weight */
-  font-style: normal; /* Normal style */
+  src: url("../../assets/fonts/Paralucent-Bold.ttf");
+  src: url("../../assets/fonts/Paralucent-Bold.otf") format("otf");
+  font-weight: 600; /* Bold weight */
+  font-style: normal;
 }
 @font-face {
   font-family: "Paralucent";
-  src: url("../../../assets/fonts/Paralucent-Bold.otf") format("otf"), url("../../../assets/fonts/Paralucent-Bold.otf") format("otf");
-  font-weight: 700; /* Bold weight */
-  font-style: bold;
-}
-@font-face {
-  font-family: "Paralucent";
-  src: url("../../../assets/fonts/fonnts.com-Paralucent-Light.otf") format("otf");
+  src: url("../../assets/fonts/Paralucent-Light.ttf");
+  src: url("../../assets/fonts/Paralucent-Light.otf") format("otf");
   font-weight: 300;
-  font-style: light;
+  font-style: normal;
 }
 @font-face {
   font-family: "Paralucent";
-  src: url("../../../assets/fonts/fonnts.com-Paralucent-Thin.otf") format("otf");
-  font-weight: 400;
-  font-style: thin;
-}
-@font-face {
-  font-family: "Paralucent";
-  src: url("../../../assets/fonts/fonnts.com-Paralucent-Medium.otf") format("otf");
+  src: url("../../assets/fonts/Paralucent-DemiBold.ttf");
+  src: url("../../assets/fonts/Paralucent-DemiBold.otf") format("otf");
   font-weight: 500;
-  font-style: medium;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Paralucent";
+  src: url("../../assets/fonts/ParalucentText-Book.ttf");
+  src: url("../../assets/fonts/ParalucentText-Book.otf") format("otf");
+  font-weight: 400;
+  font-style: normal;
 }
 :root {
   --primary-font: "Paralucent", sans-serif;
-}
-
-body {
-  font-family: "Paralucent", sans-serif;
 }
 
 .container-header {
@@ -12023,7 +12017,7 @@ header .header-content .nav-toggler i {
 .search-bar .search-input-wrapper .search-icon {
   position: absolute;
   top: 50%;
-  left: 10px;
+  left: 5px;
   transform: translateY(-50%);
   color: #fff;
 }
@@ -12452,7 +12446,7 @@ header .header-content .nav-toggler i {
 .hero .slider-content .slider-for .slide .hero-btn {
   width: 264px;
   height: 62px;
-  padding: 16px 32px;
+  padding: 16px 23px;
   font-size: 20px;
   font-weight: 500;
 }
@@ -13891,7 +13885,7 @@ header .header-content .nav-toggler i {
 .hero .slider-content .slider-for .slide .hero-btn {
   width: 264px;
   height: 62px;
-  padding: 16px 32px;
+  padding: 16px 23px;
   font-size: 20px;
   font-weight: 500;
 }
@@ -16141,7 +16135,6 @@ body[dir=rtl], html[dir=rtl] {
 
 body {
   font-size: 16px;
-  font-family: var(--primary-font);
   font-weight: normal;
   background: #fff;
   overflow-x: hidden;
@@ -16208,6 +16201,9 @@ p a:hover, h6 a:hover, .h6 a:hover {
   text-decoration: underline;
 }
 
+body {
+  font-family: var(--primary-font);
+}
 body .h2, body .h3, body .h4, body .h5, body .h6 {
   font-weight: 500;
 }

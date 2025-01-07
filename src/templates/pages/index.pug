@@ -166,11 +166,14 @@ html(lang="en")
                                         |Social Proof Lorem Ipsum Dolar sit amen lit Lorem ipsum sit.
             section 
                 .featured-training
-                    .training-content.d-flex.justify-content-between.align-items-center.container   
+                    
+                    .training-content.d-flex.justify-content-between.align-items-center.container 
                         .training-heading
                             h2.h2.fs-secondary  
                                 |Featured Training Courses
-                        include ../partials/_viewMore
+                        .viewMore.d-none.d-sm-block
+                            include ../partials/_viewMore
+                        
                         //- include ../mixins/_card
                         //- section.cards-slider-container
                         //-     .slider-cards
@@ -209,6 +212,8 @@ html(lang="en")
                             .container
                                 .progress(role="progressbar" aria-valuemin="0" aria-valuemax="100")
                                     span.slider__label.sr-only
+                            .viewMore.d-flex.d-sm-none.justify-content-center.mt-4
+                                include ../partials/_viewMore
             section 
                 .custom-programs
                      .container
@@ -437,15 +442,18 @@ html(lang="en")
                         .awards 
                             h5
                                 |Awards
-                            ul 
-                                li 
-                                    img.img-fluid(src="assets/images/awards-the.png", alt="the")
-                                li 
-                                    img.img-fluid(src="assets/images/awards-qs.png", alt="qs")
-                                li 
-                                    img.img-fluid(src="assets/images/award-2023.png", alt="award-2023")
-                                li 
-                                    img.img-fluid(src="assets/images/awards-the.png", alt="the")
+                            .awards-content
+                                .awards-item 
+                                    img(src="assets/images/awards-the.png", alt="the")
+                            
+                                .awards-item
+                                    img(src="assets/images/awards-qs.png", alt="qs")
+                        
+                                .awards-item 
+                                    img(src="assets/images/award-2023.png", alt="award-2023")
+                            
+                                .awards-item 
+                                    img(src="assets/images/awards-the.png", alt="the")
             section
                 .container 
                     .latest-news

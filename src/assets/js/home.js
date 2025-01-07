@@ -14,6 +14,7 @@ $(document).ready(function () {
     arrows: false,
     fade: true,
     autoplay: true,
+    infinite:true,
     autoplaySpeed: 2000,
     asNavFor: null, // Disable automatic syncing
   });
@@ -29,10 +30,58 @@ $(document).ready(function () {
     asNavFor: null, // Disable automatic syncing
     responsive: [
       { breakpoint: 1440, settings: { slidesToShow: 3, slidesToScroll: 1 } },
-      { breakpoint: 992, settings: { slidesToShow: 2, slidesToScroll: 1 } },
-      { breakpoint: 576, settings: { slidesToShow: 1, slidesToScroll: 1 } },
+      { breakpoint: 1100, settings: { slidesToShow: 2, slidesToScroll: 1 } },
+      { breakpoint: 745, settings: { slidesToShow: 1, slidesToScroll: 1 } },
     ],
   });
+
+
+      //   $('.slider-nav')
+      //   .on('init', function(event, slick) {
+      //       $('.slider-nav .slick-slide.slick-current').addClass('is-active');
+      //   })
+      //   .slick({
+      //       slidesToShow: 4,
+      //       slidesToScroll: 7,
+      //       dots: false,
+      //       focusOnSelect: false,
+      //       infinite: false,
+      //       responsive: [{
+      //           breakpoint: 1024,
+      //           settings: {
+      //               slidesToShow: 5,
+      //               slidesToScroll: 5,
+      //           }
+      //       }, {
+      //           breakpoint: 640,
+      //           settings: {
+      //               slidesToShow: 4,
+      //               slidesToScroll: 4,
+      //           }
+      //       }, {
+      //           breakpoint: 420,
+      //           settings: {
+      //               slidesToShow: 3,
+      //               slidesToScroll: 3,
+      //       }
+      //       }]
+      //   });
+
+      // $('.slider-single').on('afterChange', function(event, slick, currentSlide) {
+      //   $('.slider-nav').slick('slickGoTo', currentSlide);
+      //   var currrentNavSlideElem = '.slider-nav .slick-slide[data-slick-index="' + currentSlide + '"]';
+      //   $('.slider-nav .slick-slide.is-active').removeClass('is-active');
+      //   $(currrentNavSlideElem).addClass('is-active');
+      // });
+
+      // $('.slider-nav').on('click', '.slick-slide', function(event) {
+      //   event.preventDefault();
+      //   var goToSingleSlide = $(this).data('slick-index');
+
+      //   $('.slider-single').slick('slickGoTo', goToSingleSlide);
+      // });
+
+
 
   // Custom sync logic
   sliderFor.on('beforeChange', function (event, slick, currentSlide, nextSlide) {
@@ -156,23 +205,30 @@ $(document).ready(function() {
     slidesToShow: 4.5,
     slidesToScroll: 1,
     arrows: false,
-    autoplay: true,
+    autoplay: false,
     speed: 400,
+    infinite: true,
     responsive: [
       {
-        breakpoint: 1440, 
+        breakpoint: 1800, 
+        settings: {
+          slidesToShow: 4,
+        },
+      },
+      {
+        breakpoint: 1600, 
         settings: {
           slidesToShow: 3,
         },
       },
       {
-        breakpoint: 992,
+        breakpoint: 1100,
         settings: {
           slidesToShow: 2,
         },
       },
       {
-        breakpoint: 576, 
+        breakpoint: 767, 
         settings: {
           slidesToShow: 1,
         },

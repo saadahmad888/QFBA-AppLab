@@ -1,0 +1,162 @@
+doctype html
+html(lang="en")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        link(rel="preconnect", href="https://fonts.googleapis.com")
+        link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin)
+        link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        
+        noscript
+            link(rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap")
+
+        link(rel="stylesheet", href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        //- link(rel="stylesheet", href="assets/css/app.min.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        noscript
+            link(rel="stylesheet", href="assets/_css/app.css")
+            //- link(rel="stylesheet", href="assets/css/app.min.css")
+        title QFBA | Custom Program Detials
+    body
+        include ../partials/_header
+        .main
+            section 
+                .container
+                    .bread-crumb
+                        ul 
+                            li.enable 
+                                a(href="#") 
+                                    img.img-fluid(src="assets/images/home-icon.svg", alt="home")
+                                    |Home              
+                            li.disable  
+                                | | Training               
+                            li.enable
+                                a(href="#")   
+                                    | | Custom programs               
+                            li.existing-page  
+                                | | Stress Management               
+                .container 
+                    .open-calendar-details
+                        .professional-banker.mb-3
+                            .banker-details 
+                                h2.h2.fs-white 
+                                    |Stress Management
+                                p.p.fs--light-white 
+                                    | This stress management course is designed to help professionals understand, manage, and reduce stress in their lives. Participants will learn about the concept of stress, its effects on health and productivity, and effective strategies for coping with stress. Through interactive sessions, self-assessment tools, and group discussions, participants will develop personalized stress management plans tailored to their unique needs.The course covers a range of topics, including identifying stressors, relaxation techniques, time management, and building resilience. Participants will also learn how to create a supportive work environment that promotes well-being and reduces stress levels.             
+                        .left-content
+                            .objective-gain.mt-3
+                                .objective-heading.d-flex.align-items-center 
+                                    .heading-icon
+                                        img.img-fluid(src="assets/images/objective.svg", alt="objective")
+                                    h2.h2.fs-secondary.mb-0
+                                            |Course Objective
+                                .objective-content
+                                    p.p.fs--gray.mt-3.mb-0 
+                                        |After completing this course 
+                                    ul.mt-4 
+                                        li.d-flex.align-items-center 
+                                            .heading-icon
+                                                img(src="assets/images/check-icon.svg", alt="check")
+                                            p.p.fs--gray.mb-0 
+                                                |Understand the concept of stress and its impact on health and productivity. Learn effective stress management techniques.
+                                        li.d-flex.align-items-center 
+                                            .heading-icon
+                                                img(src="assets/images/check-icon.svg", alt="check")
+                                            p.p.fs--gray.mb-0 
+                                                |Develop strategies for coping with stress in professional and personal life. Create a personalized stress management plan.
+                            .target-audience 
+                                .target-heading.d-flex.align-items-center
+                                    .heading-icon.bg-blue
+                                        img.img-fluid(src="assets/images/target.svg", alt="target")
+                                    h2.h2.fs-white
+                                            |Target Audience
+                                .member.custom-member 
+                                    p.mb-0 Professionals seeking to reduce stress and improve well-being in the workplace and personal life. This course is suitable for employees at all levels of an organization.
+                            
+                            .course-pre-requisite
+                                .accordion
+                                    .accordion-header.d-flex.justify-content-between.align-items-center
+                                        h6 Course Outline
+                                        button#toggle-button.arrow 
+                                            .fa.fa-angle-down.light-arrow.toggle-icon
+                                    ul#course-list.accordion-content
+                                        // Default 9 items
+                                        li.default-item 1. IAS 16: Accounting for PPE
+                                        li.default-item 2. IAS 40-20: Accounting for Investment properties and government grants
+                                        li.default-item 3. IAS 38-IAS 36: Accounting for Intangibles &amp; Impairment
+                                        li.default-item 4. IAS 37-21: Accounting for Provisions - Foreign Exchange
+                                        li.default-item 5. IFRS 15: Revenues from contracts with customers
+                                        li.default-item 6. IFRS 16: Accounting for Leases
+                                        li.default-item 7. IFRS 5, IAS 8, IAS 10: Reporting financial performance
+                                        li.default-item 8. IAS 19-24: Employee benefits - related parties
+                                        li.default-item 9. IFRS 9: Financial Instruments P1
+                                        // Additional items (hidden by default)
+                                        li.extra-item.hidden 10. IFRS 2: Share-based Payment
+                                        li.extra-item.hidden 11. IFRS 3: Business Combinations
+                                        li.extra-item.hidden 12. IFRS 4: Insurance Contracts
+                                        li.extra-item.hidden 13. IFRS 7: Financial Instruments: Disclosures
+                                        li.extra-item.hidden 14. IAS 1: Presentation of Financial Statements
+                                        li.extra-item.hidden 15. IAS 2: Inventories
+                                        li.extra-item.hidden 16. IAS 7: Cash Flow Statements
+                                        li.extra-item.hidden 17. IAS 12: Income Taxes
+                                        li.extra-item.hidden 18. IAS 23: Borrowing Costs
+                                        li.extra-item.hidden 19. IAS 28: Investments in Associates
+                                    button#view-all.view-all View all
+                            
+                            .related-courses
+                                .related-courses-heading.d-flex.align-items-center 
+                                    .heading-icon
+                                        img.img-fluid(src="assets/images/objective.svg", alt="objective")
+                                    h2.h2.fs-secondary.mb-0
+                                        |Related courses
+                                include ../mixins/_card
+                                .courses-slider
+                                    div
+                                        +card("assets/images/anti-money1.jpg", "Conflict Resolution", "For managers, team leaders, and HR professionals who often deal with conflicts among team members or betw")
+                                    div
+                                        +card("assets/images/anti-money1.jpg", "Teamwork and collaboration", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+
+
+
+
+                        .right-content
+                            .buy-now-form.small-form
+                                .form-img 
+                                    img.img-fluid(src="assets/images/banker1.jpg", alt="banker")
+                                .form-content
+                                    .appointment-btns
+                                        .d-flex.align-items-center 
+                                            a(href="#").w-50.secondary-btn Inquire now
+                                            a(href="#").w-50.secondary-btn Book an appoinment
+                                        a(href="#").w-100.secondary-btn.mt-3 Buy now 
+                                            img(src="assets/images/arrow-right.svg", alt="right-arrow")
+
+                        
+
+
+        
+        
+        include ../partials/_footer
+        script(src='assets/js/vendor/jquery-3.6.3.min.js')
+
+        script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')
+        script(src='assets/js/header.js')
+        script(src='assets/js/openCalendarDetails.js')
+        script(type="importmap" defer).
+            {
+                "imports": {
+                    "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+                    "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+                }
+            }
+        script(type="module" defer).
+            import * as bootstrap from 'bootstrap'
+            new bootstrap.Popover(document.getElementById('popoverButton'))
+
+        script.
+            $(function(){
+                $('[data-bs-toggle="tooltip"]').tooltip();
+            })

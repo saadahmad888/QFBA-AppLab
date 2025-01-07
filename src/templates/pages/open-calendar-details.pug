@@ -40,7 +40,7 @@ html(lang="en")
                 .container 
                     .open-calendar-details
                         .professional-banker
-                            .banker-details.left-content 
+                            .banker-details 
                                 h2.h2.fs-white 
                                     |Professional Banker Certificate by Chartered Banker Institute
                                 p.p.fs--light-white 
@@ -126,15 +126,192 @@ html(lang="en")
                                             img(src="assets/images/blue-clock.svg", alt="clock" style="fill: black;")
                                         h2.h2.fs-secondary.mb-0
                                                 |Examination  
-                                    .examintaion-content    
-                                        p.p.fs--white 
+                                    .examintaion-content
+                                        h6.fs--white 
                                             |Exam: PMP Certificate
                                         p.p.fs-sm.fs--light-white 
                                             |The exam is tailored to industry standards, aiming to enhance professional growth and align with the objectives of Qatar National Vision 2030. For details on registration, eligibility criteria, and preparation resources, visit the QFBA official website. 
                                         hr
+                                        .language-badge.d-flex.align-items-center 
+                                            img(src="assets/images/language.svg", alt="language") 
+                                            p.mb-0 Available languages:
+                                                span Arabic, English, French
+                                        .duration.d-flex.justify-content-between.align-items-center
+                                            p.mb-0 Total Questions: 
+                                                span 90 | Duration: 
+                                                strong 2 Hrs
+                                            .payment 
+                                                h3 7,950 
+                                                    span QAR
+                                .course-pre-requisite
+                                    .course-pre-requisite-heading.d-flex.align-items-center 
+                                        .heading-icon
+                                            img.img-fluid(src="assets/images/objective.svg", alt="objective")
+                                        h2.h2.fs-secondary.mb-0
+                                            |Course pre-requite 
+                                    .course-pre-requisite-content
+                                        ul.d-flex.mt-4 
+                                            li.d-flex.align-items-center 
+                                                .heading-icon
+                                                    img(src="assets/images/check-icon.svg", alt="check")
+                                                p.p.fs--gray.mb-0 
+                                                    |Item one
+                                            li.d-flex.align-items-center 
+                                                .heading-icon
+                                                    img(src="assets/images/check-icon.svg", alt="check")
+                                                p.p.fs--gray.mb-0 
+                                                    |Item one
+                                            li.d-flex.align-items-center 
+                                                .heading-icon
+                                                    img(src="assets/images/check-icon.svg", alt="check")
+                                                p.p.fs--gray.mb-0 
+                                                    |Item one
+                                            li.d-flex.align-items-center 
+                                                .heading-icon
+                                                    img(src="assets/images/check-icon.svg", alt="check")
+                                                p.p.fs--gray.mb-0 
+                                                    |Item one
+                                    .accordion
+                                        .accordion-header.d-flex.justify-content-between.align-items-center
+                                            h6 Course Outline
+                                            button#toggle-button.arrow 
+                                                .fa.fa-angle-down.light-arrow.toggle-icon
+                                        ul#course-list.accordion-content
+                                            // Default 9 items
+                                            li.default-item 1. IAS 16: Accounting for PPE
+                                            li.default-item 2. IAS 40-20: Accounting for Investment properties and government grants
+                                            li.default-item 3. IAS 38-IAS 36: Accounting for Intangibles &amp; Impairment
+                                            li.default-item 4. IAS 37-21: Accounting for Provisions - Foreign Exchange
+                                            li.default-item 5. IFRS 15: Revenues from contracts with customers
+                                            li.default-item 6. IFRS 16: Accounting for Leases
+                                            li.default-item 7. IFRS 5, IAS 8, IAS 10: Reporting financial performance
+                                            li.default-item 8. IAS 19-24: Employee benefits - related parties
+                                            li.default-item 9. IFRS 9: Financial Instruments P1
+                                            // Additional items (hidden by default)
+                                            li.extra-item.hidden 10. IFRS 2: Share-based Payment
+                                            li.extra-item.hidden 11. IFRS 3: Business Combinations
+                                            li.extra-item.hidden 12. IFRS 4: Insurance Contracts
+                                            li.extra-item.hidden 13. IFRS 7: Financial Instruments: Disclosures
+                                            li.extra-item.hidden 14. IAS 1: Presentation of Financial Statements
+                                            li.extra-item.hidden 15. IAS 2: Inventories
+                                            li.extra-item.hidden 16. IAS 7: Cash Flow Statements
+                                            li.extra-item.hidden 17. IAS 12: Income Taxes
+                                            li.extra-item.hidden 18. IAS 23: Borrowing Costs
+                                            li.extra-item.hidden 19. IAS 28: Investments in Associates
+                                        button#view-all.view-all View all
+                                .other-timings
+                                    .other-timings-heading.d-flex.align-items-center 
+                                        .heading-icon
+                                            img(src="assets/images/blue-clock.svg", alt="clock" style="fill: black;")
+                                        h2.h2.fs-secondary.mb-0
+                                                |Other timings
+                                    .other-timings-content 
+                                        .schedule
+                                            .schedule-time 
+                                                span.gray-label.sm Schedule 1: Monday, 10:00am - 01:00pm
+                                            .d-flex.justify-content-between.align-items-center
+                                                .date-time 
+                                                    img(src="assets/images/blue-calendar.svg", alt="calendar")
+                                                    span.gray-label Date: 20 Nov 2024 - 22 Nov 2024
+                                                .pricing 
+                                                    h5 6,950 
+                                                        span QAR
+                                        .schedule
+                                            .schedule-time 
+                                                span.gray-label.sm Schedule 2: Thursday, 11:00am - 03:00pm
+                                            .d-flex.justify-content-between.align-items-center
+                                                .date-time 
+                                                    img(src="assets/images/blue-calendar.svg", alt="calendar")
+                                                    span.gray-label Date: 12 Nov 2024 - 14 Nov 2024
+                                                .pricing 
+                                                    h5 7,950 
+                                                        span QAR
+                                        .schedule
+                                            .schedule-time 
+                                                span.gray-label.sm Schedule 3: Saturday, 9:00am - 12:00pm
+                                            .d-flex.justify-content-between.align-items-center
+                                                .date-time 
+                                                    img(src="assets/images/blue-calendar.svg", alt="calendar")
+                                                    span.gray-label Date: 20 Nov 2024 - 22 Nov 2024
+                                                .pricing 
+                                                    h5 7,950 
+                                                        span QAR
+                                .client-testimonials
+                                    .client-testimonials-heading.d-flex.align-items-center 
+                                        .heading-icon
+                                            img.img-fluid(src="assets/images/objective.svg", alt="objective")
+                                        h2.h2.fs-secondary.mb-0
+                                            |Client testimonials
+                                    .client-testimonials-content 
+                                        .video-slider 
+                                            .video-slide   
+                                                .video-thumbnail 
+                                                    img(src='assets/images/anti-money.jpg' alt='Video Thumbnail 1')
+                                                    .play-icon &#x25BA;
+                                                p Al-Arqam Ibn Abi&rsquo;l-Arqam
+                                            .video-slide   
+                                                .video-thumbnail 
+                                                    img(src='assets/images/anti-money.jpg' alt='Video Thumbnail 1')
+                                                    .play-icon &#x25BA;
+                                                p Al-Arqam Ibn Abi&rsquo;l-Arqam
+
+                                .related-courses
+                                    .related-courses-heading.d-flex.align-items-center 
+                                        .heading-icon
+                                            img.img-fluid(src="assets/images/objective.svg", alt="objective")
+                                        h2.h2.fs-secondary.mb-0
+                                            |Related courses
+                                    include ../mixins/_card
+                                    .courses-slider
+                                        div
+                                            +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        div
+                                            +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+
+
+
+
                         .right-content
-                            .buy-now-form 
-                                img.img-fluid(src="assets/images/banker1.jpg", alt="banker")
+                            .buy-now-form
+                                .form-img 
+                                    img.img-fluid(src="assets/images/banker1.jpg", alt="banker")
+                                .form-content 
+                                    span.gray-label Schedule 3:
+                                    h5 Saturday 9:00am - 12:00pm
+                                    .d-flex.justify-content-between.align-items-center
+                                        .date-time 
+                                            img(src="assets/images/blue-calendar.svg", alt="calendar")
+                                            span.gray-label Date: 20 Nov 2024 - 22 Nov 2024
+                                        .language 
+                                            span.gray-label Language: English
+                                    .other-timings.form-schedule
+                                        .other-timings-content.bg-light-dark
+                                            .schedule
+                                                .schedule-time 
+                                                    span.gray-label.sm Schedule 1: Monday, 10:00am - 01:00pm
+                                                .d-flex.justify-content-between.align-items-center
+                                                    .date-time 
+                                                        img(src="assets/images/blue-calendar.svg", alt="calendar")
+                                                        span.gray-label Date: 20 Nov 2024 - 22 Nov 2024
+                                                    .pricing 
+                                                        h5 6,950 
+                                                            span QAR
+                                            .schedule
+                                                .schedule-time 
+                                                    span.gray-label.sm Schedule 1: Monday, 10:00am - 01:00pm
+                                                .d-flex.justify-content-between.align-items-center
+                                                    .date-time 
+                                                        img(src="assets/images/blue-calendar.svg", alt="calendar")
+                                                        span.gray-label Date: 20 Nov 2024 - 22 Nov 2024
+                                                    .pricing 
+                                                        h5 6,950 
+                                                            span QAR
+                                    .appointment-btns
+                                        .d-flex.align-items-center 
+                                            a(href="#").w-50.secondary-btn Inquire now
+                                            a(href="#").w-50.secondary-btn Book an appoinment
+                                        a(href="#").w-100.secondary-btn.mt-3 Buy now 
+                                            img(src="assets/images/arrow-right.svg", alt="right-arrow")
 
                         
 
@@ -145,9 +322,9 @@ html(lang="en")
         script(src='assets/js/vendor/jquery-3.6.3.min.js')
 
         script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
-        script(src='assets/js/header.js')
-        script(src='assets/js/openCalendar.js')
         script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')
+        script(src='assets/js/header.js')
+        script(src='assets/js/openCalendarDetails.js')
         script(type="importmap" defer).
             {
                 "imports": {

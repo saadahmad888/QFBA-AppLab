@@ -28,6 +28,7 @@ footer{
 
             margin-top: -205px;
             width: 100%;
+            max-width:785px;
             height: 353px;
             @include media-breakpoint-down(lg) {
                 margin-top: 20px;
@@ -138,7 +139,7 @@ footer{
 
 //phone input with flag
 #phone-input{
-    padding-left: 104px !important;
+    padding-left: 122px !important;
 }
 .iti {
     position: relative;
@@ -160,9 +161,29 @@ footer{
   }
   .iti__selected-flag{
     border-radius: 32px;
+    padding:0 28px 0 12px;
   }
   .iti__country-name{
     color: gray;
+  }
+  .iti__selected-dial-code{
+    
+    &::after{
+        content:"\2335";
+        font-family: 'FontAwesome';
+        width: 20px;
+        font-weight: bold;
+        height: 20px;
+        color:rgba(1, 27, 112, 1);
+        position: absolute;
+        bottom:13px;
+        right: 3px;
+        
+    }
+
+  }
+  .iti__arrow{
+    display: none;
   }
   .iti--separate-dial-code .iti__selected-dial-code{
     color: $secondary;

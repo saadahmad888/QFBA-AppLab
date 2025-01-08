@@ -1461,6 +1461,7 @@
                 font-size: 18px;
                 color: #76787C;
                 font-weight: 300;
+                margin-bottom:43px;
                 @include media-breakpoint-down(lg){
                     font-size: 16px;
                 }
@@ -1474,6 +1475,7 @@
             font-weight: 600;
             color: $orange;
             text-decoration: underline;
+            margin-inline-end:37px;
             @include media-breakpoint-down(lg){
                 font-size: 16px;
             }
@@ -1730,7 +1732,7 @@
     margin: 64px 0;
     height: auto;
     overflow: hidden;
-    margin-bottom: 120px;
+    margin-bottom: 170px;
     @include media-breakpoint-down(xl){
         flex-direction: column;
         .sponsers .all-sponsers-logo{

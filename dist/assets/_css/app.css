@@ -13482,6 +13482,7 @@ header .header-content .nav-toggler i {
   font-size: 18px;
   color: #76787C;
   font-weight: 300;
+  margin-bottom: 43px;
 }
 @media (max-width: 991.98px) {
   .latest-news .latest-news-content .latest-news-heading p {
@@ -13498,6 +13499,7 @@ header .header-content .nav-toggler i {
   font-weight: 600;
   color: #F26522;
   text-decoration: underline;
+  margin-inline-end: 37px;
 }
 @media (max-width: 991.98px) {
   .latest-news .latest-news-content .see-all a {
@@ -13771,7 +13773,7 @@ header .header-content .nav-toggler i {
   margin: 64px 0;
   height: auto;
   overflow: hidden;
-  margin-bottom: 120px;
+  margin-bottom: 170px;
 }
 @media (max-width: 1199.98px) {
   .about-qfba {
@@ -15136,6 +15138,7 @@ header .header-content .nav-toggler i {
   font-size: 18px;
   color: #76787C;
   font-weight: 300;
+  margin-bottom: 43px;
 }
 @media (max-width: 991.98px) {
   .latest-news .latest-news-content .latest-news-heading p {
@@ -15152,6 +15155,7 @@ header .header-content .nav-toggler i {
   font-weight: 600;
   color: #F26522;
   text-decoration: underline;
+  margin-inline-end: 37px;
 }
 @media (max-width: 991.98px) {
   .latest-news .latest-news-content .see-all a {
@@ -15425,7 +15429,7 @@ header .header-content .nav-toggler i {
   margin: 64px 0;
   height: auto;
   overflow: hidden;
-  margin-bottom: 120px;
+  margin-bottom: 170px;
 }
 @media (max-width: 1199.98px) {
   .about-qfba {

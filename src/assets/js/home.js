@@ -15,7 +15,8 @@ $(document).ready(function () {
     fade: true,
     autoplay: true,
     infinite:true,
-    autoplaySpeed: 2000,
+    autoplaySpeed: 3000,
+    speed:2000,
     asNavFor: null, // Disable automatic syncing
   });
 
@@ -89,7 +90,7 @@ $(document).ready(function () {
     sliderNav
       .find(`.nav-item:nth-child(${nextSlide + 1})`)
       .addClass('slick-current');
-    progressBar.css('width', '0%');
+    progressBar.css('width', '0px');
   });
 
   sliderFor.on('afterChange', function () {
@@ -447,3 +448,4 @@ document.addEventListener("DOMContentLoaded", () => {
       animateCycle(); 
   }
 });
+

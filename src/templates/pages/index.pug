@@ -112,12 +112,15 @@ html(lang="en")
                                                             clipPath id="clip0_8366_11674">
                                                                 rect(width="20" height="16" fill="white" transform="translate(0.5)")
                         .container
+                            
                             .slider-nav
+                                button.slick-prev.slick-arrow.d-none(aria-label="Previous" type="button" aria-disabled="false")
                                 .nav-item Northumbria University
                                 .nav-item Training Programs
                                 .nav-item National Development Programs
                                 .nav-item Custom Programs
-                                .nav-item New Slide
+                                //- .nav-item New Slide
+                                button.slick-next.slick-arrow.d-none(aria-label="Next" type="button" aria-disabled="false")
                     .progress-bar
 
             section 
@@ -261,6 +264,13 @@ html(lang="en")
                                  img(src="assets/images/qfc-icon.svg", alt="bank")
                                 li.client 
                                  img(src="assets/images/dukhan-bank.svg", alt="bank")
+            section 
+                .national-development
+                    .slider-part 
+                        
+                    .content-part 
+                        
+
 
             section 
                 .national-development 
@@ -323,7 +333,11 @@ html(lang="en")
                                                         a(href="#") View more
                                                         
                                             .pagination-N-holder
+                                                
                                                 .circle-heading
+                                                    svg.position-absolute.progress-circle(viewBox="0 0 640 640" width="640" height="640")
+                                                        circle.progress-background(cx="320" cy="320" r="310")
+                                                        circle.progress-circle-bar(cx="320" cy="320" r="310" transform="rotate(-90)")
                                                     p National Development 
                                                     h6 Programs
                                                     include ../partials/_viewMore

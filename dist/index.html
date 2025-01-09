@@ -255,11 +255,12 @@
             </div>
             <div class="container">
               <div class="slider-nav">
+                <button class="slick-prev slick-arrow d-none" aria-label="Previous" type="button" aria-disabled="false"></button>
                 <div class="nav-item">Northumbria University</div>
                 <div class="nav-item">Training Programs</div>
                 <div class="nav-item">National Development Programs</div>
                 <div class="nav-item">Custom Programs</div>
-                <div class="nav-item">New Slide</div>
+                <button class="slick-next slick-arrow d-none" aria-label="Next" type="button" aria-disabled="false"></button>
               </div>
             </div>
           </div>
@@ -572,6 +573,12 @@
         </div>
       </section>
       <section> 
+        <div class="national-development">
+          <div class="slider-part"> </div>
+          <div class="content-part"> </div>
+        </div>
+      </section>
+      <section> 
         <div class="national-development"> 
           <div class="container"> 
             <div class="row"> 
@@ -643,6 +650,10 @@
                       </div>
                       <div class="pagination-N-holder">
                         <div class="circle-heading">
+                          <svg class="position-absolute progress-circle" viewBox="0 0 640 640" width="640" height="640">
+                            <circle class="progress-background" cx="320" cy="320" r="310"></circle>
+                            <circle class="progress-circle-bar" cx="320" cy="320" r="310" transform="rotate(-90)"></circle>
+                          </svg>
                           <p>National Development </p>
                           <h6>Programs</h6><a class="primary-btn" href="#">
                               View more</a>

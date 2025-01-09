@@ -46,7 +46,7 @@
 }
 .h3{
     font-size: 22px;
-    font-weight: 600 !important;
+    font-weight: 500 !important;
     @include media-breakpoint-down(lg){
         font-size: 18px;
     }
@@ -353,7 +353,7 @@
 
             p {
                 font-size: 24px;
-                font-weight: 500;
+                // font-weight: 500;
                 margin-bottom: 32px;
                 @include media-breakpoint-down(lg) {
                     font-size: 18px;
@@ -364,7 +364,7 @@
                 height: 62px;
                 padding: 16px 23px;
                 font-size: 20px;
-                font-weight: 500; 
+                // font-weight: 500; 
                 position: relative;
                 z-index: 0;
                 &::after{
@@ -391,6 +391,7 @@
                 }
                 &:hover{
                     color: #011B70;
+                    font-weight: 500;
                     svg{
                         // fill:#011B70;
                         path{
@@ -411,6 +412,7 @@
         }
       }
   
+
       .slider-nav {
         position: absolute;
         z-index: 11;
@@ -424,20 +426,7 @@
         right: 0;
         margin:0 auto;
 
-        @media(max-width:1440px){
-            max-width: 1008px;
-        }
-        @media(max-width:1100px){
-            max-width: 675px;
-        }
-        @media(max-width:745px){
-           max-width: 340px;
-        }
-        @media (max-width: 575px){
-            max-width: 266px;
-            bottom:26px;
-        }
-
+       
         // gap: 8px;
         .slick-track{
             display: flex;
@@ -448,14 +437,14 @@
           cursor: pointer;
           width: 326px !important;
           height: 94px;
-          padding: 40px 50px;
+          padding: 40px;
           display: flex;
           justify-content: center;
           align-items: center;
           text-align: center;
           transition: all 0.3s ease;
           font-size: 22px;
-          font-weight: 500;
+        //   font-weight: 500;
 
           @media(max-width:745px){
             padding:13px 7px;
@@ -494,15 +483,72 @@
           }
   
           // Border-radius for visible items
-          &:first-child {
-            // border-radius: 12px 0 0 12px;
-            border-radius: 0;
+          &:nth-of-type(1) {
+            border-radius: 12px 0 0 12px;
+            // border-radius: 0;
           }
-          &:nth-child(4) {
-            // border-radius: 0 12px 12px 0;
-            border-radius: 0;
+          &:nth-of-type(4) {
+            border-radius: 0 12px 12px 0;
+            // border-radius: 0;
           }
         }
+
+        @media(max-width:1440px){
+            max-width: 1008px;
+            .nav-item{
+                &:nth-of-type(4) {
+                    // border-radius: 0 12px 12px 0;
+                    border-radius: 0;
+                  }
+            }
+            .nav-item{
+                &:nth-of-type(3) {
+                    border-radius: 0 12px 12px 0;
+                    // border-radius: 0;
+                  }
+            }
+        }
+        @media(max-width:1100px){
+            max-width: 675px;
+            .nav-item{
+                &:nth-of-type(4) {
+                    // border-radius: 0 12px 12px 0;
+                    border-radius: 0;
+                  }
+            }
+            .nav-item{
+                &:nth-of-type(3) {
+                    // border-radius: 0 12px 12px 0;
+                    border-radius: 0;
+                  }
+            }
+            .nav-item{
+                &:nth-of-type(2) {
+                    border-radius: 0 12px 12px 0;
+                    // border-radius: 0;
+                  }
+            }
+        }
+        @media(max-width:745px){
+           max-width: 340px;
+           .nav-item{
+            &:nth-of-type(1) {
+                border-radius: 12px;
+                // border-radius: 0;
+              }
+            &:nth-of-type(2) {
+            
+                border-radius: 0;
+              }
+        }
+        }
+        @media (max-width: 575px){
+            max-width: 266px;
+            bottom:26px;
+        }
+
+
+
       }
     }
     .progress-bar {
@@ -869,11 +915,11 @@
 //custom programs section
 .custom-programs{
     background-image: url("../../assets/images/custom-program.png");
-    background-size: inherit;
+    background-size: 49.68% 100%;
     background-repeat: no-repeat;
     background-position: right center;
     @media (max-width:1702px){
-        background-size: 54%;
+        background-size: 49.58%;
         background-position: right bottom;
     }
     @media(max-width:575px){
@@ -938,7 +984,8 @@
 
 //national-development section
 .national-development{
-    background-image: url("../../assets/images/bg-national.png");
+    // background-image: url("../../assets/images/bg-national.png");
+    background-image: url(../../assets/images/image.png);
     background-size: inherit;
     background-repeat: no-repeat;
     background-position: left center;
@@ -946,6 +993,32 @@
         background:none;
         background-size: cover;
       }
+
+
+      .progress-circle {
+        width: 360px;
+        height: 360px;
+      }
+      
+      .progress-circle-bar {
+        fill: none;
+        stroke: rgba(242, 101, 34, 1);
+        stroke-width: 13px;
+        // stroke-dasharray: 1948px;
+        // stroke-dashoffset: 2016px;
+        // transform:rotate(-88deg);
+        transform-origin: center;
+        transition: stroke-dashoffset 0.3s ease;
+      }
+      
+      .progress-background {
+        fill: transparent;
+        stroke: transparent;
+        stroke-width: 15px;
+        stroke-dasharray: none;
+      }
+
+
     .round-slide {
         position: relative;
         overflow: hidden;
@@ -1183,16 +1256,19 @@
               position: absolute;
               top: 0;
               left: 50%;
-              transform: translate(-50%, -50%);
-              width: 150px;
-              height: 150px;
+              transform: translate(-50%, -38%);
+              width: 135px;
+              height: 135px;
               border-radius: 50%;
               pointer-events: auto;
               transition: 0.3s;
               background: $white;
-      
+              img{
+                transform:rotate(90deg)
+              }
+                
               &:hover {
-                transform: translate(-50%, -50%) scale(1.05);
+                transform: translate(-50%, -38%) scale(1.05);
                 cursor: pointer;
                 background: white;
                 color: black;

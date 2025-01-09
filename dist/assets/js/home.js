@@ -207,13 +207,13 @@
     a -= 10; // Increment l by 10
     
 
-    if(a > -10){
+    if(a == 0){
     
-      // a = 0;
-      setProgress(a); // Update progress with the incremented value
+      a = 10;
+       // Update progress with the incremented value
     
     }
-
+    setProgress(a);
 
   });
 

@@ -12480,7 +12480,7 @@ header .header-content .nav-toggler i {
   font-weight: 500;
 }
 .hero .slider-content .slider-for .slide .hero-btn:hover svg path {
-  stroke: #011B70;
+  stroke: red;
 }
 .hero .slider-content .slider-for .slide .hero-btn:hover::after {
   background-color: white;
@@ -12671,7 +12671,6 @@ header .header-content .nav-toggler i {
 }
 .explore-courses p {
   font-size: 24px;
-  font-weight: 500;
   color: #F5F5EF;
   opacity: 90%;
 }
@@ -13449,8 +13448,10 @@ header .header-content .nav-toggler i {
 }
 .university-programs .together-content p {
   font-size: 18px;
-  font-weight: 500;
   line-height: 32px;
+}
+.university-programs .together-content p:nth-of-type(2) {
+  margin-top: 50px;
 }
 @media (max-width: 991.98px) {
   .university-programs .together-content p {
@@ -13469,7 +13470,7 @@ header .header-content .nav-toggler i {
   color: #011B70;
   font-weight: 600;
   display: inline-block;
-  margin-top: 40px;
+  margin-top: 16px;
 }
 .university-programs .together-content .get-in-touch-btn img {
   margin-inline-start: 16px;
@@ -13657,7 +13658,6 @@ header .header-content .nav-toggler i {
   line-height: 1.5;
   max-height: 3em;
   font-size: 13px;
-  font-weight: 500;
   color: #fff;
   margin-bottom: 8px;
 }
@@ -14197,7 +14197,7 @@ header .header-content .nav-toggler i {
   font-weight: 500;
 }
 .hero .slider-content .slider-for .slide .hero-btn:hover svg path {
-  stroke: #011B70;
+  stroke: red;
 }
 .hero .slider-content .slider-for .slide .hero-btn:hover::after {
   background-color: white;
@@ -14388,7 +14388,6 @@ header .header-content .nav-toggler i {
 }
 .explore-courses p {
   font-size: 24px;
-  font-weight: 500;
   color: #F5F5EF;
   opacity: 90%;
 }
@@ -15166,8 +15165,10 @@ header .header-content .nav-toggler i {
 }
 .university-programs .together-content p {
   font-size: 18px;
-  font-weight: 500;
   line-height: 32px;
+}
+.university-programs .together-content p:nth-of-type(2) {
+  margin-top: 50px;
 }
 @media (max-width: 991.98px) {
   .university-programs .together-content p {
@@ -15186,7 +15187,7 @@ header .header-content .nav-toggler i {
   color: #011B70;
   font-weight: 600;
   display: inline-block;
-  margin-top: 40px;
+  margin-top: 16px;
 }
 .university-programs .together-content .get-in-touch-btn img {
   margin-inline-start: 16px;
@@ -15374,7 +15375,6 @@ header .header-content .nav-toggler i {
   line-height: 1.5;
   max-height: 3em;
   font-size: 13px;
-  font-weight: 500;
   color: #fff;
   margin-bottom: 8px;
 }

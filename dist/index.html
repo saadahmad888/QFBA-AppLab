@@ -255,12 +255,11 @@
             </div>
             <div class="container">
               <div class="slider-nav">
-                <button class="slick-prev slick-arrow d-none" aria-label="Previous" type="button" aria-disabled="false"></button>
                 <div class="nav-item">Northumbria University</div>
                 <div class="nav-item">Training Programs</div>
                 <div class="nav-item">National Development Programs</div>
                 <div class="nav-item">Custom Programs</div>
-                <button class="slick-next slick-arrow d-none" aria-label="Next" type="button" aria-disabled="false"></button>
+                <div class="nav-item">New Slide</div>
               </div>
             </div>
           </div>
@@ -691,7 +690,11 @@
                           </div>
                         </div>
                       </div>
-                      <div class="circle-btn"><a class="next-N" href="javascript:void(0);" tabindex="-1" aria-label="Statistics Next"><i class="fas fa-angle-up"></i><span class="visually-hidden">Next</span></a><a class="prev-N" href="javascript:void(0);" tabindex="-1" aria-label="Statistics Previous"><i class="fas fa-angle-down"></i><span class="visually-hidden">Previous </span></a></div>
+                      <div class="circle-btn"><a class="next-N disabled" href="javascript:void(0);" tabindex="-1" aria-label="Statistics Next"><i class="fas fa-angle-up"></i><span class="visually-hidden">Next</span></a>
+                        <div class="counter d-flex flex-column"> <span class="text-white">00</span>
+                          <hr class="text-black mt-1 mb-1"><span class="text-white">10</span>
+                        </div><a class="prev-N" href="javascript:void(0);" tabindex="-1" aria-label="Statistics Previous"><i class="fas fa-angle-down"></i><span class="visually-hidden">Previous </span></a>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -733,7 +736,7 @@
                 <h2 class="h2 fs-white fs--2">
                    Together We Can Take On Tommorow!</h2>
                 <p>
-                   With more than 135 years of educational excellence, Northumbria University is one of the largest and oldest public universities in the UK with a student strength of over 35,000. Its programmes are internationally recognized by some of th... </p>
+                   With more than 135 years of educational excellence, Northumbria University is one of the largest and oldest public universities in the UK with a student strength of over 35,000. Its programmes are internationally recognized and accredited by some of th... </p>
                 <p>
                    For queries, feedback or assistance Contact QFBA-NU Support</p><a class="get-in-touch-btn" href="#">
                    Get in touch <img src="assets/images/arrow-right-blue.svg" alt="right-arrow"></a>
@@ -1069,6 +1072,9 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+    <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://unpkg.com/gsap@3/dist/Draggable.min.js"></script>
+    <script src="https://assets.codepen.io/16327/InertiaPlugin.min.js"></script>
     <script src="assets/js/header.js"></script>
     <script src="assets/js/home.js"></script>
     <script type="importmap" defer>

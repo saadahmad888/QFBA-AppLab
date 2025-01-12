@@ -173,6 +173,7 @@
   let progressCircle = document.querySelector(".progress-circle-bar");
   let circlebtn = document.querySelector(".circle-btn .next-N");
   let circlebtnNegative = document.querySelector(".circle-btn .prev-N");
+  let slideNum = document.querySelector(".circle-btn .counter span");
 
 
   let radius = progressCircle.r.baseVal.value;
@@ -183,13 +184,14 @@
   let a = 0;
   //  0 - 100
   setProgress(a)
-
-
+  let numberslide = Number(slideNum.textContent);
 
   circlebtnNegative.addEventListener('click', function() {
 
 
     a += 10; // Increment l by 10
+
+
     
 
     if(a == 110){
@@ -198,22 +200,68 @@
     
     }
     setProgress(a); // Update progress with the incremented value
+    if(a > 0){
+      circlebtn.classList.remove("disabled");
+      numberslide = numberslide + 1;
+      if(numberslide <= 9){
+        slideNum.textContent = `0${numberslide}`;
+      }
+      else if(numberslide == 10){
+        slideNum.textContent = `${numberslide}`;
+        numberslide = 0;
+      }
+      else if(numberslide == 11){
+        console.log(numberslide);
+        numberslide = 0;
+        slideNum.textContent = `${numberslide}`;
+      }
+      else{
 
+
+      }
+    }else{
+      circlebtn.classList.add("disabled");
+    }
 
   });
   circlebtn.addEventListener('click', function() {
 
+    if (a > 0){
 
-    a -= 10; // Increment l by 10
-    
+      a -= 10; // deccrement a by 10
+        numberslide = numberslide - 1;
+        if(numberslide <= 9){
+          slideNum.textContent = `0${numberslide}`;
+        }
+        else if(numberslide == 10){
+          slideNum.textContent = `${numberslide}`;
+          // numberslide = 0;
+        }
+        else if(numberslide == 11){
+          console.log(numberslide);
+          numberslide = 0;
+          slideNum.textContent = `${numberslide}`;
+        }
+        else{
 
-    if(a > -10){
-    
-      // a = 0;
-      setProgress(a); // Update progress with the incremented value
-    
+
+        }
+      
     }
+   
 
+    if(a == 0){
+    
+
+      // circlebtn.classList.add("disabled");
+      a = 0;
+       // Update progress with the incremented value
+       setProgress(a);
+    }
+    else{
+      setProgress(a);
+
+    }
 
   });
 
@@ -507,3 +555,4 @@
     }
   });
 
+  

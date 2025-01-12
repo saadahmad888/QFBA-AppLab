@@ -190,30 +190,48 @@
 
 
     a += 10; // Increment l by 10
+
+
+ 
     
 
     if(a == 110){
     
       a = 0;
+
     
     }
     setProgress(a); // Update progress with the incremented value
+    if(a > 0){
+      circlebtn.classList.remove("disabled");
 
+    }else{
+      circlebtn.classList.add("disabled");
+
+    }
 
   });
   circlebtn.addEventListener('click', function() {
 
+    if (a > 0){
 
-    a -= 10; // Increment l by 10
-    
+      a -= 10; // deccrement a by 10
+      
+    }
+   
 
     if(a == 0){
     
-      a = 10;
+
+      // circlebtn.classList.add("disabled");
+      a = 0;
        // Update progress with the incremented value
-    
+       setProgress(a);
     }
-    setProgress(a);
+    else{
+      setProgress(a);
+
+    }
 
   });
 
@@ -507,3 +525,4 @@
     }
   });
 
+  

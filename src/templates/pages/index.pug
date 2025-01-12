@@ -208,6 +208,8 @@ html(lang="en")
                         .viewMore.d-none.d-sm-block
                             include ../partials/_viewMore
                     include ../mixins/_card
+                   
+
                     section.freature-training
                             .content
                                 .slider
@@ -383,9 +385,13 @@ html(lang="en")
                                                             span
                                                                 img(src="assets/images/asol-logo.png", alt="asol")
                                             .circle-btn
-                                                a.next-N(href='javascript:void(0);' tabindex='-1' aria-label='Statistics Next')
+                                                a.next-N.disabled(href='javascript:void(0);' tabindex='-1' aria-label='Statistics Next')
                                                     i.fas.fa-angle-up
                                                     span.visually-hidden Next
+                                                .counter.d-flex.flex-column 
+                                                    span.text-white 01
+                                                    hr.text-black.mt-1.mb-1
+                                                    span.text-white 02
                                                 a.prev-N(href='javascript:void(0);' tabindex='-1' aria-label='Statistics Previous')
                                                     i.fas.fa-angle-down
                                                     span.visually-hidden Previous 
@@ -700,11 +706,14 @@ html(lang="en")
 
         include ../partials/_footer
         script(src='assets/js/vendor/jquery-3.6.3.min.js')
-
+       
         script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
         script(src='https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js')
         script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')
         script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
+        script(src ="https://unpkg.com/gsap@3/dist/gsap.min.js")
+        script(src ="https://unpkg.com/gsap@3/dist/Draggable.min.js")
+        script(src ="https://assets.codepen.io/16327/InertiaPlugin.min.js")
         script(src='assets/js/header.js')
         script(src='assets/js/home.js')
       

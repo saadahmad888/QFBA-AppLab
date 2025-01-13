@@ -1407,7 +1407,7 @@
                     pointer-events: auto;
                     transition: 0.3s;
                     background: $white;
-
+                    box-shadow: 0 12px 24px 0px rgba(0, 0, 0, 0.15);
                     img {
                         transform: rotate(90deg)
                     }
@@ -1544,8 +1544,9 @@
 
     .uni-content-wrapper {
         display: flex;
-        column-gap: 64px;
+        column-gap: 80px;
         height: 450px;
+        margin-top: 30px;
 
         @include media-breakpoint-down(xl) {
             flex-direction: column;
@@ -1562,10 +1563,15 @@
             overflow: hidden;
             width: 50%;
 
+            .uni-slider{
+                margin-bottom: 40px;
+            }
+
             .uni-programs-btn {
                 border-radius: 32px;
                 border: 1px solid $white;
-                padding: 16px 32px;
+                padding: 16px 23px;
+                font-size: 18px;
                 font-weight: 600;
                 color: $white;
 
@@ -1608,7 +1614,7 @@
             color: $white;
             font-size: 20px;
             font-weight: 300;
-            padding: 27px 27px 43px 14px;
+            padding: 27px 27px 15px 14px;
 
             @include media-breakpoint-down(lg) {
                 font-size: 16px;

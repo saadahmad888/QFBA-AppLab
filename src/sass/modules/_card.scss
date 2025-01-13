@@ -117,3 +117,68 @@
         // }
     }
 }
+
+
+.card {
+    margin: 0 10px;
+    width: auto;
+
+
+
+    .bulb-icon {
+        transition: opacity 800ms linear;
+    }
+
+    .card-details {
+        .card-image {
+            img {
+                @media (max-width:530px) {
+                    width: auto;
+                }
+            }
+        }
+
+        .card-content {
+            padding: 17px 26px 20px;
+            transition: transform 500ms linear;
+            background-color: white;
+
+            @media (max-width:1800px) {
+                padding: 10px 24px;
+            }
+
+            @media (max-width:1600px) {
+                padding: 24px;
+            }
+
+            @media(max-width:403px) {
+
+                .card-title {
+                    margin-bottom: 3px;
+                    line-height: 22px;
+                }
+
+                .card-description {
+                    line-height: 22px;
+                }
+            }
+        }
+    }
+
+    &:hover {
+        .bulb-icon {
+            opacity: 0;
+        }
+
+        .card-details {
+            .card-content {
+                transform: translateY(-40px);
+
+                @media (max-width:575px) {
+                    transform: translateY(-12px);
+                }
+            }
+        }
+
+    }
+}

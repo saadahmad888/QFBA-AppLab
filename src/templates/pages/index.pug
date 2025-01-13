@@ -6,7 +6,7 @@ html(lang="en")
         link(rel="preconnect", href="https://fonts.googleapis.com")
         link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin)
         link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
-        link(rel="preload", href="https://cdn.jsdelivr.net/foundation/5.5.0/css/foundation.css")
+        //- link(rel="preload", href="https://cdn.jsdelivr.net/foundation/5.5.0/css/foundation.css")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
@@ -395,22 +395,6 @@ html(lang="en")
                                                 a.prev-N(href='javascript:void(0);' tabindex='-1' aria-label='Statistics Previous')
                                                     i.fas.fa-angle-down
                                                     span.visually-hidden Previous 
-                //- .card
-                //-     .content
-                //-         //- .imgBx
-                //-         img(src='assets/images/anti-money1.jpg')
-                //-         .contentBx
-                //-             h3
-                //-                 | Certified Anti-Money Laundering Specialist
-                //-                 br
-                //-                 span Happy Birthday
-                //-     ul.sci
-                //-         li
-                //-             a(href='') happy
-                //-         li
-                //-             a(href='') birth
-                //-         li
-                //-             a(href='') day
                 .university-programs
                     .container
                         .uni-logo 
@@ -488,7 +472,7 @@ html(lang="en")
                             
                                 .awards-item 
                                     img(src="assets/images/awards-the.png", alt="the")
-            section
+            section.latest-news-section
                 .container 
                     .latest-news
                         .latest-news-content
@@ -553,7 +537,7 @@ html(lang="en")
                                                 | 07 Oct 2024,
                             .news-list 
                                 .news-item 
-                                    img.img-fluid(src="assets/images/news1.png", alt="news")
+                                    img.img-fluid(src="assets/images/latest-news-right-01.png", alt="news")
                                     .news-shared-by
                                         .qfba-label 
                                             |QFBA
@@ -700,13 +684,10 @@ html(lang="en")
                                     img(src="assets/images/sponser2.png", alt="sponser")
                                 .sponser-logo.right(data-animate="up") 
                                     img(src="assets/images/sponser3.png", alt="sponser")
-
-                                            
-                                
+                  
 
         include ../partials/_footer
         script(src='assets/js/vendor/jquery-3.6.3.min.js')
-       
         script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
         script(src='https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js')
         script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')

@@ -1095,7 +1095,7 @@
     background-repeat: no-repeat;
     background-position: left center;
 
-    @include media-breakpoint-down(md) {
+    @include media-breakpoint-down(lg) {
         background: none;
         background-size: cover;
     }
@@ -1130,7 +1130,7 @@
         overflow: hidden;
         height: 477px;
 
-        @include media-breakpoint-down(md) {
+        @include media-breakpoint-down(lg) {
             height: 392px;
         }
 
@@ -1138,7 +1138,7 @@
             max-width: 50%;
             margin: 0;
 
-            @include media-breakpoint-down(md) {
+            @include media-breakpoint-down(lg) {
                 max-width: 100%;
             }
         }
@@ -1149,7 +1149,7 @@
 
             //   padding-top: 100%;
             //   background: rgba(black, 0.3);
-            @include media-breakpoint-down(md) {
+            @include media-breakpoint-down(lg) {
                 height: auto;
                 display: flex;
                 justify-content: center;
@@ -1240,7 +1240,7 @@
                 z-index: 11;
                 background-image:url('../../assets/images/latest-news-net.png');
 
-                @include media-breakpoint-down(md) {
+                @include media-breakpoint-down(lg) {
                     position: relative;
                     top: 0;
                     inset-inline-end: 0;
@@ -1306,7 +1306,7 @@
                         color: $secondary;
                     }
 
-                    @include media-breakpoint-down(md) {
+                    @include media-breakpoint-down(lg) {
                         width: 100%;
                         height: auto;
                         padding: 40px;
@@ -1333,13 +1333,13 @@
                     z-index: 1;
                     opacity: 1;
 
-                    @include media-breakpoint-down(md) {
+                    @include media-breakpoint-down(lg) {
                         height: auto;
                         display: block;
                     }
                 }
 
-                @include media-breakpoint-down(md) {
+                @include media-breakpoint-down(lg) {
                     position: relative;
                     top: 0;
                     left: 0;
@@ -1372,7 +1372,7 @@
                 user-select: none;
 
                 // background: #fff url(/Style Library/DI-Styles/css/../images/rotate-bg.png) no-repeat center center;
-                @include media-breakpoint-down(md) {
+                @include media-breakpoint-down(lg) {
                     left: 50%;
                     width: 510px;
                     height: 620px;
@@ -1455,11 +1455,11 @@
                 align-items: center;
                 z-index: 1;
 
-                @include media-breakpoint-down(md) {
+                @include media-breakpoint-down(lg) {
                     transform: translate(-50%, 0) rotate(-90deg);
                     top: 313px;
                     inset-inline-start: 50%;
-
+                  
                     span {
                         display: none;
                     }
@@ -1666,7 +1666,7 @@
 
         h5 {
             font-size: 32px;
-            font-weight: 600;
+            font-weight: 500;
             margin: 92px 0 30px 0;
 
             @include media-breakpoint-down(lg) {

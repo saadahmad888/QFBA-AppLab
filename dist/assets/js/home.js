@@ -251,8 +251,7 @@
    
 
     if(a == 0){
-    
-
+      circlebtn.classList.add("disabled");
       // circlebtn.classList.add("disabled");
       a = 0;
        // Update progress with the incremented value

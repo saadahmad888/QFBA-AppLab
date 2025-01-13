@@ -1284,7 +1284,7 @@
                     }
 
                     @include media-breakpoint-down(xl) {
-                        padding: 40px 0 40px 90px;
+                        padding: 40px;
                     }
 
                     @include media-breakpoint-down(lg) {
@@ -1714,9 +1714,13 @@
 }
 
 //latest news section
+.latest-news-section{
+    background: url('../../assets/images/latest-news-bg.png');
+    background-position: left top;
+    background-repeat: no-repeat;
+}
 .latest-news {
     padding: 64px 0;
-
     .latest-news-content {
         display: flex;
         justify-content: space-between;
@@ -1732,7 +1736,6 @@
                 @include media-breakpoint-down(lg) {
                     font-size: 16px;
                 }
-
                 @include media-breakpoint-down(md) {
                     font-size: 14px;
                 }

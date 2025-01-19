@@ -25,7 +25,18 @@
 	display: none;
 }
 .toggle-icon{
-	margin-inline-start: 8px;
+	margin-inline-start: 17px;
+	&::before{
+		// content: '';
+		font-family: 'Font Awesome 5 free';
+		color: #76787C;
+		font-size: 28px;
+		// background: url(../../assets/images/account-arrow.svg);
+		// background-repeat: no-repeat;
+		// display: block;
+		// width: 23px;
+		// height: 12px;
+	}
 }
 header { 
 	
@@ -173,6 +184,11 @@ header {
 		position: relative;
 	  a {
 			color: #fff;
+			opacity: 0;
+			transition: opacity 500ms ease;
+			&.visible{
+				opacity: 1;
+			}
 		&.d-none {
 		  display: none;
 		}

@@ -189,3 +189,14 @@ footer{
   .iti--separate-dial-code .iti__selected-dial-code{
     color: $secondary;
   }
+  .sub-footer{
+    p{
+        span{
+            font-size: 24px;
+            font-weight: 300;
+            margin-inline-end:9px;
+        }
+        font-size: 18px;
+        font-weight: 300;
+    }
+  }

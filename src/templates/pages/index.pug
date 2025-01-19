@@ -175,7 +175,7 @@ html(lang="en")
                                         br
                                         |Explore Courses 
                                 .col-md-7 
-                                    p 
+                                    p.notice 
                                         |Join a student body shaping tomorrow by enrolling in one of our innovative degree programs.
                             .counting-wrapper    
                                 .counting-content   
@@ -234,38 +234,47 @@ html(lang="en")
                                     span.slider__label.sr-only
                             .viewMore.d-flex.d-sm-none.justify-content-center.mt-4
                                 include ../partials/_viewMore
-            section 
+            section.custom-program-wrapper 
                 .custom-programs
                      .container
-                        .row    
-                            .col-md-6 
-                                h2.h2.fs-dark 
-                                    |Custom programs
-                                p 
-                                    |At QFBA, we believe that our work goes well beyond training. Therefore, in the design and delivery of QFBA educational programs, we focus on both education and training. Through in-depth research in education and a vast experience in training, we can deliver quality programs and excellent techniques in both public and professional training.
-                                include ../partials/_viewMore
-                        .clients-slider
-                            ul 
-                                li.client 
-                                 img(src="assets/images/dukhan-bank.svg", alt="bank")
-                                li.client 
-                                 img(src="assets/images/qfc-icon.svg", alt="bank")
-                                li.client 
-                                 img(src="assets/images/dukhan-bank.svg", alt="bank")
-                                li.client 
-                                 img(src="assets/images/qfc-icon.svg", alt="bank")
-                                li.client 
-                                 img(src="assets/images/dukhan-bank.svg", alt="bank")
-                                li.client 
-                                 img(src="assets/images/qfc-icon.svg", alt="bank")
-                                li.client 
-                                 img(src="assets/images/dukhan-bank.svg", alt="bank")
-                                li.client 
-                                 img(src="assets/images/dukhan-bank.svg", alt="bank")
-                                li.client 
-                                 img(src="assets/images/qfc-icon.svg", alt="bank")
-                                li.client 
-                                 img(src="assets/images/dukhan-bank.svg", alt="bank")
+                        .custom-programs-content    
+                            h2.h2.fs-dark 
+                                |Custom programs
+                            p 
+                                |At QFBA, we believe that our work goes well beyond training. Therefore, in the design and delivery of QFBA educational programs, we focus on both education and training. Through in-depth research in education and a vast experience in training, we can deliver quality programs and excellent techniques in both public and professional training.
+                            include ../partials/_viewMore
+                        div.clients-slider 
+                            div.client 
+                                img(src="assets/images/dukhan-bank.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/qfc-qatar.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/dukhan-bank.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/qfc-qatar.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/qatar-financial-center.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/dukhan-bank.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/qfc-qatar.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/qatar-financial-center.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/dukhan-bank.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/qfc-qatar.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/dukhan-bank.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/qfc-qatar.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/qatar-financial-center.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/dukhan-bank.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/qfc-qatar.png", alt="bank")
+                              
             section 
                 .national-development
                     .slider-part 
@@ -337,6 +346,7 @@ html(lang="en")
                                             .pagination-N-holder
                                                 
                                                 .circle-heading
+                                                    
                                                     svg.position-absolute.progress-circle(viewBox="0 0 640 640" width="640" height="640")
                                                         circle.progress-background(cx="320" cy="320" r="310")
                                                         circle.progress-circle-bar(cx="320" cy="320" r="310" transform="rotate(-90)")

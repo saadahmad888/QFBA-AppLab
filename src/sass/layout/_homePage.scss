@@ -63,7 +63,7 @@
 
 .h3 {
     font-size: 22px;
-    font-weight: 500 !important;
+    font-weight: 500;
 
     @include media-breakpoint-down(lg) {
         font-size: 18px;
@@ -672,6 +672,10 @@
 // explore courses section
 .explore-courses {
     position: relative;
+    background-image: url("../../assets/images/counting-bg.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: 148px;
 
     // border-top: 6px solid rgba(255, 255, 255, 0.30);;
     &::before {
@@ -686,10 +690,15 @@
     }
 
     .courses-wrapper {
-        background-image: url("../../assets/images/counting-bg.png");
-        background-repeat: no-repeat;
-        background-size: contain;
+       
         padding: 64px 0;
+        h2{
+            line-height: 54px;
+            letter-spacing: -1px;
+        }
+        .notice{
+            font-weight: 500;
+        }
     }
 
     background-color: $primary;
@@ -742,6 +751,8 @@
             border-bottom: 1px solid $orange;
 
             h3.h3 {
+                font-family: $font-secondary;
+                font-weight: 700;
                 transition: all 500ms ease;
                 height: 70px;
                 cursor: pointer;
@@ -754,7 +765,7 @@
             }
 
             p {
-                font-size: 16px;
+                font-size: 18px;
                 font-weight: 500;
                 line-height: 30px;
                 margin-bottom: 40px;
@@ -795,10 +806,12 @@
     // .freature-training{
     //     grid-row-start: 2;
     // }
-
+    background: url(../../assets/images/featured-training-bg.png);
+    background-position: top center;
+    background-repeat: no-repeat;
    
 
-    padding: 64px 0;
+    padding: 64px 0 75px;
 
     @include media-breakpoint-down(md) {
         padding: 24px 0;
@@ -876,6 +889,9 @@
     max-width: 1920px;
     margin: 0 auto;
   
+    .slick-list{
+        padding:20px 0;
+    }
     .progress {
         margin-top: 24px;
         display: block;
@@ -912,6 +928,7 @@
     //   .slick-slide{
     //     width: 446px !important;
     //   }
+
     .card {
         margin: 0 10px;
         width: auto;
@@ -920,6 +937,7 @@
 
         .bulb-icon {
             transition: opacity 800ms linear;
+            backdrop-filter: invert(60%);
         }
 
         .card-details {
@@ -977,7 +995,7 @@
     }
 
     .slider {
-        margin: 30px auto 50px;
+        margin: 0px auto 50px;
     }
 
     .image {
@@ -1003,7 +1021,11 @@
 }
 
 //custom programs section
+.custom-program-wrapper{
+    background:url("../../assets/images/featured-training-bg.png");
+}
 .custom-programs {
+    
     background-image: url("../../assets/images/custom-program.png");
     background-size: 49.68% 100%;
     background-repeat: no-repeat;
@@ -1012,6 +1034,25 @@
     margin: 0 auto;
     padding: 0 15px;
 
+ 
+
+    .custom-programs-content{
+        p{
+            max-width: 647px;
+            display: -webkit-box; /* Required for line clamping */
+            -webkit-box-orient: vertical; /* Required for line clamping */
+            overflow: hidden; /* Hides overflowing text */
+            -webkit-line-clamp: 3; /* Number of lines to clamp */
+            text-overflow: ellipsis; /* Adds ellipsis (...) to indicate more text */
+
+        }
+     
+    
+    }  
+
+    .h2.fs-dark{
+        margin:0;
+    }
 
     @media (max-width:1702px) {
         background-size: 49.58%;
@@ -1022,7 +1063,7 @@
         height: auto;
         background-size: contain;
         background-position: bottom center;
-        padding: 6px 9px 60px;
+        padding: 6px 9px 16px;
 
     }
 
@@ -1032,7 +1073,9 @@
         font-size: 20px;
         font-weight: 300;
         color: #76787C;
-        padding: 24px 0;
+        margin: 24px 0;
+        padding: 0;
+        line-height: 32px;
 
         @include media-breakpoint-down(lg) {
             font-size: 16px;
@@ -1052,21 +1095,27 @@
         ul {
             display: flex;
             gap: 16px;
-            animation: slide-animation 5s linear infinite alternate;
-        }
+            // animation: slide-animation 5s linear infinite alternate;
+        }e
 
         .client {
+            display: flex;
+            justify-content: center;
             background-color: $white;
             border-radius: 12px;
             backdrop-filter: blur(5px);
-            padding: 15px 23px;
-            border: 1px solid $secondary;
+            // padding: 15px 23px;
+            // border: 1px solid $secondary;
             flex-shrink: 0;
         }
 
         img {
             width: auto;
-            height: 60px;
+            height: 90px;
+            margin:0 auto;
+            @media (max-width:400px){
+                height: 80px;
+            }
         }
     }
 
@@ -1132,7 +1181,6 @@
         stroke-dasharray: none;
     }
 
-
     .round-slide {
         position: relative;
         overflow: hidden;
@@ -1145,6 +1193,11 @@
         .container-N {
             max-width: 50%;
             margin: 0;
+
+            background-image: url("../../assets/images/ndp-rectangle-03.png");
+            background-size: 256px;
+            background-repeat: no-repeat;
+            background-position: 80% center;
 
             @include media-breakpoint-down(lg) {
                 max-width: 100%;
@@ -1175,6 +1228,7 @@
 
             .circle-heading {
                 background-color: $white;
+               
                 position: absolute;
                 top: 20%;
                 left: 78%;
@@ -1365,6 +1419,7 @@
 
             .pagination-N {
                 position: absolute;
+                
                 top: 50%;
                 left: 90%;
                 transform: translate(-50%, -50%);
@@ -1395,8 +1450,10 @@
                     width: 982px;
                     height: 982px;
                     // border: 150px solid #d5edf4;
+                    
                     background-image: url("../../assets/images/circle-bg-national.svg");
                     // border-radius: 50%;
+                    background-size: contain;
                     transform: translate(-50%, -50%);
                     z-index: -1;
                 }
@@ -1548,7 +1605,7 @@
     background-size: contain;
     height: 963px;
     background-repeat: no-repeat;
-    background-position: center;
+    background-position: top center;
     background-color: black;
     padding: 64px 0;
     color: $white;
@@ -1720,7 +1777,6 @@
                 border-radius: 12px;
                 width: 100%;
 
-
             }
 
             @media (max-width: 840px) {
@@ -1766,7 +1822,7 @@
 
         .see-all a {
             font-size: 22px;
-            font-weight: 600;
+            font-weight: 500;
             color: $orange;
             text-decoration: underline;
             margin-inline-end: 37px;
@@ -1970,7 +2026,7 @@
 
         .see-all a {
             font-size: 22px;
-            font-weight: 600;
+            font-weight: 500;
             color: $orange;
             text-decoration: underline;
             margin-inline-end: 37px;

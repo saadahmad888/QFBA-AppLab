@@ -9,8 +9,8 @@ footer{
         padding: 74px 0;
         .social-icons{
             .icon-style{
-                width:40px;
-                height: 40px;
+                width:47px;
+                height: 47px;
                 border-radius: 50%;
                 display: flex;
                 justify-content: center;
@@ -46,6 +46,7 @@ footer{
                 color: $primary;
                 font-weight: 500;
                 margin-bottom: 28px;
+                font-size: 24px;
             }
             .footer-secondary-btn{
                 font-weight: 900;
@@ -114,7 +115,7 @@ footer{
         font-size: 16px;
         height: 56px;
         &::placeholder {
-          color: #888;
+          color: rgba(35, 64, 142, 1);
         }
       }
 

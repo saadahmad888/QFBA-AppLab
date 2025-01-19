@@ -106,7 +106,7 @@
     progressBar.css('width', '100%');
   });
 
-    
+
 
   // const ulElement = document.querySelector('ul.slick-dots');
 
@@ -308,10 +308,11 @@
     });
     
     $slider.slick({
+     
       slidesToShow: 4.5,
       slidesToScroll: 1,
       arrows: false,
-      autoplay: false,
+      autoplay: true,
       speed: 400,
       infinite: true,
       responsive: [
@@ -341,6 +342,7 @@
         },
       ],
     });  
+     
   });
 
   //national-development section circle slider
@@ -555,3 +557,98 @@
   });
 
   
+  $('.sponser-and-partnership').slick({
+     vertical:true,
+    slidesToShow: 3,
+    slidesToScroll: 3,
+    arrows: false,
+    autoplay: true,
+    speed: 2000,
+    infinite: true,
+    ltr:true,
+  
+    responsive: [
+      {
+      
+        breakpoint: 1800, 
+        settings: {
+          slidesToShow: 4,
+        },
+      },
+      {
+        breakpoint: 1600, 
+        settings: {
+          slidesToShow: 3,
+        },
+      },{
+        breakpoint:1200,
+        settings:{
+          slidesToShow:3,
+          vertical:false,
+          verticalSwiping:false,
+        }
+      },
+     
+      {
+        breakpoint: 1100,
+        settings: {
+          slidesToShow: 2,
+          vertical:false,
+          verticalSwiping:false,
+        },
+      },
+      {
+        breakpoint: 767, 
+        settings: {
+          slidesToShow: 1,
+          vertical:false,
+          verticalSwiping:false,
+        },
+      },
+    ],
+  }); 
+  $('.academic-partner').slick({
+    vertical: true,         // Enable vertical sliding
+    verticalSwiping: true,  // Enable vertical swiping
+    slidesToShow: 3,
+    slidesToScroll: 3,
+    arrows: false,
+    autoplay: true,
+    speed: 2000,
+    infinite: true,  
+    responsive: [
+      {
+
+        breakpoint: 1800, 
+        settings: {
+          slidesToShow: 4,
+        },
+      },
+      {
+        breakpoint: 1600, 
+        settings: {
+          slidesToShow: 3,
+        },
+      },
+      {
+        breakpoint:1200,
+        settings:{
+          slidesToShow:3,
+          vertical:false,
+          verticalSwiping:false,
+        }
+      },
+      {
+        breakpoint: 1100,
+        settings: {
+          slidesToShow: 2,
+        },
+      },
+      {
+        breakpoint: 767, 
+        settings: {
+          slidesToShow: 1,
+        },
+      },
+    ],
+  }); 

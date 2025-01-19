@@ -7,11 +7,17 @@ document.addEventListener('DOMContentLoaded', () => {
       e.preventDefault();
       if (!langAr.classList.contains('d-none')) {
         langAr.classList.add('d-none');
+        setTimeout(langAr.classList.remove('visible'), 500);
         langEn.classList.remove('d-none');
+        setTimeout(langEn.classList.add('visible'), 500);
       } else {
         langAr.classList.remove('d-none');
+        setTimeout(langAr.classList.add('visible'), 500);
         langEn.classList.add('d-none');
+        setTimeout(langEn.classList.remove('visible'), 500);
+        
       }
+
     });
   });
 

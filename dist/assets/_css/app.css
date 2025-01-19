@@ -11916,7 +11916,12 @@ textarea.form-control-lg {
 }
 
 .toggle-icon {
-  margin-inline-start: 8px;
+  margin-inline-start: 17px;
+}
+.toggle-icon::before {
+  font-family: "Font Awesome 5 free";
+  color: #76787C;
+  font-size: 28px;
 }
 
 header {
@@ -12062,6 +12067,11 @@ header .header-content .nav-toggler i {
 }
 .users .lang-switcher a {
   color: #fff;
+  opacity: 0;
+  transition: opacity 500ms ease;
+}
+.users .lang-switcher a.visible {
+  opacity: 1;
 }
 .users .lang-switcher a.d-none {
   display: none;
@@ -12808,6 +12818,10 @@ header .header-content .nav-toggler i {
   transition: transform 0.3s ease;
 }
 
+.freature-training {
+  max-width: 1920px;
+  margin: 0 auto;
+}
 .freature-training .progress {
   margin-top: 24px;
   display: block;
@@ -12906,6 +12920,9 @@ header .header-content .nav-toggler i {
   background-size: 49.68% 100%;
   background-repeat: no-repeat;
   background-position: right center;
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 0 15px;
   padding: 53px 0 20px 0;
   /* Animation Keyframes */
 }
@@ -12985,6 +13002,9 @@ header .header-content .nav-toggler i {
   background-size: inherit;
   background-repeat: no-repeat;
   background-position: left center;
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 0 15px;
 }
 @media (max-width: 991.98px) {
   .national-development {
@@ -13377,6 +13397,12 @@ header .header-content .nav-toggler i {
   background-color: black;
   padding: 64px 0;
   color: #fff;
+}
+@media (max-width: 1199.98px) {
+  .university-programs {
+    background-size: cover;
+    height: auto;
+  }
 }
 .university-programs .uni-content-wrapper {
   display: flex;
@@ -13843,7 +13869,7 @@ header .header-content .nav-toggler i {
   margin: 64px 0;
   height: auto;
   overflow: hidden;
-  margin-bottom: 170px;
+  margin-bottom: 160px;
 }
 @media (max-width: 1199.98px) {
   .about-qfba {
@@ -13910,7 +13936,17 @@ header .header-content .nav-toggler i {
   }
 }
 .about-qfba .sponsers {
+  max-width: 250px;
   padding: 40px 32px 0 32px;
+}
+@media (max-width: 1199.98px) {
+  .about-qfba .sponsers {
+    max-width: 100%;
+  }
+}
+.about-qfba .sponsers .sponser-logo-wrapper {
+  max-height: 510px;
+  overflow: hidden;
 }
 .about-qfba .sponsers .all-sponsers-logo {
   overflow: hidden;
@@ -13942,15 +13978,12 @@ header .header-content .nav-toggler i {
 @keyframes slide-down-cycle {
   0% {
     transform: translateY(-100%);
-    opacity: 0;
   }
   50% {
     transform: translateY(0);
-    opacity: 1;
   }
   100% {
     transform: translateY(100%);
-    opacity: 0;
   }
 }
 @media (max-width: 1199.98px) {
@@ -13967,21 +14000,19 @@ header .header-content .nav-toggler i {
 @keyframes slide-up-cycle {
   0% {
     transform: translateY(100%);
-    opacity: 0;
   }
   50% {
     transform: translateY(0);
-    opacity: 1;
   }
   100% {
     transform: translateY(-100%);
-    opacity: 0;
   }
 }
 .sponser-logo {
-  animation-duration: 3.5s;
+  animation-duration: 2s;
   animation-iteration-count: infinite;
-  animation-timing-function: ease-in-out;
+  animation-timing-function: linear;
+  animation-direction: alternate;
 }
 
 .sponser-logo.left {
@@ -14539,6 +14570,10 @@ header .header-content .nav-toggler i {
   transition: transform 0.3s ease;
 }
 
+.freature-training {
+  max-width: 1920px;
+  margin: 0 auto;
+}
 .freature-training .progress {
   margin-top: 24px;
   display: block;
@@ -14637,6 +14672,9 @@ header .header-content .nav-toggler i {
   background-size: 49.68% 100%;
   background-repeat: no-repeat;
   background-position: right center;
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 0 15px;
   padding: 53px 0 20px 0;
   /* Animation Keyframes */
 }
@@ -14716,6 +14754,9 @@ header .header-content .nav-toggler i {
   background-size: inherit;
   background-repeat: no-repeat;
   background-position: left center;
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 0 15px;
 }
 @media (max-width: 991.98px) {
   .national-development {
@@ -15108,6 +15149,12 @@ header .header-content .nav-toggler i {
   background-color: black;
   padding: 64px 0;
   color: #fff;
+}
+@media (max-width: 1199.98px) {
+  .university-programs {
+    background-size: cover;
+    height: auto;
+  }
 }
 .university-programs .uni-content-wrapper {
   display: flex;
@@ -15574,7 +15621,7 @@ header .header-content .nav-toggler i {
   margin: 64px 0;
   height: auto;
   overflow: hidden;
-  margin-bottom: 170px;
+  margin-bottom: 160px;
 }
 @media (max-width: 1199.98px) {
   .about-qfba {
@@ -15641,7 +15688,17 @@ header .header-content .nav-toggler i {
   }
 }
 .about-qfba .sponsers {
+  max-width: 250px;
   padding: 40px 32px 0 32px;
+}
+@media (max-width: 1199.98px) {
+  .about-qfba .sponsers {
+    max-width: 100%;
+  }
+}
+.about-qfba .sponsers .sponser-logo-wrapper {
+  max-height: 510px;
+  overflow: hidden;
 }
 .about-qfba .sponsers .all-sponsers-logo {
   overflow: hidden;
@@ -15673,15 +15730,12 @@ header .header-content .nav-toggler i {
 @keyframes slide-down-cycle {
   0% {
     transform: translateY(-100%);
-    opacity: 0;
   }
   50% {
     transform: translateY(0);
-    opacity: 1;
   }
   100% {
     transform: translateY(100%);
-    opacity: 0;
   }
 }
 @media (max-width: 1199.98px) {
@@ -15698,21 +15752,19 @@ header .header-content .nav-toggler i {
 @keyframes slide-up-cycle {
   0% {
     transform: translateY(100%);
-    opacity: 0;
   }
   50% {
     transform: translateY(0);
-    opacity: 1;
   }
   100% {
     transform: translateY(-100%);
-    opacity: 0;
   }
 }
 .sponser-logo {
-  animation-duration: 3.5s;
+  animation-duration: 2s;
   animation-iteration-count: infinite;
-  animation-timing-function: ease-in-out;
+  animation-timing-function: linear;
+  animation-direction: alternate;
 }
 
 .sponser-logo.left {
@@ -16773,6 +16825,16 @@ footer .footer-content .map-content .map iframe {
   color: #23408E;
 }
 
+.sub-footer p {
+  font-size: 18px;
+  font-weight: 300;
+}
+.sub-footer p span {
+  font-size: 24px;
+  font-weight: 300;
+  margin-inline-end: 9px;
+}
+
 .alert-primary {
   --bs-alert-color: var(--bs-primary-text);
   --bs-alert-bg: var(--bs-primary-bg-subtle);
@@ -16958,7 +17020,7 @@ footer .footer-content .map-content .map iframe {
   text-align: center;
   background-color: #011B70;
   border: none;
-  padding: 10px 20px;
+  padding: 8px 20px;
   border-radius: 32px;
   color: #fff;
 }
@@ -16972,7 +17034,7 @@ footer .footer-content .map-content .map iframe {
   text-align: center;
   background-color: #F26522;
   border: none;
-  padding: 10px 20px;
+  padding: 8px 20px;
   border-radius: 32px;
   color: #fff;
 }

@@ -11881,8 +11881,34 @@ textarea.form-control-lg {
   font-weight: 400;
   font-style: normal;
 }
+@font-face {
+  font-family: "spaceGrotesk";
+  src: url("../../assets/fonts/SpaceGrotesk-Regular.ttf");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "spaceGrotesk";
+  src: url("../../assets/fonts/SpaceGrotesk-Medium.ttf");
+  font-weight: 500;
+}
+@font-face {
+  font-family: "spaceGrotesk";
+  src: url("../../assets/fonts/SpaceGrotesk-SemiBold.ttf");
+  font-weight: 600;
+}
+@font-face {
+  font-family: "spaceGrotesk";
+  src: url("../../assets/fonts/SpaceGrotesk-Bold.ttf");
+  font-weight: 700;
+}
+@font-face {
+  font-family: "spaceGrotesk";
+  src: url("../../assets/fonts/SpaceGrotesk-Light.ttf");
+  font-weight: 300;
+}
 :root {
   --primary-font: "Paralucent", sans-serif;
+  --secondary-font:"spaceGrotesk", sans-serif;
 }
 
 .container-header {
@@ -12056,11 +12082,11 @@ header .header-content .nav-toggler i {
   margin-inline-end: 14px;
 }
 .users ul li:last-child {
-  margin-inline-end: 0;
+  margin-inline-end: 0px;
 }
 .users ul li:last-child img {
-  width: 44px;
-  height: 44px;
+  width: 46px;
+  height: 46px;
 }
 .users .lang-switcher {
   position: relative;
@@ -12167,6 +12193,7 @@ header .header-content .nav-toggler i {
   width: 46px;
   height: 46px;
   border-radius: 50%;
+  font-weight: 500;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -12195,6 +12222,7 @@ header .header-content .nav-toggler i {
   padding: 0;
 }
 .sub-header ul li.outerLi {
+  font-family: var(--secondary-font);
   margin-inline-end: 32px;
   position: relative;
   padding: 16px 0;
@@ -12338,7 +12366,7 @@ header .header-content .nav-toggler i {
 
 .h3 {
   font-size: 22px;
-  font-weight: 500 !important;
+  font-weight: 500;
 }
 @media (max-width: 991.98px) {
   .h3 {
@@ -12663,6 +12691,10 @@ header .header-content .nav-toggler i {
 
 .explore-courses {
   position: relative;
+  background-image: url("../../assets/images/counting-bg.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: 148px;
   background-color: #011B70;
 }
 .explore-courses::before {
@@ -12676,10 +12708,14 @@ header .header-content .nav-toggler i {
   animation: grow-shrink 4s infinite ease-in-out;
 }
 .explore-courses .courses-wrapper {
-  background-image: url("../../assets/images/counting-bg.png");
-  background-repeat: no-repeat;
-  background-size: contain;
   padding: 64px 0;
+}
+.explore-courses .courses-wrapper h2, .explore-courses .courses-wrapper .h2 {
+  line-height: 54px;
+  letter-spacing: -1px;
+}
+.explore-courses .courses-wrapper .notice {
+  font-weight: 500;
 }
 .explore-courses p {
   font-size: 24px;
@@ -12732,6 +12768,8 @@ header .header-content .nav-toggler i {
   border-bottom: 1px solid #F26522;
 }
 .explore-courses .counting-wrapper .counting-content h3.h3, .explore-courses .counting-wrapper .counting-content .h3 {
+  font-family: var(--secondary-font);
+  font-weight: 700;
   transition: all 500ms ease;
   height: 70px;
   cursor: pointer;
@@ -12741,7 +12779,7 @@ header .header-content .nav-toggler i {
   color: rgb(242, 101, 34);
 }
 .explore-courses .counting-wrapper .counting-content p {
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 500;
   line-height: 30px;
   margin-bottom: 40px;
@@ -12754,7 +12792,10 @@ header .header-content .nav-toggler i {
 }
 
 .featured-training {
-  padding: 64px 0;
+  background: url(../../assets/images/featured-training-bg.png);
+  background-position: top center;
+  background-repeat: no-repeat;
+  padding: 64px 0 75px;
   overflow: hidden;
 }
 @media (max-width: 767.98px) {
@@ -12822,6 +12863,9 @@ header .header-content .nav-toggler i {
   max-width: 1920px;
   margin: 0 auto;
 }
+.freature-training .slick-list {
+  padding: 20px 0;
+}
 .freature-training .progress {
   margin-top: 24px;
   display: block;
@@ -12857,6 +12901,7 @@ header .header-content .nav-toggler i {
 }
 .freature-training .card .bulb-icon {
   transition: opacity 800ms linear;
+  backdrop-filter: invert(60%);
 }
 @media (max-width: 530px) {
   .freature-training .card .card-details .card-image img {
@@ -12899,7 +12944,7 @@ header .header-content .nav-toggler i {
   }
 }
 .freature-training .slider {
-  margin: 30px auto 50px;
+  margin: 0px auto 50px;
 }
 .freature-training .image {
   padding: 10px;
@@ -12915,6 +12960,10 @@ header .header-content .nav-toggler i {
   border: 0;
 }
 
+.custom-program-wrapper {
+  background: url("../../assets/images/featured-training-bg.png");
+}
+
 .custom-programs {
   background-image: url("../../assets/images/custom-program.png");
   background-size: 49.68% 100%;
@@ -12925,6 +12974,17 @@ header .header-content .nav-toggler i {
   padding: 0 15px;
   padding: 53px 0 20px 0;
   /* Animation Keyframes */
+}
+.custom-programs .custom-programs-content p {
+  max-width: 647px;
+  display: -webkit-box; /* Required for line clamping */
+  -webkit-box-orient: vertical; /* Required for line clamping */
+  overflow: hidden; /* Hides overflowing text */
+  -webkit-line-clamp: 3; /* Number of lines to clamp */
+  text-overflow: ellipsis; /* Adds ellipsis (...) to indicate more text */
+}
+.custom-programs .h2.fs-dark {
+  margin: 0;
 }
 @media (max-width: 1702px) {
   .custom-programs {
@@ -12937,14 +12997,16 @@ header .header-content .nav-toggler i {
     height: auto;
     background-size: contain;
     background-position: bottom center;
-    padding: 6px 9px 60px;
+    padding: 6px 9px 16px;
   }
 }
 .custom-programs p {
   font-size: 20px;
   font-weight: 300;
   color: #76787C;
-  padding: 24px 0;
+  margin: 24px 0;
+  padding: 0;
+  line-height: 32px;
 }
 @media (max-width: 991.98px) {
   .custom-programs p {
@@ -12965,19 +13027,24 @@ header .header-content .nav-toggler i {
 .custom-programs .clients-slider ul {
   display: flex;
   gap: 16px;
-  animation: slide-animation 5s linear infinite alternate;
 }
-.custom-programs .clients-slider .client {
+.custom-programs .clients-slider e .client {
+  display: flex;
+  justify-content: center;
   background-color: #fff;
   border-radius: 12px;
   backdrop-filter: blur(5px);
-  padding: 15px 23px;
-  border: 1px solid #23408E;
   flex-shrink: 0;
 }
 .custom-programs .clients-slider img {
   width: auto;
-  height: 60px;
+  height: 90px;
+  margin: 0 auto;
+}
+@media (max-width: 400px) {
+  .custom-programs .clients-slider img {
+    height: 80px;
+  }
 }
 @keyframes slide-animation {
   0% {
@@ -13042,6 +13109,10 @@ header .header-content .nav-toggler i {
 .national-development .round-slide .container-N {
   max-width: 50%;
   margin: 0;
+  background-image: url("../../assets/images/ndp-rectangle-03.png");
+  background-size: 256px;
+  background-repeat: no-repeat;
+  background-position: 80% center;
 }
 @media (max-width: 991.98px) {
   .national-development .round-slide .container-N {
@@ -13275,6 +13346,7 @@ header .header-content .nav-toggler i {
   width: 982px;
   height: 982px;
   background-image: url("../../assets/images/circle-bg-national.svg");
+  background-size: contain;
   transform: translate(-50%, -50%);
   z-index: -1;
 }
@@ -13393,7 +13465,7 @@ header .header-content .nav-toggler i {
   background-size: contain;
   height: 963px;
   background-repeat: no-repeat;
-  background-position: center;
+  background-position: top center;
   background-color: black;
   padding: 64px 0;
   color: #fff;
@@ -13592,7 +13664,7 @@ header .header-content .nav-toggler i {
 }
 .latest-news .latest-news-content .see-all a {
   font-size: 22px;
-  font-weight: 600;
+  font-weight: 500;
   color: #F26522;
   text-decoration: underline;
   margin-inline-end: 37px;
@@ -13781,7 +13853,7 @@ header .header-content .nav-toggler i {
 }
 .upcoming-events .upcoming-events-content .see-all a {
   font-size: 22px;
-  font-weight: 600;
+  font-weight: 500;
   color: #F26522;
   text-decoration: underline;
   margin-inline-end: 37px;
@@ -14090,7 +14162,7 @@ header .header-content .nav-toggler i {
 
 .h3 {
   font-size: 22px;
-  font-weight: 500 !important;
+  font-weight: 500;
 }
 @media (max-width: 991.98px) {
   .h3 {
@@ -14415,6 +14487,10 @@ header .header-content .nav-toggler i {
 
 .explore-courses {
   position: relative;
+  background-image: url("../../assets/images/counting-bg.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: 148px;
   background-color: #011B70;
 }
 .explore-courses::before {
@@ -14428,10 +14504,14 @@ header .header-content .nav-toggler i {
   animation: grow-shrink 4s infinite ease-in-out;
 }
 .explore-courses .courses-wrapper {
-  background-image: url("../../assets/images/counting-bg.png");
-  background-repeat: no-repeat;
-  background-size: contain;
   padding: 64px 0;
+}
+.explore-courses .courses-wrapper h2, .explore-courses .courses-wrapper .h2 {
+  line-height: 54px;
+  letter-spacing: -1px;
+}
+.explore-courses .courses-wrapper .notice {
+  font-weight: 500;
 }
 .explore-courses p {
   font-size: 24px;
@@ -14484,6 +14564,8 @@ header .header-content .nav-toggler i {
   border-bottom: 1px solid #F26522;
 }
 .explore-courses .counting-wrapper .counting-content h3.h3, .explore-courses .counting-wrapper .counting-content .h3 {
+  font-family: var(--secondary-font);
+  font-weight: 700;
   transition: all 500ms ease;
   height: 70px;
   cursor: pointer;
@@ -14493,7 +14575,7 @@ header .header-content .nav-toggler i {
   color: rgb(242, 101, 34);
 }
 .explore-courses .counting-wrapper .counting-content p {
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 500;
   line-height: 30px;
   margin-bottom: 40px;
@@ -14506,7 +14588,10 @@ header .header-content .nav-toggler i {
 }
 
 .featured-training {
-  padding: 64px 0;
+  background: url(../../assets/images/featured-training-bg.png);
+  background-position: top center;
+  background-repeat: no-repeat;
+  padding: 64px 0 75px;
   overflow: hidden;
 }
 @media (max-width: 767.98px) {
@@ -14574,6 +14659,9 @@ header .header-content .nav-toggler i {
   max-width: 1920px;
   margin: 0 auto;
 }
+.freature-training .slick-list {
+  padding: 20px 0;
+}
 .freature-training .progress {
   margin-top: 24px;
   display: block;
@@ -14609,6 +14697,7 @@ header .header-content .nav-toggler i {
 }
 .freature-training .card .bulb-icon {
   transition: opacity 800ms linear;
+  backdrop-filter: invert(60%);
 }
 @media (max-width: 530px) {
   .freature-training .card .card-details .card-image img {
@@ -14651,7 +14740,7 @@ header .header-content .nav-toggler i {
   }
 }
 .freature-training .slider {
-  margin: 30px auto 50px;
+  margin: 0px auto 50px;
 }
 .freature-training .image {
   padding: 10px;
@@ -14667,6 +14756,10 @@ header .header-content .nav-toggler i {
   border: 0;
 }
 
+.custom-program-wrapper {
+  background: url("../../assets/images/featured-training-bg.png");
+}
+
 .custom-programs {
   background-image: url("../../assets/images/custom-program.png");
   background-size: 49.68% 100%;
@@ -14677,6 +14770,17 @@ header .header-content .nav-toggler i {
   padding: 0 15px;
   padding: 53px 0 20px 0;
   /* Animation Keyframes */
+}
+.custom-programs .custom-programs-content p {
+  max-width: 647px;
+  display: -webkit-box; /* Required for line clamping */
+  -webkit-box-orient: vertical; /* Required for line clamping */
+  overflow: hidden; /* Hides overflowing text */
+  -webkit-line-clamp: 3; /* Number of lines to clamp */
+  text-overflow: ellipsis; /* Adds ellipsis (...) to indicate more text */
+}
+.custom-programs .h2.fs-dark {
+  margin: 0;
 }
 @media (max-width: 1702px) {
   .custom-programs {
@@ -14689,14 +14793,16 @@ header .header-content .nav-toggler i {
     height: auto;
     background-size: contain;
     background-position: bottom center;
-    padding: 6px 9px 60px;
+    padding: 6px 9px 16px;
   }
 }
 .custom-programs p {
   font-size: 20px;
   font-weight: 300;
   color: #76787C;
-  padding: 24px 0;
+  margin: 24px 0;
+  padding: 0;
+  line-height: 32px;
 }
 @media (max-width: 991.98px) {
   .custom-programs p {
@@ -14717,19 +14823,24 @@ header .header-content .nav-toggler i {
 .custom-programs .clients-slider ul {
   display: flex;
   gap: 16px;
-  animation: slide-animation 5s linear infinite alternate;
 }
-.custom-programs .clients-slider .client {
+.custom-programs .clients-slider e .client {
+  display: flex;
+  justify-content: center;
   background-color: #fff;
   border-radius: 12px;
   backdrop-filter: blur(5px);
-  padding: 15px 23px;
-  border: 1px solid #23408E;
   flex-shrink: 0;
 }
 .custom-programs .clients-slider img {
   width: auto;
-  height: 60px;
+  height: 90px;
+  margin: 0 auto;
+}
+@media (max-width: 400px) {
+  .custom-programs .clients-slider img {
+    height: 80px;
+  }
 }
 @keyframes slide-animation {
   0% {
@@ -14794,6 +14905,10 @@ header .header-content .nav-toggler i {
 .national-development .round-slide .container-N {
   max-width: 50%;
   margin: 0;
+  background-image: url("../../assets/images/ndp-rectangle-03.png");
+  background-size: 256px;
+  background-repeat: no-repeat;
+  background-position: 80% center;
 }
 @media (max-width: 991.98px) {
   .national-development .round-slide .container-N {
@@ -15027,6 +15142,7 @@ header .header-content .nav-toggler i {
   width: 982px;
   height: 982px;
   background-image: url("../../assets/images/circle-bg-national.svg");
+  background-size: contain;
   transform: translate(-50%, -50%);
   z-index: -1;
 }
@@ -15145,7 +15261,7 @@ header .header-content .nav-toggler i {
   background-size: contain;
   height: 963px;
   background-repeat: no-repeat;
-  background-position: center;
+  background-position: top center;
   background-color: black;
   padding: 64px 0;
   color: #fff;
@@ -15344,7 +15460,7 @@ header .header-content .nav-toggler i {
 }
 .latest-news .latest-news-content .see-all a {
   font-size: 22px;
-  font-weight: 600;
+  font-weight: 500;
   color: #F26522;
   text-decoration: underline;
   margin-inline-end: 37px;
@@ -15533,7 +15649,7 @@ header .header-content .nav-toggler i {
 }
 .upcoming-events .upcoming-events-content .see-all a {
   font-size: 22px;
-  font-weight: 600;
+  font-weight: 500;
   color: #F26522;
   text-decoration: underline;
   margin-inline-end: 37px;
@@ -16510,10 +16626,10 @@ ul {
   width: 424px;
   height: 487px;
   border-radius: 20px;
-  border: 1px solid #ddd;
+  --bs-card-border-color:none;
   overflow: hidden;
   text-align: center;
-  box-shadow: 0px 12px 44px 2px rgba(180, 174, 174, 0.18);
+  box-shadow: 0px 12px 28px 2px rgba(180, 174, 174, 0.18);
   transition: transform 0.5s ease;
   cursor: pointer;
 }
@@ -16542,11 +16658,8 @@ ul {
   opacity: 0;
   transition: 0.5s;
 }
-.card .sci ul {
-  display: flex;
-}
-.card .sci ul li {
-  margin-inline-end: 12px;
+.card .sci ul .read-attend {
+  column-gap: 12px;
 }
 .card:hover .sci {
   transform: translateY(15px);
@@ -16578,8 +16691,7 @@ ul {
 }
 .card .card-content .date h6, .card .card-content .date .h6, .card .card-content .time h6, .card .card-content .time .h6 {
   font-size: 16px;
-  font-weight: 600;
-  font-style: medium;
+  font-weight: 500;
 }
 .card .card-content .date img, .card .card-content .time img {
   margin-inline-end: 8px;
@@ -16651,8 +16763,8 @@ footer .footer-content {
   padding: 74px 0;
 }
 footer .footer-content .social-icons .icon-style {
-  width: 40px;
-  height: 40px;
+  width: 47px;
+  height: 47px;
   border-radius: 50%;
   display: flex;
   justify-content: center;
@@ -16690,6 +16802,7 @@ footer .footer-content .news-form h5, footer .footer-content .news-form .h5 {
   color: #011B70;
   font-weight: 500;
   margin-bottom: 28px;
+  font-size: 24px;
 }
 footer .footer-content .news-form .footer-secondary-btn {
   font-weight: 900;
@@ -16753,7 +16866,7 @@ footer .footer-content .map-content .map iframe {
   height: 56px;
 }
 .name-input .name-input-wrapper .name-input::placeholder {
-  color: #888;
+  color: rgb(35, 64, 142);
 }
 .name-input .name-input-wrapper .name-icon {
   position: absolute;

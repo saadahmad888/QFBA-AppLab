@@ -31,11 +31,41 @@
     font-weight: 400; 
     font-style: normal;
   }
-  
+  @font-face{
+    font-family:'spaceGrotesk';
+    src:url('../../assets/fonts/SpaceGrotesk-Regular.ttf');
+    font-weight: 400;
+    
+  }
+  @font-face{
+    font-family:'spaceGrotesk';
+    src:url('../../assets/fonts/SpaceGrotesk-Medium.ttf');
+    font-weight: 500;
+
+  }
+  @font-face{
+    font-family:'spaceGrotesk';
+    src:url('../../assets/fonts/SpaceGrotesk-SemiBold.ttf');
+    font-weight: 600;
+
+  }
+  @font-face{
+    font-family:'spaceGrotesk';
+    src:url('../../assets/fonts/SpaceGrotesk-Bold.ttf');
+    font-weight: 700;
+
+  }
+  @font-face{
+    font-family:'spaceGrotesk';
+    src:url('../../assets/fonts/SpaceGrotesk-Light.ttf');
+    font-weight: 300;
+
+  }
   
 
 :root {
   --primary-font: "Paralucent", sans-serif;
+  --secondary-font:"spaceGrotesk", sans-serif;
 } 
 
 // $paralucent:var(--primary-font);

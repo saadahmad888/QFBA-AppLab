@@ -1,7 +1,7 @@
 footer{
     background-color: $primary;
     border-bottom: 1px solid $white;
-    background-image: url("../../assets/images/footer-bg.png");
+    background-image: url("../../assets/images/Footer.png");
     background-size: contain;
     background-repeat: no-repeat;
     .footer-content{
@@ -20,13 +20,16 @@ footer{
                 margin-top: 53px;
                 color: #181A1B;
             }
+            i{
+                font-size: 19px;
+            }
         }
         .news-form{
             background-image: url("../../assets/images/subscribe-bg.jpg");
             background-size: cover;
             background-repeat: no-repeat;
 
-            margin-top: -205px;
+            margin-top: -196px;
             width: 100%;
             max-width:785px;
             height: 353px;
@@ -50,32 +53,38 @@ footer{
             }
             .footer-secondary-btn{
                 font-weight: 900;
-                display: inline-block;
+                display: flex;
+                justify-content: center;
                 margin-top: 26px;
                 padding: 16px 32px;
                 width: 260px;
-                i{
+                font-size:18px;
+                img{
                     margin-inline-start: 16px;
                 }
             }
         }
         .quick-links{
-            ul li{
-                .training, .university{
-                    color: $orange;
-                    text-decoration: underline;
+            ul{
+
+                li{
+                    .training, .university{
+                        color: $orange;
+                        text-decoration: underline;
+                    }
+                    margin-bottom: 14px;
+                    &:last-child{
+                        margin-bottom: 0;
+                    }
+                    a{
+                        color: $white;
+                        font-size: 18px;
+                        font-weight: 300;
+                        font-style: normal;
+                    }
                 }
-                margin-bottom: 16px;
-                &:last-child{
-                    margin-bottom: 0;
-                }
-                a{
-                    color: $white;
-                    font-size: 18px;
-                    font-weight: 300;
-                    font-style: normal;
-                }
-            }
+
+            } 
         }
         .map-content{
             @include media-breakpoint-down(lg) {
@@ -84,13 +93,15 @@ footer{
             h6{
                 color: $white;
                 font-size: 20px;
-                font-weight: 600;
+                font-weight: 500;
+                margin-top:22px;
                 margin-bottom: 22px;
             }
             .map{
                 border: 16px solid #23408E;
-                border-radius: 24px;
+                border-radius: 33px;
                 max-width: 790px;
+                height:221px;
                 background: linear-gradient(90deg, rgba(187, 204, 249, 0.00) 0%, rgba(187, 204, 249, 0.50) 100%), url(<path-to-image>) lightgray -17.902px -206.126px / 104.835% 272.249% no-repeat;
                 iframe{
                     border-radius: 20px;

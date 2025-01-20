@@ -13941,7 +13941,7 @@ header .header-content .nav-toggler i {
   margin: 64px 0;
   height: auto;
   overflow: hidden;
-  margin-bottom: 160px;
+  margin-bottom: 194px;
 }
 @media (max-width: 1199.98px) {
   .about-qfba {
@@ -15737,7 +15737,7 @@ header .header-content .nav-toggler i {
   margin: 64px 0;
   height: auto;
   overflow: hidden;
-  margin-bottom: 160px;
+  margin-bottom: 194px;
 }
 @media (max-width: 1199.98px) {
   .about-qfba {
@@ -16754,7 +16754,7 @@ ul {
 footer {
   background-color: #011B70;
   border-bottom: 1px solid #fff;
-  background-image: url("../../assets/images/footer-bg.png");
+  background-image: url("../../assets/images/Footer.png");
   background-size: contain;
   background-repeat: no-repeat;
 }
@@ -16774,11 +16774,14 @@ footer .footer-content .social-icons .icon-style {
   margin-top: 53px;
   color: #181A1B;
 }
+footer .footer-content .social-icons i {
+  font-size: 19px;
+}
 footer .footer-content .news-form {
   background-image: url("../../assets/images/subscribe-bg.jpg");
   background-size: cover;
   background-repeat: no-repeat;
-  margin-top: -205px;
+  margin-top: -196px;
   width: 100%;
   max-width: 785px;
   height: 353px;
@@ -16806,16 +16809,18 @@ footer .footer-content .news-form h5, footer .footer-content .news-form .h5 {
 }
 footer .footer-content .news-form .footer-secondary-btn {
   font-weight: 900;
-  display: inline-block;
+  display: flex;
+  justify-content: center;
   margin-top: 26px;
   padding: 16px 32px;
   width: 260px;
+  font-size: 18px;
 }
-footer .footer-content .news-form .footer-secondary-btn i {
+footer .footer-content .news-form .footer-secondary-btn img {
   margin-inline-start: 16px;
 }
 footer .footer-content .quick-links ul li {
-  margin-bottom: 16px;
+  margin-bottom: 14px;
 }
 footer .footer-content .quick-links ul li .training, footer .footer-content .quick-links ul li .university {
   color: #F26522;
@@ -16838,13 +16843,15 @@ footer .footer-content .quick-links ul li a {
 footer .footer-content .map-content h6, footer .footer-content .map-content .h6 {
   color: #fff;
   font-size: 20px;
-  font-weight: 600;
+  font-weight: 500;
+  margin-top: 22px;
   margin-bottom: 22px;
 }
 footer .footer-content .map-content .map {
   border: 16px solid #23408E;
-  border-radius: 24px;
+  border-radius: 33px;
   max-width: 790px;
+  height: 221px;
   background: linear-gradient(90deg, rgba(187, 204, 249, 0) 0%, rgba(187, 204, 249, 0.5) 100%), url(<path-to-image>) lightgray -17.902px -206.126px/104.835% 272.249% no-repeat;
 }
 footer .footer-content .map-content .map iframe {

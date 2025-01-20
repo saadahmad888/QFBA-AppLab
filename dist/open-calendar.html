@@ -9,6 +9,8 @@
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;display=swap">
     </noscript>
@@ -145,7 +147,7 @@
         <div class="container">
           <div class="bread-crumb">
             <ul>              
-              <li class="enable"> <a href="#"> <img class="img-fluid" src="assets/images/home-icon.svg" alt="home">Home               </a></li>
+              <li class="enable"> <a href="/"> <img class="img-fluid" src="assets/images/home-icon.svg" alt="home">Home               </a></li>
               <li class="disable">
                  | Training               </li>
               <li class="existing-page">
@@ -153,8 +155,8 @@
             </ul>
           </div>
           <div class="open-calendar-courses">
-            <div class="row"> 
-              <div class="col-lg-6"> 
+            <div class="oc-wrapper"> 
+              <div class="oc-content"> 
                 <h2 class="h2 fs-secondary">
                    Open calendar courses </h2>
                 <p>
@@ -162,67 +164,71 @@
                 <P>
                    This certification not only enhances your expertise but also positions you as a valuable asset capable of driving strategic financial growth and informed decision-making within an organization. In order to enhance this methodology, we develop scientific and methodical tools to deliver these processes in a better way and at a higher level. The following section highlights those four phases in some detail.                 </P>
               </div>
-              <div class="col-lg-6">
+              <div class="oc-slider">
                 <div class="slider-container">
-                  <div class="slide"> <img class="img-fluid" src="assets/images/open-calendar-slide1.png" alt="slide1">
+                  <div class="slide"> <img class="slide-img" src="assets/images/oc-slide1.png" alt="slide1">
                     <div class="slide-content">
-                      <h5>
-                         Professional Banker Certificate by Chartered Institute</h5>
-                      <p>
-                         Earning the CMA not only signifies your dedication to professional development but also enhances your value within your current organization. Additionally, it serves as a pivotal factor in expanding your career potential. </p>
-                      <div class="date-and-time">
-                        <div class="date-time-content">
-                          <div class="date d-flex align-items-center mb-2"> <img src="assets/images/white-calendar.svg" alt="calendar">
-                            <h6 class="mb-0">
-                               04/11/2024 - 06/11/2024</h6>
-                          </div>
-                          <div class="time d-flex align-items-center"> <img src="assets/images/small-clock.svg" alt="clock">
-                            <h6 class="mb-0">
-                               09:00 - 16:00</h6>
-                          </div>
-                        </div><a class="secondary-btn secondary-btn-large" href="#">Purchase </a>
+                      <div class="content-wrapper">
+                        <h5>
+                           Professional Banker Certificate by Chartered Banker Institute</h5>
+                        <p>
+                           Earning the CMA not only signifies your dedication to professional development but also enhances your value within your current organization. Additionally, it serves as a pivotal factor in expanding your career potential. </p>
+                        <div class="date-and-time">
+                          <div class="date-time-content">
+                            <div class="date d-flex align-items-center mb-2"> <img src="assets/images/white-calendar.svg" alt="calendar">
+                              <h6 class="mb-0">
+                                 04/11/2024 - 06/11/2024</h6>
+                            </div>
+                            <div class="time d-flex align-items-center"> <img src="assets/images/small-clock.svg" alt="clock">
+                              <h6 class="mb-0">
+                                 09:00 - 16:00</h6>
+                            </div>
+                          </div><a class="secondary-btn secondary-btn-large" href="#">Purchase </a>
+                        </div>
                       </div>
                     </div>
                   </div>
-                  <div class="slide"> <img class="img-fluid" src="assets/images/open-calendar-slide1.png" alt="slide1">
+                  <div class="slide"> <img class="slide-img" src="assets/images/oc-slider2.png" alt="slide1">
                     <div class="slide-content">
-                      <h5>
-                         Professional Banker Certificate by Chartered Institute</h5>
-                      <p>
-                         Earning the CMA not only signifies your dedication to professional development but also enhances your value within your current organization. Additionally, it serves as a pivotal factor in expanding your career potential. </p>
-                      <div class="date-and-time">
-                        <div class="date-time-content">
-                          <div class="date d-flex align-items-center mb-2"> <img src="assets/images/white-calendar.svg" alt="calendar">
-                            <h6 class="mb-0">
-                               04/11/2024 - 06/11/2024</h6>
-                          </div>
-                          <div class="time d-flex align-items-center"> <img src="assets/images/small-clock.svg" alt="clock">
-                            <h6 class="mb-0">
-                               09:00 - 16:00</h6>
-                          </div>
+                      <div class="content-wrapper">
+                        <h5>
+                           Financial & Managerial Accounting Associate (FMAA)</h5>
+                        <p>
+                           Designed to empower individuals with a strong foundation in accounting and financial management. This entry-level certification is a perfect first step into the accounting world for those starting their careers, university students, beginner accountants, busy professionals... </p>
+                        <div class="date-and-time">
+                          <div class="date-time-content">
+                            <div class="date d-flex align-items-center mb-2"> <img src="assets/images/white-calendar.svg" alt="calendar">
+                              <h6 class="mb-0">
+                                 04/11/2024 - 06/11/2024</h6>
+                            </div>
+                            <div class="time d-flex align-items-center"> <img src="assets/images/small-clock.svg" alt="clock">
+                              <h6 class="mb-0">
+                                 09:00 - 16:00</h6>
+                            </div>
+                          </div><a class="secondary-btn secondary-btn-large" href="#">Purchase </a>
                         </div>
-                        <div class="purchase"> <a class="secondary-btn secondary-btn-large" href="#">purchase </a></div>
                       </div>
                     </div>
                   </div>
-                  <div class="slide"> <img class="img-fluid" src="assets/images/open-calendar-slide1.png" alt="slide1">
+                  <div class="slide"> <img class="slide-img" src="assets/images/oc-slide1.png" alt="slide1">
                     <div class="slide-content">
-                      <h5>
-                         Professional Banker Certificate by Chartered Institute</h5>
-                      <p>
-                         Earning the CMA not only signifies your dedication to professional development but also enhances your value within your current organization. Additionally, it serves as a pivotal factor in expanding your career potential. </p>
-                      <div class="date-and-time">
-                        <div class="date-time-content">
-                          <div class="date d-flex align-items-center mb-2"> <img src="assets/images/white-calendar.svg" alt="calendar">
-                            <h6 class="mb-0">
-                               04/11/2024 - 06/11/2024</h6>
-                          </div>
-                          <div class="time d-flex align-items-center"> <img src="assets/images/small-clock.svg" alt="clock">
-                            <h6 class="mb-0">
-                               09:00 - 16:00</h6>
-                          </div>
+                      <div class="content-wrapper">
+                        <h5>
+                           Professional Banker Certificate by Chartered Banker Institute</h5>
+                        <p>
+                           Earning the CMA not only signifies your dedication to professional development but also enhances your value within your current organization. Additionally, it serves as a pivotal factor in expanding your career potential. </p>
+                        <div class="date-and-time">
+                          <div class="date-time-content">
+                            <div class="date d-flex align-items-center mb-2"> <img src="assets/images/white-calendar.svg" alt="calendar">
+                              <h6 class="mb-0">
+                                 04/11/2024 - 06/11/2024</h6>
+                            </div>
+                            <div class="time d-flex align-items-center"> <img src="assets/images/small-clock.svg" alt="clock">
+                              <h6 class="mb-0">
+                                 09:00 - 16:00</h6>
+                            </div>
+                          </div><a class="secondary-btn secondary-btn-large" href="#">Purchase </a>
                         </div>
-                        <div class="purchase"> <a class="secondary-btn secondary-btn-large" href="#">purchase </a></div>
                       </div>
                     </div>
                   </div>
@@ -236,7 +242,7 @@
         <div class="container"> 
           <div class="training-programs"> 
             <div class="training-heading"> 
-              <h2 class="h2 fs-secondary">
+              <h2 class="mb-0 h2 fs-secondary">
                  Training programs </h2>
               <div class="reset-btn"><a href="#"> <img class="img-fluid" src="assets/images/reset-icon.svg" alt="reset-icon">Reset Filter</a></div>
             </div>
@@ -245,53 +251,73 @@
                 <div class="name-input-wrapper position-relative">
                   <div class="name-content">
                     <div class="name-icon filters-icon"><img src="assets/images/search-icon.svg" alt="search"></div>
-                    <input class="name-input" type="text" placeholder="Searching for courses you are looking for !">
+                    <input class="name-input mb-0" type="text" placeholder="Searching for courses you are looking for !">
                   </div>
                 </div>
               </div>
               <div class="name-input calendar">
-                <div class="name-input-wrapper position-relative">
-                  <div class="name-content">
+                <div class="name-input-wrapper position-relative dropdown">
+                  <div class="name-content calendar-content dropdown-toggle" data-bs-toggle="dropdown">
                     <div class="name-icon filters-icon"><img src="assets/images/blue-calendar.svg" alt="calendar"></div>
-                    <input class="name-input" type="text" placeholder="13 Nov 2024 to 16 Nov 2024 ">
+                    <input class="name-input mb-0" type="text" placeholder="13 Nov 2024 to 16 Nov 2024" readonly>
+                    <div class="dropdown-menu" data-bs-auto-close="false">
+                      <div class="calendar-container">
+                        <div class="calendar-header"><span id="current-year-month">Select a Year <i class="fa-solid fa-calendar-days"></i></span>
+                          <button id="submit-button">Submit</button>
+                        </div>
+                        <div class="calendar-body">
+                          <div class="year-section" id="year-section"></div>
+                          <div class="year" data-year="2024">2024</div>
+                          <div class="year" data-year="2025">2025</div>
+                          <div class="year" data-year="2026">2026</div>
+                        </div>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
-              <div class="name-input frame">
+              <div class="calendar-overlay"></div>
+              <div class="name-input">
                 <div class="name-input-wrapper position-relative">
-                  <div class="name-content">
-                    <div class="name-icon filters-icon"><img src="assets/images/frame.svg" alt="frame"></div>
-                    <select class="name-input">
-                      <option class="d-none" value="" disabled selected>Certificate Type</option>
-                      <option value="all">All</option>
-                      <option value="certificate">Certificate</option>
-                      <option value="non-certificate">None - Certificate</option>
-                    </select>
+                  <div class="name-content input-select2 md certificate-wrapper">
+                    <div class="select2-arrow d-flex align-items-center"><img src="assets/images/frame.svg" alt="frame">
+                      <select id="certificate-select">
+                        <option></option>
+                        <option value="all">All</option>
+                        <option value="certificate">Certificate</option>
+                        <option value="non-certificate">None - Certificate</option>
+                      </select>
+                      <div class="arrow-icon"><img src="assets/images/arrow-down.svg" alt="down-arrow"></div>
+                    </div>
                   </div>
                 </div>
               </div>
-              <div class="name-input knowledge">
+              <div class="name-input">
                 <div class="name-input-wrapper position-relative">
-                  <div class="name-content">
-                    <div class="name-icon filters-icon"><img src="assets/images/knowledge.svg" alt="knowledge"></div>
-                    <select class="name-input">
-                      <option class="d-none" value="" disabled selected>Knowledge Area</option>
-                      <option value="type1">Certified Type 1</option>
-                      <option value="type2">Certified Type 2</option>
-                      <option value="type3">Certified Type 3</option>
-                    </select>
+                  <div class="name-content input-select2 lg knowledge-wrapper">
+                    <div class="d-flex align-items-center select2-arrow"><img src="assets/images/knowledge.svg" alt="knowledge">
+                      <select id="knowledge-select" multiple="multiple">
+                        <option></option>
+                        <option value="all">All</option>
+                        <option value="certificate">Business</option>
+                        <option value="non-certificate">Finance</option>
+                      </select>
+                      <div class="arrow-icon"><img src="assets/images/arrow-down.svg" alt="down-arrow"></div>
+                    </div>
                   </div>
                 </div>
               </div>
               <div class="name-input language">
                 <div class="name-input-wrapper position-relative">
-                  <div class="name-content">
-                    <div class="name-icon filters-icon"><img src="assets/images/language.svg" alt="language"></div>
-                    <select class="name-input">
-                      <option class="d-none" value="" disabled selected>Language</option>
-                      <option value="type1">English</option>
-                      <option value="type2">Arabic</option>
-                    </select>
+                  <div class="name-content input-select2 language-wrapper">
+                    <div class="logo-switcher d-flex align-items-center select2-arrow"><img src="assets/images/language.svg" alt="language">
+                      <select id="country-select" style="width: 144px;">
+                        <option></option>
+                        <option value="ar" data-image="assets/images/ar.svg">عربي</option>
+                        <option value="en" data-image="assets/images/en.svg">English</option>
+                      </select>
+                      <div class="arrow-icon"><img src="assets/images/arrow-down.svg" alt="down-arrow"></div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -516,7 +542,7 @@
                             </div>
               </div>
             </div>
-            <div class="pagination"> <a class="back-btn" href="#"><i class="fa fa-angle-left light-arrow"></i>Back </a><a class="active-number" href="#">1 </a><a class="in-active-number" href="#">2 </a><a class="in-active-number" href="#">3 </a><a class="in-active-number" href="#">... </a><a class="in-active-number" href="#">5 </a><a class="next-btn" href="#">Next <i class="fa fa-angle-right light-arrow"></i></a></div>
+            <div class="pagination"> <a class="back-btn" href="#"><i class="fa fa-angle-left light-arrow"></i>Back </a><a class="active-number" href="#">1 </a><a class="in-active-number" href="#">2 </a><a class="in-active-number" href="#">3 </a><a class="in-active-number" href="#"><i class="fa-solid fa-ellipsis"></i></a><a class="in-active-number" href="#">5 </a><a class="next-btn" href="#">Next <i class="fa fa-angle-right light-arrow"></i></a></div>
           </div>
         </div>
       </section>
@@ -526,7 +552,7 @@
             <div class="transforming-heading"> 
               <h2 class="h2 fs-secondary">
                  Transforming Futures with Unmatched Training Impact</h2>
-              <p>
+              <p class="mb-0">
                  This emphasizes the broad reach, exceptional performance, and life-changing potential of the programs, reflecting the impressive metrics showcased.</p>
             </div>
             <div class="transforming-lists">
@@ -698,6 +724,8 @@
     <script src="assets/js/vendor/jquery-3.6.3.min.js"></script>
     <script async src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js" crossorigin="anonymous"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <ript src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></ript>
     <script src="assets/js/header.js"></script>
     <script src="assets/js/openCalendar.js"></script>
     <script type="importmap" defer>

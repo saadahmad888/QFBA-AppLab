@@ -6,7 +6,7 @@ html(lang="en")
         link(rel="preconnect", href="https://fonts.googleapis.com")
         link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin)
         link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
-        link(rel="preload", href="https://cdn.jsdelivr.net/foundation/5.5.0/css/foundation.css")
+        //- link(rel="preload", href="https://cdn.jsdelivr.net/foundation/5.5.0/css/foundation.css")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
@@ -112,12 +112,15 @@ html(lang="en")
                                                             clipPath id="clip0_8366_11674">
                                                                 rect(width="20" height="16" fill="white" transform="translate(0.5)")
                         .container
+                            
                             .slider-nav
+                                //- button.slick-prev.slick-arrow.d-none(aria-label="Previous" type="button" aria-disabled="false")
                                 .nav-item Northumbria University
                                 .nav-item Training Programs
                                 .nav-item National Development Programs
                                 .nav-item Custom Programs
                                 .nav-item New Slide
+                                //- button.slick-next.slick-arrow.d-none(aria-label="Next" type="button" aria-disabled="false")
                     .progress-bar
 
             section 
@@ -172,7 +175,7 @@ html(lang="en")
                                         br
                                         |Explore Courses 
                                 .col-md-7 
-                                    p 
+                                    p.notice 
                                         |Join a student body shaping tomorrow by enrolling in one of our innovative degree programs.
                             .counting-wrapper    
                                 .counting-content   
@@ -205,6 +208,8 @@ html(lang="en")
                         .viewMore.d-none.d-sm-block
                             include ../partials/_viewMore
                     include ../mixins/_card
+                   
+
                     section.freature-training
                             .content
                                 .slider
@@ -229,38 +234,54 @@ html(lang="en")
                                     span.slider__label.sr-only
                             .viewMore.d-flex.d-sm-none.justify-content-center.mt-4
                                 include ../partials/_viewMore
-            section 
+            section.custom-program-wrapper 
                 .custom-programs
                      .container
-                        .row    
-                            .col-md-6 
-                                h2.h2.fs-dark 
-                                    |Custom programs
-                                p 
-                                    |At QFBA, we believe that our work goes well beyond training. Therefore, in the design and delivery of QFBA educational programs, we focus on both education and training. Through in-depth research in education and a vast experience in training, we can deliver quality programs and excellent techniques in both public and professional training.
-                                include ../partials/_viewMore
-                        .clients-slider
-                            ul 
-                                li.client 
-                                 img(src="assets/images/dukhan-bank.svg", alt="bank")
-                                li.client 
-                                 img(src="assets/images/qfc-icon.svg", alt="bank")
-                                li.client 
-                                 img(src="assets/images/dukhan-bank.svg", alt="bank")
-                                li.client 
-                                 img(src="assets/images/qfc-icon.svg", alt="bank")
-                                li.client 
-                                 img(src="assets/images/dukhan-bank.svg", alt="bank")
-                                li.client 
-                                 img(src="assets/images/qfc-icon.svg", alt="bank")
-                                li.client 
-                                 img(src="assets/images/dukhan-bank.svg", alt="bank")
-                                li.client 
-                                 img(src="assets/images/dukhan-bank.svg", alt="bank")
-                                li.client 
-                                 img(src="assets/images/qfc-icon.svg", alt="bank")
-                                li.client 
-                                 img(src="assets/images/dukhan-bank.svg", alt="bank")
+                        .custom-programs-content    
+                            h2.h2.fs-dark 
+                                |Custom programs
+                            p 
+                                |At QFBA, we believe that our work goes well beyond training. Therefore, in the design and delivery of QFBA educational programs, we focus on both education and training. Through in-depth research in education and a vast experience in training, we can deliver quality programs and excellent techniques in both public and professional training.
+                            include ../partials/_viewMore
+                        div.clients-slider 
+                            div.client 
+                                img(src="assets/images/dukhan-bank.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/qfc-qatar.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/dukhan-bank.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/qfc-qatar.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/qatar-financial-center.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/dukhan-bank.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/qfc-qatar.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/qatar-financial-center.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/dukhan-bank.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/qfc-qatar.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/dukhan-bank.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/qfc-qatar.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/qatar-financial-center.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/dukhan-bank.png", alt="bank")
+                            div.client 
+                                img(src="assets/images/qfc-qatar.png", alt="bank")
+                              
+            section 
+                .national-development
+                    .slider-part 
+                        
+                    .content-part 
+                        
+
 
             section 
                 .national-development 
@@ -323,7 +344,12 @@ html(lang="en")
                                                         a(href="#") View more
                                                         
                                             .pagination-N-holder
+                                                
                                                 .circle-heading
+                                                    
+                                                    svg.position-absolute.progress-circle(viewBox="0 0 640 640" width="640" height="640")
+                                                        circle.progress-background(cx="320" cy="320" r="310")
+                                                        circle.progress-circle-bar(cx="320" cy="320" r="310" transform="rotate(-90)")
                                                     p National Development 
                                                     h6 Programs
                                                     include ../partials/_viewMore
@@ -369,28 +395,16 @@ html(lang="en")
                                                             span
                                                                 img(src="assets/images/asol-logo.png", alt="asol")
                                             .circle-btn
-                                                a.next-N(href='javascript:void(0);' tabindex='-1' aria-label='Statistics Next')
+                                                a.next-N.disabled(href='javascript:void(0);' tabindex='-1' aria-label='Statistics Next')
                                                     i.fas.fa-angle-up
                                                     span.visually-hidden Next
+                                                .counter.d-flex.flex-column 
+                                                    span.text-white 00
+                                                    hr.text-black.mt-1.mb-1
+                                                    span.text-white 10
                                                 a.prev-N(href='javascript:void(0);' tabindex='-1' aria-label='Statistics Previous')
                                                     i.fas.fa-angle-down
                                                     span.visually-hidden Previous 
-                //- .card
-                //-     .content
-                //-         //- .imgBx
-                //-         img(src='assets/images/anti-money1.jpg')
-                //-         .contentBx
-                //-             h3
-                //-                 | Certified Anti-Money Laundering Specialist
-                //-                 br
-                //-                 span Happy Birthday
-                //-     ul.sci
-                //-         li
-                //-             a(href='') happy
-                //-         li
-                //-             a(href='') birth
-                //-         li
-                //-             a(href='') day
                 .university-programs
                     .container
                         .uni-logo 
@@ -447,7 +461,7 @@ html(lang="en")
                                 h2.h2.fs-white.fs--2  
                                     | Together We Can Take On Tommorow!
                                 p 
-                                    |With more than 135 years of educational excellence, Northumbria University is one of the largest and oldest public universities in the UK with a student strength of over 35,000. Its programmes are internationally recognized by some of th... 
+                                    |With more than 135 years of educational excellence, Northumbria University is one of the largest and oldest public universities in the UK with a student strength of over 35,000. Its programmes are internationally recognized and accredited by some of th... 
                                 p 
                                     |For queries, feedback or assistance Contact QFBA-NU Support
                                 a(href="#").get-in-touch-btn 
@@ -468,7 +482,7 @@ html(lang="en")
                             
                                 .awards-item 
                                     img(src="assets/images/awards-the.png", alt="the")
-            section
+            section.latest-news-section
                 .container 
                     .latest-news
                         .latest-news-content
@@ -516,7 +530,7 @@ html(lang="en")
                                                 | 07 Oct 2024,
                             .news-list 
                                 .news-item.large 
-                                    img.img-fluid.large-news(src="assets/images/news3.png", alt="news")
+                                    img.img-fluid.large-news(src="assets/images/latest-news-hero.png", alt="news")
                                     .news-shared-by
                                         .nu-label 
                                             |NU
@@ -533,7 +547,7 @@ html(lang="en")
                                                 | 07 Oct 2024,
                             .news-list 
                                 .news-item 
-                                    img.img-fluid(src="assets/images/news1.png", alt="news")
+                                    img.img-fluid(src="assets/images/latest-news-right-01.png", alt="news")
                                     .news-shared-by
                                         .qfba-label 
                                             |QFBA
@@ -549,7 +563,7 @@ html(lang="en")
                                             h6.mb-0 
                                                 | 07 Oct 2024,
                                 .news-item.mt-2 
-                                    img.img-fluid(src="assets/images/news2.png", alt="news")
+                                    img.img-fluid(src="assets/images/latest-news-right-02.png", alt="news")
                                     .news-shared-by
                                         .nu-label 
                                             |NU
@@ -648,17 +662,34 @@ html(lang="en")
                                             |Attend 
             section 
                 .container 
+                    
                     .about-qfba 
                         .sponsers
                             h3.h3.fs--2.fs-secondary 
-                                |Sponser's & Parternship
-                            .all-sponsers-logo
-                                .sponser-logo.left(data-animate="down")  
-                                    img(src="assets/images/sponser1.png", alt="sponser")
-                                .sponser-logo.left(data-animate="down")  
-                                    img(src="assets/images/sponser2.png", alt="sponser")
-                                .sponser-logo.left(data-animate="down")  
-                                    img(src="assets/images/sponser3.png", alt="sponser")
+                                |Sponser's & Partnership
+                            //- .sponser-and-partnership
+                            //-     .sponser-logo 
+                            //-         img(src="assets/images/sponser1.png", alt="sponser")
+                            //-     .sponser-logo 
+                            //-         img(src="assets/images/sponser2.png", alt="sponser")
+                            //-     .sponser-logo 
+                            //-         img(src="assets/images/sponser3.png", alt="sponser")
+                            //-     .sponser-logo 
+                            //-         img(src="assets/images/sponser1.png", alt="sponser")
+                            .sponser-logo-wrapper
+                                .all-sponsers-logo.sponsers-logos-left
+                                    .sponser-logo.left(data-animate="down")  
+                                        img(src="assets/images/sponser1.png", alt="sponser")
+                                    .sponser-logo.left(data-animate="down")  
+                                        img(src="assets/images/sponser2.png", alt="sponser")
+                                    .sponser-logo.left(data-animate="down")  
+                                        img(src="assets/images/sponser3.png", alt="sponser")
+                                    .sponser-logo.left(data-animate="down")  
+                                        img(src="assets/images/sponser1.png", alt="sponser")
+                                    .sponser-logo.left(data-animate="down")  
+                                        img(src="assets/images/sponser2.png", alt="sponser")
+                                    .sponser-logo.left(data-animate="down")  
+                                        img(src="assets/images/sponser3.png", alt="sponser")
                         .about-content 
                             h3.h3.fs--2.fs-secondary 
                                 |About QFBA 
@@ -672,21 +703,42 @@ html(lang="en")
                             img.large-img(src="assets/images/about2.png", alt="about-2")
                         .sponsers
                             h3.h3.fs--2.fs-secondary 
-                                |Academic & Partern's
-                            .all-sponsers-logo
-                                .sponser-logo.right(data-animate="up") 
-                                    img(src="assets/images/sponser1.png", alt="sponser")
-                                .sponser-logo.right(data-animate="up") 
-                                    img(src="assets/images/sponser2.png", alt="sponser")
-                                .sponser-logo.right(data-animate="up") 
-                                    img(src="assets/images/sponser3.png", alt="sponser")
-
-                                            
-                                
+                                |Academic & Partner's
+                            //- .academic-partner
+                            //-     .sponser-logo 
+                            //-         img(src="assets/images/doha-bank.png", alt="sponser")
+                               
+                            //-     .sponser-logo 
+                            //-         img(src="assets/images/sponser2.png", alt="sponser")
+                               
+                            //-     .sponser-logo 
+                            //-         img(src="assets/images/sponser3.png", alt="sponser")
+                               
+                            //-     .sponser-logo 
+                            //-         img(src="assets/images/sponser1.png", alt="sponser")
+                            //-     .sponser-logo 
+                            //-         img(src="assets/images/sponser2.png", alt="sponser")
+                               
+                            //-     .sponser-logo 
+                            //-         img(src="assets/images/sponser3.png", alt="sponser")
+                            .sponser-logo-wrapper
+                                .all-sponsers-logo.sponsers-logos-right
+                                    .sponser-logo.right(data-animate="up") 
+                                        img(src="assets/images/sponser1.png", alt="sponser")
+                                    .sponser-logo.right(data-animate="up") 
+                                        img(src="assets/images/sponser2.png", alt="sponser")
+                                    .sponser-logo.right(data-animate="up") 
+                                        img(src="assets/images/sponser3.png", alt="sponser")
+                                    .sponser-logo.right(data-animate="up") 
+                                        img(src="assets/images/sponser1.png", alt="sponser")
+                                    .sponser-logo.right(data-animate="up") 
+                                        img(src="assets/images/sponser2.png", alt="sponser")
+                                    .sponser-logo.right(data-animate="up") 
+                                        img(src="assets/images/sponser3.png", alt="sponser")
+                  
 
         include ../partials/_footer
         script(src='assets/js/vendor/jquery-3.6.3.min.js')
-
         script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
         script(src='https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js')
         script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')

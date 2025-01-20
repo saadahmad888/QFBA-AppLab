@@ -1,216 +1,575 @@
 
-  // for slick slider in hero section
-$(document).ready(function () {
-  const sliderFor = $('.slider-for');
-  const sliderNav = $('.slider-nav');
-  const progressBar = $('<div class="progress"></div>');
+    // for slick slider in hero section
+  $(document).ready(function () {
+    const sliderFor = $('.slider-for');
+    const sliderNav = $('.slider-nav');
+    const progressBar = $('<div class="progress"></div>');
 
-  $('.progress-bar').append(progressBar);
+    $('.progress-bar').append(progressBar);
 
-  // Initialize the main slider
-  sliderFor.slick({
-    slidesToShow: 1,
-    slidesToScroll: 1,
-    arrows: false,
-    fade: true,
-    autoplay: true,
-    infinite:true,
-    autoplaySpeed: 3000,
-    speed:2000,
-    asNavFor: null, // Disable automatic syncing
-  });
+    // Initialize the main slider
+    sliderFor.slick({
+      slidesToShow: 1,
+      slidesToScroll: 1,
+      arrows: false,
+      fade: true,
+      autoplay: true,
+      infinite:true,
+      autoplaySpeed: 3000,
+      speed:2000,
+      asNavFor: null, // Disable automatic syncing
+    });
 
-  // Initialize the navigation slider
-  $('.slider-nav').slick({
-    slidesToShow: 4,
-    slidesToScroll: 1,
-    infinite: false,
-    dots: false,
-    arrows: true,
-    focusOnSelect: true,
-    asNavFor: null, // Disable automatic syncing
-    responsive: [
-      { breakpoint: 1440, settings: { slidesToShow: 3, slidesToScroll: 1 } },
-      { breakpoint: 1100, settings: { slidesToShow: 2, slidesToScroll: 1 } },
-      { breakpoint: 745, settings: { slidesToShow: 1, slidesToScroll: 1 } },
-    ],
-  });
-
-
-      //   $('.slider-nav')
-      //   .on('init', function(event, slick) {
-      //       $('.slider-nav .slick-slide.slick-current').addClass('is-active');
-      //   })
-      //   .slick({
-      //       slidesToShow: 4,
-      //       slidesToScroll: 7,
-      //       dots: false,
-      //       focusOnSelect: false,
-      //       infinite: false,
-      //       responsive: [{
-      //           breakpoint: 1024,
-      //           settings: {
-      //               slidesToShow: 5,
-      //               slidesToScroll: 5,
-      //           }
-      //       }, {
-      //           breakpoint: 640,
-      //           settings: {
-      //               slidesToShow: 4,
-      //               slidesToScroll: 4,
-      //           }
-      //       }, {
-      //           breakpoint: 420,
-      //           settings: {
-      //               slidesToShow: 3,
-      //               slidesToScroll: 3,
-      //       }
-      //       }]
-      //   });
-
-      // $('.slider-single').on('afterChange', function(event, slick, currentSlide) {
-      //   $('.slider-nav').slick('slickGoTo', currentSlide);
-      //   var currrentNavSlideElem = '.slider-nav .slick-slide[data-slick-index="' + currentSlide + '"]';
-      //   $('.slider-nav .slick-slide.is-active').removeClass('is-active');
-      //   $(currrentNavSlideElem).addClass('is-active');
-      // });
-
-      // $('.slider-nav').on('click', '.slick-slide', function(event) {
-      //   event.preventDefault();
-      //   var goToSingleSlide = $(this).data('slick-index');
-
-      //   $('.slider-single').slick('slickGoTo', goToSingleSlide);
-      // });
+    // Initialize the navigation slider
+    $('.slider-nav').slick({
+      slidesToShow: 4,
+      slidesToScroll: 1,
+      arrows: true,
+      infinite: false,
+      dots: false,
+      focusOnSelect: true,
+      asNavFor: null, // Disable automatic syncing
+      responsive: [
+        { breakpoint: 1440, settings: { slidesToShow: 3, slidesToScroll: 1 } },
+        { breakpoint: 1100, settings: { slidesToShow: 2, slidesToScroll: 1 } },
+        { breakpoint: 745, settings: { slidesToShow: 1, slidesToScroll: 1 } },
+      ],
+    });
 
 
+        //   $('.slider-nav')
+        //   .on('init', function(event, slick) {
+        //       $('.slider-nav .slick-slide.slick-current').addClass('is-active');
+        //   })
+        //   .slick({
+        //       slidesToShow: 4,
+        //       slidesToScroll: 7,
+        //       dots: false,
+        //       focusOnSelect: false,
+        //       infinite: false,
+        //       responsive: [{
+        //           breakpoint: 1024,
+        //           settings: {
+        //               slidesToShow: 5,
+        //               slidesToScroll: 5,
+        //           }
+        //       }, {
+        //           breakpoint: 640,
+        //           settings: {
+        //               slidesToShow: 4,
+        //               slidesToScroll: 4,
+        //           }
+        //       }, {
+        //           breakpoint: 420,
+        //           settings: {
+        //               slidesToShow: 3,
+        //               slidesToScroll: 3,
+        //       }
+        //       }]
+        //   });
 
-  // Custom sync logic
-  sliderFor.on('beforeChange', function (event, slick, currentSlide, nextSlide) {
-    sliderNav.find('.nav-item').removeClass('slick-current');
-    sliderNav
-      .find(`.nav-item:nth-child(${nextSlide + 1})`)
-      .addClass('slick-current');
-    progressBar.css('width', '0px');
-  });
+        // $('.slider-single').on('afterChange', function(event, slick, currentSlide) {
+        //   $('.slider-nav').slick('slickGoTo', currentSlide);
+        //   var currrentNavSlideElem = '.slider-nav .slick-slide[data-slick-index="' + currentSlide + '"]';
+        //   $('.slider-nav .slick-slide.is-active').removeClass('is-active');
+        //   $(currrentNavSlideElem).addClass('is-active');
+        // });
 
-  sliderFor.on('afterChange', function () {
+        // $('.slider-nav').on('click', '.slick-slide', function(event) {
+        //   event.preventDefault();
+        //   var goToSingleSlide = $(this).data('slick-index');
+
+        //   $('.slider-single').slick('slickGoTo', goToSingleSlide);
+        // });
+
+
+
+    // Custom sync logic
+    sliderFor.on('beforeChange', function (event, slick, currentSlide, nextSlide) {
+      sliderNav.find('.nav-item').removeClass('slick-current');
+      sliderNav
+        .find(`.nav-item:nth-child(${nextSlide + 1})`)
+        .addClass('slick-current');
+      progressBar.css('width', '0px');
+    });
+
+    sliderFor.on('afterChange', function () {
+      progressBar.css('width', '100%');
+    });
+
+    sliderNav.on('click', '.nav-item', function () {
+      const index = $(this).index();
+      sliderFor.slick('slickGoTo', index);
+    });
+
+    // Start the progress bar animation
     progressBar.css('width', '100%');
   });
 
-  sliderNav.on('click', '.nav-item', function () {
-    const index = $(this).index();
-    sliderFor.slick('slickGoTo', index);
+
+
+  // const ulElement = document.querySelector('ul.slick-dots');
+
+  // // Create a new enclosing element
+  // const enclosingElement = document.createElement('div');
+
+  // // Add a class or id to the new enclosing element (optional)
+  // enclosingElement.classList.add('wrapper');
+
+  // // Move the <ul> inside the new enclosing element
+  // ulElement.parentNode.insertBefore(enclosingElement, ulElement);
+  // enclosingElement.appendChild(ulElement);
+
+
+
+  // js for couting section
+  $(document).ready(function () { 
+    function animateCounter(element, targetCount, duration) {
+        const startCount = 0;
+        const increment = Math.ceil(targetCount / (duration / 50)); // Update every 50ms
+        let currentCount = startCount;
+
+        const counterInterval = setInterval(() => {
+            currentCount += increment;
+            if (currentCount >= targetCount) {
+                clearInterval(counterInterval);
+                currentCount = targetCount;
+                element.text(currentCount + " +"); // Add the "+" after completion
+            } else {
+                element.text(currentCount); // Update without the "+"
+            }
+        }, 50);
+    }
+
+    // Function to check if an element is in the viewport
+    function isInViewport(element) {
+        const elementTop = element.offset().top;
+        const elementBottom = elementTop + element.outerHeight();
+        const viewportTop = $(window).scrollTop();
+        const viewportBottom = viewportTop + $(window).height();
+        return elementBottom > viewportTop && elementTop < viewportBottom;
+    }
+
+    let animationTriggered = false; // Prevent multiple animations
+
+    $(window).on('scroll', function () {
+        if (!animationTriggered) {
+            const countingWrapper = $('.counting-wrapper');
+
+            if (isInViewport(countingWrapper)) {
+                animationTriggered = true; // Ensure animation runs only once
+
+                $('.counting-content h3').each(function () {
+                    const element = $(this);
+                    const targetCount = parseInt(element.data('count'), 10);
+                    animateCounter(element, targetCount, 2000); // Duration: 2000ms
+                });
+            }
+        }
+    });
   });
 
-  // Start the progress bar animation
-  progressBar.css('width', '100%');
-});
 
-  
-
-// const ulElement = document.querySelector('ul.slick-dots');
-
-// // Create a new enclosing element
-// const enclosingElement = document.createElement('div');
-
-// // Add a class or id to the new enclosing element (optional)
-// enclosingElement.classList.add('wrapper');
-
-// // Move the <ul> inside the new enclosing element
-// ulElement.parentNode.insertBefore(enclosingElement, ulElement);
-// enclosingElement.appendChild(ulElement);
+  let progressCircle = document.querySelector(".progress-circle-bar");
+  let circlebtn = document.querySelector(".circle-btn .next-N");
+  let circlebtnNegative = document.querySelector(".circle-btn .prev-N");
+  let slideNum = document.querySelector(".circle-btn .counter span");
 
 
+  let radius = progressCircle.r.baseVal.value;
 
-// js for couting section
-$(document).ready(function () { 
-  function animateCounter(element, targetCount, duration) {
-      const startCount = 0;
-      const increment = Math.ceil(targetCount / (duration / 50)); // Update every 50ms
-      let currentCount = startCount;
+  let circumference = radius * 2 * Math.PI;
 
-      const counterInterval = setInterval(() => {
-          currentCount += increment;
-          if (currentCount >= targetCount) {
-              clearInterval(counterInterval);
-              currentCount = targetCount;
-              element.text(currentCount + " +"); // Add the "+" after completion
-          } else {
-              element.text(currentCount); // Update without the "+"
-          }
-      }, 50);
-  }
+  progressCircle.style.strokeDasharray = circumference;
+  let a = 0;
+  //  0 - 100
+  setProgress(a)
+  let numberslide = Number(slideNum.textContent);
 
-  // Function to check if an element is in the viewport
-  function isInViewport(element) {
-      const elementTop = element.offset().top;
-      const elementBottom = elementTop + element.outerHeight();
-      const viewportTop = $(window).scrollTop();
-      const viewportBottom = viewportTop + $(window).height();
-      return elementBottom > viewportTop && elementTop < viewportBottom;
-  }
+  circlebtnNegative.addEventListener('click', function() {
 
-  let animationTriggered = false; // Prevent multiple animations
 
-  $(window).on('scroll', function () {
-      if (!animationTriggered) {
-          const countingWrapper = $('.counting-wrapper');
+    a += 10; // Increment l by 10
 
-          if (isInViewport(countingWrapper)) {
-              animationTriggered = true; // Ensure animation runs only once
 
-              $('.counting-content h3').each(function () {
-                  const element = $(this);
-                  const targetCount = parseInt(element.data('count'), 10);
-                  animateCounter(element, targetCount, 2000); // Duration: 2000ms
-              });
-          }
+    
+
+    if(a == 110){
+    
+      a = 0;
+    
+    }
+    setProgress(a); // Update progress with the incremented value
+    if(a > 0){
+      circlebtn.classList.remove("disabled");
+      numberslide = numberslide + 1;
+      if(numberslide <= 9){
+        slideNum.textContent = `0${numberslide}`;
       }
+      else if(numberslide == 10){
+        slideNum.textContent = `${numberslide}`;
+        numberslide = 0;
+      }
+      else if(numberslide == 11){
+        console.log(numberslide);
+        numberslide = 0;
+        slideNum.textContent = `${numberslide}`;
+      }
+      else{
+
+
+      }
+    }else{
+      circlebtn.classList.add("disabled");
+    }
+
   });
-});
+  circlebtn.addEventListener('click', function() {
+
+    if (a > 0){
+
+      a -= 10; // deccrement a by 10
+        numberslide = numberslide - 1;
+        if(numberslide <= 9){
+          slideNum.textContent = `0${numberslide}`;
+        }
+        else if(numberslide == 10){
+          slideNum.textContent = `${numberslide}`;
+          // numberslide = 0;
+        }
+        else if(numberslide == 11){
+          console.log(numberslide);
+          numberslide = 0;
+          slideNum.textContent = `${numberslide}`;
+        }
+        else{
 
 
-//features images scrolling bar
-// document.addEventListener("DOMContentLoaded", () => {
-//   const wrapper = document.querySelector(".cards-wrapper");
-//   const scrollbar = document.querySelector(".slider-border .scrollbar");
-//   const sliderBorder = document.querySelector(".slider-border");
+        }
+      
+    }
+   
 
-//   wrapper.addEventListener("scroll", () => {
-//       const maxScrollLeft = wrapper.scrollWidth - wrapper.clientWidth; 
-//       const scrollPosition = wrapper.scrollLeft; 
-//       const sliderBorderWidth = sliderBorder.offsetWidth; 
+    if(a == 0){
+      circlebtn.classList.add("disabled");
+      // circlebtn.classList.add("disabled");
+      a = 0;
+       // Update progress with the incremented value
+       setProgress(a);
+    }
+    else{
+      setProgress(a);
 
-//       const maxTranslate = sliderBorderWidth - 185; 
-//       const translateX = (scrollPosition / maxScrollLeft) * maxTranslate;
+    }
 
-//       scrollbar.style.transform = `translateX(${translateX}px)`;
-//   });
-// });
-$(document).ready(function() {
-  var $slider = $('.slider');
-  var $progressBar = $('.progress');
-  var $progressBarLabel = $( '.slider__label' );
-  
-  $slider.on('beforeChange', function(event, slick, currentSlide, nextSlide) {   
-    var calc = ( (nextSlide) / (slick.slideCount-1) ) * 100;
-    
-    $progressBar
-      .css('background-size', calc + '% 100%')
-      .attr('aria-valuenow', calc );
-    
-    $progressBarLabel.text( calc + '% completed' );
   });
+
+
+
+  function setProgress(percent) {
+    progressCircle.style.strokeDashoffset = -(circumference - (percent/100) * circumference);
+
+  }
+
+
+
+  //features images scrolling bar
+  // document.addEventListener("DOMContentLoaded", () => {
+  //   const wrapper = document.querySelector(".cards-wrapper");
+  //   const scrollbar = document.querySelector(".slider-border .scrollbar");
+  //   const sliderBorder = document.querySelector(".slider-border");
+
+  //   wrapper.addEventListener("scroll", () => {
+  //       const maxScrollLeft = wrapper.scrollWidth - wrapper.clientWidth; 
+  //       const scrollPosition = wrapper.scrollLeft; 
+  //       const sliderBorderWidth = sliderBorder.offsetWidth; 
+
+  //       const maxTranslate = sliderBorderWidth - 185; 
+  //       const translateX = (scrollPosition / maxScrollLeft) * maxTranslate;
+
+  //       scrollbar.style.transform = `translateX(${translateX}px)`;
+  //   });
+  // });
+  $(document).ready(function() {
+    var $slider = $('.slider');
+    var $progressBar = $('.progress');
+    var $progressBarLabel = $( '.slider__label' );
+    
+    $slider.on('beforeChange', function(event, slick, currentSlide, nextSlide) {   
+      var calc = ( (nextSlide) / (slick.slideCount-1) ) * 100;
+
+      console.log(calc)
+      
+      $progressBar
+        .css('background-size', calc + '% 100%')
+        .attr('aria-valuenow', calc );
+      
+      $progressBarLabel.text( calc + '% completed' );
+    });
+    
+    $slider.slick({
+     
+      slidesToShow: 4.5,
+      slidesToScroll: 1,
+      arrows: false,
+      autoplay: true,
+      speed: 400,
+      infinite: true,
+      responsive: [
+        {
+          breakpoint: 1800, 
+          settings: {
+            slidesToShow: 4,
+          },
+        },
+        {
+          breakpoint: 1600, 
+          settings: {
+            slidesToShow: 3,
+          },
+        },
+        {
+          breakpoint: 1100,
+          settings: {
+            slidesToShow: 2,
+          },
+        },
+        {
+          breakpoint: 767, 
+          settings: {
+            slidesToShow: 1,
+          },
+        },
+      ],
+    });  
+     
+  });
+
+  //national-development section circle slider
+
+      
+  // Core
+  function initCarousel( options ) {
+    function CustomCarousel( options ) {
+      this.init( options );
+      this.addListeners();
+      return this;
+    }
+    
+    CustomCarousel.prototype.setSlide = function (slideN) {
+      const totalSlides = this.slidesN; // Total number of slides
+      const forwardButton = this.node.querySelector('.circle-btn span:nth-child(2)'); // Span for the next slide number
+      const backwardButton = this.node.querySelector('.circle-btn span:nth-child(3)'); // Span for the previous slide number
+
+      this.slides[this.activeN].classList.remove('active');
+      if (this.dots[this.activeN]) this.dots[this.activeN].classList.remove('active');
+
+      this.prevN = this.activeN;
+      this.activeN = slideN;
+      if (this.activeN < 0) this.activeN = totalSlides - 1;
+      else if (this.activeN >= totalSlides) this.activeN = 0;
+
+      this.slides[this.activeN].classList.add('active');
+      if (this.dots[this.activeN]) this.dots[this.activeN].classList.add('active');
+
+      // Update the slide numbers
+      const currentSlideNumber = this.activeN + 1; // 1-based index
+      const nextSlideNumber = (this.activeN + 1) % totalSlides + 1; // Wrap around
+      const prevSlideNumber = (this.activeN - 1 + totalSlides) % totalSlides + 1; // Wrap around backward
+
+      forwardButton.textContent = nextSlideNumber.toString().padStart(2, '0');
+      backwardButton.textContent = prevSlideNumber.toString().padStart(2, '0');
+
+      this.rotate();
+  };
+
+    CustomCarousel.prototype.init = function ( options ) {
+      this.node        = options.node;
+      this.node.slider = this;
+      this.slides      = this.node.querySelector( '.slides-N' ).children;
+      this.slidesN     = this.slides.length;
+      this.pagination  = this.node.querySelector( '.pagination-N' );
+      this.pagTransf   = 'translate( -50%, -50% )';
+      this.dots        = this.pagination.children;
+      this.dotsN       = this.dots.length;
+      this.step        = -360/this.dotsN;
+      this.angle       = -90;
+      this.next        = this.node.querySelector( '.next-N' );
+      this.prev        = this.node.querySelector( '.prev-N' );
+      this.activeN     = options.activeN || 0;
+      this.prevN       = this.activeN;
+      this.speed       = options.speed || 300;
+      this.autoplay    = false;
+      this.autoplayId  = null;
+
+      this.setSlide( this.activeN );
+      this.arrangeDots();
+      this.pagination.style.transitionDuration = this.speed +'ms';
+      if ( this.autoplay ) this.startAutoplay();
+    }
+
+    CustomCarousel.prototype.addListeners = function () {
+      var slider = this;
+
+      if ( this.next ) {
+        this.next.addEventListener( 'click', function() {
+          slider.setSlide( slider.activeN + 1 );
+        });
+      }
+
+      if ( this.prev ) {
+        this.prev.addEventListener( 'click', function() {
+          slider.setSlide( slider.activeN - 1 );
+        });
+      }
+
+      for ( var i = 0; i < this.dots.length; i++ ) {		
+        this.dots[i].addEventListener( 'click', function( i ) {
+          return function() { slider.setSlide( i ); }
+        }( i ));
+      }
+
+      if ( this.autoplay ) {
+        this.node.addEventListener( 'mouseenter', function() {
+          slider.stopAutoplay();
+        });
+
+        this.node.addEventListener( 'mouseleave', function() {
+          slider.startAutoplay();
+        });
+      }
+    };
+
+    CustomCarousel.prototype.setSlide = function ( slideN ) {
+      this.slides[ this.activeN ].classList.remove( 'active' );
+      if ( this.dots[ this.activeN ] ) this.dots[ this.activeN ].classList.remove( 'active' );
+
+      this.prevN = this.activeN;
+      this.activeN = slideN;
+      if ( this.activeN < 0 ) this.activeN = this.slidesN -1;
+      else if ( this.activeN >= this.slidesN ) this.activeN = 0;
+
+      this.slides[ this.activeN ].classList.toggle( 'active' );	
+      if ( this.dots[ this.activeN ] ) this.dots[ this.activeN ].classList.toggle( 'active' );
+
+      this.rotate();
+    };
+
+    CustomCarousel.prototype.rotate = function () {
+      if ( this.activeN < this.dotsN ) {
+        this.angle += function ( dots, next, prev, step ) {
+          var inc, half = dots/2;
+          if( prev > dots ) prev = dots - 1;
+          if( Math.abs( inc = next - prev ) <= half ) return step * inc;
+          if( Math.abs( inc = next - prev + dots ) <= half ) return step * inc;
+          if( Math.abs( inc = next - prev - dots ) <= half ) return step * inc;
+        }( this.dotsN, this.activeN, this.prevN, this.step )
+
+        this.pagination.style.transform = this.pagTransf +'rotate('+ this.angle +'deg)';
+      }
+    };
+
+    CustomCarousel.prototype.startAutoplay = function () {
+      var slider = this;
+
+      this.autoplayId = setInterval( function(){
+        slider.setSlide( slider.activeN + 1 );
+      }, this.autoplay );
+    };
+
+    CustomCarousel.prototype.stopAutoplay = function () {
+      clearInterval( this.autoplayId );
+    };
+
+    CustomCarousel.prototype.arrangeDots = function () {
+      for ( var i = 0; i < this.dotsN; i++ ) {
+        this.dots[i].style.transform = 'rotate('+ 360/this.dotsN * i +'deg)';
+      }
+    };
+    
+    return new CustomCarousel( options );
+  }
+
+
+  // Init
+  var plugins = {
+    customCarousel: document.querySelectorAll( '.circle-carousel-N' )
+  }
+
+  document.addEventListener( 'DOMContentLoaded', function() {
+    if( plugins.customCarousel.length ) {
+      for ( var i = 0; i < plugins.customCarousel.length; i++ ) {
+        var carousel = initCarousel({
+          node: plugins.customCarousel[i],
+          speed: plugins.customCarousel[i].getAttribute( 'data-speed' ),
+          autoplay: plugins.customCarousel[i].getAttribute( 'data-autoplay' )
+        });
+      }
+    }
+  });
+
+
+
+  //sponser logo 
+  document.addEventListener("DOMContentLoaded", () => {
+    const observer = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    startSponserAnimation(); 
+                }
+            });
+        },
+        { threshold: 0.5 } 
+    );
+
+    const aboutQfbaSection = document.querySelector(".about-qfba");
+    observer.observe(aboutQfbaSection);
+
+    function startSponserAnimation() {
+        const leftLogos = document.querySelectorAll(".sponser-logo.left");
+        const rightLogos = document.querySelectorAll(".sponser-logo.right");
+
+        let delay = 0;
+
+        // Repeat animation cycle
+        const animateCycle = () => {
+            leftLogos.forEach((logo) => {
+                setTimeout(() => {
+                    logo.classList.add("animate-slide-down");
+                    setTimeout(() => logo.classList.remove("animate-slide-down"), 1500);
+                }, delay);
+            });
+
+            rightLogos.forEach((logo) => {
+                setTimeout(() => {
+                    logo.classList.add("animate-slide-up");
+                    setTimeout(() => logo.classList.remove("animate-slide-up"), 1500);
+                }, delay);
+            });
+
+            delay += 2500; 
+            setTimeout(animateCycle, 2500); 
+        };
+
+        animateCycle(); 
+    }
+  });
+
   
-  $slider.slick({
-    slidesToShow: 4.5,
-    slidesToScroll: 1,
+  $('.sponser-and-partnership').slick({
+     vertical:true,
+    slidesToShow: 3,
+    slidesToScroll: 3,
     arrows: false,
-    autoplay: false,
-    speed: 400,
+    autoplay: true,
+    speed: 2000,
     infinite: true,
+    ltr:true,
+  
     responsive: [
       {
+      
         breakpoint: 1800, 
         settings: {
           slidesToShow: 4,
@@ -221,6 +580,63 @@ $(document).ready(function() {
         settings: {
           slidesToShow: 3,
         },
+      },{
+        breakpoint:1200,
+        settings:{
+          slidesToShow:3,
+          vertical:false,
+          verticalSwiping:false,
+        }
+      },
+     
+      {
+        breakpoint: 1100,
+        settings: {
+          slidesToShow: 2,
+          vertical:false,
+          verticalSwiping:false,
+        },
+      },
+      {
+        breakpoint: 767, 
+        settings: {
+          slidesToShow: 1,
+          vertical:false,
+          verticalSwiping:false,
+        },
+      },
+    ],
+  }); 
+  $('.academic-partner').slick({
+    vertical: true,         // Enable vertical sliding
+    verticalSwiping: true,  // Enable vertical swiping
+    slidesToShow: 3,
+    slidesToScroll: 3,
+    arrows: false,
+    autoplay: true,
+    speed: 2000,
+    infinite: true,  
+    responsive: [
+      {
+
+        breakpoint: 1800, 
+        settings: {
+          slidesToShow: 4,
+        },
+      },
+      {
+        breakpoint: 1600, 
+        settings: {
+          slidesToShow: 3,
+        },
+      },
+      {
+        breakpoint:1200,
+        settings:{
+          slidesToShow:3,
+          vertical:false,
+          verticalSwiping:false,
+        }
       },
       {
         breakpoint: 1100,
@@ -235,217 +651,102 @@ $(document).ready(function() {
         },
       },
     ],
-  });  
-});
+  }); 
 
-//national-development section circle slider
+
+  $(document).ready(function(){
+    let direction = 1; // 1 for forward, -1 for reverse
+    let currentIndex = 0;
+
+
+
+    const clientSlider = $('.clients-slider');
+
+  clientSlider.slick({
+    slidesToShow: 7,
+    slidesToScroll: 7,
+    speed: 2000,
+    autoplay: true,
+    
+
+    responsive: [
+      {
+
+        breakpoint: 1800, 
+        settings: {
+          slidesToShow: 6,
+          slidesToScroll:6,
+        },
+      },
+      {
+        breakpoint: 1600, 
+        settings: {
+          slidesToShow: 5,
+          slidesToScroll:5,
+        },
+      },
+      
+      {
+        breakpoint: 1100,
+        settings: {
+          slidesToShow: 4,
+          slidesToScroll:4,
+        },
+      },
+      {
+        breakpoint: 767, 
+        settings: {
+          slidesToShow: 3,
+          slidesToScroll:3,
+        },
+      },
+      {
+        breakpoint: 650, 
+        settings: {
+          slidesToShow: 2,
+          slidesToScroll:2,
+        },
+      },
+      {
+        breakpoint: 400, 
+        settings: {
+          slidesToShow: 2,
+          slidesToScroll:2,
+          dots:true,
+        },
+      },
+    ],
+  });
+
 
     
-// Core
-function initCarousel( options ) {
-	function CustomCarousel( options ) {
-		this.init( options );
-		this.addListeners();
-		return this;
-	}
-  
-  CustomCarousel.prototype.setSlide = function (slideN) {
-    const totalSlides = this.slidesN; // Total number of slides
-    const forwardButton = this.node.querySelector('.circle-btn span:nth-child(2)'); // Span for the next slide number
-    const backwardButton = this.node.querySelector('.circle-btn span:nth-child(3)'); // Span for the previous slide number
+  function autoplayAlternate() {
+    const totalSlides = clientSlider.slick('getSlick').slideCount;
 
-    this.slides[this.activeN].classList.remove('active');
-    if (this.dots[this.activeN]) this.dots[this.activeN].classList.remove('active');
+    // Move to the next slide based on direction
+    currentIndex += direction;
 
-    this.prevN = this.activeN;
-    this.activeN = slideN;
-    if (this.activeN < 0) this.activeN = totalSlides - 1;
-    else if (this.activeN >= totalSlides) this.activeN = 0;
+    // Reverse direction if at the last or first slide
+    if (currentIndex === totalSlides - 1 || currentIndex === 0) {
+      direction *= -1;
+    }
 
-    this.slides[this.activeN].classList.add('active');
-    if (this.dots[this.activeN]) this.dots[this.activeN].classList.add('active');
-
-    // Update the slide numbers
-    const currentSlideNumber = this.activeN + 1; // 1-based index
-    const nextSlideNumber = (this.activeN + 1) % totalSlides + 1; // Wrap around
-    const prevSlideNumber = (this.activeN - 1 + totalSlides) % totalSlides + 1; // Wrap around backward
-
-    forwardButton.textContent = nextSlideNumber.toString().padStart(2, '0');
-    backwardButton.textContent = prevSlideNumber.toString().padStart(2, '0');
-
-    this.rotate();
-};
-
-	CustomCarousel.prototype.init = function ( options ) {
-		this.node        = options.node;
-		this.node.slider = this;
-		this.slides      = this.node.querySelector( '.slides-N' ).children;
-		this.slidesN     = this.slides.length;
-		this.pagination  = this.node.querySelector( '.pagination-N' );
-		this.pagTransf   = 'translate( -50%, -50% )';
-		this.dots        = this.pagination.children;
-		this.dotsN       = this.dots.length;
-		this.step        = -360/this.dotsN;
-		this.angle       = -90;
-		this.next        = this.node.querySelector( '.next-N' );
-		this.prev        = this.node.querySelector( '.prev-N' );
-		this.activeN     = options.activeN || 0;
-		this.prevN       = this.activeN;
-		this.speed       = options.speed || 300;
-		this.autoplay    = false;
-		this.autoplayId  = null;
-
-		this.setSlide( this.activeN );
-		this.arrangeDots();
-		this.pagination.style.transitionDuration = this.speed +'ms';
-		if ( this.autoplay ) this.startAutoplay();
-	}
-
-	CustomCarousel.prototype.addListeners = function () {
-		var slider = this;
-
-		if ( this.next ) {
-			this.next.addEventListener( 'click', function() {
-				slider.setSlide( slider.activeN + 1 );
-			});
-		}
-
-		if ( this.prev ) {
-			this.prev.addEventListener( 'click', function() {
-				slider.setSlide( slider.activeN - 1 );
-			});
-		}
-
-		for ( var i = 0; i < this.dots.length; i++ ) {		
-			this.dots[i].addEventListener( 'click', function( i ) {
-				return function() { slider.setSlide( i ); }
-			}( i ));
-		}
-
-		if ( this.autoplay ) {
-			this.node.addEventListener( 'mouseenter', function() {
-				slider.stopAutoplay();
-			});
-
-			this.node.addEventListener( 'mouseleave', function() {
-				slider.startAutoplay();
-			});
-		}
-	};
-
-	CustomCarousel.prototype.setSlide = function ( slideN ) {
-		this.slides[ this.activeN ].classList.remove( 'active' );
-		if ( this.dots[ this.activeN ] ) this.dots[ this.activeN ].classList.remove( 'active' );
-
-		this.prevN = this.activeN;
-		this.activeN = slideN;
-		if ( this.activeN < 0 ) this.activeN = this.slidesN -1;
-		else if ( this.activeN >= this.slidesN ) this.activeN = 0;
-
-		this.slides[ this.activeN ].classList.toggle( 'active' );	
-		if ( this.dots[ this.activeN ] ) this.dots[ this.activeN ].classList.toggle( 'active' );
-
-		this.rotate();
-	};
-
-	CustomCarousel.prototype.rotate = function () {
-		if ( this.activeN < this.dotsN ) {
-			this.angle += function ( dots, next, prev, step ) {
-				var inc, half = dots/2;
-				if( prev > dots ) prev = dots - 1;
-				if( Math.abs( inc = next - prev ) <= half ) return step * inc;
-				if( Math.abs( inc = next - prev + dots ) <= half ) return step * inc;
-				if( Math.abs( inc = next - prev - dots ) <= half ) return step * inc;
-			}( this.dotsN, this.activeN, this.prevN, this.step )
-
-			this.pagination.style.transform = this.pagTransf +'rotate('+ this.angle +'deg)';
-		}
-	};
-
-	CustomCarousel.prototype.startAutoplay = function () {
-		var slider = this;
-
-		this.autoplayId = setInterval( function(){
-			slider.setSlide( slider.activeN + 1 );
-		}, this.autoplay );
-	};
-
-	CustomCarousel.prototype.stopAutoplay = function () {
-		clearInterval( this.autoplayId );
-	};
-
-	CustomCarousel.prototype.arrangeDots = function () {
-		for ( var i = 0; i < this.dotsN; i++ ) {
-			this.dots[i].style.transform = 'rotate('+ 360/this.dotsN * i +'deg)';
-		}
-	};
-	
-	return new CustomCarousel( options );
-}
-
-
-// Init
-var plugins = {
-	customCarousel: document.querySelectorAll( '.circle-carousel-N' )
-}
-
-document.addEventListener( 'DOMContentLoaded', function() {
-	if( plugins.customCarousel.length ) {
-		for ( var i = 0; i < plugins.customCarousel.length; i++ ) {
-			var carousel = initCarousel({
-				node: plugins.customCarousel[i],
-				speed: plugins.customCarousel[i].getAttribute( 'data-speed' ),
-				autoplay: plugins.customCarousel[i].getAttribute( 'data-autoplay' )
-			});
-		}
-	}
-});
-
-
-
-//sponser logo 
-document.addEventListener("DOMContentLoaded", () => {
-  const observer = new IntersectionObserver(
-      (entries) => {
-          entries.forEach((entry) => {
-              if (entry.isIntersecting) {
-                  startSponserAnimation(); 
-              }
-          });
-      },
-      { threshold: 0.5 } 
-  );
-
-  const aboutQfbaSection = document.querySelector(".about-qfba");
-  observer.observe(aboutQfbaSection);
-
-  function startSponserAnimation() {
-      const leftLogos = document.querySelectorAll(".sponser-logo.left");
-      const rightLogos = document.querySelectorAll(".sponser-logo.right");
-
-      let delay = 0;
-
-      // Repeat animation cycle
-      const animateCycle = () => {
-          leftLogos.forEach((logo) => {
-              setTimeout(() => {
-                  logo.classList.add("animate-slide-down");
-                  setTimeout(() => logo.classList.remove("animate-slide-down"), 1500);
-              }, delay);
-          });
-
-          rightLogos.forEach((logo) => {
-              setTimeout(() => {
-                  logo.classList.add("animate-slide-up");
-                  setTimeout(() => logo.classList.remove("animate-slide-up"), 1500);
-              }, delay);
-          });
-
-          delay += 2500; 
-          setTimeout(animateCycle, 2500); 
-      };
-
-      animateCycle(); 
+    // Go to the calculated slide
+    clientSlider.slick('slickGoTo', currentIndex);
   }
-});
+
+  // Set up an interval for autoplay
+  if($(window).width() >= 1200 ){
+
+     setInterval(autoplayAlternate, 500); // Adjust the interval speed as needed
+
+
+  }
+
+
+
+
+  })
+
+  
 

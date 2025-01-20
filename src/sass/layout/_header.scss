@@ -25,7 +25,18 @@
 	display: none;
 }
 .toggle-icon{
-	margin-inline-start: 8px;
+	margin-inline-start: 17px;
+	&::before{
+		// content: '';
+		font-family: 'Font Awesome 5 free';
+		color: #76787C;
+		font-size: 28px;
+		// background: url(../../assets/images/account-arrow.svg);
+		// background-repeat: no-repeat;
+		// display: block;
+		// width: 23px;
+		// height: 12px;
+	}
 }
 header { 
 	
@@ -161,10 +172,11 @@ header {
 		li{
 			margin-inline-end: 14px;
 			&:last-child {
-				margin-inline-end: 0;
+				margin-inline-end: 0px;
+				
 				img{
-					width: 44px;
-					height: 44px;
+					width: 46px;
+					height: 46px;
 				}
 			  }
 		}
@@ -173,6 +185,11 @@ header {
 		position: relative;
 	  a {
 			color: #fff;
+			opacity: 0;
+			transition: opacity 500ms ease;
+			&.visible{
+				opacity: 1;
+			}
 		&.d-none {
 		  display: none;
 		}
@@ -309,6 +326,7 @@ header {
 	width: 46px;
 	height: 46px;
 	border-radius: 50%;
+	font-weight: 500;
 	display: flex;
 	justify-content: center;
 	align-items: center;
@@ -341,12 +359,14 @@ header {
 	  padding: 0;
   
 	  li.outerLi {
+		font-family: $font-secondary;
 		margin-inline-end: 32px;
 		position: relative;
 		padding:16px 0;
 		ul{
 			li{
 				a{
+					
 					width: 100%;
 					font-size: 18px;
 					font-weight: 300;

@@ -6,7 +6,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <link rel="preload" href="https://cdn.jsdelivr.net/foundation/5.5.0/css/foundation.css">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
@@ -23,26 +22,26 @@
   <body>
     <header class="container-header">
       <div class="header-content d-flex justify-content-start align-items-start align-items-lg-center d-flex flex-column flex-lg-row">
-        <div class="logo"><a href="#"> <img class="img-fulid" src="assets/images/logo.svg" alt="logo"></a></div>
+        <div class="logo"><a href="#"> <img class="img-fulid" src="assets/images/QFBA-logo.svg" alt="logo"></a></div>
         <div class="search-user d-flex flex-column flex-lg-row">    
           <div class="search-bar">
             <div class="search-input-wrapper position-relative">
               <div class="search-content">
-                <div class="search-icon round-blue-btn"><i class="fa-solid fa-magnifying-glass"></i></div>
+                <div class="search-icon round-blue-btn"><img src="assets/images/searchIcon.png" alt="" srcset=""></div>
                 <input class="search-input" type="text" placeholder="What are you searching for?">
               </div>
             </div>
           </div>
           <div class="users">
             <ul class="list-unstyled d-flex justify-content-between align-items-center"> 
-              <li class="lang-switcher"><a class="lang-ar round-blue-btn" href="#"> <img class="img-fulid" src="assets/images/Ain.svg" alt="Ain"></a><a class="lang-en round-blue-btn d-none" href="#">En </a></li>
+              <li class="lang-switcher"><a class="lang-ar round-blue-btn visible" href="#"> <img class="img-fulid" src="assets/images/Ain.svg" alt="Ain"></a><a class="lang-en round-blue-btn d-none" href="#">En </a></li>
               <li class="flex-shrink-0 dropdown font-sizing"> <a class="font-close accessibility round-blue-btn dropdown-toggle" href="#" data-bs-toggle="dropdown"><img src="assets/images/font-select-closed.svg" alt="font-close"></a><a class="font-open d-none accessibility round-blue-btn dropdown-toggle" href="#" data-bs-toggle="dropdown"><img src="assets/images/font-select-open.svg" alt="font-open"></a>
                 <div class="dropdown-menu text-small font-sizes">
                   <div class="d-flex justify-content-center align-items-center"> <a class="font-minus" href="#"><img src="assets/images/font-minus.svg" alt="font-minus"></a><a href="#"><img src="assets/images/font-plus.svg" alt="font-plus"></a></div>
                   <div class="d-flex justify-content-center align-items-center"><a href="#"><img src="assets/images/font-refresh.svg" alt="font-refresh"></a></div>
                 </div>
               </li>
-              <li class="flex-shrink-0 dropdown"><a class="d-block link-dark text-decoration-none dropdown-toggle" href="#" id="dropdownUser2" data-bs-toggle="dropdown"><img src="assets/images/user-profile.png" alt="user-profile"><i class="fa fa-angle-down light-arrow toggle-icon"></i></a>
+              <li class="flex-shrink-0 dropdown"><a class="d-flex align-items-center link-dark text-decoration-none dropdown-toggle" href="#" id="dropdownUser2" data-bs-toggle="dropdown"><img src="assets/images/user-profile.png" alt="user-profile"><i class="fa fa-angle-down toggle-icon"></i></a>
                 <div class="dropdown-menu text-small shadow register-user" area-labelledby="dropdownUser2">
                   <div>
                     <div class="dropdown-header d-flex justify-content-between align-items-center p-0"><img class="logo" src="assets/images/logo.svg" alt="Logo"><a class="text-dark" href="#"> <i class="fa fa-times close-icon cursor-pointer" id="closeDropdown"></i></a></div>
@@ -277,7 +276,7 @@
                      Transform Your <span class="h2 fs-orange">Future </span><br>Explore Courses </h2>
                 </div>
                 <div class="col-md-7"> 
-                  <p>
+                  <p class="notice">
                      Join a student body shaping tomorrow by enrolling in one of our innovative degree programs.</p>
                 </div>
               </div>
@@ -341,9 +340,12 @@
                                        09:00 - 16:00</h6>
                                   </div>
                                   <div class="sci">
-                                    <ul> 
-                                      <li><a class="primary-btn" href="#">Read More  </a></li>
-                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                    <ul class="d-flex justify-content-between align-items-center"> 
+                                      <div class="read-attend d-flex">                       
+                                        <li><a class="primary-btn" href="#">Read More  </a></li>
+                                        <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                      </div>
+                                      <li><img src="assets/images/share.svg" alt="" srcset=""></li>
                                     </ul>
                                   </div>
                                 </div>
@@ -367,9 +369,12 @@
                                        09:00 - 16:00</h6>
                                   </div>
                                   <div class="sci">
-                                    <ul> 
-                                      <li><a class="primary-btn" href="#">Read More  </a></li>
-                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                    <ul class="d-flex justify-content-between align-items-center"> 
+                                      <div class="read-attend d-flex">                       
+                                        <li><a class="primary-btn" href="#">Read More  </a></li>
+                                        <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                      </div>
+                                      <li><img src="assets/images/share.svg" alt="" srcset=""></li>
                                     </ul>
                                   </div>
                                 </div>
@@ -393,9 +398,12 @@
                                        09:00 - 16:00</h6>
                                   </div>
                                   <div class="sci">
-                                    <ul> 
-                                      <li><a class="primary-btn" href="#">Read More  </a></li>
-                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                    <ul class="d-flex justify-content-between align-items-center"> 
+                                      <div class="read-attend d-flex">                       
+                                        <li><a class="primary-btn" href="#">Read More  </a></li>
+                                        <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                      </div>
+                                      <li><img src="assets/images/share.svg" alt="" srcset=""></li>
                                     </ul>
                                   </div>
                                 </div>
@@ -419,9 +427,12 @@
                                        09:00 - 16:00</h6>
                                   </div>
                                   <div class="sci">
-                                    <ul> 
-                                      <li><a class="primary-btn" href="#">Read More  </a></li>
-                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                    <ul class="d-flex justify-content-between align-items-center"> 
+                                      <div class="read-attend d-flex">                       
+                                        <li><a class="primary-btn" href="#">Read More  </a></li>
+                                        <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                      </div>
+                                      <li><img src="assets/images/share.svg" alt="" srcset=""></li>
                                     </ul>
                                   </div>
                                 </div>
@@ -445,9 +456,12 @@
                                        09:00 - 16:00</h6>
                                   </div>
                                   <div class="sci">
-                                    <ul> 
-                                      <li><a class="primary-btn" href="#">Read More  </a></li>
-                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                    <ul class="d-flex justify-content-between align-items-center"> 
+                                      <div class="read-attend d-flex">                       
+                                        <li><a class="primary-btn" href="#">Read More  </a></li>
+                                        <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                      </div>
+                                      <li><img src="assets/images/share.svg" alt="" srcset=""></li>
                                     </ul>
                                   </div>
                                 </div>
@@ -471,9 +485,12 @@
                                        09:00 - 16:00</h6>
                                   </div>
                                   <div class="sci">
-                                    <ul> 
-                                      <li><a class="primary-btn" href="#">Read More  </a></li>
-                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                    <ul class="d-flex justify-content-between align-items-center"> 
+                                      <div class="read-attend d-flex">                       
+                                        <li><a class="primary-btn" href="#">Read More  </a></li>
+                                        <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                      </div>
+                                      <li><img src="assets/images/share.svg" alt="" srcset=""></li>
                                     </ul>
                                   </div>
                                 </div>
@@ -497,9 +514,12 @@
                                        09:00 - 16:00</h6>
                                   </div>
                                   <div class="sci">
-                                    <ul> 
-                                      <li><a class="primary-btn" href="#">Read More  </a></li>
-                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                    <ul class="d-flex justify-content-between align-items-center"> 
+                                      <div class="read-attend d-flex">                       
+                                        <li><a class="primary-btn" href="#">Read More  </a></li>
+                                        <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                      </div>
+                                      <li><img src="assets/images/share.svg" alt="" srcset=""></li>
                                     </ul>
                                   </div>
                                 </div>
@@ -523,9 +543,12 @@
                                        09:00 - 16:00</h6>
                                   </div>
                                   <div class="sci">
-                                    <ul> 
-                                      <li><a class="primary-btn" href="#">Read More  </a></li>
-                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                    <ul class="d-flex justify-content-between align-items-center"> 
+                                      <div class="read-attend d-flex">                       
+                                        <li><a class="primary-btn" href="#">Read More  </a></li>
+                                        <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                      </div>
+                                      <li><img src="assets/images/share.svg" alt="" srcset=""></li>
                                     </ul>
                                   </div>
                                 </div>
@@ -542,33 +565,40 @@
           </section>
         </div>
       </section>
-      <section> 
+      <section class="custom-program-wrapper"> 
         <div class="custom-programs">
           <div class="container">
-            <div class="row">   
-              <div class="col-md-6"> 
-                <h2 class="h2 fs-dark">
-                   Custom programs</h2>
-                <p>
-                   At QFBA, we believe that our work goes well beyond training. Therefore, in the design and delivery of QFBA educational programs, we focus on both education and training. Through in-depth research in education and a vast experience in training, we can deliver quality programs and excellent techniques in both public and professional training.</p><a class="primary-btn" href="#">
-                    View more</a>
-              </div>
+            <div class="custom-programs-content">   
+              <h2 class="h2 fs-dark">
+                 Custom programs</h2>
+              <p>
+                 At QFBA, we believe that our work goes well beyond training. Therefore, in the design and delivery of QFBA educational programs, we focus on both education and training. Through in-depth research in education and a vast experience in training, we can deliver quality programs and excellent techniques in both public and professional training.</p><a class="primary-btn" href="#">
+                  View more</a>
             </div>
-            <div class="clients-slider">
-              <ul> 
-                <li class="client"> <img src="assets/images/dukhan-bank.svg" alt="bank"></li>
-                <li class="client"> <img src="assets/images/qfc-icon.svg" alt="bank"></li>
-                <li class="client"> <img src="assets/images/dukhan-bank.svg" alt="bank"></li>
-                <li class="client"> <img src="assets/images/qfc-icon.svg" alt="bank"></li>
-                <li class="client"> <img src="assets/images/dukhan-bank.svg" alt="bank"></li>
-                <li class="client"> <img src="assets/images/qfc-icon.svg" alt="bank"></li>
-                <li class="client"> <img src="assets/images/dukhan-bank.svg" alt="bank"></li>
-                <li class="client"> <img src="assets/images/dukhan-bank.svg" alt="bank"></li>
-                <li class="client"> <img src="assets/images/qfc-icon.svg" alt="bank"></li>
-                <li class="client"> <img src="assets/images/dukhan-bank.svg" alt="bank"></li>
-              </ul>
+            <div class="clients-slider"> 
+              <div class="client"> <img src="assets/images/dukhan-bank.png" alt="bank"></div>
+              <div class="client"> <img src="assets/images/qfc-qatar.png" alt="bank"></div>
+              <div class="client"> <img src="assets/images/dukhan-bank.png" alt="bank"></div>
+              <div class="client"> <img src="assets/images/qfc-qatar.png" alt="bank"></div>
+              <div class="client"> <img src="assets/images/qatar-financial-center.png" alt="bank"></div>
+              <div class="client"> <img src="assets/images/dukhan-bank.png" alt="bank"></div>
+              <div class="client"> <img src="assets/images/qfc-qatar.png" alt="bank"></div>
+              <div class="client"> <img src="assets/images/qatar-financial-center.png" alt="bank"></div>
+              <div class="client"> <img src="assets/images/dukhan-bank.png" alt="bank"></div>
+              <div class="client"> <img src="assets/images/qfc-qatar.png" alt="bank"></div>
+              <div class="client"> <img src="assets/images/dukhan-bank.png" alt="bank"></div>
+              <div class="client"> <img src="assets/images/qfc-qatar.png" alt="bank"></div>
+              <div class="client"> <img src="assets/images/qatar-financial-center.png" alt="bank"></div>
+              <div class="client"> <img src="assets/images/dukhan-bank.png" alt="bank"></div>
+              <div class="client"> <img src="assets/images/qfc-qatar.png" alt="bank"></div>
             </div>
           </div>
+        </div>
+      </section>
+      <section> 
+        <div class="national-development">
+          <div class="slider-part"> </div>
+          <div class="content-part"> </div>
         </div>
       </section>
       <section> 
@@ -643,6 +673,10 @@
                       </div>
                       <div class="pagination-N-holder">
                         <div class="circle-heading">
+                          <svg class="position-absolute progress-circle" viewBox="0 0 640 640" width="640" height="640">
+                            <circle class="progress-background" cx="320" cy="320" r="310"></circle>
+                            <circle class="progress-circle-bar" cx="320" cy="320" r="310" transform="rotate(-90)"></circle>
+                          </svg>
                           <p>National Development </p>
                           <h6>Programs</h6><a class="primary-btn" href="#">
                               View more</a>
@@ -680,7 +714,11 @@
                           </div>
                         </div>
                       </div>
-                      <div class="circle-btn"><a class="next-N" href="javascript:void(0);" tabindex="-1" aria-label="Statistics Next"><i class="fas fa-angle-up"></i><span class="visually-hidden">Next</span></a><a class="prev-N" href="javascript:void(0);" tabindex="-1" aria-label="Statistics Previous"><i class="fas fa-angle-down"></i><span class="visually-hidden">Previous </span></a></div>
+                      <div class="circle-btn"><a class="next-N disabled" href="javascript:void(0);" tabindex="-1" aria-label="Statistics Next"><i class="fas fa-angle-up"></i><span class="visually-hidden">Next</span></a>
+                        <div class="counter d-flex flex-column"> <span class="text-white">00</span>
+                          <hr class="text-black mt-1 mb-1"><span class="text-white">10</span>
+                        </div><a class="prev-N" href="javascript:void(0);" tabindex="-1" aria-label="Statistics Previous"><i class="fas fa-angle-down"></i><span class="visually-hidden">Previous </span></a>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -722,7 +760,7 @@
                 <h2 class="h2 fs-white fs--2">
                    Together We Can Take On Tommorow!</h2>
                 <p>
-                   With more than 135 years of educational excellence, Northumbria University is one of the largest and oldest public universities in the UK with a student strength of over 35,000. Its programmes are internationally recognized by some of th... </p>
+                   With more than 135 years of educational excellence, Northumbria University is one of the largest and oldest public universities in the UK with a student strength of over 35,000. Its programmes are internationally recognized and accredited by some of th... </p>
                 <p>
                    For queries, feedback or assistance Contact QFBA-NU Support</p><a class="get-in-touch-btn" href="#">
                    Get in touch <img src="assets/images/arrow-right-blue.svg" alt="right-arrow"></a>
@@ -740,7 +778,7 @@
           </div>
         </div>
       </section>
-      <section>
+      <section class="latest-news-section">
         <div class="container"> 
           <div class="latest-news">
             <div class="latest-news-content">
@@ -790,7 +828,7 @@
                 </div>
               </div>
               <div class="news-list"> 
-                <div class="news-item large"> <img class="img-fluid large-news" src="assets/images/news3.png" alt="news">
+                <div class="news-item large"> <img class="img-fluid large-news" src="assets/images/latest-news-hero.png" alt="news">
                   <div class="news-shared-by">
                     <div class="nu-label">
                        NU</div>
@@ -809,7 +847,7 @@
                 </div>
               </div>
               <div class="news-list"> 
-                <div class="news-item"> <img class="img-fluid" src="assets/images/news1.png" alt="news">
+                <div class="news-item"> <img class="img-fluid" src="assets/images/latest-news-right-01.png" alt="news">
                   <div class="news-shared-by">
                     <div class="qfba-label">
                        QFBA</div>
@@ -826,7 +864,7 @@
                     </div>
                   </div>
                 </div>
-                <div class="news-item mt-2"> <img class="img-fluid" src="assets/images/news2.png" alt="news">
+                <div class="news-item mt-2"> <img class="img-fluid" src="assets/images/latest-news-right-02.png" alt="news">
                   <div class="news-shared-by">
                     <div class="nu-label">
                        NU</div>
@@ -939,11 +977,16 @@
           <div class="about-qfba"> 
             <div class="sponsers">
               <h3 class="h3 fs--2 fs-secondary">
-                 Sponser's & Parternship</h3>
-              <div class="all-sponsers-logo">
-                <div class="sponser-logo left" data-animate="down"> <img src="assets/images/sponser1.png" alt="sponser"></div>
-                <div class="sponser-logo left" data-animate="down"> <img src="assets/images/sponser2.png" alt="sponser"></div>
-                <div class="sponser-logo left" data-animate="down"> <img src="assets/images/sponser3.png" alt="sponser"></div>
+                 Sponser's & Partnership</h3>
+              <div class="sponser-logo-wrapper">
+                <div class="all-sponsers-logo sponsers-logos-left">
+                  <div class="sponser-logo left" data-animate="down"> <img src="assets/images/sponser1.png" alt="sponser"></div>
+                  <div class="sponser-logo left" data-animate="down"> <img src="assets/images/sponser2.png" alt="sponser"></div>
+                  <div class="sponser-logo left" data-animate="down"> <img src="assets/images/sponser3.png" alt="sponser"></div>
+                  <div class="sponser-logo left" data-animate="down"> <img src="assets/images/sponser1.png" alt="sponser"></div>
+                  <div class="sponser-logo left" data-animate="down"> <img src="assets/images/sponser2.png" alt="sponser"></div>
+                  <div class="sponser-logo left" data-animate="down"> <img src="assets/images/sponser3.png" alt="sponser"></div>
+                </div>
               </div>
             </div>
             <div class="about-content"> 
@@ -956,11 +999,16 @@
             <div class="about-img"><img src="assets/images/about1.png" alt="about-1"><img class="large-img" src="assets/images/about2.png" alt="about-2"></div>
             <div class="sponsers">
               <h3 class="h3 fs--2 fs-secondary">
-                 Academic & Partern's</h3>
-              <div class="all-sponsers-logo">
-                <div class="sponser-logo right" data-animate="up"> <img src="assets/images/sponser1.png" alt="sponser"></div>
-                <div class="sponser-logo right" data-animate="up"> <img src="assets/images/sponser2.png" alt="sponser"></div>
-                <div class="sponser-logo right" data-animate="up"> <img src="assets/images/sponser3.png" alt="sponser"></div>
+                 Academic & Partner's</h3>
+              <div class="sponser-logo-wrapper">
+                <div class="all-sponsers-logo sponsers-logos-right">
+                  <div class="sponser-logo right" data-animate="up"> <img src="assets/images/sponser1.png" alt="sponser"></div>
+                  <div class="sponser-logo right" data-animate="up"> <img src="assets/images/sponser2.png" alt="sponser"></div>
+                  <div class="sponser-logo right" data-animate="up"> <img src="assets/images/sponser3.png" alt="sponser"></div>
+                  <div class="sponser-logo right" data-animate="up"> <img src="assets/images/sponser1.png" alt="sponser"></div>
+                  <div class="sponser-logo right" data-animate="up"> <img src="assets/images/sponser2.png" alt="sponser"></div>
+                  <div class="sponser-logo right" data-animate="up"> <img src="assets/images/sponser3.png" alt="sponser"></div>
+                </div>
               </div>
             </div>
           </div>
@@ -1042,7 +1090,7 @@
               <h6>
                  Location Details</h6>
               <div class="map">
-                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3606.2517833265038!2d51.52278907605733!3d25.32933082633485!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45c4b07fcd658d%3A0x4200a41eb0d28471!2sQatar%20Finance%20and%20Business%20Academy!5e0!3m2!1sen!2s!4v1735479243469!5m2!1sen!2s" width="100%" height="192" style="border: 0px; border-radius: 22px; max-width: 100%; font-size: 19.5px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14428.618569488202!2d51.473377019582934!3d25.29900793334214!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45dc7bada88783%3A0xd73e7833ae0e2019!2sDoha%20Expy!5e0!3m2!1sen!2sqa!4v1736751551392!5m2!1sen!2sqa" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
             </div>
           </div>
         </div>
@@ -1050,7 +1098,7 @@
     </footer>
     <div class="sub-footer">    
       <div class="sub-footer-content container">
-        <p class="mb-0">© QFBA - Qatar Finance and Business Academy. All rights reserved</p>
+        <p class="mb-0"><span> <img src="assets/images/copyright.png" alt="" srcset=""></span>QFBA - Qatar Finance and Business Academy. All rights reserved</p>
       </div>
     </div>
     <script src="assets/js/vendor/jquery-3.6.3.min.js"></script>

@@ -9,8 +9,8 @@ footer{
         padding: 74px 0;
         .social-icons{
             .icon-style{
-                width:40px;
-                height: 40px;
+                width:47px;
+                height: 47px;
                 border-radius: 50%;
                 display: flex;
                 justify-content: center;
@@ -46,6 +46,7 @@ footer{
                 color: $primary;
                 font-weight: 500;
                 margin-bottom: 28px;
+                font-size: 24px;
             }
             .footer-secondary-btn{
                 font-weight: 900;
@@ -89,6 +90,7 @@ footer{
             .map{
                 border: 16px solid #23408E;
                 border-radius: 24px;
+                max-width: 790px;
                 background: linear-gradient(90deg, rgba(187, 204, 249, 0.00) 0%, rgba(187, 204, 249, 0.50) 100%), url(<path-to-image>) lightgray -17.902px -206.126px / 104.835% 272.249% no-repeat;
                 iframe{
                     border-radius: 20px;
@@ -113,7 +115,7 @@ footer{
         font-size: 16px;
         height: 56px;
         &::placeholder {
-          color: #888;
+          color: rgba(35, 64, 142, 1);
         }
       }
 
@@ -187,4 +189,15 @@ footer{
   }
   .iti--separate-dial-code .iti__selected-dial-code{
     color: $secondary;
+  }
+  .sub-footer{
+    p{
+        span{
+            font-size: 24px;
+            font-weight: 300;
+            margin-inline-end:9px;
+        }
+        font-size: 18px;
+        font-weight: 300;
+    }
   }

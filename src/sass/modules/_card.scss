@@ -3,10 +3,11 @@
     width: 424px;
     height: 487px;
     border-radius: 20px;
-    border: 1px solid #ddd;
+    // border: 1px solid #ddd;
+    --bs-card-border-color:none;
     overflow: hidden;
     text-align: center;
-    box-shadow: 0px 12px 44px 2px rgba(180, 174, 174, 0.18);
+    box-shadow: 0px 12px 28px 2px rgba(180, 174, 174, 0.18);
     transition: transform 0.5s ease;
     cursor: pointer;
 
@@ -36,10 +37,9 @@
         opacity: 0;
         transition: 0.5s;
         ul{
-            display: flex;
-            li{
-                margin-inline-end: 12px;
-            }
+           .read-attend{
+            column-gap: 12px;
+           }
         }
     }
     &:hover .sci{
@@ -91,14 +91,14 @@
         text-align: left;
         height: 221px;
         .card-title {
-            margin-bottom: 16px;
+            margin-bottom: 6px;
             line-height: 30px;
         }
         .date, .time{
             h6{
                 font-size: 16px;
-                font-weight: 600;
-                font-style: medium;
+                font-weight: 500;
+                
             }
             img{
                 margin-inline-end: 8px;
@@ -115,5 +115,68 @@
         //     opacity: 0;
         //     transition: opacity 0.3s ease;
         // }
+    }
+}
+
+
+.card {
+    margin: 0 10px;
+    width: auto;
+
+    .bulb-icon {
+        transition: opacity 800ms linear;
+    }
+
+    .card-details {
+        .card-image {
+            img {
+                @media (max-width:530px) {
+                    width: auto;
+                }
+            }
+        }
+
+        .card-content {
+            padding: 17px 26px 20px;
+            transition: transform 500ms linear;
+            background-color: white;
+
+            @media (max-width:1800px) {
+                padding: 10px 24px;
+            }
+
+            @media (max-width:1600px) {
+                padding: 24px;
+            }
+
+            @media(max-width:403px) {
+
+                .card-title {
+                    margin-bottom: 3px;
+                    line-height: 22px;
+                }
+
+                .card-description {
+                    line-height: 22px;
+                }
+            }
+        }
+    }
+
+    &:hover {
+        .bulb-icon {
+            opacity: 0;
+        }
+
+        .card-details {
+            .card-content {
+                transform: translateY(-40px);
+
+                @media (max-width:575px) {
+                    transform: translateY(-12px);
+                }
+            }
+        }
+
     }
 }

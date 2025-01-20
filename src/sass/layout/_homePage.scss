@@ -105,7 +105,7 @@
         }
 
         @include media-breakpoint-down(sm) {
-            font-size: 18px;
+            font-size: 26px;
         }
     }
 
@@ -692,6 +692,9 @@
     .courses-wrapper {
        
         padding: 64px 0;
+        @include media-breakpoint-down(sm){
+            padding:15px 5px;
+        }
         h2{
             line-height: 54px;
             letter-spacing: -1px;
@@ -736,6 +739,10 @@
         column-gap: 64px;
         padding-top: 64px;
 
+        @include media-breakpoint-down(sm){
+            padding-top:12px;
+        }
+
         p {
             font-size: 16px;
             font-weight: 500;
@@ -749,14 +756,24 @@
 
         .counting-content {
             border-bottom: 1px solid $orange;
-
+            @include media-breakpoint-down(sm){
+                &:first-child{
+                    margin-top: 0;
+                }
+                margin-top: 15px;
+                &:last-child{
+                    border-bottom: 0;
+                }
+            }
             h3.h3 {
                 font-family: $font-secondary;
                 font-weight: 700;
                 transition: all 500ms ease;
                 height: 70px;
                 cursor: pointer;
-
+                @include media-breakpoint-down(sm){
+                    height: 26px;
+                }
                 &:hover {
                     font-size: 60px;
                     color: rgba(242, 101, 34, 1);
@@ -773,6 +790,9 @@
 
                 @include media-breakpoint-down(md) {
                     font-size: 14px;
+                }
+                @include media-breakpoint-down(sm){
+                    margin-bottom:15px;
                 }
             }
         }
@@ -1320,7 +1340,7 @@
                 justify-content: center;
                 position: absolute;
                 top: 0;
-                left: 65px;
+                left: 96px;
                 width: 100%;
                 height: 100%;
                 z-index: 0;
@@ -1774,7 +1794,7 @@
                 display: flex;
                 justify-content: center;
                 background-color: white;
-                border-radius: 12px;
+                border-radius: 24px;
                 width: 100%;
 
             }
@@ -1968,13 +1988,35 @@
     align-items: center;
     border: 1px solid $white;
     font-size: 20px;
-    font-weight: 600;
+    font-weight: 500;
     padding: 16px 8px 17px 9px;
 
     @include media-breakpoint-down(md) {
         font-size: 14px;
     }
 }
+
+.pointer{
+
+   
+    position: absolute;
+    inset-inline-start: 115px;
+    inset-block-start: 48%;
+}
+
+// .pointer {
+//     width: 50px; /* Width of the arrow */
+//     height: 50px; /* Height of the arrow */
+//     background-color: rgb(49, 49, 49); /* Arrow color */
+//     clip-path: polygon(71% 50%, 0% 0%, 0% 100%);
+//     filter: drop-shadow(5px 5px 10px rgba(0, 0, 0, 0.3));
+//     transform: scale(-1);
+//     border: 1px solid black;
+//     position: absolute;
+//     left: 91px;
+//     z-index: -1;
+    
+//   }
 
 .qfba-label {
     width: 69px;
@@ -1987,7 +2029,7 @@
     align-items: center;
     border: 1px solid $white;
     font-size: 20px;
-    font-weight: 600;
+    font-weight: 500;
     padding: 16px 8px 17px 9px;
 
     @include media-breakpoint-down(md) {
@@ -2001,17 +2043,20 @@
     background-image: url("../../assets/images/counting-bg.png");
     background-repeat: no-repeat;
     background-size: contain;
-    padding: 64px 0;
+    padding: 64px 0 86px;
 
     .upcoming-events-content {
         display: flex;
         justify-content: space-between;
         align-items: center;
+        @include media-breakpoint-down(sm){
+            flex-direction: column;
+        }
 
         .upcoming-events-heading {
             p {
                 font-size: 18px;
-                color: #F5F5EF;
+                color: rgba(245, 245, 239, 1);
                 font-weight: 300;
 
                 @include media-breakpoint-down(lg) {
@@ -2094,7 +2139,7 @@
                 }
 
                 .date-and-time {
-                    margin: 24px 0;
+                    margin: 20px 0;
 
                     .date {
                         margin-inline-end: 16px;
@@ -2188,9 +2233,10 @@
         color: #000;
         opacity: 60%;
         font-size: 18px;
-        font-weight: 300;
+        font-weight: 200;
         line-height: 32px;
         margin-bottom: 24px;
+        max-width: 834px;
 
         @include media-breakpoint-down(lg) {
             font-size: 16px;
@@ -2235,6 +2281,7 @@
 
             .sponser-logo {
                 padding: 70px 0;
+                border-radius: 20px;
             }
         }
 

@@ -347,7 +347,7 @@ ul{
             display: flex;
             flex-wrap: wrap; 
             justify-content: space-between;
-            gap: 26px; 
+            row-gap: 26px; 
             .card {
                 flex: 1 1 calc(33.33% - 26px); 
                 max-width: calc(34.33% - 26px);

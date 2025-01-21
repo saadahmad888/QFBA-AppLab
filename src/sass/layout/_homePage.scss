@@ -2094,7 +2094,7 @@
 
     .sponsers {
         max-width: 250px;
-        @include media-breakpoint-down(xl){
+        @include media-breakpoint-down(xl){  
             max-width: 100%;
         }
 

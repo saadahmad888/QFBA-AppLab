@@ -870,11 +870,11 @@
     margin: 0 auto;
     padding: 0 15px;
 
-    // @include media-breakpoint-down(md){
-    //     .container{
-    //         padding:0;
-    //     }
-    // }
+    @include media-breakpoint-down(md){
+        .container{
+            padding:0;
+        }
+    }
 
  
 

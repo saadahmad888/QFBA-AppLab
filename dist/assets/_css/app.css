@@ -13041,6 +13041,11 @@ header .header-content .nav-toggler i {
   padding: 53px 0 20px 0;
   /* Animation Keyframes */
 }
+@media (max-width: 767.98px) {
+  .custom-programs .container {
+    padding: 0;
+  }
+}
 .custom-programs .custom-programs-content p {
   max-width: 647px;
   display: -webkit-box; /* Required for line clamping */
@@ -14940,6 +14945,11 @@ header .header-content .nav-toggler i {
   padding: 0 15px;
   padding: 53px 0 20px 0;
   /* Animation Keyframes */
+}
+@media (max-width: 767.98px) {
+  .custom-programs .container {
+    padding: 0;
+  }
 }
 .custom-programs .custom-programs-content p {
   max-width: 647px;

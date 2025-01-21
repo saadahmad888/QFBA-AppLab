@@ -12146,6 +12146,9 @@ header .header-content .nav-toggler i {
 .users .register-user .register-form .register-inputs {
   padding: 24px 0;
 }
+.users .register-user .register-form .register-inputs .name-content .name-input {
+  border: 1px solid #ddd;
+}
 
 @media (max-width: 992px) {
   .header-content {
@@ -12549,6 +12552,11 @@ header .header-content .nav-toggler i {
 .hero .slider-content .slider-nav .slick-track {
   display: flex;
   gap: 8px;
+}
+@media (max-width: 575.98px) {
+  .hero .slider-content .slider-nav .slick-track {
+    gap: 2px;
+  }
 }
 .hero .slider-content .slider-nav .nav-item {
   cursor: pointer;
@@ -13515,7 +13523,7 @@ header .header-content .nav-toggler i {
 }
 .university-programs .uni-content-wrapper {
   display: flex;
-  column-gap: 80px;
+  column-gap: 40px;
   height: 450px;
   margin-top: 30px;
 }
@@ -13550,7 +13558,7 @@ header .header-content .nav-toggler i {
 }
 .university-programs ul {
   display: flex;
-  column-gap: 15px;
+  column-gap: 18px;
   padding: 32px 0;
   animation: slide-animation 5s linear infinite alternate;
 }
@@ -13588,6 +13596,8 @@ header .header-content .nav-toggler i {
 }
 .university-programs .together-content {
   width: 50%;
+  padding-inline-start: 60px;
+  background: linear-gradient(180deg, rgba(162, 187, 255, 0) 0%, rgba(184, 204, 255, 0.051812) 25.65%, rgba(205, 219, 255, 0.1) 49.5%, rgba(153, 174, 207, 0.0525567) 73.46%, rgba(95, 124, 153, 0) 100%);
 }
 .university-programs .together-content p {
   font-size: 18px;
@@ -14390,6 +14400,11 @@ header .header-content .nav-toggler i {
   display: flex;
   gap: 8px;
 }
+@media (max-width: 575.98px) {
+  .hero .slider-content .slider-nav .slick-track {
+    gap: 2px;
+  }
+}
 .hero .slider-content .slider-nav .nav-item {
   cursor: pointer;
   width: 326px !important;
@@ -15355,7 +15370,7 @@ header .header-content .nav-toggler i {
 }
 .university-programs .uni-content-wrapper {
   display: flex;
-  column-gap: 80px;
+  column-gap: 40px;
   height: 450px;
   margin-top: 30px;
 }
@@ -15390,7 +15405,7 @@ header .header-content .nav-toggler i {
 }
 .university-programs ul {
   display: flex;
-  column-gap: 15px;
+  column-gap: 18px;
   padding: 32px 0;
   animation: slide-animation 5s linear infinite alternate;
 }
@@ -15428,6 +15443,8 @@ header .header-content .nav-toggler i {
 }
 .university-programs .together-content {
   width: 50%;
+  padding-inline-start: 60px;
+  background: linear-gradient(180deg, rgba(162, 187, 255, 0) 0%, rgba(184, 204, 255, 0.051812) 25.65%, rgba(205, 219, 255, 0.1) 49.5%, rgba(153, 174, 207, 0.0525567) 73.46%, rgba(95, 124, 153, 0) 100%);
 }
 .university-programs .together-content p {
   font-size: 18px;
@@ -17247,6 +17264,11 @@ footer .footer-content {
   color: #fff;
   padding: 74px 0;
 }
+@media (max-width: 575.98px) {
+  footer .footer-content {
+    padding: 40px 6px;
+  }
+}
 footer .footer-content .social-icons .icon-style {
   width: 47px;
   height: 47px;
@@ -17266,7 +17288,7 @@ footer .footer-content .news-form {
   background-image: url("../../assets/images/footer-form-bg.png");
   background-size: cover;
   background-repeat: no-repeat;
-  backdrop-filter: blur(1px);
+  backdrop-filter: blur(3px);
   margin-top: -196px;
   width: 100%;
   max-width: 785px;
@@ -17320,6 +17342,14 @@ footer .footer-content .quick-links ul li a {
   font-size: 18px;
   font-weight: 300;
   font-style: normal;
+}
+footer .footer-content .map-content .location-details {
+  width: 97.1%;
+}
+@media (max-width: 991.98px) {
+  footer .footer-content .map-content .location-details {
+    width: 100%;
+  }
 }
 @media (max-width: 991.98px) {
   footer .footer-content .map-content {

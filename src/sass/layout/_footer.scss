@@ -7,6 +7,9 @@ footer{
     .footer-content{
         color: $white;
         padding: 74px 0;
+        @include media-breakpoint-down(sm){
+            padding:40px 6px;
+        }
         .social-icons{
             .icon-style{
                 width:47px;
@@ -30,8 +33,7 @@ footer{
             background-image: url("../../assets/images/footer-form-bg.png");
             background-size: cover;
             background-repeat: no-repeat;
-            backdrop-filter: blur(1px);
-
+            backdrop-filter: blur(3px);
             margin-top: -196px;
             width: 100%;
             max-width:785px;
@@ -90,6 +92,14 @@ footer{
             } 
         }
         .map-content{
+
+            .location-details{
+                width: 97.1%;
+                @include media-breakpoint-down(lg){
+                    width: 100%;
+                }
+            }
+
             @include media-breakpoint-down(lg) {
                 margin-top: 20px;
             }

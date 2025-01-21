@@ -228,6 +228,13 @@ header {
 			}
 			.register-inputs{
 				padding: 24px 0;
+				.name-content{
+					.name-input{
+						border: 1px solid #ddd;
+					}
+	
+				}
+				
 			}
 		}
 	}
@@ -400,6 +407,8 @@ header {
 			}
 		}
 	  }
+
+	  
   
 	  .dropdown-menu {
 		display: none;

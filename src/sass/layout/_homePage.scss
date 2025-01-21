@@ -25,7 +25,7 @@
     &.fs-secondary {
         color: $secondary;
         margin-bottom:22px;
-        font-weight: 500 !important;
+    
     }
 
     &.fs-white {
@@ -134,225 +134,7 @@
     }
 }
 
-// .hero {
-//     height: calc(100vh - 169px);
-//     background-size: cover;
-//     background-position: center;
-//     position: relative;
 
-//     // .slider-content{
-
-//     //         position: relative;
-
-//     //         .slick-next{
-//     //             top: 0rem;
-//     //             right: 0rem;
-//     //         } 
-
-//     // }
-
-
-
-//     .slider-for {
-
-
-
-
-//     .slick-next{
-//                 top: auto !important;
-//                 bottom: 6rem !important;
-//                 right: 0rem;
-//                 &::before{
-//                     font-size: 36px;
-//                 }
-//         } 
-//         .slick-list{
-//             .slick-track{
-//                 height: calc(100vh - 169px);
-//             }
-//         }
-
-//         .container{
-
-//             .slider-wrapper{
-//                 position:relative;
-//                 .slick-prev{
-//                     position: absolute;
-//                     bottom: 6rem !important;
-
-//                     left:0;
-//                     top:auto !important;
-
-//                     z-index:1;
-//                     &::before{
-//                         color: aliceblue;
-//                         font-size: 36px;
-//                     }
-//             }
-//             .slick-arrow {
-//                 position: absolute;
-//                 top: 50%; 
-//                 transform: translateY(-50%);
-//                 z-index: 10;
-//                 background: #fff;
-//                 border-radius: 50%;
-//                 width: 40px;
-//                 height: 40px;
-//                 display: flex;
-//                 justify-content: center;
-//                 align-items: center;
-//                 box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-//                 cursor: pointer;
-//             }
-
-//             .slick-prev {
-//                 left: 10px; /* Adjust left position */
-//             }
-
-//             .slick-next {
-//                 right: 10px; /* Adjust right position */
-//             }
-
-//             .slick-arrow:hover {
-//                 background: #000; /* Optional hover effect */
-//                 color: #fff;
-//             }
-
-//             }
-
-//         }
-
-//         .slick-dots {
-//             display: flex !important;
-//             justify-content: center;
-//             margin-top: 20px;
-//             height: 94px;
-//             list-style: none !important;
-//             position:absolute;
-//             bottom:71px;
-//             max-width: 1440px;
-//             li {
-//                 margin: 0 5px;
-//                 width: 100%;
-//                 max-width: 300px;
-//                 height: 14px;
-//                 button {
-//                     display: inline-block;
-//                     width: 100%;
-//                     max-width: 300px;
-//                     height: 94px;
-//                     background: linear-gradient(180deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.22) 100%);
-//                     backdrop-filter: blur(5px);
-//                     color: white;
-//                     &#slick-slide-control00{
-//                         border-radius: 12px 0 0 12px;
-//                         &::before{
-//                             font-family:"Paralucent", sans-serif;
-//                             content: "Northumbria University";
-
-//                         }
-//                     }
-//                     &#slick-slide-control01{
-//                         &::before{
-//                             font-family:"Paralucent", sans-serif;
-//                             content: "Training Programs";
-
-//                         }
-
-//                     }
-//                     &#slick-slide-control02{
-//                         &::before{
-//                             font-family:"Paralucent", sans-serif;
-//                             content: "National Development Programs";
-//                             max-width:302px;
-//                             line-height: 22px;
-
-//                         }
-
-//                     }
-//                     &#slick-slide-control03{
-//                         border-radius: 0 12px 12px 0;
-//                         &::before{
-//                             font-family:"Paralucent", sans-serif;
-//                             content: "Custom Programs";
-
-//                         }
-
-//                     }
-
-//                      &::before{
-//                         font-size: 22px;
-//                         display: flex;
-//                         justify-content: center;
-//                         align-items: center;
-//                         width: 100%;
-//                         max-width: 300px;
-//                         height: 94px;
-//                         color:white;
-//                         opacity: 100%;
-//                         // white-space: nowrap;
-
-//                     }
-
-//                 }
-//             }
-
-//             .slick-active button {
-//                 width: 100%;
-//                 max-width: 300px;
-//                 height: 94px;
-//                 background-color: $white;
-//                &::before{
-//                 color: $primary;
-//                }
-//             }
-//         }
-
-//         .slide {
-//             display: flex;
-//             flex-direction: column;
-//             align-items: center;
-//             justify-content: center;
-//             text-align: center;
-//             color: $white;
-
-//             h1 {
-//                 font-size: 72px;
-//                 font-weight: 600;
-//                 margin-bottom: 16px;
-//                 @include media-breakpoint-down(lg) {
-//                     font-size: 36px;
-//                 }
-//             }
-
-//             p {
-//                 font-size: 24px;
-//                 font-weight: 500;
-//                 margin-bottom: 32px;
-//                 @include media-breakpoint-down(lg) {
-//                     font-size: 18px;
-//                 }
-//             }
-
-//             .hero-btn {
-//                 padding: 16px 32px;
-//                 i{
-//                     margin-inline-start: 16px;
-//                 }
-//             }
-//         }
-//     }
-//     .border-animation {
-//         position: absolute;
-//         bottom: 0;
-//         left: 0;
-//         height: 8px;
-//         background-color: $orange; // Replace with your color variable
-//         width: 0;
-//         transition: width 1.5s ease-in-out;
-//     }
-
-// }
 .hero {
     position: relative;
 
@@ -367,6 +149,8 @@
                 text-align: center;
                 background-size: cover;
                 background-position: center;
+
+             
 
                 h1 {
                     font-size: 72px;
@@ -389,6 +173,14 @@
 
                     @include media-breakpoint-down(sm) {
                         font-size: 24px;
+                    }
+                }
+
+                @media (max-height: 724px) and (min-width: 992px){
+                    align-items: start;
+                    padding-top: 30px;
+                    h1{
+                        font-size:46px;
                     }
                 }
 
@@ -1967,7 +1759,7 @@
 
                 .share-news {
                     width: 69px;
-                    height: 47px;
+                    height: 40px;
                     display: flex;
                     justify-content: center;
                     align-items: center;

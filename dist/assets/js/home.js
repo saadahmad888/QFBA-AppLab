@@ -1,4 +1,5 @@
 
+
     // for slick slider in hero section
   $(document).ready(function () {
     const sliderFor = $('.slider-for');
@@ -264,7 +265,7 @@
 
   });
 
-
+ 
 
   function setProgress(percent) {
     progressCircle.style.strokeDashoffset = -(circumference - (percent/100) * circumference);
@@ -297,8 +298,6 @@
     
     $slider.on('beforeChange', function(event, slick, currentSlide, nextSlide) {   
       var calc = ( (nextSlide) / (slick.slideCount-1) ) * 100;
-
-      console.log(calc)
       
       $progressBar
         .css('background-size', calc + '% 100%')
@@ -530,6 +529,8 @@
         const leftLogos = document.querySelectorAll(".sponser-logo.left");
         const rightLogos = document.querySelectorAll(".sponser-logo.right");
 
+      
+
         let delay = 0;
 
         // Repeat animation cycle
@@ -557,103 +558,6 @@
   });
 
   
-  $('.sponser-and-partnership').slick({
-     vertical:true,
-    slidesToShow: 3,
-    slidesToScroll: 3,
-    arrows: false,
-    autoplay: true,
-    speed: 2000,
-    infinite: true,
-    ltr:true,
-  
-    responsive: [
-      {
-      
-        breakpoint: 1800, 
-        settings: {
-          slidesToShow: 4,
-        },
-      },
-      {
-        breakpoint: 1600, 
-        settings: {
-          slidesToShow: 3,
-        },
-      },{
-        breakpoint:1200,
-        settings:{
-          slidesToShow:3,
-          vertical:false,
-          verticalSwiping:false,
-        }
-      },
-     
-      {
-        breakpoint: 1100,
-        settings: {
-          slidesToShow: 2,
-          vertical:false,
-          verticalSwiping:false,
-        },
-      },
-      {
-        breakpoint: 767, 
-        settings: {
-          slidesToShow: 1,
-          vertical:false,
-          verticalSwiping:false,
-        },
-      },
-    ],
-  }); 
-  $('.academic-partner').slick({
-    vertical: true,         // Enable vertical sliding
-    verticalSwiping: true,  // Enable vertical swiping
-    slidesToShow: 3,
-    slidesToScroll: 3,
-    arrows: false,
-    autoplay: true,
-    speed: 2000,
-    infinite: true,  
-    responsive: [
-      {
-
-        breakpoint: 1800, 
-        settings: {
-          slidesToShow: 4,
-        },
-      },
-      {
-        breakpoint: 1600, 
-        settings: {
-          slidesToShow: 3,
-        },
-      },
-      {
-        breakpoint:1200,
-        settings:{
-          slidesToShow:3,
-          vertical:false,
-          verticalSwiping:false,
-        }
-      },
-      {
-        breakpoint: 1100,
-        settings: {
-          slidesToShow: 2,
-        },
-      },
-      {
-        breakpoint: 767, 
-        settings: {
-          slidesToShow: 1,
-        },
-      },
-    ],
-  }); 
-
-
   $(document).ready(function(){
     let direction = 1; // 1 for forward, -1 for reverse
     let currentIndex = 0;
@@ -748,5 +652,23 @@
 
   })
 
+
+
+    const circularSlider = document.querySelector(".container-N .pagination-N .item-N .dot-N");
+    const sliderActive = document.querySelector(".container-N .pagination-N .item-N.active .dot-N");
+
+    circularSlider.classList.add("disabled")
+
+    console.log();
   
+    circularSlider.addEventListener('click', function(e){
+      e.preventDefault();
+      console.log(sliderActive);
+
+    })
+
+
+
+
+
 

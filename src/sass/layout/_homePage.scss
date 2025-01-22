@@ -1419,16 +1419,6 @@
                 justify-content: center;
                 align-items: center;
                 color: #000;
-                // &:before {
-                //   content: "";
-                //   position: absolute;
-                //   top: 50%;
-                //   z-index: -1;
-                //   transform: translate(-50%, -50%);
-                //   border-style: solid;
-                //   border-color: transparent black;
-                //   transition: 0.3s;
-                // }
 
                 &:hover {
                     cursor: pointer;
@@ -1483,6 +1473,11 @@
         .container{
             padding:0;
         }
+    }
+
+    .slick-track{
+        // display: flex;
+        // margin: 0;
     }
 
     .uni-content-wrapper {
@@ -1542,13 +1537,15 @@
     }
 
     .uni-content {
-        width: 224px;
+        margin:0 10px;
+        // width: 225px !important;
         // height: 240px;
         border-radius: 32px;
         background: linear-gradient(180deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.15) 100%);
         backdrop-filter: blur(5px);
 
         img {
+            width: 100%;
             border-radius: 32px 32px 0 0;
         }
 

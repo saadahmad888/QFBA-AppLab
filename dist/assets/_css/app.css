@@ -13630,12 +13630,13 @@ header .header-content .nav-toggler i {
   cursor: pointer;
 }
 .university-programs .uni-content {
-  width: 224px;
+  margin: 0 10px;
   border-radius: 32px;
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.15) 100%);
   backdrop-filter: blur(5px);
 }
 .university-programs .uni-content img {
+  width: 100%;
   border-radius: 32px 32px 0 0;
 }
 .university-programs .uni-content p {
@@ -15586,12 +15587,13 @@ header .header-content .nav-toggler i {
   cursor: pointer;
 }
 .university-programs .uni-content {
-  width: 224px;
+  margin: 0 10px;
   border-radius: 32px;
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.15) 100%);
   backdrop-filter: blur(5px);
 }
 .university-programs .uni-content img {
+  width: 100%;
   border-radius: 32px 32px 0 0;
 }
 .university-programs .uni-content p {

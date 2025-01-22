@@ -595,30 +595,27 @@ var swiper = new Swiper('.swiper-container', {
 
     
   function autoplayAlternate() {
-    const totalSlides = clientSlider.slick('getSlick').slideCount;
+      const totalSlides = clientSlider.slick('getSlick').slideCount;
 
-    // Move to the next slide based on direction
-    currentIndex += direction;
+        // Move to the next slide based on direction
+        currentIndex += direction;
 
-    // Reverse direction if at the last or first slide
-    if (currentIndex === totalSlides - 1 || currentIndex === 0) {
-      direction *= -1;
-    }
+        // Reverse direction if at the last or first slide
+        if (currentIndex === totalSlides - 1 || currentIndex === 0) {
+          direction *= -1;
+        }
 
-    // Go to the calculated slide
-    clientSlider.slick('slickGoTo', currentIndex);
-  }
+          // Go to the calculated slide
+          clientSlider.slick('slickGoTo', currentIndex);
+        }
 
-  // Set up an interval for autoplay
-  if($(window).width() >= 1200 ){
+        // Set up an interval for autoplay
+        if($(window).width() >= 1200 ){
 
-     setInterval(autoplayAlternate, 500); // Adjust the interval speed as needed
-
-
-  }
+          setInterval(autoplayAlternate, 500); // Adjust the interval speed as needed
 
 
-
+        }
 
   })
 
@@ -640,5 +637,61 @@ var swiper = new Swiper('.swiper-container', {
 
 
 
+  $(document).ready(function(){
+          let direction = 1; // 1 for forward, -1 for reverse
+          let currentIndex = 0;
 
+          let uniSlider = $('.uni-slider');
+
+            uniSlider.slick({
+              slidesToShow: 3,
+              slidesToScroll: 3,
+              speed: 2000,
+              autoplay: true,
+              
+
+              responsive: [
+                {
+                  breakpoint: 650, 
+                  settings: {
+                    slidesToShow: 1,
+                    slidesToScroll:1,
+                  },
+                },
+                {
+                  breakpoint: 400, 
+                  settings: {
+                    slidesToShow: 1,
+                    slidesToScroll:1,
+                    dots:false,
+                  },
+                },
+              ],
+            });
+
+            function autoplayAlternate() {
+              const totalSlides = uniSlider.slick('getSlick').slideCount;
+        
+                // Move to the next slide based on direction
+                currentIndex += direction;
+        
+                // Reverse direction if at the last or first slide
+                if (currentIndex === totalSlides - 1 || currentIndex === 0) {
+                  direction *= -1;
+                }
+        
+                  // Go to the calculated slide
+                  uniSlider.slick('slickGoTo', currentIndex);
+                }
+        
+                // Set up an interval for autoplay
+                if($(window).width() >= 1200 ){
+                  setInterval(autoplayAlternate, 1000); // Adjust the interval speed as needed
+        
+                }
+
+
+
+
+    });
 

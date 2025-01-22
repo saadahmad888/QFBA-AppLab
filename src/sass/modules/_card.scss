@@ -11,6 +11,10 @@
     transition: transform 0.5s ease;
     cursor: pointer;
 
+    @include media-breakpoint-down(md){
+        height:460px;
+    }
+
     .bulb-icon{
         img{
             width: auto;
@@ -77,6 +81,10 @@
     .card-image {
         overflow: hidden;
         height: 266px;
+
+        @include media-breakpoint-down(md){
+            height: 246px;
+        }
         img {
             width: 100%;
             height: auto;

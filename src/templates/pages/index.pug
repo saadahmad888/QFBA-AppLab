@@ -11,7 +11,8 @@ html(lang="en")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
-        
+        link(rel="stylesheet", href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.1/css/swiper.min.css")
+
         noscript
             link(rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap")
 
@@ -114,55 +115,12 @@ html(lang="en")
                         .container
                             
                             .slider-nav
-                                //- button.slick-prev.slick-arrow.d-none(aria-label="Previous" type="button" aria-disabled="false")
                                 .nav-item Northumbria University
                                 .nav-item Training Programs
                                 .nav-item National Development Programs
                                 .nav-item Custom Programs
                                 .nav-item New Slide
-                                //- button.slick-next.slick-arrow.d-none(aria-label="Next" type="button" aria-disabled="false")
                     .progress-bar
-
-            section 
-                //- .hero 
-                //-     .slider-content
-                //-         .slider-for
-                //-             .slide(style="background:url('../../assets/images/hero-img.jpg');background-size:cover;")
-                //-                 .container
-                //-                     h1.text-center Empowering Qatar's Financial Leaders
-                //-                     p.text-center 
-                //-                         | We offer top certified credentials and specialized training
-                //-                         br
-                //-                         | programs in the financial sector.
-                //-                     a(href="#").primary-btn.hero-btn 
-                //-                         | Start your journey
-                //-                         i.fa-solid.fa-arrow-right-long
-                //-             .slide(style="background:url('../../assets/images/hero-img.jpg');background-size:cover;")
-                //-                 .container
-                //-                     h1.text-center Training Programs
-                //-                     p.text-center 
-                //-                         | Enhance your skills with specialized programs for the financial sector.
-                //-                     a(href="#").primary-btn.hero-btn 
-                //-                         | Start your journey
-                //-                         i.fa-solid.fa-arrow-right-long
-                //-             .slide(style="background:url('../../assets/images/hero-img.jpg');background-size:cover;")
-                //-                 .container
-                //-                     h1.text-center National Development Programs
-                //-                     p.text-center 
-                //-                         | Join national-level training initiatives tailored for growth.
-                //-                     a(href="#").primary-btn.hero-btn 
-                //-                         | Start your journey
-                //-                         i.fa-solid.fa-arrow-right-long
-                //-             .slide(style="background:url('../../assets/images/hero-img.jpg');background-size:cover;")
-                //-                 .container
-                //-                     h1.text-center Custom Programs
-                //-                     p.text-center 
-                //-                         | Tailored training solutions designed for your unique needs.
-                //-                     a(href="#").primary-btn.hero-btn 
-                //-                         | Start your journey
-                //-                         i.fa-solid.fa-arrow-right-long
-                        .border-animation
-
             section 
                 .explore-courses 
                     .container
@@ -212,26 +170,42 @@ html(lang="en")
 
                     section.freature-training
                             .content
-                                .slider
-                                    div
-                                        +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-                                    div
-                                        +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-                                    div
-                                        +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-                                    div
-                                        +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-                                    div
-                                        +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-                                    div
-                                        +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-                                    div
-                                        +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-                                    div
-                                        +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-                            .container
-                                .progress(role="progressbar" aria-valuemin="0" aria-valuemax="100")
-                                    span.slider__label.sr-only
+                                .swiper-container
+                                    .swiper-wrapper
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide 
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                    // Add Scrollbar
+                                    .swiper-scrollbar
                             .viewMore.d-flex.d-sm-none.justify-content-center.mt-4
                                 include ../partials/_viewMore
             section.custom-program-wrapper 
@@ -281,7 +255,7 @@ html(lang="en")
                         
                     .content-part 
                         
-
+            
 
             section 
                 .national-development 
@@ -426,6 +400,7 @@ html(lang="en")
                                                 a.prev-N(href='javascript:void(0);' tabindex='-1' aria-label='Statistics Previous')
                                                     i.fas.fa-angle-down
                                                     span.visually-hidden Previous 
+                                
                 .university-programs
                     .container
                         .uni-logo 
@@ -754,6 +729,7 @@ html(lang="en")
         script(src='https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js')
         script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')
         script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
+        script(src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.1/js/swiper.min.js")
         script(src='assets/js/header.js')
         script(src='assets/js/home.js')
       

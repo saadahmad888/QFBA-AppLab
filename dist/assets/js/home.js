@@ -37,54 +37,6 @@
       ],
     });
 
-
-        //   $('.slider-nav')
-        //   .on('init', function(event, slick) {
-        //       $('.slider-nav .slick-slide.slick-current').addClass('is-active');
-        //   })
-        //   .slick({
-        //       slidesToShow: 4,
-        //       slidesToScroll: 7,
-        //       dots: false,
-        //       focusOnSelect: false,
-        //       infinite: false,
-        //       responsive: [{
-        //           breakpoint: 1024,
-        //           settings: {
-        //               slidesToShow: 5,
-        //               slidesToScroll: 5,
-        //           }
-        //       }, {
-        //           breakpoint: 640,
-        //           settings: {
-        //               slidesToShow: 4,
-        //               slidesToScroll: 4,
-        //           }
-        //       }, {
-        //           breakpoint: 420,
-        //           settings: {
-        //               slidesToShow: 3,
-        //               slidesToScroll: 3,
-        //       }
-        //       }]
-        //   });
-
-        // $('.slider-single').on('afterChange', function(event, slick, currentSlide) {
-        //   $('.slider-nav').slick('slickGoTo', currentSlide);
-        //   var currrentNavSlideElem = '.slider-nav .slick-slide[data-slick-index="' + currentSlide + '"]';
-        //   $('.slider-nav .slick-slide.is-active').removeClass('is-active');
-        //   $(currrentNavSlideElem).addClass('is-active');
-        // });
-
-        // $('.slider-nav').on('click', '.slick-slide', function(event) {
-        //   event.preventDefault();
-        //   var goToSingleSlide = $(this).data('slick-index');
-
-        //   $('.slider-single').slick('slickGoTo', goToSingleSlide);
-        // });
-
-
-
     // Custom sync logic
     sliderFor.on('beforeChange', function (event, slick, currentSlide, nextSlide) {
       sliderNav.find('.nav-item').removeClass('slick-current');
@@ -106,21 +58,6 @@
     // Start the progress bar animation
     progressBar.css('width', '100%');
   });
-
-
-
-  // const ulElement = document.querySelector('ul.slick-dots');
-
-  // // Create a new enclosing element
-  // const enclosingElement = document.createElement('div');
-
-  // // Add a class or id to the new enclosing element (optional)
-  // enclosingElement.classList.add('wrapper');
-
-  // // Move the <ul> inside the new enclosing element
-  // ulElement.parentNode.insertBefore(enclosingElement, ulElement);
-  // enclosingElement.appendChild(ulElement);
-
 
 
   // js for couting section
@@ -272,25 +209,6 @@
 
   }
 
-
-
-  //features images scrolling bar
-  // document.addEventListener("DOMContentLoaded", () => {
-  //   const wrapper = document.querySelector(".cards-wrapper");
-  //   const scrollbar = document.querySelector(".slider-border .scrollbar");
-  //   const sliderBorder = document.querySelector(".slider-border");
-
-  //   wrapper.addEventListener("scroll", () => {
-  //       const maxScrollLeft = wrapper.scrollWidth - wrapper.clientWidth; 
-  //       const scrollPosition = wrapper.scrollLeft; 
-  //       const sliderBorderWidth = sliderBorder.offsetWidth; 
-
-  //       const maxTranslate = sliderBorderWidth - 185; 
-  //       const translateX = (scrollPosition / maxScrollLeft) * maxTranslate;
-
-  //       scrollbar.style.transform = `translateX(${translateX}px)`;
-  //   });
-  // });
   $(document).ready(function() {
     var $slider = $('.slider');
     var $progressBar = $('.progress');
@@ -562,8 +480,6 @@
     let direction = 1; // 1 for forward, -1 for reverse
     let currentIndex = 0;
 
-
-
     const clientSlider = $('.clients-slider');
 
   clientSlider.slick({
@@ -621,6 +537,60 @@
       },
     ],
   });
+
+
+var swiper = new Swiper('.swiper-container', {
+  slidesPerView: 4.5,
+  scrollbar: {
+    
+    el: '.swiper-scrollbar',
+    hide: false,
+    draggable: true,
+  },
+  // Responsive breakpoints
+  breakpoints: {
+    1740:{
+      slidesPerView: 4,
+
+    },
+    1601:{
+      slidesPerView: 3.5,
+    },
+    1451:{
+      slidesPerView:3,
+    },
+    1200:{
+      slidesPerView:2.5,
+    },
+    991:{
+      slidesPerView:2.4,
+    },
+    930:{
+      slidesPerView:2.3,
+    },
+    900:{
+      slidesPerView:2.2,
+    },
+    831:{
+      slidesPerView:2.1,
+    },
+    793:{
+      slidesPerView:2,
+    },
+    742:{
+      slidesPerView:1.5,
+    },
+   557:{
+      slidesPerView:1.4,
+    },
+    520:{
+      slidesPerView:1.2,
+    },
+    446:{
+      slidesPerView:1
+    } 
+  }
+});
 
 
     

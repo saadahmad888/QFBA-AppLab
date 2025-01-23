@@ -11,6 +11,7 @@ html(lang="en")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css")
         link(rel="stylesheet", href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.1/css/swiper.min.css")
 
         noscript
@@ -665,28 +666,42 @@ html(lang="en")
                                             |Attend 
             section 
                 .container 
-                    
                     .about-qfba 
                         .sponsers
                             h3.h3.fs--2.fs-secondary 
                                 |Sponser's & Partnership
-                            //- .sponser-and-partnership
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/sponser1.png", alt="sponser")
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/sponser2.png", alt="sponser")
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/sponser3.png", alt="sponser")
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/sponser1.png", alt="sponser")
-                            .sponser-logo-wrapper
-                                .all-sponsers-logo.sponsers-logos-left
-                                    .sponser-logo.left(data-animate="down")  
-                                        img(src="assets/images/sponser1.png", alt="sponser")
-                                    .sponser-logo.left(data-animate="down")  
-                                        img(src="assets/images/sponser2.png", alt="sponser")
-                                    .sponser-logo.left(data-animate="down")  
-                                        img(src="assets/images/sponser3.png", alt="sponser")
+                            .sponser-logo-wrapper 
+                                .myPartnerabout
+                                    .swiper-wrapper
+                                        .swiper-slide
+                                            img(src='assets/images/sponser1.png' alt='Slide 1')
+                                        .swiper-slide
+                                            img(src='assets/images/sponser2.png' alt='Slide 2')
+                                        .swiper-slide
+                                            img(src='assets/images/sponser3.png' alt='Slide 3')
+                                        .swiper-slide
+                                            img(src='assets/images/sponser1.png' alt='Slide 1')
+                                        .swiper-slide
+                                            img(src='assets/images/sponser2.png' alt='Slide 2')
+                                        .swiper-slide
+                                            img(src='assets/images/sponser3.png' alt='Slide 3')
+                                        .swiper-slide
+                                            img(src='assets/images/sponser1.png' alt='Slide 1')
+                                        .swiper-slide
+                                            img(src='assets/images/sponser2.png' alt='Slide 2')
+                                        .swiper-slide
+                                            img(src='assets/images/sponser3.png' alt='Slide 3')
+                                      
+                                .swiper-pagination 
+                       
+                            //- .sponser-logo-wrapper
+                            //-     .all-sponsers-logo.sponsers-logos-left
+                            //-         .sponser-logo.left(data-animate="down")  
+                            //-             img(src="assets/images/sponser1.png", alt="sponser")
+                            //-         .sponser-logo.left(data-animate="down")  
+                            //-             img(src="assets/images/sponser2.png", alt="sponser")
+                            //-         .sponser-logo.left(data-animate="down")  
+                            //-             img(src="assets/images/sponser3.png", alt="sponser")
                                     
                         .about-content 
                             h3.h3.fs--2.fs-secondary 
@@ -702,40 +717,48 @@ html(lang="en")
                         .sponsers
                             h3.h3.fs--2.fs-secondary 
                                 |Academic & Partner's
-                            //- .academic-partner
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/doha-bank.png", alt="sponser")
-                               
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/sponser2.png", alt="sponser")
-                               
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/sponser3.png", alt="sponser")
-                               
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/sponser1.png", alt="sponser")
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/sponser2.png", alt="sponser")
-                               
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/sponser3.png", alt="sponser")
+                            
                             .sponser-logo-wrapper
-                                .all-sponsers-logo.sponsers-logos-right
-                                    .sponser-logo.right(data-animate="up") 
-                                        img(src="assets/images/sponser1.png", alt="sponser")
-                                    .sponser-logo.right(data-animate="up") 
-                                        img(src="assets/images/sponser2.png", alt="sponser")
-                                    .sponser-logo.right(data-animate="up") 
-                                        img(src="assets/images/sponser3.png", alt="sponser")
-                                    
-                  
+                                .academicabout
+                                    .swiper-wrapper
+                                        .swiper-slide
+                                            img(src='assets/images/doha-bank.png' alt='Slide 1')
+                                        .swiper-slide
+                                            img(src='assets/images/sponser2.png' alt='Slide 2')
+                                        .swiper-slide
+                                            img(src='assets/images/sponser3.png' alt='Slide 3')
+                                        .swiper-slide
+                                            img(src='assets/images/doha-bank.png' alt='Slide 1')
+                                        .swiper-slide
+                                            img(src='assets/images/sponser2.png' alt='Slide 2')
+                                        .swiper-slide
+                                            img(src='assets/images/sponser3.png' alt='Slide 3')
+                                        .swiper-slide
+                                            img(src='assets/images/doha-bank.png' alt='Slide 1')
+                                        .swiper-slide
+                                            img(src='assets/images/sponser2.png' alt='Slide 2')
+                                        .swiper-slide
+                                            img(src='assets/images/sponser3.png' alt='Slide 3')
+                                        
+                                .swiper-pagination 
 
+
+                                //- .all-sponsers-logo.sponsers-logos-right
+                                //-     .sponser-logo.right(data-animate="up") 
+                                //-         img(src="assets/images/sponser1.png", alt="sponser")
+                                //-     .sponser-logo.right(data-animate="up") 
+                                //-         img(src="assets/images/sponser2.png", alt="sponser")
+                                //-     .sponser-logo.right(data-animate="up") 
+                                //-         img(src="assets/images/sponser3.png", alt="sponser")
+            section 
+                
         include ../partials/_footer
         script(src='assets/js/vendor/jquery-3.6.3.min.js')
         script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
         script(src='https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js')
         script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')
         script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
+        script(src='https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js')
         script(src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.1/js/swiper.min.js")
         script(src='assets/js/header.js')
         script(src='assets/js/home.js')
@@ -755,3 +778,4 @@ html(lang="en")
             $(function(){
                 $('[data-bs-toggle="tooltip"]').tooltip();
             })
+

@@ -637,7 +637,7 @@ var swiper = new Swiper('.swiper-container', {
 
 
 
-  $(document).ready(function(){
+      $(document).ready(function(){
           let direction = 1; // 1 for forward, -1 for reverse
           let currentIndex = 0;
 
@@ -682,7 +682,7 @@ var swiper = new Swiper('.swiper-container', {
         
                   // Go to the calculated slide
                   uniSlider.slick('slickGoTo', currentIndex);
-                }
+            }
         
                 // Set up an interval for autoplay
                 if($(window).width() >= 1200 ){
@@ -690,8 +690,75 @@ var swiper = new Swiper('.swiper-container', {
         
                 }
 
+              var swiperpartner = new Swiper(".sponser-logo-wrapper .myPartnerabout", {
+                direction:'vertical',
+                slidesPerView:3,
+                slidesPerGroup:3,
+                speed:3000,
+                autoplay:true,
+                pagination: {
+                    el: ".swiper-pagination",
+                },
+              });
+                // Custom Autoplay Logic for Back-and-Forth Motion
+                let reverse = false; // Direction flag
+            
+               
+
+                // Set autoplay interval
+                setInterval(() => {
+                
+                    if (reverse) {
+                      swiperpartner.slidePrev(); // Move to the previous slide
+                    } else {
+                      swiperpartner.slideNext(); // Move to the next slide
+                    }
+                    // Change direction at boundaries
+                    if (swiperpartner.isEnd) {
+                        reverse = true; // Reverse direction when reaching the last slide
+                    } else if (swiperpartner.isBeginning) {
+                        reverse = false; // Forward direction when reaching the first slide
+                    }
+                }, 3000); // Adjust the delay as needed
+            
+            
+                var swiperAcademic = new Swiper(".sponser-logo-wrapper .academicabout", {
+                  direction:'vertical',
+                  slidesPerView:3,
+                  slidesPerGroup:3,
+                  speed:3000,
+                  autoplay:true,
+                  pagination: {
+                      el: ".swiper-pagination",
+                  },
+                });
+                // Custom Autoplay Logic for Back-and-Forth Motion
+                let reversee = false; // Direction flag
+            
+                // Set autoplay interval
+                setInterval(() => {
+                    if (reversee) {
+                      swiperAcademic.slideNext(); // Move to the next slide
+                    } else {
+                      swiperAcademic.slidePrev(); // Move to the previous slide
+                    }
+                    // Change direction at boundaries
+                    if (swiperAcademic.isEnd) {
+                        reversee = false; // Reverse direction when reaching the last slide
+                    } else if (swiperAcademic.isBeginning) {
+                        reversee = true; // Forward direction when reaching the first slide
+                    }
+                }, 3000); // Adjust the delay as needed
+
+
+
+
+
 
 
 
     });
 
+
+    
+   

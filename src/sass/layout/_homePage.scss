@@ -1967,8 +1967,7 @@
             background-color: $white;
             border-radius: 24px;
             max-width: 466px;
-
-            // height: 523px;
+            height: 523px;
             .label {
                 position: absolute;
                 top: 24px;
@@ -2017,6 +2016,7 @@
                 }
 
                 .event-btns {
+                    display: flex;
                     a {
                         font-size: 16px;
                         font-weight: 300;
@@ -2270,8 +2270,6 @@
     align-items: center;
     height: 180px !important;
   }
-
- 
 
   .sponser-logo-wrapper .myPartnerabout  .swiper-slide img, .sponser-logo-wrapper .academicabout  .swiper-slide img {
     display: block;

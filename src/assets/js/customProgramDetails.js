@@ -1,0 +1,40 @@
+$(document).ready(function () {
+  $(".courses-slider").slick({
+      slidesToShow: 2,
+      slidesToScroll: 1,
+      dots: false,
+      infinite: true,
+      arrows: true,
+      autoplay: true,
+      autoplaySpeed: 3000,
+      responsive: [
+        {
+          breakpoint: 768,
+          settings: {
+            slidesToShow: 1,
+            arrows: false,
+          },
+        },
+      ],
+  });
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+  const toggleButton = document.getElementById("toggle-button");
+  const viewAllButton = document.getElementById("view-all");
+  const extraItems = document.querySelectorAll(".extra-item");
+
+  let isExpanded = false;
+
+  function toggleItems() {
+    extraItems.forEach(item => {
+      item.classList.toggle("hidden");
+    });
+    toggleButton.classList.toggle("open");
+    isExpanded = !isExpanded;
+    viewAllButton.textContent = isExpanded ? "View less" : "View all";
+  }
+
+  toggleButton.addEventListener("click", toggleItems);
+  viewAllButton.addEventListener("click", toggleItems);
+});

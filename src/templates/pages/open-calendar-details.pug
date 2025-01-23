@@ -150,7 +150,7 @@ html(lang="en")
                                         h2.h2.fs-secondary.mb-0
                                             |Course pre-requite 
                                     .course-pre-requisite-content
-                                        ul.d-flex.mt-4 
+                                        ul.check-items.d-flex.mt-4 
                                             li.d-flex.align-items-center 
                                                 .heading-icon
                                                     img(src="assets/images/check-icon.svg", alt="check")
@@ -243,18 +243,31 @@ html(lang="en")
                                         h2.h2.fs-secondary.mb-0
                                             |Client testimonials
                                     .client-testimonials-content 
-                                        .video-slider 
-                                            .video-slide   
-                                                .video-thumbnail 
+                                        .video-slider
+                                            .video-slide
+                                                .video-wrapper
                                                     img(src='assets/images/anti-money.jpg' alt='Video Thumbnail 1')
-                                                    .play-icon &#x25BA;
-                                                p Al-Arqam Ibn Abi&rsquo;l-Arqam
-                                            .video-slide   
-                                                .video-thumbnail 
+                                                    .play-button
+                                                        i.fa-solid.fa-play
+                                                h5.video-title Al-Arqam Ibn Abi’l-Arqam
+                                            .video-slide
+                                                .video-wrapper
                                                     img(src='assets/images/anti-money.jpg' alt='Video Thumbnail 1')
-                                                    .play-icon &#x25BA;
-                                                p Al-Arqam Ibn Abi&rsquo;l-Arqam
+                                                    .play-button
+                                                        i.fa-solid.fa-play
+                                                h5.video-title Abu-Abdullah al-Yamani al-San’ani
+                                            .video-slide
+                                                .video-wrapper
+                                                    img(src='assets/images/anti-money.jpg' alt='Video Thumbnail 1')
+                                                    .play-button
+                                                        i.fa-solid.fa-play
+                                                h5.video-title Al-Arqam Ibn Abi’l-Arqam
 
+                                            button.slick-prev(type="button")
+                                                i.fa-solid.fa-chevron-left
+                                            button.slick-next(type="button")
+                                                i.fa-solid.fa-chevron-right
+                                    
                                 .related-courses
                                     .related-courses-heading.d-flex.align-items-center 
                                         .heading-icon
@@ -307,9 +320,13 @@ html(lang="en")
                                                         h5 6,950 
                                                             span QAR
                                     .appointment-btns
-                                        .d-flex.align-items-center 
-                                            a(href="#").w-50.secondary-btn Inquire now
-                                            a(href="#").w-50.secondary-btn Book an appoinment
+                                        .d-flex.align-items-center.outline-btns 
+                                            a(href="#").secondary-outline-btn
+                                                img(src="assets/images/phone-icon.svg", alt="right-arrow") 
+                                                |Inquire now
+                                            a(href="#").secondary-outline-btn 
+                                                img(src="assets/images/circle-check.svg", alt="right-arrow")
+                                                |Book an appoinment
                                         a(href="#").w-100.secondary-btn.mt-3 Buy now 
                                             img(src="assets/images/arrow-right.svg", alt="right-arrow")
 

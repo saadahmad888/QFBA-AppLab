@@ -27,18 +27,18 @@ html(lang="en")
                     .bread-crumb
                         ul 
                             li.enable 
-                                a(href="#") 
+                                a(href="/") 
                                     img.img-fluid(src="assets/images/home-icon.svg", alt="home")
                                     |Home              
                             li.disable  
                                 | | Training               
                             li.enable
-                                a(href="#")   
+                                a(href="custom-program.html")   
                                     | | Custom programs               
                             li.existing-page  
                                 | | Stress Management               
                 .container 
-                    .open-calendar-details
+                    .open-calendar-details.cp-details
                         .professional-banker.mb-3
                             .banker-details 
                                 h2.h2.fs-white 
@@ -114,9 +114,9 @@ html(lang="en")
                                 include ../mixins/_card
                                 .courses-slider
                                     div
-                                        +card("assets/images/anti-money1.jpg", "Conflict Resolution", "For managers, team leaders, and HR professionals who often deal with conflicts among team members or betw")
+                                        +card("assets/images/cp-rc1.png", "Conflict Resolution", "For managers, team leaders, and HR professionals who often deal with conflicts among team members or betw")
                                     div
-                                        +card("assets/images/anti-money1.jpg", "Teamwork and collaboration", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        +card("assets/images/cp-rc2.png", "Teamwork and collaboration", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
 
 
 
@@ -124,12 +124,16 @@ html(lang="en")
                         .right-content
                             .buy-now-form.small-form
                                 .form-img 
-                                    img.img-fluid(src="assets/images/banker1.jpg", alt="banker")
+                                    img.img-fluid(src="assets/images/cp.png", alt="cp")
                                 .form-content
                                     .appointment-btns
-                                        .d-flex.align-items-center 
-                                            a(href="#").w-50.secondary-btn Inquire now
-                                            a(href="#").w-50.secondary-btn Book an appoinment
+                                        .d-flex.align-items-center.outline-btns 
+                                            a(href="#").secondary-outline-btn
+                                                img(src="assets/images/phone-icon.svg", alt="right-arrow") 
+                                                |Inquire now
+                                            a(href="#").secondary-outline-btn 
+                                                img(src="assets/images/circle-check.svg", alt="right-arrow")
+                                                |Book an appoinment
                                         a(href="#").w-100.secondary-btn.mt-3 Buy now 
                                             img(src="assets/images/arrow-right.svg", alt="right-arrow")
 
@@ -144,7 +148,7 @@ html(lang="en")
         script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
         script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')
         script(src='assets/js/header.js')
-        script(src='assets/js/openCalendarDetails.js')
+        script(src='assets/js/customProgramDetails.js')
         script(type="importmap" defer).
             {
                 "imports": {

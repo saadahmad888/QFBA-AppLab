@@ -14,7 +14,9 @@
 }
 
 .secondary-btn{
-    display: inline-block;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     text-align: center;
     background-color: $orange;
     border: none;
@@ -25,4 +27,20 @@
     &.secondary-btn-large{
         width: 322px !important;
     }
+}
+
+.secondary-outline-btn{
+    text-align: center;
+    border: 1px solid $orange;
+    background-color: #f9f5f5;
+    color: $orange;
+    font-size: 18px;
+    font-weight: 500;
+    border-radius: 100px;
+    padding: 16px 0;
+    width: 235px;
+    height: 56px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }

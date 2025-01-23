@@ -1,0 +1,18 @@
+.success-item{
+    display: flex;
+    align-items: center;
+    background-color: #F265221A;
+    border-radius: 8px;
+    border: 1px solid #F265220D;
+    padding: 12px;
+    width: 340px;
+    height: 44px;
+    .success-icon{
+        margin-inline-end: 10px;
+    }
+    .success-content{
+        h6{
+            color: $orange;
+        }
+    }
+}

@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;display=swap">
+    </noscript>
+    <link rel="stylesheet" href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');">
+    <noscript>
+      <link rel="stylesheet" href="assets/_css/app.css">
+    </noscript>
+    <title>QFBA | Custom Program Detials</title>
+  </head>
+  <body>
+    <header class="container-header">
+      <div class="header-content d-flex justify-content-start align-items-start align-items-lg-center d-flex flex-column flex-lg-row">
+        <div class="logo"><a href="#"> <img class="img-fulid" src="assets/images/QFBA-logo.svg" alt="logo"></a></div>
+        <div class="search-user d-flex flex-column flex-lg-row">    
+          <div class="search-bar">
+            <div class="search-input-wrapper position-relative">
+              <div class="search-content">
+                <div class="search-icon round-blue-btn"><img src="assets/images/searchIcon.png" alt="" srcset=""></div>
+                <input class="search-input" type="text" placeholder="What are you searching for?">
+              </div>
+            </div>
+          </div>
+          <div class="users">
+            <ul class="list-unstyled d-flex justify-content-between align-items-center"> 
+              <li class="lang-switcher"><a class="lang-ar round-blue-btn visible" href="#"> <img class="img-fulid" src="assets/images/Ain.svg" alt="Ain"></a><a class="lang-en round-blue-btn d-none" href="#">En </a></li>
+              <li class="flex-shrink-0 dropdown font-sizing"> <a class="font-close accessibility round-blue-btn dropdown-toggle" href="#" data-bs-toggle="dropdown"><img src="assets/images/font-select-closed.svg" alt="font-close"></a><a class="font-open d-none accessibility round-blue-btn dropdown-toggle" href="#" data-bs-toggle="dropdown"><img src="assets/images/font-select-open.svg" alt="font-open"></a>
+                <div class="dropdown-menu text-small font-sizes">
+                  <div class="d-flex justify-content-center align-items-center"> <a class="font-minus" href="#"><img src="assets/images/font-minus.svg" alt="font-minus"></a><a href="#"><img src="assets/images/font-plus.svg" alt="font-plus"></a></div>
+                  <div class="d-flex justify-content-center align-items-center"><a href="#"><img src="assets/images/font-refresh.svg" alt="font-refresh"></a></div>
+                </div>
+              </li>
+              <li class="flex-shrink-0 dropdown"><a class="d-flex align-items-center link-dark text-decoration-none dropdown-toggle" href="#" id="dropdownUser2" data-bs-toggle="dropdown"><img src="assets/images/user-profile.png" alt="user-profile"><i class="fa fa-angle-down toggle-icon"></i></a>
+                <div class="dropdown-menu text-small shadow register-user" area-labelledby="dropdownUser2">
+                  <div>
+                    <div class="dropdown-header d-flex justify-content-between align-items-center p-0"><img class="logo" src="assets/images/logo.svg" alt="Logo"><a class="text-dark" href="#"> <i class="fa fa-times close-icon cursor-pointer" id="closeDropdown"></i></a></div>
+                  </div>
+                  <div class="register-form">
+                    <h6 class="register-heading">
+                       Welcome !</h6><span class="register-content">
+                       Please login back with your credentials.</span>
+                    <div class="register-inputs">
+                      <div class="name-input">
+                        <div class="name-input-wrapper position-relative">
+                          <div class="name-content">
+                            <div class="name-icon"><i class="fa-regular fa-user"></i></div>
+                            <input class="name-input" type="text" placeholder="Type your name">
+                          </div>
+                        </div>
+                      </div>
+                      <div class="name-input">
+                        <div class="name-input-wrapper position-relative">
+                          <div class="name-content">
+                            <div class="name-icon"><i class="fa-regular fa-envelope"></i></div>
+                            <input class="name-input" type="text" placeholder="Email">
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div>
+                      <button class="secondary-btn w-100" type="button">Register</button>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="accordion w-100 d-lg-none" id="accordionExample">
+          <div class="accordion-item">
+            <h2 class="accordion-header"><a class="accordion-button" href="#">About Us</a></h2>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">Training</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseTwo" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open calendar programmes</a><a href="#"> National development programmes</a><a href="#"> Custom programmes</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">Northumbria University</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseThree" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open calendar programmes</a><a href="#"> National development programmes</a><a href="#"> Custom programmes</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">Media center</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseFour" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open calendar programmes</a><a href="#"> National development programmes</a><a href="#"> Custom programmes</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><a class="accordion-button collapsed" href="#">Contact us</a></h2>
+          </div>
+        </div>
+      </div>
+      <button class="nav-toggler round-blue-btn d-lg-none position-absolute"><i class="fa-solid fa-bars text-white"></i></button>
+    </header>
+    <div class="sub-header">
+      <ul> 
+        <li class="outerLi"> <a href="#">About us</a></li>
+        <li class="outerLi"> <a href="#" id="dropdownLink">Training <i class="fa fa-angle-down light-arrow"> </i></a>
+          <div class="dropdown-menu dropdown-menu-end">
+            <ul>
+              <li> <a href="open-calendar.html">Open Calendar programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
+              <li> <a href="#">National Development programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
+              <li> <a href="#">Custom programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="outerLi"> <a href="#">Northumbria University<i class="fa fa-angle-down light-arrow"></i></a></li>
+        <li class="outerLi"> <a href="#">Media center <i class="fa fa-angle-down light-arrow"></i></a></li>
+        <li class="outerLi"> <a href="#">Contact us</a></li>
+      </ul>
+    </div>
+    <div class="main"> 
+      <div class="container">
+        <div class="bread-crumb">
+          <ul> 
+            <li class="enable"> <a href="#"> <img class="img-fluid" src="assets/images/home-icon.svg" alt="home">Home              </a></li>
+            <li class="disable">
+               | Training               </li>
+            <li class="existing-page">| Custom programs</li>
+          </ul>
+        </div>
+      </div>
+      <section>                 
+        <div class="container">
+          <div class="cp-content mb-3">
+            <div class="cp-details"> 
+              <h2 class="h2 fs-secondary">
+                 Custom Programs</h2>
+              <p class="p fs--gray">
+                 At QFBA, we believe that our work goes well beyond training. Therefore, in the design and delivery of QFBA educational programs, we focus on both education and training. Through in-depth research in education and a vast experience in training, we can deliver quality programs and excellent techniques in both public and professional training. In order to enhance this methodology, we develop scientific and methodical tools to deliver these processes in a better way and at a higher level. The following section highlights those four phases in some detail.             </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section> 
+        <div class="service">
+          <div class="container">
+            <div class="service-details"> 
+              <div class="service-heading"> 
+                <div class="service-icon"> <img src="assets/images/service-icon.svg" alt="service"></div>
+                <h2 class="h2 fs-secondary">Service Features </h2>
+                <p class="p fs--m fs--gray">Normal distribution of letters, opposed to using Content here, content here</p>
+              </div>
+              <div class="service-content">
+                <div class="service-item">  
+                  <div class="outer-circle">
+                    <div class="inner-circle"> </div>
+                  </div>
+                  <div class="item-content"> 
+                    <h4>Specificity</h4>
+                    <p class="p">Normal distribution of letters, opposed to using Content here, content here</p>
+                  </div>
+                </div>
+                <div class="service-item">  
+                  <div class="outer-circle">
+                    <div class="inner-circle"> </div>
+                  </div>
+                  <div class="item-content"> 
+                    <h4>Specificity</h4>
+                    <p class="p">Normal distribution of letters, opposed to using Content here, content here</p>
+                  </div>
+                </div>
+                <div class="service-item">  
+                  <div class="outer-circle">
+                    <div class="inner-circle"> </div>
+                  </div>
+                  <div class="item-content"> 
+                    <h4>Specificity</h4>
+                    <p class="p">Normal distribution of letters, opposed to using Content here, content here</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section> 
+        <div class="design">
+          <div class="container">
+            <div class="design-details"> 
+              <div class="design-heading"> 
+                <div class="design-icon"> <img src="assets/images/pen-icon.svg" alt="pen"></div>
+                <h2 class="h2 fs-secondary">Design Method </h2>
+                <p class="p fs--m fs--gray">Normal distribution of letters, opposed to using Content here, content here</p>
+              </div>
+              <div class="design-content">
+                <div class="design-item">  
+                  <div class="outer-circle">
+                    <div class="inner-circle"> 
+                      <svg width="36" height="34" viewbox="0 0 36 34" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7.9974 33.0171C6.6224 33.0171 5.26267 32.681 3.91823 32.0087C2.57378 31.3365 1.48906 30.4504 0.664062 29.3504C1.45851 29.3504 2.26823 29.0372 3.09323 28.4108C3.91823 27.7844 4.33073 26.8754 4.33073 25.6837C4.33073 24.156 4.86545 22.8573 5.9349 21.7879C7.00434 20.7185 8.30295 20.1837 9.83073 20.1837C11.3585 20.1837 12.6571 20.7185 13.7266 21.7879C14.796 22.8573 15.3307 24.156 15.3307 25.6837C15.3307 27.7004 14.6127 29.4268 13.1766 30.8629C11.7405 32.299 10.0141 33.0171 7.9974 33.0171ZM7.9974 29.3504C9.00573 29.3504 9.86892 28.9914 10.587 28.2733C11.305 27.5553 11.6641 26.6921 11.6641 25.6837C11.6641 25.1643 11.4884 24.7289 11.137 24.3775C10.7856 24.0261 10.3502 23.8504 9.83073 23.8504C9.31128 23.8504 8.87587 24.0261 8.52448 24.3775C8.17309 24.7289 7.9974 25.1643 7.9974 25.6837C7.9974 26.3865 7.91337 27.0282 7.74531 27.6087C7.57726 28.1893 7.35573 28.7393 7.08073 29.2587C7.23351 29.3198 7.38628 29.3504 7.53906 29.3504H7.9974ZM18.5391 22.0171L13.4974 16.9754L29.9057 0.567063C30.2418 0.230951 30.662 0.0552569 31.1661 0.0399792C31.6703 0.0247014 32.1057 0.200396 32.4724 0.567063L34.9474 3.04206C35.3141 3.40873 35.4974 3.83651 35.4974 4.3254C35.4974 4.81429 35.3141 5.24206 34.9474 5.60873L18.5391 22.0171Z">
+                          <defs> 
+                            <rect width="20" height="16" fill="red" transform="translate(0.5)"></rect>
+                          </defs>
+                        </path>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="item-content"> 
+                    <h4>Design</h4>
+                  </div>
+                </div>
+                <div class="dashed-line"> <img src="assets/images/dashed-line.svg" alt="dashed-line"></div>
+                <div class="design-item">  
+                  <div class="outer-circle">
+                    <div class="inner-circle">
+                      <svg width="30" height="37" viewbox="0 0 30 37" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M15.0026 36.8385C10.7554 35.7691 7.24913 33.3323 4.48385 29.5281C1.71858 25.724 0.335938 21.4997 0.335938 16.8552V5.67187L15.0026 0.171875L29.6693 5.67187V16.8552C29.6693 21.4997 28.2866 25.724 25.5214 29.5281C22.7561 33.3323 19.2498 35.7691 15.0026 36.8385ZM15.0026 32.9885C18.1804 31.9802 20.8082 29.9635 22.8859 26.9385C24.9637 23.9135 26.0026 20.5524 26.0026 16.8552V8.19271L15.0026 4.06771L4.0026 8.19271V16.8552C4.0026 20.5524 5.04149 23.9135 7.11927 26.9385C9.19705 29.9635 11.8248 31.9802 15.0026 32.9885ZM15.0026 27.6719C15.522 27.6719 15.9727 27.4809 16.3547 27.099C16.7366 26.717 16.9276 26.2663 16.9276 25.7469C16.9276 25.2274 16.7366 24.7767 16.3547 24.3948C15.9727 24.0128 15.522 23.8219 15.0026 23.8219C14.4832 23.8219 14.0325 24.0128 13.6505 24.3948C13.2686 24.7767 13.0776 25.2274 13.0776 25.7469C13.0776 26.2663 13.2686 26.717 13.6505 27.099C14.0325 27.4809 14.4832 27.6719 15.0026 27.6719ZM13.6734 21.8052H16.4234V20.7969C16.4234 20.4608 16.4998 20.1399 16.6526 19.8344C16.8359 19.4066 17.0804 19.0476 17.3859 18.7573C17.6915 18.467 18.0123 18.1691 18.3484 17.8635C18.8679 17.3441 19.3186 16.7635 19.7005 16.1219C20.0825 15.4802 20.2734 14.7774 20.2734 14.0135C20.2734 12.6385 19.7464 11.5156 18.6922 10.6448C17.638 9.77396 16.4082 9.33854 15.0026 9.33854C13.7804 9.33854 12.688 9.68993 11.7255 10.3927C10.763 11.0955 10.1137 12.0274 9.7776 13.1885L12.2526 14.1969C12.4359 13.5858 12.7797 13.0663 13.2839 12.6385C13.788 12.2108 14.3609 11.9969 15.0026 11.9969C15.6748 11.9969 16.263 12.1955 16.7672 12.5927C17.2714 12.9899 17.5234 13.4941 17.5234 14.1052C17.5234 14.6247 17.363 15.1059 17.0422 15.549C16.7214 15.992 16.3623 16.3969 15.9651 16.7635C15.5984 17.0997 15.2318 17.4434 14.8651 17.7948C14.4984 18.1462 14.2082 18.551 13.9943 19.0094C13.7804 19.4372 13.6734 19.8878 13.6734 20.3615V21.8052Z" fill="#E8EAED"></path>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="item-content"> 
+                    <h4>Specificity</h4>
+                  </div>
+                </div>
+                <div class="dashed-line flip"> <img src="assets/images/dashed-line.svg" alt="dashed-line"></div>
+                <div class="design-item">  
+                  <div class="outer-circle">
+                    <div class="inner-circle"> 
+                      <svg width="38" height="37" viewbox="0 0 38 37" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M17.1641 29.5052C20.7085 29.5052 23.7335 28.2601 26.2391 25.7698C28.7446 23.2795 29.9974 20.2469 29.9974 16.6719C29.9974 13.1274 28.7446 10.1024 26.2391 7.59687C23.7335 5.09132 20.7085 3.83854 17.1641 3.83854C13.5891 3.83854 10.5564 5.09132 8.06615 7.59687C5.57587 10.1024 4.33073 13.1274 4.33073 16.6719C4.33073 20.2469 5.57587 23.2795 8.06615 25.7698C10.5564 28.2601 13.5891 29.5052 17.1641 29.5052ZM17.1641 24.0052C14.628 24.0052 12.3745 23.3253 10.4036 21.9656C8.43281 20.6059 7.01962 18.8413 6.16406 16.6719C7.01962 14.533 8.43281 12.776 10.4036 11.401C12.3745 10.026 14.628 9.33854 17.1641 9.33854C19.6696 9.33854 21.9078 10.026 23.8786 11.401C25.8495 12.776 27.278 14.533 28.1641 16.6719C27.278 18.8413 25.8495 20.6059 23.8786 21.9656C21.9078 23.3253 19.6696 24.0052 17.1641 24.0052ZM17.1641 21.2552C18.8446 21.2552 20.3877 20.8503 21.7932 20.0406C23.1988 19.2309 24.2988 18.108 25.0932 16.6719C24.2988 15.2663 23.1988 14.151 21.7932 13.326C20.3877 12.501 18.8446 12.0885 17.1641 12.0885C15.453 12.0885 13.8946 12.501 12.4891 13.326C11.0835 14.151 9.98351 15.2663 9.18906 16.6719C9.98351 18.108 11.0835 19.2309 12.4891 20.0406C13.8946 20.8503 15.453 21.2552 17.1641 21.2552ZM17.1641 19.4219C17.9279 19.4219 18.5773 19.1622 19.112 18.6427C19.6467 18.1233 19.9141 17.4663 19.9141 16.6719C19.9141 15.908 19.6467 15.2587 19.112 14.724C18.5773 14.1892 17.9279 13.9219 17.1641 13.9219C16.3696 13.9219 15.7127 14.1892 15.1932 14.724C14.6738 15.2587 14.4141 15.908 14.4141 16.6719C14.4141 17.4663 14.6738 18.1233 15.1932 18.6427C15.7127 19.1622 16.3696 19.4219 17.1641 19.4219ZM17.1641 33.1719C14.8724 33.1719 12.7259 32.7365 10.7245 31.8656C8.72309 30.9948 6.98142 29.8184 5.49948 28.3365C4.01753 26.8545 2.84115 25.1128 1.97031 23.1115C1.09948 21.1101 0.664062 18.9635 0.664062 16.6719C0.664062 14.4108 1.09948 12.2795 1.97031 10.2781C2.84115 8.27674 4.01753 6.52743 5.49948 5.03021C6.98142 3.53299 8.72309 2.34896 10.7245 1.47812C12.7259 0.607292 14.8724 0.171875 17.1641 0.171875C19.4252 0.171875 21.5564 0.607292 23.5578 1.47812C25.5592 2.34896 27.3085 3.53299 28.8057 5.03021C30.3029 6.52743 31.487 8.27674 32.3578 10.2781C33.2286 12.2795 33.6641 14.4108 33.6641 16.6719C33.6641 18.6274 33.3432 20.476 32.7016 22.2177C32.0599 23.9594 31.1738 25.5483 30.0432 26.9844L37.3307 34.2719L34.7182 36.8385L27.4307 29.5969C25.9946 30.7274 24.4057 31.6059 22.6641 32.2323C20.9224 32.8587 19.0891 33.1719 17.1641 33.1719Z" fill="#E8EAED"></path>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="item-content"> 
+                    <h4>Specificity</h4>
+                  </div>
+                </div>
+                <div class="dashed-line"> <img src="assets/images/dashed-line.svg" alt="dashed-line"></div>
+                <div class="design-item">  
+                  <div class="outer-circle">
+                    <div class="inner-circle"> 
+                      <svg width="36" height="37" viewbox="0 0 36 37" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 36.8385V28.9552C4.25833 27.3663 2.90625 25.5101 1.94375 23.3865C0.98125 21.2628 0.5 19.0247 0.5 16.6719C0.5 12.0885 2.10417 8.19271 5.3125 4.98437C8.52083 1.77604 12.4167 0.171875 17 0.171875C20.8194 0.171875 24.2035 1.29479 27.1521 3.54062C30.1007 5.78646 32.0181 8.71215 32.9042 12.3177L35.2875 21.7135C35.4403 22.2941 35.3333 22.8212 34.9667 23.2948C34.6 23.7684 34.1111 24.0052 33.5 24.0052H29.8333V29.5052C29.8333 30.5135 29.4743 31.3767 28.7562 32.0948C28.0382 32.8128 27.175 33.1719 26.1667 33.1719H22.5V36.8385H18.8333V29.5052H26.1667V20.3385H31.1167L29.375 13.2344C28.6722 10.4538 27.175 8.19271 24.8833 6.45104C22.5917 4.70937 19.9639 3.83854 17 3.83854C13.4556 3.83854 10.4306 5.07604 7.925 7.55104C5.41944 10.026 4.16667 13.0358 4.16667 16.5802C4.16667 18.4135 4.54097 20.1552 5.28958 21.8052C6.03819 23.4552 7.1 24.9219 8.475 26.2052L9.66667 27.3052V36.8385H6ZM15.1667 24.0052H18.8333L19.1083 21.7135C19.3528 21.6219 19.5743 21.5149 19.7729 21.3927C19.9715 21.2705 20.1472 21.133 20.3 20.9802L22.4083 21.8969L24.2417 18.7802L22.4083 17.4052C22.4694 17.1608 22.5 16.9163 22.5 16.6719C22.5 16.4274 22.4694 16.183 22.4083 15.9385L24.2417 14.5635L22.4083 11.4469L20.3 12.3635C20.1472 12.2108 19.9715 12.0733 19.7729 11.951C19.5743 11.8288 19.3528 11.7219 19.1083 11.6302L18.8333 9.33854H15.1667L14.8917 11.6302C14.6472 11.7219 14.4257 11.8288 14.2271 11.951C14.0285 12.0733 13.8528 12.2108 13.7 12.3635L11.5917 11.4469L9.75833 14.5635L11.5917 15.9385C11.5306 16.183 11.5 16.4274 11.5 16.6719C11.5 16.9163 11.5306 17.1608 11.5917 17.4052L9.75833 18.7802L11.5917 21.8969L13.7 20.9802C13.8528 21.133 14.0285 21.2705 14.2271 21.3927C14.4257 21.5149 14.6472 21.6219 14.8917 21.7135L15.1667 24.0052ZM17 19.4219C16.2361 19.4219 15.5868 19.1545 15.0521 18.6198C14.5174 18.0851 14.25 17.4358 14.25 16.6719C14.25 15.908 14.5174 15.2587 15.0521 14.724C15.5868 14.1892 16.2361 13.9219 17 13.9219C17.7639 13.9219 18.4132 14.1892 18.9479 14.724C19.4826 15.2587 19.75 15.908 19.75 16.6719C19.75 17.4358 19.4826 18.0851 18.9479 18.6198C18.4132 19.1545 17.7639 19.4219 17 19.4219Z" fill="#E8EAED"></path>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="item-content"> 
+                    <h4>Specificity</h4>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section> 
+        <div class="our-clients"> 
+          <div class="container">
+            <div class="our-clients-content mb-3">
+              <div class="our-clients-heading"> 
+                <h2 class="h2 fs-secondary">
+                   Our Clients</h2>
+                <p class="p fs--gray">
+                   It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident.</p>
+              </div>
+              <div class="clients-slider"> 
+                <div class="client"> <img src="assets/images/qfc-qatar.png" alt="bank"></div>
+                <div class="client"> <img src="assets/images/qatar-financial-center.png" alt="bank"></div>
+                <div class="client"> <img src="assets/images/atd.png" alt="bank"></div>
+                <div class="client"> <img src="assets/images/qfc-qatar.png" alt="bank"></div>
+                <div class="client"> <img src="assets/images/qatar-financial-center.png" alt="bank"></div>
+                <div class="client"> <img src="assets/images/qfma.png" alt="bank"></div>
+                <div class="client"> <img src="assets/images/atd.png" alt="bank"></div>
+                <div class="client"> <img src="assets/images/qfc-qatar.png" alt="bank"></div>
+                <div class="client"> <img src="assets/images/qatar-financial-center.png" alt="bank"></div>
+                <div class="client"> <img src="assets/images/atd.png" alt="bank"></div>
+                <div class="client"> <img src="assets/images/qfc-qatar.png" alt="bank"></div>
+                <div class="client"> <img src="assets/images/qatar-financial-center.png" alt="bank"></div>
+                <div class="client"> <img src="assets/images/qfma.png" alt="bank"></div>
+                <div class="client"> <img src="assets/images/atd.png" alt="bank"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section> 
+        <div class="area-of-focus"> 
+          <div class="container">
+            <div class="area-of-focus-details mb-3">
+              <div class="area-of-focus-heading"> 
+                <h2 class="h2 fs-secondary">
+                   Area of focus</h2>
+                <p class="p fs--gray">
+                   The point of using Lorem Ipsum is to using 'Content here, content here'</p>
+              </div>
+              <div class="area-focus-content"> 
+                <ul class="success-list nav nav-pills" id="pills-tab" role="tablist"> 
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pills-insurance-tab" data-bs-toggle="pill" data-bs-target="#pills-insurance" type="button" role="tab" aria-controls="pills-insurance" aria-selected="true"> 
+                                    <div class="success-item"> 
+                                      <div class="success-icon"> 
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewbox="0 0 25 25" fill="none">
+                                          <path d="M18.25 6.09375L7.25 17.0938L2.25 12.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                          <path d="M22.25 10.0938L14.75 17.5938L13.25 16.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                      </div>
+                                      <div class="success-content"> 
+                                        <h6 class="mb-0">Insurance</h6>
+                                      </div>
+                                    </div>
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pills-cisi-tab" data-bs-toggle="pill" data-bs-target="#pills-cisi" type="button" role="tab" aria-controls="pills-cisi" aria-selected="false">
+                                    <div class="success-item"> 
+                                      <div class="success-icon"> 
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewbox="0 0 25 25" fill="none">
+                                          <path d="M18.25 6.09375L7.25 17.0938L2.25 12.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                          <path d="M22.25 10.0938L14.75 17.5938L13.25 16.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                      </div>
+                                      <div class="success-content"> 
+                                        <h6 class="mb-0">Certifications - CISI</h6>
+                                      </div>
+                                    </div>
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pills-islamic-finance-tab" data-bs-toggle="pill" data-bs-target="#pills-islamic-finance" type="button" role="tab" aria-controls="pills-islamic-finance" aria-selected="false"> 
+                                    <div class="success-item"> 
+                                      <div class="success-icon"> 
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewbox="0 0 25 25" fill="none">
+                                          <path d="M18.25 6.09375L7.25 17.0938L2.25 12.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                          <path d="M22.25 10.0938L14.75 17.5938L13.25 16.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                      </div>
+                                      <div class="success-content"> 
+                                        <h6 class="mb-0">Islamic Finance</h6>
+                                      </div>
+                                    </div>
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                                  <div class="success-item"> 
+                                    <div class="success-icon"> 
+                                      <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewbox="0 0 25 25" fill="none">
+                                        <path d="M18.25 6.09375L7.25 17.0938L2.25 12.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M22.25 10.0938L14.75 17.5938L13.25 16.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                      </svg>
+                                    </div>
+                                    <div class="success-content"> 
+                                      <h6 class="mb-0">Communication and Soft Skills</h6>
+                                    </div>
+                                  </div>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                                  <div class="success-item"> 
+                                    <div class="success-icon"> 
+                                      <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewbox="0 0 25 25" fill="none">
+                                        <path d="M18.25 6.09375L7.25 17.0938L2.25 12.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M22.25 10.0938L14.75 17.5938L13.25 16.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                      </svg>
+                                    </div>
+                                    <div class="success-content"> 
+                                      <h6 class="mb-0">Compliance &amp; anti money laund</h6>
+                                    </div>
+                                  </div>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                                  <div class="success-item"> 
+                                    <div class="success-icon"> 
+                                      <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewbox="0 0 25 25" fill="none">
+                                        <path d="M18.25 6.09375L7.25 17.0938L2.25 12.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M22.25 10.0938L14.75 17.5938L13.25 16.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                      </svg>
+                                    </div>
+                                    <div class="success-content"> 
+                                      <h6 class="mb-0">Certification</h6>
+                                    </div>
+                                  </div>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                                  <div class="success-item"> 
+                                    <div class="success-icon"> 
+                                      <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewbox="0 0 25 25" fill="none">
+                                        <path d="M18.25 6.09375L7.25 17.0938L2.25 12.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M22.25 10.0938L14.75 17.5938L13.25 16.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                      </svg>
+                                    </div>
+                                    <div class="success-content"> 
+                                      <h6 class="mb-0">Human Resource</h6>
+                                    </div>
+                                  </div>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                                  <div class="success-item"> 
+                                    <div class="success-icon"> 
+                                      <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewbox="0 0 25 25" fill="none">
+                                        <path d="M18.25 6.09375L7.25 17.0938L2.25 12.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M22.25 10.0938L14.75 17.5938L13.25 16.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                      </svg>
+                                    </div>
+                                    <div class="success-content"> 
+                                      <h6 class="mb-0">Infotech</h6>
+                                    </div>
+                                  </div>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                                  <div class="success-item"> 
+                                    <div class="success-icon"> 
+                                      <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewbox="0 0 25 25" fill="none">
+                                        <path d="M18.25 6.09375L7.25 17.0938L2.25 12.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M22.25 10.0938L14.75 17.5938L13.25 16.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                      </svg>
+                                    </div>
+                                    <div class="success-content"> 
+                                      <h6 class="mb-0">Risk</h6>
+                                    </div>
+                                  </div>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="pills-self-management-tab" data-bs-toggle="pill" data-bs-target="#pills-self-management" type="button" role="tab" aria-controls="pills-self-management" aria-selected="false">
+                                    <div class="success-item"> 
+                                      <div class="success-icon"> 
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewbox="0 0 25 25" fill="none">
+                                          <path d="M18.25 6.09375L7.25 17.0938L2.25 12.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                          <path d="M22.25 10.0938L14.75 17.5938L13.25 16.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                      </div>
+                                      <div class="success-content"> 
+                                        <h6 class="mb-0">Self Management</h6>
+                                      </div>
+                                    </div>
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                                  <div class="success-item"> 
+                                    <div class="success-icon"> 
+                                      <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewbox="0 0 25 25" fill="none">
+                                        <path d="M18.25 6.09375L7.25 17.0938L2.25 12.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M22.25 10.0938L14.75 17.5938L13.25 16.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                      </svg>
+                                    </div>
+                                    <div class="success-content"> 
+                                      <h6 class="mb-0">Project management</h6>
+                                    </div>
+                                  </div>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                                  <div class="success-item"> 
+                                    <div class="success-icon"> 
+                                      <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewbox="0 0 25 25" fill="none">
+                                        <path d="M18.25 6.09375L7.25 17.0938L2.25 12.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M22.25 10.0938L14.75 17.5938L13.25 16.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                      </svg>
+                                    </div>
+                                    <div class="success-content"> 
+                                      <h6 class="mb-0">Finance &amp; accounting</h6>
+                                    </div>
+                                  </div>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                                  <div class="success-item"> 
+                                    <div class="success-icon"> 
+                                      <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewbox="0 0 25 25" fill="none">
+                                        <path d="M18.25 6.09375L7.25 17.0938L2.25 12.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M22.25 10.0938L14.75 17.5938L13.25 16.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                      </svg>
+                                    </div>
+                                    <div class="success-content"> 
+                                      <h6 class="mb-0">Credit</h6>
+                                    </div>
+                                  </div>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                                  <div class="success-item"> 
+                                    <div class="success-icon"> 
+                                      <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewbox="0 0 25 25" fill="none">
+                                        <path d="M18.25 6.09375L7.25 17.0938L2.25 12.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        <path d="M22.25 10.0938L14.75 17.5938L13.25 16.0938" stroke="#F26522F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                      </svg>
+                                    </div>
+                                    <div class="success-content"> 
+                                      <h6 class="mb-0">Sales and Marketing</h6>
+                                    </div>
+                                  </div>
+                  </li>
+                </ul>
+                <div class="tab-content" id="pills-tabContent">
+                  <div class="tab-pane fade" id="pills-insurance" role="tabpanel" aria-labelledby="pills-insurance-tab">
+                    <div class="tab-heading"> 
+                      <h2 class="h2 fs-secondary">
+                         Insurance</h2><span> <a class="secondary-btn" href="#"><img src="assets/images/white-phone.svg" alt="phone">Inquire now</a></span>
+                    </div>
+                  </div>
+                  <div class="tab-pane fade" id="pills-cisi" role="tabpanel" aria-labelledby="pills-cisi-tab">
+                    <h class="tab-heading"> 
+                      <h2 class="h2 fs-secondary">
+                         Certificate - CISI</h2><span> <a class="secondary-btn" href="#"><img src="assets/images/white-phone.svg" alt="phone">Inquire now</a></span>
+                    </h>
+                  </div>
+                  <div class="tab-pane fade" id="pills-islamic-finance" role="tabpanel" aria-labelledby="pills-islamic-finance-tab">
+                    <div class="tab-heading"> 
+                      <h2 class="h2 fs-secondary">
+                         Islamic Finance</h2><span> <a class="secondary-btn" href="#"><img src="assets/images/white-phone.svg" alt="phone">Inquire now</a></span>
+                    </div>
+                  </div>
+                  <div class="tab-pane fade show active" id="pills-self-management" role="tabpanel" aria-labelledby="pills-self-management-tab">
+                    <div class="tab-heading"> 
+                      <h2 class="h2 fs-secondary">
+                         Self management</h2><span> <a class="secondary-btn" href="#"><img src="assets/images/white-phone.svg" alt="phone">Inquire now</a></span>
+                    </div>
+                    <div class="cards-wrapper"> 
+                                          <div class="card">
+                                            <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                                            <div class="card-details">
+                                              <div class="card-image"><img src="assets/images/cp-rc1.png" alt="Conflict Resolution"></div>
+                                              <div class="card-content">
+                                                <h3 class="h3 fs-primary card-title">Conflict Resolution</h3>
+                                                <p class="card-description">For managers, team leaders, and HR professionals who often deal with conflicts among team members or between departments.</p>
+                                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                                  <h6 class="mb-0">
+                                                     04/11/2024 - 06/11/2024</h6>
+                                                </div>
+                                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                                  <h6 class="mb-0">
+                                                     09:00 - 16:00</h6>
+                                                </div>
+                                                <div class="sci">
+                                                  <ul class="d-flex justify-content-between align-items-center"> 
+                                                    <div class="read-attend d-flex">                       
+                                                      <li><a class="primary-btn" href="#">Read More  </a></li>
+                                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                                    </div>
+                                                    <li><img src="assets/images/share.svg" alt="" srcset=""></li>
+                                                  </ul>
+                                                </div>
+                                              </div>
+                                            </div>
+                                          </div>
+                                          <div class="card">
+                                            <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                                            <div class="card-details">
+                                              <div class="card-image"><img src="assets/images/cp-ns.png" alt="Conflict Resolution"></div>
+                                              <div class="card-content">
+                                                <h3 class="h3 fs-primary card-title">Conflict Resolution</h3>
+                                                <p class="card-description">For managers, team leaders, and HR professionals who often deal with conflicts among team members or between departments.</p>
+                                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                                  <h6 class="mb-0">
+                                                     04/11/2024 - 06/11/2024</h6>
+                                                </div>
+                                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                                  <h6 class="mb-0">
+                                                     09:00 - 16:00</h6>
+                                                </div>
+                                                <div class="sci">
+                                                  <ul class="d-flex justify-content-between align-items-center"> 
+                                                    <div class="read-attend d-flex">                       
+                                                      <li><a class="primary-btn" href="#">Read More  </a></li>
+                                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                                    </div>
+                                                    <li><img src="assets/images/share.svg" alt="" srcset=""></li>
+                                                  </ul>
+                                                </div>
+                                              </div>
+                                            </div>
+                                          </div>
+                                          <div class="card">
+                                            <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                                            <div class="card-details">
+                                              <div class="card-image"><img src="assets/images/cp-pb.png" alt="Conflict Resolution"></div>
+                                              <div class="card-content">
+                                                <h3 class="h3 fs-primary card-title">Conflict Resolution</h3>
+                                                <p class="card-description">For managers, team leaders, and HR professionals who often deal with conflicts among team members or between departments.</p>
+                                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                                  <h6 class="mb-0">
+                                                     04/11/2024 - 06/11/2024</h6>
+                                                </div>
+                                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                                  <h6 class="mb-0">
+                                                     09:00 - 16:00</h6>
+                                                </div>
+                                                <div class="sci">
+                                                  <ul class="d-flex justify-content-between align-items-center"> 
+                                                    <div class="read-attend d-flex">                       
+                                                      <li><a class="primary-btn" href="#">Read More  </a></li>
+                                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                                    </div>
+                                                    <li><img src="assets/images/share.svg" alt="" srcset=""></li>
+                                                  </ul>
+                                                </div>
+                                              </div>
+                                            </div>
+                                          </div>
+                                          <div class="card">
+                                            <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                                            <div class="card-details">
+                                              <div class="card-image"><img src="assets/images/cp-sm.png" alt="Conflict Resolution"></div>
+                                              <div class="card-content">
+                                                <h3 class="h3 fs-primary card-title">Conflict Resolution</h3>
+                                                <p class="card-description">For managers, team leaders, and HR professionals who often deal with conflicts among team members or between departments.</p>
+                                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                                  <h6 class="mb-0">
+                                                     04/11/2024 - 06/11/2024</h6>
+                                                </div>
+                                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                                  <h6 class="mb-0">
+                                                     09:00 - 16:00</h6>
+                                                </div>
+                                                <div class="sci">
+                                                  <ul class="d-flex justify-content-between align-items-center"> 
+                                                    <div class="read-attend d-flex">                       
+                                                      <li><a class="primary-btn" href="#">Read More  </a></li>
+                                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                                    </div>
+                                                    <li><img src="assets/images/share.svg" alt="" srcset=""></li>
+                                                  </ul>
+                                                </div>
+                                              </div>
+                                            </div>
+                                          </div>
+                                          <div class="card">
+                                            <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                                            <div class="card-details">
+                                              <div class="card-image"><img src="assets/images/cp-ct.png" alt="Conflict Resolution"></div>
+                                              <div class="card-content">
+                                                <h3 class="h3 fs-primary card-title">Conflict Resolution</h3>
+                                                <p class="card-description">For managers, team leaders, and HR professionals who often deal with conflicts among team members or between departments.</p>
+                                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                                  <h6 class="mb-0">
+                                                     04/11/2024 - 06/11/2024</h6>
+                                                </div>
+                                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                                  <h6 class="mb-0">
+                                                     09:00 - 16:00</h6>
+                                                </div>
+                                                <div class="sci">
+                                                  <ul class="d-flex justify-content-between align-items-center"> 
+                                                    <div class="read-attend d-flex">                       
+                                                      <li><a class="primary-btn" href="#">Read More  </a></li>
+                                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                                    </div>
+                                                    <li><img src="assets/images/share.svg" alt="" srcset=""></li>
+                                                  </ul>
+                                                </div>
+                                              </div>
+                                            </div>
+                                          </div>
+                                          <div class="card">
+                                            <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                                            <div class="card-details">
+                                              <div class="card-image"><img src="assets/images/cp-rc2.png" alt="Conflict Resolution"></div>
+                                              <div class="card-content">
+                                                <h3 class="h3 fs-primary card-title">Conflict Resolution</h3>
+                                                <p class="card-description">For managers, team leaders, and HR professionals who often deal with conflicts among team members or between departments.</p>
+                                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                                  <h6 class="mb-0">
+                                                     04/11/2024 - 06/11/2024</h6>
+                                                </div>
+                                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                                  <h6 class="mb-0">
+                                                     09:00 - 16:00</h6>
+                                                </div>
+                                                <div class="sci">
+                                                  <ul class="d-flex justify-content-between align-items-center"> 
+                                                    <div class="read-attend d-flex">                       
+                                                      <li><a class="primary-btn" href="#">Read More  </a></li>
+                                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                                    </div>
+                                                    <li><img src="assets/images/share.svg" alt="" srcset=""></li>
+                                                  </ul>
+                                                </div>
+                                              </div>
+                                            </div>
+                                          </div>
+                                          <div class="card">
+                                            <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                                            <div class="card-details">
+                                              <div class="card-image"><img src="assets/images/cp-li.png" alt="Conflict Resolution"></div>
+                                              <div class="card-content">
+                                                <h3 class="h3 fs-primary card-title">Conflict Resolution</h3>
+                                                <p class="card-description">For managers, team leaders, and HR professionals who often deal with conflicts among team members or between departments.</p>
+                                                <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                                  <h6 class="mb-0">
+                                                     04/11/2024 - 06/11/2024</h6>
+                                                </div>
+                                                <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                                  <h6 class="mb-0">
+                                                     09:00 - 16:00</h6>
+                                                </div>
+                                                <div class="sci">
+                                                  <ul class="d-flex justify-content-between align-items-center"> 
+                                                    <div class="read-attend d-flex">                       
+                                                      <li><a class="primary-btn" href="#">Read More  </a></li>
+                                                      <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                                    </div>
+                                                    <li><img src="assets/images/share.svg" alt="" srcset=""></li>
+                                                  </ul>
+                                                </div>
+                                              </div>
+                                            </div>
+                                          </div>
+                    </div>
+                    <div class="pagination"> <a class="back-btn" href="#"><i class="fa fa-angle-left light-arrow"></i>Back </a><a class="active-number" href="#">1 </a><a class="in-active-number" href="#">2 </a><a class="in-active-number" href="#">3 </a><a class="in-active-number" href="#"><i class="fa-solid fa-ellipsis"></i></a><a class="in-active-number" href="#">5 </a><a class="next-btn" href="#">Next <i class="fa fa-angle-right light-arrow"></i></a></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <footer>
+      <div class="footer-content">
+        <div class="container"> 
+          <div class="row"> 
+            <div class="col-lg-5"> 
+              <div class="footer-logo"><img class="mw-100 img-fulid" src="assets/images/white-logo.svg" alt="logo"></div>
+              <div class="social-icons d-flex"> <a class="facebook icon-style" href="#"> <i class="fa-brands fa-facebook"></i></a><a class="twitter icon-style" href="#"> <i class="fa-brands fa-x-twitter"></i></a><a class="instagram icon-style" href="#"> <i class="fa-brands fa-instagram"></i></a><a class="send icon-style" href="#"><i class="fa-solid fa-paper-plane"> </i></a><a class="whatsapp icon-style" href="#"> <i class="fa-brands fa-whatsapp"></i></a></div>
+            </div>
+            <div class="col-lg-7">
+              <div class="news-form"> 
+                <h5>
+                   Subscribe to our News letter </h5>
+                <div class="name-input">
+                  <div class="name-input-wrapper position-relative">
+                    <div class="name-content">
+                      <div class="name-icon"><i class="fa-regular fa-user"></i></div>
+                      <input class="name-input" type="text" placeholder="Type your name">
+                    </div>
+                  </div>
+                </div>
+                <div class="row"> 
+                  <div class="col-sm-6">
+                    <div class="name-input">
+                      <div class="name-input-wrapper position-relative">
+                        <div class="name-content">
+                          <div class="name-icon"><i class="fa-regular fa-envelope"></i></div>
+                          <input class="name-input" type="text" placeholder="Email">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="name-input">
+                      <div class="name-input-wrapper position-relative">
+                        <div class="name-content">
+                          <div class="name-content">
+                            <input class="name-input" id="phone-input" type="tel" placeholder="70960409">
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div><a class="secondary-btn footer-secondary-btn" href="#">Subscribe <i class="fa-solid fa-arrow-right-long"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="row mt-5">   
+            <div class="col-lg-5"> 
+              <div class="row quick-links">
+                <div class="col-sm-6">  
+                  <ul> 
+                    <li> <a class="training" href="#">Training Programs </a></li>
+                    <li> <a href="#">Degree Programs </a></li>
+                    <li> <a href="#">Certification Programs </a></li>
+                    <li> <a href="#">Custom Programs </a></li>
+                    <li> <a href="#">National Development Programs </a></li>
+                    <li> <a href="#">Become a Trainer </a></li>
+                  </ul>
+                </div>
+                <div class="col-sm-6">  
+                  <ul> 
+                    <li> <a class="university" href="#">University Programs </a></li>
+                    <li> <a href="#">Application Process & Timelines </a></li>
+                    <li> <a href="#">Academic studies </a></li>
+                    <li> <a href="#">Educate a student </a></li>
+                    <li> <a href="#">Student facilities </a></li>
+                    <li> <a href="#">Gallery </a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-7 map-content">
+              <h6>
+                 Location Details</h6>
+              <div class="map">
+                 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14428.618569488202!2d51.473377019582934!3d25.29900793334214!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45dc7bada88783%3A0xd73e7833ae0e2019!2sDoha%20Expy!5e0!3m2!1sen!2sqa!4v1736751551392!5m2!1sen!2sqa" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="sub-footer">    
+      <div class="sub-footer-content container">
+        <p class="mb-0"><span> <img src="assets/images/copyright.png" alt="" srcset=""></span>QFBA - Qatar Finance and Business Academy. All rights reserved</p>
+      </div>
+    </div>
+    <script src="assets/js/vendor/jquery-3.6.3.min.js"></script>
+    <script async src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    <script src="assets/js/header.js"></script>
+    <script src="assets/js/customPrograms.js"></script>
+    <script type="importmap" defer>
+      {
+          "imports": {
+              "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+              "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+          }
+      }
+    </script>
+    <script type="module" defer>
+      import * as bootstrap from 'bootstrap'
+      new bootstrap.Popover(document.getElementById('popoverButton'))
+      
+    </script>
+    <script>
+      $(function(){
+          $('[data-bs-toggle="tooltip"]').tooltip();
+      })
+    </script>
+  </body>
+</html>

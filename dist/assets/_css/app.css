@@ -14025,6 +14025,7 @@ header .header-content .nav-toggler i {
   background-color: #fff;
   border-radius: 24px;
   max-width: 466px;
+  height: 523px;
 }
 .upcoming-events .events-list .event-item .label {
   position: absolute;
@@ -14065,6 +14066,9 @@ header .header-content .nav-toggler i {
 }
 .upcoming-events .events-list .event-item .event-content .secondary-btn {
   margin-inline-start: 8px;
+}
+.upcoming-events .events-list .event-item .event-content .event-btns {
+  display: flex;
 }
 .upcoming-events .events-list .event-item .event-content .event-btns a {
   font-size: 16px;
@@ -16013,6 +16017,7 @@ header .header-content .nav-toggler i {
   background-color: #fff;
   border-radius: 24px;
   max-width: 466px;
+  height: 523px;
 }
 .upcoming-events .events-list .event-item .label {
   position: absolute;
@@ -16053,6 +16058,9 @@ header .header-content .nav-toggler i {
 }
 .upcoming-events .events-list .event-item .event-content .secondary-btn {
   margin-inline-start: 8px;
+}
+.upcoming-events .events-list .event-item .event-content .event-btns {
+  display: flex;
 }
 .upcoming-events .events-list .event-item .event-content .event-btns a {
   font-size: 16px;
@@ -17046,12 +17054,28 @@ ul {
   overflow-y: auto;
   padding-right: 18px;
 }
+@media (max-width: 1399.98px) {
+  .left-content {
+    max-width: 60%;
+  }
+}
+@media (max-width: 1199.98px) {
+  .left-content {
+    max-width: 100%;
+  }
+}
 
 .right-content {
   max-width: 586px;
   position: absolute;
   top: 20px;
   right: 0;
+}
+@media (max-width: 1199.98px) {
+  .right-content {
+    margin: 0 auto;
+    position: unset;
+  }
 }
 .right-content .buy-now-form {
   position: sticky;
@@ -17061,6 +17085,18 @@ ul {
   border-radius: 12px;
   padding: 32px;
   margin-right: 44px;
+}
+@media (max-width: 1399.98px) {
+  .right-content .buy-now-form {
+    width: 500px;
+    padding: 20px;
+    margin-right: 24px;
+  }
+}
+@media (max-width: 1199.98px) {
+  .right-content .buy-now-form {
+    height: 762px;
+  }
 }
 .right-content .buy-now-form.small-form {
   height: 540px;
@@ -17077,6 +17113,19 @@ ul {
 }
 .right-content .buy-now-form .form-content .date-time img {
   margin-inline-end: 8px;
+}
+.right-content .buy-now-form .form-content .appointment-btns .outline-btns {
+  column-gap: 8px;
+}
+.right-content .buy-now-form .form-content .appointment-btns .outline-btns img {
+  margin-inline-end: 10px;
+}
+.right-content .buy-now-form .form-content .appointment-btns .secondary-btn {
+  height: 57px;
+  font-weight: 600;
+}
+.right-content .buy-now-form .form-content .appointment-btns .secondary-btn img {
+  margin-inline-start: 16px;
 }
 
 .heading-icon {
@@ -17103,8 +17152,10 @@ ul {
   font-weight: 400;
   line-height: 30px;
 }
+.p.fs--m {
+  font-weight: 500;
+}
 .p.fs-sm {
-  font-size: 16px;
   font-weight: 300;
 }
 .p.fs--white {
@@ -17131,6 +17182,13 @@ ul {
 
 .open-calendar-details {
   position: relative;
+  margin-bottom: 160px;
+  overflow: hidden;
+}
+@media (max-width: 991.98px) {
+  .open-calendar-details {
+    margin-bottom: 60px;
+  }
 }
 
 .professional-banker {
@@ -17141,9 +17199,27 @@ ul {
 .professional-banker .banker-details {
   max-width: 774px;
 }
+@media (max-width: 1399.98px) {
+  .professional-banker .banker-details {
+    max-width: 60%;
+  }
+}
+@media (max-width: 1199.98px) {
+  .professional-banker .banker-details {
+    max-width: 100%;
+  }
+}
 .professional-banker .content-details {
   display: flex;
   column-gap: 8px;
+}
+@media (max-width: 767.98px) {
+  .professional-banker .content-details {
+    flex-wrap: wrap;
+  }
+  .professional-banker .content-details span {
+    margin-bottom: 10px;
+  }
 }
 
 .course-info {
@@ -17169,14 +17245,24 @@ ul {
 }
 .target-audience .target-content {
   display: flex;
-  column-gap: 8px;
+  gap: 8px;
   margin-top: 32px;
+}
+@media (max-width: 575.98px) {
+  .target-audience .target-content {
+    flex-direction: column;
+  }
 }
 .target-audience .target-content .accounts, .target-audience .target-content .finance {
   background-color: #23408E;
   width: 50%;
   padding: 16px 0;
   border-radius: 6px;
+}
+@media (max-width: 575.98px) {
+  .target-audience .target-content .accounts, .target-audience .target-content .finance {
+    width: 100%;
+  }
 }
 .target-audience .target-content .accounts ul li, .target-audience .target-content .finance ul li {
   font-size: 16px;
@@ -17185,6 +17271,11 @@ ul {
   list-style: disc;
   list-style-position: inside;
   padding-inline-start: 16px;
+}
+@media (max-width: 767.98px) {
+  .target-audience .target-content .accounts ul li, .target-audience .target-content .finance ul li {
+    font-size: 14px;
+  }
 }
 .target-audience .member {
   background-color: #23408E;
@@ -17237,6 +17328,11 @@ ul {
   font-size: 18px;
   font-weight: 400;
 }
+@media (max-width: 767.98px) {
+  .examination .examintaion-content h6, .examination .examintaion-content .h6 {
+    font-size: 16px;
+  }
+}
 .examination .examintaion-content hr {
   color: #f4f5f9;
 }
@@ -17253,6 +17349,11 @@ ul {
   font-size: 16px;
   font-weight: 300;
 }
+@media (max-width: 767.98px) {
+  .examination .examintaion-content .language-badge p {
+    font-size: 14px;
+  }
+}
 .examination .examintaion-content .language-badge p span {
   font-weight: 500;
   padding-inline-start: 8px;
@@ -17261,6 +17362,11 @@ ul {
   color: #fff;
   font-size: 16px;
   opacity: 90%;
+}
+@media (max-width: 767.98px) {
+  .examination .examintaion-content .duration p {
+    font-size: 14px;
+  }
 }
 .examination .examintaion-content .duration p span {
   opacity: 100%;
@@ -17271,6 +17377,16 @@ ul {
   font-size: 23px;
   font-weight: 600;
 }
+@media (max-width: 991.98px) {
+  .examination .examintaion-content .duration .payment h3, .examination .examintaion-content .duration .payment .h3 {
+    font-size: 18px;
+  }
+}
+@media (max-width: 767.98px) {
+  .examination .examintaion-content .duration .payment h3, .examination .examintaion-content .duration .payment .h3 {
+    font-size: 16px;
+  }
+}
 .examination .examintaion-content .duration .payment h3 span, .examination .examintaion-content .duration .payment .h3 span {
   font-weight: 500;
 }
@@ -17278,11 +17394,25 @@ ul {
 .course-pre-requisite ul li {
   margin-inline-end: 40px;
 }
+@media (max-width: 1199.98px) {
+  .course-pre-requisite .check-items {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .course-pre-requisite .check-items li {
+    margin-bottom: 10px;
+  }
+}
 .course-pre-requisite .accordion {
   background-color: #F9FAFA;
   padding: 32px;
   border-radius: 12px;
   margin: 64px 0;
+}
+@media (max-width: 991.98px) {
+  .course-pre-requisite .accordion {
+    margin: 32px 0;
+  }
 }
 .course-pre-requisite .accordion .accordion-header {
   background-color: #F5F6F9;
@@ -17313,13 +17443,15 @@ ul {
   cursor: pointer;
   background: none;
   border: none;
-  font-size: 16px;
   transform: rotate(0deg);
   transition: transform 0.5s;
 }
 .course-pre-requisite .accordion .arrow.open {
   transform: rotate(-180deg);
   transition: transform 0.5s;
+}
+.course-pre-requisite .accordion .arrow .toggle-icon::before {
+  font-size: 17px;
 }
 .course-pre-requisite .accordion .view-all {
   color: #F26522;
@@ -17368,6 +17500,86 @@ ul {
 .client-testimonials {
   padding: 64px 0;
 }
+@media (max-width: 767.98px) {
+  .client-testimonials {
+    padding: 24px 0;
+  }
+}
+.client-testimonials .client-testimonials-heading {
+  margin-bottom: 32px;
+}
+@media (max-width: 767.98px) {
+  .client-testimonials .client-testimonials-heading {
+    justify-content: center;
+  }
+}
+@media (max-width: 767.98px) {
+  .client-testimonials .video-slider {
+    margin: 0 auto;
+  }
+}
+.client-testimonials .video-slider .video-slide {
+  text-align: center;
+}
+.client-testimonials .video-slider .video-slide .video-wrapper {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  max-width: 353px;
+}
+.client-testimonials .video-slider .video-slide .video-wrapper img {
+  width: 100%;
+  border-radius: 10px;
+}
+.client-testimonials .video-slider .video-slide .video-wrapper .play-button {
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #b8b2b1;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.client-testimonials .video-slider .video-slide .video-wrapper .play-button i {
+  color: #F26522;
+  font-size: 12px;
+}
+.client-testimonials .video-slider .video-slide .video-title {
+  max-width: 353px;
+  margin-top: 10px;
+  font-size: 19px;
+  font-weight: 500;
+  color: #293238;
+}
+.client-testimonials .video-slider .slick-prev,
+.client-testimonials .video-slider .slick-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #fff;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  z-index: 10;
+  border: none;
+}
+.client-testimonials .video-slider .slick-prev i,
+.client-testimonials .video-slider .slick-next i {
+  font-size: 20px;
+  color: #333;
+}
+.client-testimonials .video-slider .slick-prev {
+  left: -50px;
+}
+.client-testimonials .video-slider .slick-next {
+  right: -50px;
+}
 
 .related-courses {
   margin-bottom: 64px;
@@ -17383,7 +17595,7 @@ ul {
   height: auto;
 }
 .related-courses .card .card-content {
-  padding: 24px 40px 40px 15px;
+  padding: 17px 20px 20px !important;
 }
 
 .blue-muted-badge {

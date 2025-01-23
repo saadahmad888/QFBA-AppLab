@@ -9,11 +9,21 @@
 }
 .left-content{
     max-width: 829px;
+    @include media-breakpoint-down(xxl){
+        max-width: 60%;
+    }
+    @include media-breakpoint-down(xl){
+        max-width: 100%;
+    }
     overflow-y: auto;
     padding-right: 18px;
 }
 .right-content{
     max-width: 586px;
+    @include media-breakpoint-down(xl){
+        margin: 0 auto;
+        position: unset;
+    }
     position: absolute;
     top: 20px;
     right: 0;
@@ -21,6 +31,14 @@
         position: sticky;
         background-color: #FAFAFC;
         width: 542px;
+        @include media-breakpoint-down(xxl){
+            width: 500px;
+            padding: 20px;
+            margin-right: 24px;
+        }
+        @include media-breakpoint-down(xl){
+            height: 762px;
+        }
         height: 732px;
         &.small-form{
             height: 540px;
@@ -44,6 +62,21 @@
             .date-time{
                 img{
                     margin-inline-end: 8px;
+                }
+            }
+            .appointment-btns{
+                .outline-btns{
+                    column-gap: 8px;
+                    img{
+                        margin-inline-end: 10px;
+                    }
+                }
+                .secondary-btn{
+                    height: 57px;
+                    font-weight: 600;
+                    img{
+                        margin-inline-start: 16px;
+                    }
                 }
             }
         }
@@ -71,8 +104,10 @@
     font-size: 18px;
     font-weight: 400;
     line-height: 30px;
+    &.fs--m{
+        font-weight: 500;
+    }
     &.fs-sm{
-        font-size: 16px;
         font-weight: 300;
     }
     &.fs--white{
@@ -95,6 +130,11 @@
 }
 .open-calendar-details{
     position: relative;
+    margin-bottom: 160px;
+    overflow: hidden;
+    @include media-breakpoint-down(lg){
+        margin-bottom: 60px;
+    }
 }
 .professional-banker{
     background-color: $primary;
@@ -102,10 +142,22 @@
     padding: 44px;
     .banker-details{
         max-width: 774px;
+        @include media-breakpoint-down(xxl){
+            max-width: 60%;
+        }
+        @include media-breakpoint-down(xl){
+            max-width: 100%;
+        }
     }
     .content-details{
         display: flex;
         column-gap: 8px;
+        @include media-breakpoint-down(md){
+            flex-wrap: wrap;
+            span{
+                margin-bottom: 10px;
+            }
+        }
     }
 }
 //course informatiion
@@ -130,15 +182,24 @@
     border-radius: 12px;
     .target-content{
         display: flex;
-        column-gap: 8px;
+        gap: 8px;
         margin-top: 32px;
+        @include media-breakpoint-down(sm){
+            flex-direction: column;
+        }
         .accounts, .finance{
             background-color: $secondary;
             width: 50%;
+            @include media-breakpoint-down(sm){
+                width: 100%;
+            }
             padding: 16px 0;
             border-radius: 6px;
             ul li{
                 font-size: 16px;
+                @include media-breakpoint-down(md){
+                    font-size: 14px;
+                }
                 font-weight: 300;
                 color: $white;
                 list-style: disc;
@@ -204,6 +265,9 @@
             color: $white;
             font-size: 18px;
             font-weight: 400;
+            @include media-breakpoint-down(md){
+                font-size: 16px;
+            }
         }
         hr{
             color: #f4f5f9;
@@ -219,6 +283,9 @@
             p{
                 font-size: 16px;
                 font-weight: 300;
+                @include media-breakpoint-down(md){
+                    font-size: 14px;
+                }
                 span{
                     font-weight: 500;
                     padding-inline-start: 8px;
@@ -230,6 +297,9 @@
                 color: $white;
                 font-size: 16px;
                 opacity: 90%;
+                @include media-breakpoint-down(md){
+                    font-size: 14px;
+                }
                 span{
                     opacity: 100%;
                     font-weight: 500;
@@ -239,6 +309,12 @@
                 h3{
                     color: #F5F5EF;
                     font-size: 23px;
+                    @include media-breakpoint-down(lg){
+                        font-size: 18px;
+                    }
+                    @include media-breakpoint-down(md){
+                        font-size: 16px;
+                    }
                     font-weight: 600;
                     span{
                         font-weight: 500;
@@ -254,11 +330,23 @@
     ul li{
         margin-inline-end: 40px;
     }
+    @include media-breakpoint-down(xl){
+        .check-items{
+            display: flex;
+            flex-wrap: wrap;
+            li{
+                margin-bottom: 10px;
+            }
+        }
+    }
     .accordion{
         background-color: #F9FAFA;
         padding: 32px;
         border-radius: 12px;
         margin: 64px 0;
+        @include media-breakpoint-down(lg){
+            margin: 32px 0;
+        }
         .accordion-header{
             background-color: #F5F6F9;
             border-radius: 12px;
@@ -290,13 +378,17 @@
             cursor: pointer;
             background: none;
             border: none;
-            font-size: 16px;
             transform: rotate(0deg);
             transition: transform 0.5s;
           
             &.open {
               transform: rotate(-180deg);
               transition: transform 0.5s;
+            }
+            .toggle-icon{
+                &::before{
+                    font-size: 17px;
+                }
             }
           }
           
@@ -357,8 +449,90 @@
 //client testimonials section
 .client-testimonials{
     padding: 64px 0;
+    @include media-breakpoint-down(md){
+        padding: 24px 0;
+        // display: flex;
+        // justify-content: center;
+        // align-items: center;
+        // flex-direction: column;
+    }
+    .client-testimonials-heading{
+        margin-bottom: 32px;
+        @include media-breakpoint-down(md){
+            justify-content: center;
+        }
+    }
+    .video-slider {
+        @include media-breakpoint-down(md){
+            margin: 0 auto;
+        }
+        .video-slide {
+          text-align: center;
+          .video-wrapper {
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+            max-width: 353px;
+            img {
+              width: 100%;
+              border-radius: 10px;
+            }
+            .play-button {
+              position: absolute;
+              width: 36px;
+              height: 36px;
+              top: 50%;
+              left: 50%;
+              transform: translate(-50%, -50%);
+              background: #b8b2b1;
+              border: 1px solid $white;
+              border-radius: 50%;
+              padding: 15px;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              i {
+                color: $orange;
+                font-size: 12px;
+              }
+            }
+          }
+          .video-title {
+            max-width: 353px;
+            margin-top: 10px;
+            font-size: 19px;
+            font-weight: 500;
+            color: #293238;
+          }
+        }
+      
+        .slick-prev,
+        .slick-next {
+          position: absolute;
+          top: 50%;
+          transform: translateY(-50%);
+          background: #fff;
+          border-radius: 50%;
+          width: 40px;
+          height: 40px;
+          z-index: 10;
+          border: none;
+          i {
+            font-size: 20px;
+            color: #333;
+          }
+        }
+      
+        .slick-prev {
+          left: -50px;
+        }
+      
+        .slick-next {
+          right: -50px;
+        }
+      }
 }
-
+  
 // related courses
 .related-courses{
     margin-bottom: 64px;
@@ -372,7 +546,7 @@
             height: auto;
         }
         .card-content{
-            padding: 24px 40px 40px 15px;
+            padding: 17px 20px 20px !important;
         }
     }
 }

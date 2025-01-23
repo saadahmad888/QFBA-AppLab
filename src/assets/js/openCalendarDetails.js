@@ -20,16 +20,27 @@ document.addEventListener("DOMContentLoaded", function () {
   
   //video slider
   $(document).ready(function () {
-    $(".video-slider").slick({
-        slidesToShow: 2,
-        slidesToScroll: 1,
-        dots: false,
-        infinite: true,
-        arrows: true,
-        autoplay: true,
-        autoplaySpeed: 3000,
+    $('.video-slider').slick({
+      slidesToShow: 2,
+      slidesToScroll: 1,
+      arrows: true,
+      autoplay: true,
+      infinite:true,
+      autoplaySpeed: 3000,
+      prevArrow: $('.slick-prev'),
+      nextArrow: $('.slick-next'),
+      responsive: [
+        {
+          breakpoint: 768,
+          settings: {
+            slidesToShow: 1,
+            arrows: false,
+          },
+        },
+      ],
     });
-});
+  });
+  
 
   //related courses
   $(document).ready(function () {
@@ -41,5 +52,14 @@ document.addEventListener("DOMContentLoaded", function () {
         arrows: true,
         autoplay: true,
         autoplaySpeed: 3000,
+        responsive: [
+          {
+            breakpoint: 768,
+            settings: {
+              slidesToShow: 1,
+              arrows: false,
+            },
+          },
+        ],
     });
 });

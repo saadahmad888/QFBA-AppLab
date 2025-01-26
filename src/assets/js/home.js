@@ -671,6 +671,7 @@ var swiper = new Swiper('.swiper-container', {
 
             function autoplayAlternate() {
               const totalSlides = uniSlider.slick('getSlick').slideCount;
+              
         
                 // Move to the next slide based on direction
                 currentIndex += direction;
@@ -679,9 +680,11 @@ var swiper = new Swiper('.swiper-container', {
                 if (currentIndex === totalSlides - 1 || currentIndex === 0) {
                   direction *= -1;
                 }
+
         
                   // Go to the calculated slide
                   uniSlider.slick('slickGoTo', currentIndex);
+                 
             }
         
                 // Set up an interval for autoplay
@@ -690,66 +693,84 @@ var swiper = new Swiper('.swiper-container', {
         
                 }
 
-              var swiperpartner = new Swiper(".sponser-logo-wrapper .myPartnerabout", {
-                direction:'vertical',
-                slidesPerView:3,
-                slidesPerGroup:3,
-                speed:3000,
-                autoplay:true,
-                pagination: {
-                    el: ".swiper-pagination",
-                },
-              });
-                // Custom Autoplay Logic for Back-and-Forth Motion
-                let reverse = false; // Direction flag
             
                
+              var sliderpartner = $(".sponser-logo-wrapper .myPartnerabout");
+                  sliderpartner.slick({
+                    vertical:true,
+                    slidesToShow: 3,
+                    slidesToScroll:3,
+                    infinite:true,
+                    autoplay:true,
+                    speed:3000,
+                    responsive:[{
+                      breakpoint:1200,
+                      settings:{
+                        vertical:false
+                      }
+                    },{
+                      breakpoint:480,
+                      settings:{
+                        vertical:false,
+                        slidesToShow: 2,
+                      }
 
-                // Set autoplay interval
-                setInterval(() => {
-                
-                    if (reverse) {
-                      swiperpartner.slidePrev(); // Move to the previous slide
-                    } else {
-                      swiperpartner.slideNext(); // Move to the next slide
                     }
-                    // Change direction at boundaries
-                    if (swiperpartner.isEnd) {
-                        reverse = true; // Reverse direction when reaching the last slide
-                    } else if (swiperpartner.isBeginning) {
-                        reverse = false; // Forward direction when reaching the first slide
-                    }
-                }, 3000); // Adjust the delay as needed
-            
-            
-                var swiperAcademic = new Swiper(".sponser-logo-wrapper .academicabout", {
-                  direction:'vertical',
-                  slidesPerView:3,
-                  slidesPerGroup:3,
-                  speed:3000,
-                  autoplay:true,
-                  pagination: {
-                      el: ".swiper-pagination",
-                  },
-                });
-                // Custom Autoplay Logic for Back-and-Forth Motion
-                let reversee = false; // Direction flag
-            
-                // Set autoplay interval
-                setInterval(() => {
-                    if (reversee) {
-                      swiperAcademic.slideNext(); // Move to the next slide
-                    } else {
-                      swiperAcademic.slidePrev(); // Move to the previous slide
-                    }
-                    // Change direction at boundaries
-                    if (swiperAcademic.isEnd) {
-                        reversee = false; // Reverse direction when reaching the last slide
-                    } else if (swiperAcademic.isBeginning) {
-                        reversee = true; // Forward direction when reaching the first slide
-                    }
-                }, 3000); // Adjust the delay as needed
+                     
+                    ]
+                  });
+               
 
+                var sliderAcademic = $('.academicabout');
+                    sliderAcademic.slick({
+                    vertical:true,
+                    slidesToShow: 3,
+                    slidesToScroll:3,
+                    infinite:true,
+                    autoplay:true,
+                    speed:3000,
+                    responsive:[{
+                      breakpoint:1200,
+                      settings:{
+                        vertical:false
+                      }
+                    },{
+                      breakpoint:480,
+                      settings:{
+                        vertical:false,
+                        slidesToShow: 2,
+                      }
+
+                    }]
+                   
+                    
+                  })
+
+                  let isReversed = false; // Flag to track direction
+                  let counter = 0; // Counter to track slide changes
+                  const numberOfSlides = sliderAcademic.slick('getSlick').slideCount; // Total number of slides
+
+                  // Function to move sliders
+                  const moveSliders = () => {
+                    if (!isReversed) {
+                      sliderpartner.slick("slickNext"); // Move down
+                      sliderAcademic.slick("slickPrev"); // Move up
+                    } else {
+                      sliderpartner.slick("slickPrev"); // Move up
+                      sliderAcademic.slick("slickNext"); // Move down
+                    }
+
+                    counter++; // Increment the counter
+
+                    // Reverse direction after 9 slides
+                    if (counter === numberOfSlides) {
+                      isReversed = !isReversed; // Toggle direction
+                      counter = 0; // Reset counter
+                    }
+                  };
+
+                  // Set interval to autoplay sliders
+                  setInterval(moveSliders, 2000); 
 
 
 

@@ -14025,7 +14025,7 @@ header .header-content .nav-toggler i {
   background-color: #fff;
   border-radius: 24px;
   max-width: 466px;
-  height: 523px;
+  height: auto;
 }
 .upcoming-events .events-list .event-item .label {
   position: absolute;
@@ -14064,11 +14064,12 @@ header .header-content .nav-toggler i {
 .upcoming-events .events-list .event-item .event-content .date-and-time img {
   margin-inline-end: 8px;
 }
-.upcoming-events .events-list .event-item .event-content .secondary-btn {
+.upcoming-events .events-list .event-item .event-content s .secondary-btn {
   margin-inline-start: 8px;
 }
 .upcoming-events .events-list .event-item .event-content .event-btns {
   display: flex;
+  column-gap: 8px;
 }
 .upcoming-events .events-list .event-item .event-content .event-btns a {
   font-size: 16px;
@@ -14116,7 +14117,7 @@ header .header-content .nav-toggler i {
     padding: 10px 0 !important;
   }
 }
-@media (max-width: 575.98px) {
+@media (max-width: 767.98px) {
   .about-qfba {
     margin: 0;
   }
@@ -14180,6 +14181,11 @@ header .header-content .nav-toggler i {
 .about-qfba .sponsers .all-sponsers-logo .sponser-logo {
   padding: 50px 0;
   border-radius: 20px;
+}
+@media (max-width: 991.98px) {
+  .about-qfba .sponsers {
+    padding: 40px 0 0 0;
+  }
 }
 .about-qfba .about-content {
   padding: 40px 0;
@@ -14267,10 +14273,10 @@ header .header-content .nav-toggler i {
 
 .sponser-logo-wrapper .myPartnerabout, .sponser-logo-wrapper .academicabout {
   width: 100%;
-  height: 560px;
+  height: auto;
 }
 
-.sponser-logo-wrapper .myPartnerabout .swiper-slide, .sponser-logo-wrapper .academicabout .swiper-slide {
+.sponser-logo-wrapper .myPartnerabout .partner-slide, .sponser-logo-wrapper .academicabout .academic-slide {
   text-align: center;
   font-size: 18px;
   background: #fff;
@@ -14279,20 +14285,17 @@ header .header-content .nav-toggler i {
   align-items: center;
   height: 180px !important;
 }
+@media (max-width: 767.98px) {
+  .sponser-logo-wrapper .myPartnerabout .partner-slide, .sponser-logo-wrapper .academicabout .academic-slide {
+    height: 60px !important;
+  }
+}
 
-.sponser-logo-wrapper .myPartnerabout .swiper-slide img, .sponser-logo-wrapper .academicabout .swiper-slide img {
+.sponser-logo-wrapper .myPartnerabout .partner-slide img, .sponser-logo-wrapper .academicabout .academic-slide img {
   display: block;
-  width: 100%;
+  width: 85%;
   height: 180px;
   object-fit: contain;
-}
-
-.sponser-logo-wrapper .myPartnerabout .swiper-pagination, .sponser-logo-wrapper .academicabout .swiper-pagination {
-  display: none;
-}
-
-.sponser-logo-wrapper .swiper-pagination-bullet {
-  display: none !important;
 }
 
 .h2 {
@@ -16017,7 +16020,7 @@ header .header-content .nav-toggler i {
   background-color: #fff;
   border-radius: 24px;
   max-width: 466px;
-  height: 523px;
+  height: auto;
 }
 .upcoming-events .events-list .event-item .label {
   position: absolute;
@@ -16056,11 +16059,12 @@ header .header-content .nav-toggler i {
 .upcoming-events .events-list .event-item .event-content .date-and-time img {
   margin-inline-end: 8px;
 }
-.upcoming-events .events-list .event-item .event-content .secondary-btn {
+.upcoming-events .events-list .event-item .event-content s .secondary-btn {
   margin-inline-start: 8px;
 }
 .upcoming-events .events-list .event-item .event-content .event-btns {
   display: flex;
+  column-gap: 8px;
 }
 .upcoming-events .events-list .event-item .event-content .event-btns a {
   font-size: 16px;
@@ -16108,7 +16112,7 @@ header .header-content .nav-toggler i {
     padding: 10px 0 !important;
   }
 }
-@media (max-width: 575.98px) {
+@media (max-width: 767.98px) {
   .about-qfba {
     margin: 0;
   }
@@ -16172,6 +16176,11 @@ header .header-content .nav-toggler i {
 .about-qfba .sponsers .all-sponsers-logo .sponser-logo {
   padding: 50px 0;
   border-radius: 20px;
+}
+@media (max-width: 991.98px) {
+  .about-qfba .sponsers {
+    padding: 40px 0 0 0;
+  }
 }
 .about-qfba .about-content {
   padding: 40px 0;
@@ -16259,10 +16268,10 @@ header .header-content .nav-toggler i {
 
 .sponser-logo-wrapper .myPartnerabout, .sponser-logo-wrapper .academicabout {
   width: 100%;
-  height: 560px;
+  height: auto;
 }
 
-.sponser-logo-wrapper .myPartnerabout .swiper-slide, .sponser-logo-wrapper .academicabout .swiper-slide {
+.sponser-logo-wrapper .myPartnerabout .partner-slide, .sponser-logo-wrapper .academicabout .academic-slide {
   text-align: center;
   font-size: 18px;
   background: #fff;
@@ -16271,20 +16280,17 @@ header .header-content .nav-toggler i {
   align-items: center;
   height: 180px !important;
 }
+@media (max-width: 767.98px) {
+  .sponser-logo-wrapper .myPartnerabout .partner-slide, .sponser-logo-wrapper .academicabout .academic-slide {
+    height: 60px !important;
+  }
+}
 
-.sponser-logo-wrapper .myPartnerabout .swiper-slide img, .sponser-logo-wrapper .academicabout .swiper-slide img {
+.sponser-logo-wrapper .myPartnerabout .partner-slide img, .sponser-logo-wrapper .academicabout .academic-slide img {
   display: block;
-  width: 100%;
+  width: 85%;
   height: 180px;
   object-fit: contain;
-}
-
-.sponser-logo-wrapper .myPartnerabout .swiper-pagination, .sponser-logo-wrapper .academicabout .swiper-pagination {
-  display: none;
-}
-
-.sponser-logo-wrapper .swiper-pagination-bullet {
-  display: none !important;
 }
 
 .bread-crumb {

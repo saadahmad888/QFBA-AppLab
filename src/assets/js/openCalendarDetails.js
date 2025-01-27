@@ -92,21 +92,24 @@ document.addEventListener("DOMContentLoaded", function () {
 //video popup
 document.addEventListener("DOMContentLoaded", function () {
   var videoModal = document.getElementById("videoModal");
-  var videoFrame = document.getElementById("videoFrame");
+  var videoPlayer = document.getElementById("videoPlayer");
   var videoTitle = document.getElementById("videoModalLabel");
 
   document.querySelectorAll(".video-slide").forEach(function (slide) {
-    slide.addEventListener("click", function () {
-      var videoSrc = slide.querySelector(".video-wrapper").getAttribute("data-video");
-      var titleText = slide.querySelector(".video-title").innerText; // Get video title
+      slide.addEventListener("click", function () {
+          var videoSrc = slide.querySelector(".video-wrapper").getAttribute("data-video");
+          var titleText = slide.querySelector(".video-title").innerText;
 
-      videoFrame.src = videoSrc + "?autoplay=1"; 
-      videoTitle.innerText = titleText; // Update modal title
-    });
+          videoPlayer.src = videoSrc;
+          videoPlayer.play();
+          videoTitle.innerText = titleText;
+      });
   });
 
   videoModal.addEventListener("hidden.bs.modal", function () {
-    videoFrame.src = ""; // Stop video when modal closes
+      videoPlayer.pause();
+      videoPlayer.src = "";
   });
 });
+
 

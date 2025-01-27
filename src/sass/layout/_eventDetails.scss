@@ -1,0 +1,184 @@
+.event-details-page{
+    .fs-white{
+        font-size: 40px;
+        font-weight: 400;
+        @include media-breakpoint-down(xl){
+            font-size: 32px;
+        }
+    }
+    .fs-secondary{
+        font-size: 32px;
+        font-weight: 400;
+        @include media-breakpoint-down(xl){
+            font-size: 28px;
+        }
+    }
+    .p{
+        color: #919396;
+        line-height: 30px;
+    }
+    .virtual-event{
+        background-color: $primary;
+        background-image: url("../../assets/images/counting-bg.png");
+        background-repeat: no-repeat;
+        background-size: inherit;
+        padding: 66px 0;
+        .h2{
+            max-width: 829px;
+            @include media-breakpoint-down(xxl){
+                max-width: 700px;
+            }
+            @include media-breakpoint-down(xl){
+                max-width: 525px;
+            }
+        }
+    }
+
+    .main-content{
+        display: flex;
+        position: relative;
+        @include media-breakpoint-down(lg){
+            flex-direction: column-reverse;
+        }
+        .left-content{
+            max-width: 829px;
+            @include media-breakpoint-down(lg){
+                max-width: 100%;
+            }
+            .about-event{
+                padding: 30px 0 40px 0;
+            }
+            //event details
+            .event-details{
+                margin-bottom: 50px;
+                .event-details-content{
+                    .content-data{
+                        background-color: $secondary;
+                        border-radius: 8px;
+                        padding: 59px 86px;
+                        @include media-breakpoint-down(lg){
+                            padding: 29px 20px;
+                        }
+                        .event-wrapper{
+                            margin-bottom: 28px;
+                            @include media-breakpoint-down(xl){
+                                flex-direction: column;
+                                justify-content: start;
+                                margin-bottom: 0;
+                            }
+                            .event-type, .mode{
+                                width: 55%;
+                            }
+                            @include media-breakpoint-down(xl){
+                                .event-item{
+                                    width: 100%;
+                                    margin-bottom: 12px;
+                                }
+                            }
+                        }
+                        .event-text{
+                            font-size: 18px;
+                            font-weight: 400;
+                            color: $white;
+                            margin-inline-start: 10px;
+                        }
+                    }
+                }
+            }
+        }
+        .right-content{
+            max-width: 586px;
+            margin-top: -165px;
+            @include media-breakpoint-down(lg){
+                margin-top: 0;
+                max-width: 100%;
+            }
+            .buy-now-form{
+                @include media-breakpoint-down(lg){
+                    width: 100%;
+                }
+                @media (max-width: 480px){
+                    height: auto;
+                }
+                .form-content{
+                    .other-timings.form-schedule{
+                        margin: 14px 0 32px 0;
+                        .other-timings-content.bg-light-dark{
+                            padding: 26px 14px;
+                            border: 1px solid #BBBEC414;
+                            .schedule{
+                                .date-time{
+                                    margin-bottom: 15px;
+                                    .form-text{
+                                        font-size: 18px;
+                                        font-weight: 500;
+                                        color: #161A1D;
+                                        margin-inline-start: 11px;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    .appointment-btns{
+                        .outline-btns{
+                            @include media-breakpoint-down(sm){
+                                flex-direction: column;
+                                a{
+                                    width: 100% !important;
+                                    margin-bottom: 10px;
+                                }
+                            }
+                        }
+                    }
+                }
+                @include media-breakpoint-down(xl){
+                    margin-right: 0;
+                }
+                .share-news {
+                    position: absolute;
+                    right: 50px;
+                    top: 056px;
+                    width: 69px;
+                    height: 40px;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    border-radius: 22px;
+                    background: rgba(255, 254, 254, 0.66);
+                }
+            }
+        }
+    }
+    .event-location{
+        padding: 50px 0 40px 0;
+    }
+
+    .more-events{
+        margin-bottom: 190px;
+        @include media-breakpoint-down(lg){
+            margin-bottom: 100px;
+        }
+        @include media-breakpoint-down(md){
+            margin-bottom: 50px;
+        }
+        .upcoming-events{
+            background: none;
+            padding: 0;
+        }
+        .see-all a {
+            font-size: 22px;
+            font-weight: 500;
+            color: $orange;
+            text-decoration: underline;
+            margin-inline-end: 37px;
+
+            @include media-breakpoint-down(lg) {
+                font-size: 16px;
+            }
+
+            @include media-breakpoint-down(md) {
+                font-size: 14px;
+            }
+        }
+    }
+}

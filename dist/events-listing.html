@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;display=swap">
+    </noscript>
+    <link rel="stylesheet" href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');">
+    <noscript>
+      <link rel="stylesheet" href="assets/_css/app.css">
+    </noscript>
+    <title>QFBA | Events Listing</title>
+  </head>
+  <body>
+    <header class="container-header">
+      <div class="header-content d-flex justify-content-start align-items-start align-items-lg-center d-flex flex-column flex-lg-row">
+        <div class="logo"><a href="#"> <img class="img-fulid" src="assets/images/QFBA-logo.svg" alt="logo"></a></div>
+        <div class="search-user d-flex flex-column flex-lg-row">    
+          <div class="search-bar">
+            <div class="search-input-wrapper position-relative">
+              <div class="search-content">
+                <div class="search-icon round-blue-btn"><img src="assets/images/searchIcon.png" alt="" srcset=""></div>
+                <input class="search-input" type="text" placeholder="What are you searching for?">
+              </div>
+            </div>
+          </div>
+          <div class="users">
+            <ul class="list-unstyled d-flex justify-content-between align-items-center"> 
+              <li class="lang-switcher"><a class="lang-ar round-blue-btn visible" href="#"> <img class="img-fulid" src="assets/images/Ain.svg" alt="Ain"></a><a class="lang-en round-blue-btn d-none" href="#">En </a></li>
+              <li class="flex-shrink-0 dropdown font-sizing"> <a class="font-close accessibility round-blue-btn dropdown-toggle" href="#" data-bs-toggle="dropdown"><img src="assets/images/font-select-closed.svg" alt="font-close"></a><a class="font-open d-none accessibility round-blue-btn dropdown-toggle" href="#" data-bs-toggle="dropdown"><img src="assets/images/font-select-open.svg" alt="font-open"></a>
+                <div class="dropdown-menu text-small font-sizes">
+                  <div class="d-flex justify-content-center align-items-center"> <a class="font-minus" href="#"><img src="assets/images/font-minus.svg" alt="font-minus"></a><a href="#"><img src="assets/images/font-plus.svg" alt="font-plus"></a></div>
+                  <div class="d-flex justify-content-center align-items-center"><a href="#"><img src="assets/images/font-refresh.svg" alt="font-refresh"></a></div>
+                </div>
+              </li>
+              <li class="flex-shrink-0 dropdown"><a class="d-flex align-items-center link-dark text-decoration-none dropdown-toggle" href="#" id="dropdownUser2" data-bs-toggle="dropdown"><img src="assets/images/user-profile.png" alt="user-profile"><i class="fa fa-angle-down toggle-icon"></i></a>
+                <div class="dropdown-menu text-small shadow register-user" area-labelledby="dropdownUser2">
+                  <div>
+                    <div class="dropdown-header d-flex justify-content-between align-items-center p-0"><img class="logo" src="assets/images/logo.svg" alt="Logo"><a class="text-dark" href="#"> <i class="fa fa-times close-icon cursor-pointer" id="closeDropdown"></i></a></div>
+                  </div>
+                  <div class="register-form">
+                    <h6 class="register-heading">
+                       Welcome !</h6><span class="register-content">
+                       Please login back with your credentials.</span>
+                    <div class="register-inputs">
+                      <div class="name-input">
+                        <div class="name-input-wrapper position-relative">
+                          <div class="name-content">
+                            <div class="name-icon"><i class="fa-regular fa-user"></i></div>
+                            <input class="name-input" type="text" placeholder="Type your name">
+                          </div>
+                        </div>
+                      </div>
+                      <div class="name-input">
+                        <div class="name-input-wrapper position-relative">
+                          <div class="name-content">
+                            <div class="name-icon"><i class="fa-regular fa-envelope"></i></div>
+                            <input class="name-input" type="text" placeholder="Email">
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div>
+                      <button class="secondary-btn w-100" type="button">Register</button>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="accordion w-100 d-lg-none" id="accordionExample">
+          <div class="accordion-item">
+            <h2 class="accordion-header"><a class="accordion-button" href="#">About Us</a></h2>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">Training</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseTwo" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open calendar programmes</a><a href="#"> National development programmes</a><a href="#"> Custom programmes</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">Northumbria University</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseThree" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open calendar programmes</a><a href="#"> National development programmes</a><a href="#"> Custom programmes</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">Media center</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseFour" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open calendar programmes</a><a href="#"> National development programmes</a><a href="#"> Custom programmes</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><a class="accordion-button collapsed" href="#">Contact us</a></h2>
+          </div>
+        </div>
+      </div>
+      <button class="nav-toggler round-blue-btn d-lg-none position-absolute"><i class="fa-solid fa-bars text-white"></i></button>
+    </header>
+    <div class="sub-header">
+      <ul> 
+        <li class="outerLi"> <a href="#">About us</a></li>
+        <li class="outerLi"> <a href="#" id="dropdownLink">Training <i class="fa fa-angle-down light-arrow"> </i></a>
+          <div class="dropdown-menu dropdown-menu-end">
+            <ul>
+              <li> <a href="open-calendar.html">Open Calendar programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
+              <li> <a href="#">National Development programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
+              <li> <a href="#">Custom programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="outerLi"> <a href="#">Northumbria University<i class="fa fa-angle-down light-arrow"></i></a></li>
+        <li class="outerLi"> <a href="#">Media center <i class="fa fa-angle-down light-arrow"></i></a></li>
+        <li class="outerLi"> <a href="#">Contact us</a></li>
+      </ul>
+    </div>
+    <div class="main"> 
+      <div class="container">
+        <div class="bread-crumb">
+          <ul> 
+            <li class="enable"> <a href="/"> <img class="img-fluid" src="assets/images/home-icon.svg" alt="home">Home              </a></li>
+            <li class="disable">
+               | Media center     </li>
+          </ul>
+        </div>
+      </div>
+      <section>
+        <div class="all-events">                 
+          <div class="container">
+            <div class="all-events-heading d-flex align-items-center justify-content-between"> 
+              <h2 class="h2 fs-secondary mb-0">
+                 All Events</h2>
+              <div class="reset-btn"><a href="#"> <img class="img-fluid" src="assets/images/reset-icon.svg" alt="reset-icon">Reset Filter</a></div>
+            </div>
+            <div class="all-events-content"> 
+              <div class="tabs d-flex align-items-center justify-content-between"> 
+                <div class="name-input search">
+                  <div class="name-input-wrapper position-relative">
+                    <div class="name-content">
+                      <div class="name-icon filters-icon"><img src="assets/images/search-icon.svg" alt="search"></div>
+                      <input class="name-input mb-0" type="text" placeholder="Searching events by keyword !">
+                    </div>
+                  </div>
+                </div>
+                <ul class="nav nav-pills" id="pills-tab" role="tablist"> 
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="pills-all-tab" data-bs-toggle="pill" data-bs-target="#pills-all" type="button" role="tab" aria-controls="pills-all" aria-selected="true"> 
+                      <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" viewbox="0 0 25 24" fill="none">
+                        <path d="M15.75 12H10.75" stroke="#23408E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M15.75 8H10.75" stroke="#23408E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M19.75 17V5C19.75 4.46957 19.5393 3.96086 19.1642 3.58579C18.7891 3.21071 18.2804 3 17.75 3H4.75" stroke="#23408E" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M8.75 21H20.75C21.2804 21 21.7891 20.7893 22.1642 20.4142C22.5393 20.0391 22.75 19.5304 22.75 19V18C22.75 17.7348 22.6446 17.4804 22.4571 17.2929C22.2696 17.1054 22.0152 17 21.75 17H11.75C11.4848 17 11.2304 17.1054 11.0429 17.2929C10.8554 17.4804 10.75 17.7348 10.75 18V19C10.75 19.5304 10.5393 20.0391 10.1642 20.4142C9.78914 20.7893 9.28043 21 8.75 21ZM8.75 21C8.21957 21 7.71086 20.7893 7.33579 20.4142C6.96071 20.0391 6.75 19.5304 6.75 19V5C6.75 4.46957 6.53929 3.96086 6.16421 3.58579C5.78914 3.21071 5.28043 3 4.75 3C4.21957 3 3.71086 3.21071 3.33579 3.58579C2.96071 3.96086 2.75 4.46957 2.75 5V7C2.75 7.26522 2.85536 7.51957 3.04289 7.70711C3.23043 7.89464 3.48478 8 3.75 8H6.75" stroke="#23408E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </svg>All Events
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pills-upcoming-tab" data-bs-toggle="pill" data-bs-target="#pills-upcoming" type="button" role="tab" aria-controls="pills-upcoming" aria-selected="false">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" viewbox="0 0 25 24" fill="none">
+                        <path d="M19.75 3H5.75C4.64543 3 3.75 3.89543 3.75 5V19C3.75 20.1046 4.64543 21 5.75 21H19.75C20.8546 21 21.75 20.1046 21.75 19V5C21.75 3.89543 20.8546 3 19.75 3Z" stroke="#23408E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M7.75 7V17" stroke="#23408E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M11.75 7V17" stroke="#23408E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M15.75 7L17.75 17" stroke="#23408E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </svg>Upcoming
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pills-past-tab" data-bs-toggle="pill" data-bs-target="#pills-past" type="button" role="tab" aria-controls="pills-past" aria-selected="false"> 
+                      <svg xmlns="http://www.w3.org/2000/svg" width="23" height="23" viewbox="0 0 23 23" fill="none">
+                        <path d="M8.08594 2.33594V6.0026" stroke="#23408E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M15.4141 2.33594V6.0026" stroke="#23408E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M18.1667 4.16406H5.33333C4.32081 4.16406 3.5 4.98487 3.5 5.9974V18.8307C3.5 19.8433 4.32081 20.6641 5.33333 20.6641H18.1667C19.1792 20.6641 20 19.8433 20 18.8307V5.9974C20 4.98487 19.1792 4.16406 18.1667 4.16406Z" stroke="#23408E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M3.5 9.66406H20" stroke="#23408E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M8.08594 13.3359H8.09594" stroke="#23408E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M11.75 13.3359H11.76" stroke="#23408E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M15.4141 13.3359H15.4241" stroke="#23408E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M8.08594 17H8.09594" stroke="#23408E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M11.75 17H11.76" stroke="#23408E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        <path d="M15.4141 17H15.4241" stroke="#23408E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </svg>Past
+                    </button>
+                  </li>
+                </ul>
+              </div>
+              <div class="tab-content" id="pills-tabContent">
+                <div class="tab-pane fade show active upcoming-events" id="pills-all" role="tabpanel" aria-labelledby="pills-all-tab">
+                  <div class="events-list"> 
+                    <div class="event-item"> <img class="img-fluid" src="assets/images/event1.png" alt="events">
+                      <div class="upcoming-label">
+                         UPCOMING</div>
+                      <div class="label"> 
+                        <div class="nu-label">
+                           NU</div>
+                      </div>
+                      <div class="event-content">    
+                        <h3 class="h3 fs-dark1">
+                           IF Qatar Dialogues 2023 Review </h3>
+                        <p class="mb-0">
+                           Doha, Qatar </p>
+                        <div class="date-and-time d-flex align-items-center">
+                          <div class="date d-flex align-items-center"> <img src="assets/images/calendar.svg" alt="calendar">
+                            <h6 class="mb-0">
+                               02/11/2024</h6>
+                          </div>
+                          <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                            <h6 class="mb-0">
+                               09:00 - 16:00</h6>
+                          </div>
+                        </div>
+                        <div class="event-btns"><a class="primary-btn" href="#">View more</a><a class="secondary-btn" href="#">Attend </a></div>
+                      </div>
+                    </div>
+                    <div class="event-item"> <img class="img-fluid" src="assets/images/event2.png" alt="events">
+                      <div class="label"> 
+                        <div class="qfba-label">
+                           QFBA</div>
+                      </div>
+                      <div class="event-content">    
+                        <h3 class="h3 fs-dark1">
+                           Qatar Tourism hosts massive Indian!</h3>
+                        <p class="mb-0">
+                           Doha, Qatar </p>
+                        <div class="date-and-time d-flex align-items-center">
+                          <div class="date d-flex align-items-center"> <img src="assets/images/calendar.svg" alt="calendar">
+                            <h6 class="mb-0">
+                               03/11/2024</h6>
+                          </div>
+                          <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                            <h6 class="mb-0">
+                               09:00 - 16:00</h6>
+                          </div>
+                        </div>
+                        <div class="event-btns"><a class="primary-btn" href="#">View more</a><a class="secondary-btn" href="#">Attend </a></div>
+                      </div>
+                    </div>
+                    <div class="event-item"> <img class="img-fluid" src="assets/images/event1.png" alt="events">
+                      <div class="label"> 
+                        <div class="nu-label">
+                           NU</div>
+                      </div>
+                      <div class="event-content">    
+                        <h3 class="h3 fs-dark1">
+                           IF Qatar Dialogues 2023 Review </h3>
+                        <p class="mb-0">
+                           Doha, Qatar </p>
+                        <div class="date-and-time d-flex align-items-center">
+                          <div class="date d-flex align-items-center"> <img src="assets/images/calendar.svg" alt="calendar">
+                            <h6 class="mb-0">
+                               02/11/2024</h6>
+                          </div>
+                          <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                            <h6 class="mb-0">
+                               09:00 - 16:00</h6>
+                          </div>
+                        </div>
+                        <div class="event-btns"><a class="primary-btn" href="#">View more</a><a class="secondary-btn" href="#">Attend </a></div>
+                      </div>
+                    </div>
+                    <div class="event-item"> <img class="img-fluid" src="assets/images/event2.png" alt="events">
+                      <div class="label"> 
+                        <div class="qfba-label">
+                           QFBA</div>
+                      </div>
+                      <div class="event-content">    
+                        <h3 class="h3 fs-dark1">
+                           Qatar Tourism hosts massive Indian!</h3>
+                        <p class="mb-0">
+                           Doha, Qatar </p>
+                        <div class="date-and-time d-flex align-items-center">
+                          <div class="date d-flex align-items-center"> <img src="assets/images/calendar.svg" alt="calendar">
+                            <h6 class="mb-0">
+                               03/11/2024</h6>
+                          </div>
+                          <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                            <h6 class="mb-0">
+                               09:00 - 16:00</h6>
+                          </div>
+                        </div>
+                        <div class="event-btns"><a class="primary-btn" href="#">View more</a><a class="secondary-btn" href="#">Attend </a></div>
+                      </div>
+                    </div>
+                    <div class="event-item"> <img class="img-fluid" src="assets/images/event1.png" alt="events">
+                      <div class="upcoming-label">
+                         UPCOMING</div>
+                      <div class="label"> 
+                        <div class="nu-label">
+                           NU</div>
+                      </div>
+                      <div class="event-content">    
+                        <h3 class="h3 fs-dark1">
+                           IF Qatar Dialogues 2023 Review </h3>
+                        <p class="mb-0">
+                           Doha, Qatar </p>
+                        <div class="date-and-time d-flex align-items-center">
+                          <div class="date d-flex align-items-center"> <img src="assets/images/calendar.svg" alt="calendar">
+                            <h6 class="mb-0">
+                               02/11/2024</h6>
+                          </div>
+                          <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                            <h6 class="mb-0">
+                               09:00 - 16:00</h6>
+                          </div>
+                        </div>
+                        <div class="event-btns"><a class="primary-btn" href="#">View more</a><a class="secondary-btn" href="#">Attend </a></div>
+                      </div>
+                    </div>
+                    <div class="event-item"> <img class="img-fluid" src="assets/images/event2.png" alt="events">
+                      <div class="label"> 
+                        <div class="qfba-label">
+                           QFBA</div>
+                      </div>
+                      <div class="event-content">    
+                        <h3 class="h3 fs-dark1">
+                           Qatar Tourism hosts massive Indian!</h3>
+                        <p class="mb-0">
+                           Doha, Qatar </p>
+                        <div class="date-and-time d-flex align-items-center">
+                          <div class="date d-flex align-items-center"> <img src="assets/images/calendar.svg" alt="calendar">
+                            <h6 class="mb-0">
+                               03/11/2024</h6>
+                          </div>
+                          <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                            <h6 class="mb-0">
+                               09:00 - 16:00</h6>
+                          </div>
+                        </div>
+                        <div class="event-btns"><a class="primary-btn" href="#">View more</a><a class="secondary-btn" href="#">Attend </a></div>
+                      </div>
+                    </div>
+                    <div class="event-item"> <img class="img-fluid" src="assets/images/event2.png" alt="events">
+                      <div class="label"> 
+                        <div class="nu-label">
+                           NU</div>
+                      </div>
+                      <div class="event-content">    
+                        <h3 class="h3 fs-dark1">
+                           Essex experts secure £500,000 grant </h3>
+                        <p class="mb-0">
+                           Doha, Qatar </p>
+                        <div class="date-and-time d-flex align-items-center">
+                          <div class="date d-flex align-items-center"> <img src="assets/images/calendar.svg" alt="calendar">
+                            <h6 class="mb-0">
+                               04/11/2024</h6>
+                          </div>
+                          <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                            <h6 class="mb-0">
+                               09:00 - 16:00</h6>
+                          </div>
+                        </div>
+                        <div class="event-btns"><a class="primary-btn" href="#">View more</a><a class="secondary-btn" href="#">Attend</a></div>
+                      </div>
+                    </div>
+                    <div class="event-item"> <img class="img-fluid" src="assets/images/event2.png" alt="events">
+                      <div class="label"> 
+                        <div class="nu-label">
+                           NU</div>
+                      </div>
+                      <div class="event-content">    
+                        <h3 class="h3 fs-dark1">
+                           Essex experts secure £500,000 grant </h3>
+                        <p class="mb-0">
+                           Doha, Qatar </p>
+                        <div class="date-and-time d-flex align-items-center">
+                          <div class="date d-flex align-items-center"> <img src="assets/images/calendar.svg" alt="calendar">
+                            <h6 class="mb-0">
+                               04/11/2024</h6>
+                          </div>
+                          <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                            <h6 class="mb-0">
+                               09:00 - 16:00</h6>
+                          </div>
+                        </div>
+                        <div class="event-btns"><a class="primary-btn" href="#">View more</a><a class="secondary-btn" href="#">Attend</a></div>
+                      </div>
+                    </div>
+                    <div class="event-item"> <img class="img-fluid" src="assets/images/event2.png" alt="events">
+                      <div class="label"> 
+                        <div class="nu-label">
+                           NU</div>
+                      </div>
+                      <div class="event-content">    
+                        <h3 class="h3 fs-dark1">
+                           Essex experts secure £500,000 grant </h3>
+                        <p class="mb-0">
+                           Doha, Qatar </p>
+                        <div class="date-and-time d-flex align-items-center">
+                          <div class="date d-flex align-items-center"> <img src="assets/images/calendar.svg" alt="calendar">
+                            <h6 class="mb-0">
+                               04/11/2024</h6>
+                          </div>
+                          <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                            <h6 class="mb-0">
+                               09:00 - 16:00</h6>
+                          </div>
+                        </div>
+                        <div class="event-btns"><a class="primary-btn" href="#">View more</a><a class="secondary-btn" href="#">Attend</a></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="pagination"> <a class="back-btn" href="#"><i class="fa fa-angle-left light-arrow"></i>Back </a><a class="active-number" href="#">1 </a><a class="in-active-number" href="#">2 </a><a class="in-active-number" href="#">3 </a><a class="in-active-number" href="#"><i class="fa-solid fa-ellipsis"></i></a><a class="in-active-number" href="#">5 </a><a class="next-btn" href="#">Next <i class="fa fa-angle-right light-arrow"></i></a></div>
+                </div>
+                <div class="tab-pane fade upcoming-events" id="pills-upcoming" role="tabpanel" aria-labelledby="pills-upcoming-tab">
+                  <div class="events-list"> 
+                    <div class="event-item"> <img class="img-fluid" src="assets/images/event1.png" alt="events">
+                      <div class="upcoming-label">
+                         UPCOMING</div>
+                      <div class="label"> 
+                        <div class="nu-label">
+                           NU</div>
+                      </div>
+                      <div class="event-content">    
+                        <h3 class="h3 fs-dark1">
+                           IF Qatar Dialogues 2023 Review </h3>
+                        <p class="mb-0">
+                           Doha, Qatar </p>
+                        <div class="date-and-time d-flex align-items-center">
+                          <div class="date d-flex align-items-center"> <img src="assets/images/calendar.svg" alt="calendar">
+                            <h6 class="mb-0">
+                               02/11/2024</h6>
+                          </div>
+                          <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                            <h6 class="mb-0">
+                               09:00 - 16:00</h6>
+                          </div>
+                        </div>
+                        <div class="event-btns"><a class="primary-btn" href="#">View more</a><a class="secondary-btn" href="#">Attend </a></div>
+                      </div>
+                    </div>
+                    <div class="event-item"> <img class="img-fluid" src="assets/images/event2.png" alt="events">
+                      <div class="upcoming-label">
+                         UPCOMING</div>
+                      <div class="label"> 
+                        <div class="qfba-label">
+                           QFBA</div>
+                      </div>
+                      <div class="event-content">    
+                        <h3 class="h3 fs-dark1">
+                           Qatar Tourism hosts massive Indian!</h3>
+                        <p class="mb-0">
+                           Doha, Qatar </p>
+                        <div class="date-and-time d-flex align-items-center">
+                          <div class="date d-flex align-items-center"> <img src="assets/images/calendar.svg" alt="calendar">
+                            <h6 class="mb-0">
+                               03/11/2024</h6>
+                          </div>
+                          <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                            <h6 class="mb-0">
+                               09:00 - 16:00</h6>
+                          </div>
+                        </div>
+                        <div class="event-btns"><a class="primary-btn" href="#">View more</a><a class="secondary-btn" href="#">Attend </a></div>
+                      </div>
+                    </div>
+                    <div class="event-item"> <img class="img-fluid" src="assets/images/event1.png" alt="events">
+                      <div class="upcoming-label">
+                         UPCOMING</div>
+                      <div class="label"> 
+                        <div class="nu-label">
+                           NU</div>
+                      </div>
+                      <div class="event-content">    
+                        <h3 class="h3 fs-dark1">
+                           IF Qatar Dialogues 2023 Review </h3>
+                        <p class="mb-0">
+                           Doha, Qatar </p>
+                        <div class="date-and-time d-flex align-items-center">
+                          <div class="date d-flex align-items-center"> <img src="assets/images/calendar.svg" alt="calendar">
+                            <h6 class="mb-0">
+                               02/11/2024</h6>
+                          </div>
+                          <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                            <h6 class="mb-0">
+                               09:00 - 16:00</h6>
+                          </div>
+                        </div>
+                        <div class="event-btns"><a class="primary-btn" href="#">View more</a><a class="secondary-btn" href="#">Attend </a></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="pills-past" role="tabpanel" aria-labelledby="pills-past-tab">
+                  <div class="tab-heading"> 
+                    <h2 class="h2 fs-secondary">
+                       Past Events</h2>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <footer>
+      <div class="footer-content">
+        <div class="container"> 
+          <div class="row"> 
+            <div class="col-lg-5"> 
+              <div class="footer-logo"><img class="mw-100 img-fulid" src="assets/images/white-logo.svg" alt="logo"></div>
+              <div class="social-icons d-flex"> <a class="facebook icon-style" href="#"> <i class="fa-brands fa-facebook"></i></a><a class="twitter icon-style" href="#"> <i class="fa-brands fa-x-twitter"></i></a><a class="instagram icon-style" href="#"> <i class="fa-brands fa-instagram"></i></a><a class="send icon-style" href="#"><i class="fa-solid fa-paper-plane"> </i></a><a class="whatsapp icon-style" href="#"> <i class="fa-brands fa-whatsapp"></i></a></div>
+            </div>
+            <div class="col-lg-7 d-flex justify-content-start justify-content-lg-end">
+              <div class="news-form"> 
+                <h5>
+                   Subscribe to our News letter </h5>
+                <div class="name-input">
+                  <div class="name-input-wrapper position-relative">
+                    <div class="name-content">
+                      <div class="name-icon"><img src="assets/images/footer-form-name-icon.png" alt="" srcset=""></div>
+                      <input class="name-input" type="text" placeholder="Type your name">
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex flex-column flex-sm-row email-phone-gap">
+                  <div class="email-field">
+                    <div class="name-input">
+                      <div class="name-input-wrapper position-relative">
+                        <div class="name-content">
+                          <div class="name-icon"><img src="assets/images/footer-email-icon.png" alt="" srcset=""></div>
+                          <input class="name-input" type="text" placeholder="Email">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="phone-field">
+                    <div class="name-input">
+                      <div class="name-input-wrapper position-relative">
+                        <div class="name-content">
+                          <div class="name-content">
+                            <input class="name-input" id="phone-input" type="tel" placeholder="70960409">
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div><a class="secondary-btn footer-secondary-btn" href="#">Subscribe <img src="assets/images/subscribe-arrow.svg" alt="" srcset=""></a>
+              </div>
+            </div>
+          </div>
+          <div class="row">   
+            <div class="col-lg-5"> 
+              <div class="row quick-links mt-5">
+                <div class="col-sm-6">  
+                  <ul> 
+                    <li> <a class="training" href="#">Training Programs </a></li>
+                    <li> <a href="#">Degree Programs </a></li>
+                    <li> <a href="#">Certification Programs </a></li>
+                    <li> <a href="#">Custom Programs </a></li>
+                    <li> <a href="#">National Development Programs </a></li>
+                    <li> <a href="#">Become a Trainer </a></li>
+                  </ul>
+                </div>
+                <div class="col-sm-6">  
+                  <ul> 
+                    <li> <a class="university" href="#">University Programs </a></li>
+                    <li> <a href="#">Application Process & Timelines </a></li>
+                    <li> <a href="#">Academic studies </a></li>
+                    <li> <a href="#">Educate a student </a></li>
+                    <li> <a href="#">Student facilities </a></li>
+                    <li> <a href="#">Gallery </a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-7 map-content d-flex justify-content-start justify-content-lg-end">
+              <div class="location-details">
+                <h6>
+                   Location Details</h6>
+                <div class="map"> 
+                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14428.618569488202!2d51.473377019582934!3d25.29900793334214!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45dc7bada88783%3A0xd73e7833ae0e2019!2sDoha%20Expy!5e0!3m2!1sen!2sqa!4v1736751551392!5m2!1sen!2sqa" width="100%" height="192" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="sub-footer">    
+      <div class="sub-footer-content container">
+        <p class="mb-0"><span> <img src="assets/images/copyright.png" alt="" srcset=""></span>QFBA - Qatar Finance and Business Academy. All rights reserved</p>
+      </div>
+    </div>
+    <script src="assets/js/vendor/jquery-3.6.3.min.js"></script>
+    <script async src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js" crossorigin="anonymous"></script>
+    <script src="assets/js/header.js"></script>
+    <script src="assets/js/eventsListing.js"></script>
+    <script type="importmap" defer>
+      {
+          "imports": {
+              "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+              "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+          }
+      }
+    </script>
+    <script type="module" defer>
+      import * as bootstrap from 'bootstrap'
+      new bootstrap.Popover(document.getElementById('popoverButton'))
+      
+    </script>
+    <script>
+      $(function(){
+          $('[data-bs-toggle="tooltip"]').tooltip();
+      })
+    </script>
+  </body>
+</html>

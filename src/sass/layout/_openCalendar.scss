@@ -241,6 +241,18 @@ ul{
         }
     }
 }
+//reset btn
+.reset-btn{
+    a{
+        color: $secondary;
+        font-size: 16px;
+        font-weight: 500;
+        text-decoration: underline;
+        img{
+            margin-inline-end: 8px;
+        }
+    }
+}
 //training programs section
 .training-programs{
     padding: 64px 0;
@@ -249,17 +261,6 @@ ul{
         justify-content: space-between;
         align-items: center;
         margin-bottom: 32px;
-        .reset-btn{
-            a{
-                color: $secondary;
-                font-size: 16px;
-                font-weight: 500;
-                text-decoration: underline;
-                img{
-                    margin-inline-end: 8px;
-                }
-            }
-        }
     }
     .filters{
         display: flex;
@@ -284,7 +285,7 @@ ul{
             border: transparent !important;
             .name-input-wrapper{
                 .filters-icon{
-                    top: 46% !important;
+                    top: 52% !important;
                     padding-inline-start: 20px;
                 }
             }
@@ -308,11 +309,15 @@ ul{
         .search{
             width: 456px;
             .name-input{
+                background: rgba(239, 242, 255, 0.5);
                 border: 1px solid #EFF2FF80 !important;
             }
         }
         .calendar{
             width: 288px;
+            .name-input{
+                background: rgba(239, 242, 255, 0.5);
+            }
         }
         .frame{
             width: 233px;

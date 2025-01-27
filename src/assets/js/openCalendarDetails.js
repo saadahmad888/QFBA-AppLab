@@ -27,11 +27,22 @@ document.addEventListener("DOMContentLoaded", function () {
       autoplay: true,
       infinite:true,
       autoplaySpeed: 3000,
-      prevArrow: $('.slick-prev'),
-      nextArrow: $('.slick-next'),
       responsive: [
         {
-          breakpoint: 768,
+          breakpoint: 1400,
+          settings:{
+            slidesToShow: 3,
+          }
+        },
+        {
+          breakpoint: 1240,
+          settings:{
+            slidesToShow: 2,
+          }
+
+        },
+        {
+          breakpoint: 850,
           settings: {
             slidesToShow: 1,
             arrows: false,
@@ -54,7 +65,21 @@ document.addEventListener("DOMContentLoaded", function () {
         autoplaySpeed: 3000,
         responsive: [
           {
-            breakpoint: 768,
+            breakpoint: 1400,
+            settings:{
+              slidesToShow: 3,
+            }
+  
+          },
+            {
+          breakpoint: 1240,
+          settings:{
+            slidesToShow: 2,
+          }
+
+        },
+          {
+            breakpoint: 850,
             settings: {
               slidesToShow: 1,
               arrows: false,

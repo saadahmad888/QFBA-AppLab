@@ -1,5 +1,5 @@
 doctype html
-html(lang="en")
+html(lang="en" dir="ltr")
     head
         meta(charset="UTF-8")
         meta(name="viewport", content="width=device-width, initial-scale=1.0")
@@ -665,28 +665,30 @@ html(lang="en")
                                             |Attend 
             section 
                 .container 
-                    
                     .about-qfba 
                         .sponsers
                             h3.h3.fs--2.fs-secondary 
                                 |Sponser's & Partnership
-                            //- .sponser-and-partnership
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/sponser1.png", alt="sponser")
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/sponser2.png", alt="sponser")
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/sponser3.png", alt="sponser")
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/sponser1.png", alt="sponser")
-                            .sponser-logo-wrapper
-                                .all-sponsers-logo.sponsers-logos-left
-                                    .sponser-logo.left(data-animate="down")  
-                                        img(src="assets/images/sponser1.png", alt="sponser")
-                                    .sponser-logo.left(data-animate="down")  
-                                        img(src="assets/images/sponser2.png", alt="sponser")
-                                    .sponser-logo.left(data-animate="down")  
-                                        img(src="assets/images/sponser3.png", alt="sponser")
+                            .sponser-logo-wrapper 
+                                .myPartnerabout
+                                    .partner-slide
+                                        img(src='assets/images/sponser1.png' alt='Slide 1')
+                                    .partner-slide
+                                        img(src='assets/images/sponser2.png' alt='Slide 2')
+                                    .partner-slide
+                                        img(src='assets/images/sponser3.png' alt='Slide 3')
+                                    .partner-slide
+                                        img(src='assets/images/sponser1.png' alt='Slide 1')
+                                    .partner-slide
+                                        img(src='assets/images/sponser2.png' alt='Slide 2')
+                                    .partner-slide
+                                        img(src='assets/images/sponser3.png' alt='Slide 3')
+                                    .partner-slide
+                                        img(src='assets/images/sponser1.png' alt='Slide 1')
+                                    .partner-slide
+                                        img(src='assets/images/sponser2.png' alt='Slide 2')
+                                    .partner-slide
+                                        img(src='assets/images/sponser3.png' alt='Slide 3')
                                     
                         .about-content 
                             h3.h3.fs--2.fs-secondary 
@@ -702,34 +704,31 @@ html(lang="en")
                         .sponsers
                             h3.h3.fs--2.fs-secondary 
                                 |Academic & Partner's
-                            //- .academic-partner
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/doha-bank.png", alt="sponser")
-                               
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/sponser2.png", alt="sponser")
-                               
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/sponser3.png", alt="sponser")
-                               
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/sponser1.png", alt="sponser")
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/sponser2.png", alt="sponser")
-                               
-                            //-     .sponser-logo 
-                            //-         img(src="assets/images/sponser3.png", alt="sponser")
+                            
                             .sponser-logo-wrapper
-                                .all-sponsers-logo.sponsers-logos-right
-                                    .sponser-logo.right(data-animate="up") 
-                                        img(src="assets/images/sponser1.png", alt="sponser")
-                                    .sponser-logo.right(data-animate="up") 
-                                        img(src="assets/images/sponser2.png", alt="sponser")
-                                    .sponser-logo.right(data-animate="up") 
-                                        img(src="assets/images/sponser3.png", alt="sponser")
-                                    
-                  
+                                .academicabout
+                                    .academic-slide
+                                        img(src='assets/images/Doha-bank.png' alt='Slide 1')
+                                    .academic-slide
+                                        img(src='assets/images/sponser2.png' alt='Slide 2')
+                                    .academic-slide
+                                        img(src='assets/images/sponser3.png' alt='Slide 3')
+                                    .academic-slide
+                                        img(src='assets/images/Doha-bank.png' alt='Slide 1')
+                                    .academic-slide
+                                        img(src='assets/images/sponser2.png' alt='Slide 2')
+                                    .academic-slide
+                                        img(src='assets/images/sponser3.png' alt='Slide 3')
+                                    .academic-slide
+                                        img(src='assets/images/Doha-bank.png' alt='Slide 1')
+                                    .academic-slide
+                                        img(src='assets/images/sponser2.png' alt='Slide 2')
+                                    .academic-slide
+                                        img(src='assets/images/sponser3.png' alt='Slide 3')
+                                        
 
+            section 
+                
         include ../partials/_footer
         script(src='assets/js/vendor/jquery-3.6.3.min.js')
         script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
@@ -755,3 +754,4 @@ html(lang="en")
             $(function(){
                 $('[data-bs-toggle="tooltip"]').tooltip();
             })
+

@@ -446,43 +446,45 @@
     }
 }
 
+.hero{
 
-
-
-.slick-next:before {
-    content: "\203A";
-    display: block;
-    font-family: 'FontAwesome';
-    background-color: rgb(255, 255, 255, 0.75);
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    line-height: 33px;
-    font-size: 12px;
-    color: black;
-    position: absolute;
-    top: -5px;
-    left: 8px;
-
+    .slick-next:before {
+        content: "\203A";
+        display: block;
+        font-family: 'FontAwesome';
+        background-color: rgb(255, 255, 255, 0.75);
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        line-height: 33px;
+        font-size: 12px;
+        color: black;
+        position: absolute;
+        top: -5px;
+        left: 8px;
+    
+    }
+    
+    .slick-prev:before {
+        content: "\2039";
+        display: block;
+        font-family: 'FontAwesome';
+        background-color: rgb(255, 255, 255, 0.75);
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        line-height: 33px;
+        font-size: 12px;
+        color: black;
+        position: absolute;
+        top: -5px;
+        right: 10px;
+    
+    
+    }
 }
 
-.slick-prev:before {
-    content: "\2039";
-    display: block;
-    font-family: 'FontAwesome';
-    background-color: rgb(255, 255, 255, 0.75);
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    line-height: 33px;
-    font-size: 12px;
-    color: black;
-    position: absolute;
-    top: -5px;
-    right: 10px;
 
-
-}
 
 
 // explore courses section
@@ -1779,6 +1781,7 @@
                 top: 0;
                 display: flex;
                 justify-content: space-between;
+                align-items: center;
 
                 .share-news {
                     width: 69px;
@@ -1857,8 +1860,6 @@
 }
 
 .pointer{
-
-   
     position: absolute;
     inset-inline-start: 115px;
     inset-block-start: 48%;
@@ -1968,8 +1969,7 @@
             background-color: $white;
             border-radius: 24px;
             max-width: 466px;
-
-            // height: 523px;
+            height: auto;
             .label {
                 position: absolute;
                 top: 24px;
@@ -2011,13 +2011,15 @@
                     img {
                         margin-inline-end: 8px;
                     }
-                }
+                }s
 
                 .secondary-btn {
                     margin-inline-start: 8px;
                 }
 
                 .event-btns {
+                    display: flex;
+                    column-gap: 8px;
                     a {
                         font-size: 16px;
                         font-weight: 300;
@@ -2078,7 +2080,7 @@
         }
     }
 
-    @include media-breakpoint-down(sm){
+    @include media-breakpoint-down(md){
         margin:0;
     }
 
@@ -2135,12 +2137,17 @@
             }
 
             .sponser-logo {
-                padding: 70px 0;
+                padding: 50px 0;
                 border-radius: 20px;
             }
         }
 
         padding: 40px 32px 0 32px;
+
+        @include media-breakpoint-down(lg){
+            padding:40px 0 0 0;
+        }
+
     }
 
     .about-content {
@@ -2241,15 +2248,29 @@
     }
 }
   
-// .swiper-scrollbar-drag:before {
-//     content: '';
-//     background-color: red;
-//     position: relative;
-//     left: -99vw;
-//     top: 0;
-//     position: absolute;
-//     bottom: 0;
-//     height: 100%;
-//     width: 100vw;
-//     z-index: 999;
-// }
+
+
+.sponser-logo-wrapper .myPartnerabout,.sponser-logo-wrapper .academicabout {
+    width: 100%;
+    height: auto;
+  }
+
+  .sponser-logo-wrapper .myPartnerabout  .partner-slide, .sponser-logo-wrapper .academicabout .academic-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 180px !important;
+    @include media-breakpoint-down(md){
+        height:60px !important;
+    }
+  }
+
+  .sponser-logo-wrapper .myPartnerabout  .partner-slide img, .sponser-logo-wrapper .academicabout  .academic-slide img {
+    display: block;
+    width: 85%;
+    height: 180px;
+    object-fit: contain;
+  }

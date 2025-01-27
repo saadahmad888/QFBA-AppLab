@@ -58,6 +58,7 @@ html(lang="en")
                                     span.blue-muted-badge
                                         img.img-fluid(src="assets/images/clock-icon.svg", alt="clock")
                                         |3 Hour session
+                    .page-content-wrapper.d-flex
                         .left-content
                             .course-info 
                                 .course-heading.d-flex.align-items-center 
@@ -246,27 +247,33 @@ html(lang="en")
                                         .video-slider
                                             .video-slide
                                                 .video-wrapper
-                                                    img(src='assets/images/anti-money.jpg' alt='Video Thumbnail 1')
+                                                    img(src='assets/images/video-container.png' alt='Video Thumbnail 1')
                                                     .play-button
                                                         i.fa-solid.fa-play
                                                 h5.video-title Al-Arqam Ibn Abi’l-Arqam
                                             .video-slide
                                                 .video-wrapper
-                                                    img(src='assets/images/anti-money.jpg' alt='Video Thumbnail 1')
+                                                    img(src='assets/images/video-thumbnail-02.png' alt='Video Thumbnail 1')
                                                     .play-button
                                                         i.fa-solid.fa-play
                                                 h5.video-title Abu-Abdullah al-Yamani al-San’ani
                                             .video-slide
                                                 .video-wrapper
-                                                    img(src='assets/images/anti-money.jpg' alt='Video Thumbnail 1')
+                                                    img(src='assets/images/video-container.png' alt='Video Thumbnail 1')
                                                     .play-button
                                                         i.fa-solid.fa-play
                                                 h5.video-title Al-Arqam Ibn Abi’l-Arqam
+                                            .video-slide
+                                                .video-wrapper
+                                                    img(src='assets/images/video-thumbnail-02.png' alt='Video Thumbnail 1')
+                                                    .play-button
+                                                        i.fa-solid.fa-play
+                                                h5.video-title Abu-Abdullah al-Yamani al-San’ani
 
-                                            button.slick-prev(type="button")
-                                                i.fa-solid.fa-chevron-left
-                                            button.slick-next(type="button")
-                                                i.fa-solid.fa-chevron-right
+                                            //- button.slick-prev(type="button")
+                                            //-     i.fa-solid.fa-chevron-left
+                                            //- button.slick-next(type="button")
+                                            //-     i.fa-solid.fa-chevron-right
                                     
                                 .related-courses
                                     .related-courses-heading.d-flex.align-items-center 
@@ -280,8 +287,10 @@ html(lang="en")
                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
                                         div
                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
-
-
+                                        div
+                                            +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        div
+                                            +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
 
 
                         .right-content

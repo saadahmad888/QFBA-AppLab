@@ -7,26 +7,40 @@
         font-size: 15px;
     }
 }
+
+.page-content-wrapper{
+    margin-bottom:160px;
+    column-gap: 18px;
+    @include media-breakpoint-down(xxl){
+        flex-direction: column-reverse;
+        justify-content: center;
+        
+    }
+}
+
 .left-content{
     max-width: 829px;
     @include media-breakpoint-down(xxl){
-        max-width: 60%;
+        max-width: 100%;
+        
     }
     @include media-breakpoint-down(xl){
         max-width: 100%;
     }
-    overflow-y: auto;
-    padding-right: 18px;
+    // overflow-y: auto;
+    // padding-right: 18px;
 }
 .right-content{
     max-width: 586px;
-    @include media-breakpoint-down(xl){
+    margin-top: -26rem;
+    position: sticky;
+    top: 0rem;
+    height: 891px;
+    @include media-breakpoint-down(xxl){
         margin: 0 auto;
         position: unset;
     }
-    position: absolute;
-    top: 20px;
-    right: 0;
+    
     .buy-now-form{
         position: sticky;
         background-color: #FAFAFC;
@@ -34,18 +48,18 @@
         @include media-breakpoint-down(xxl){
             width: 500px;
             padding: 20px;
-            margin-right: 24px;
+            // margin-right: 24px;
         }
         @include media-breakpoint-down(xl){
             height: 762px;
         }
-        height: 732px;
+        height: 875px;
         &.small-form{
             height: 540px;
         }
         border-radius: 12px;
         padding: 32px;
-        margin-right: 44px;
+        // margin-right: 44px;
         .form-img{
             img{
                 border-radius: 8px;
@@ -130,7 +144,7 @@
 }
 .open-calendar-details{
     position: relative;
-    margin-bottom: 160px;
+    margin-bottom: 40px;
     overflow: hidden;
     @include media-breakpoint-down(lg){
         margin-bottom: 60px;
@@ -380,10 +394,16 @@
             border: none;
             transform: rotate(0deg);
             transition: transform 0.5s;
+            .toggle-icon{
+                margin-inline-start:0
+            }
           
             &.open {
+               
+
               transform: rotate(-180deg);
               transition: transform 0.5s;
+              
             }
             .toggle-icon{
                 &::before{
@@ -463,9 +483,49 @@
         }
     }
     .video-slider {
+        padding:0 0 0 40px;
+        .slick-list{
+            max-width: 746px;
+            @include media-breakpoint-down(xxl){
+                max-width: 95%;
+            }
+        }
+        .slick-prev:before {
+            content: "\2039";
+            display: block;
+            font-family: 'FontAwesome';
+            background-color: rgba(248, 245, 245, 1);
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            line-height: 33px;
+            font-size: 12px;
+            color: black;
+            position:absolute;
+            left:25px;
+            top:-22px;
+        }
+        .slick-next:before {
+            content: "\203A";
+            display: block;
+            font-family: 'FontAwesome';
+            background-color: rgba(248, 245, 245, 1);
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            line-height: 33px;
+            font-size: 12px;
+            color: black;
+            position: absolute;
+            top: -22px;
+            right: 25px;
+        
+        }
+
         @include media-breakpoint-down(md){
             margin: 0 auto;
         }
+
         .video-slide {
           text-align: center;
           .video-wrapper {
@@ -506,33 +566,80 @@
           }
         }
       
-        .slick-prev,
-        .slick-next {
-          position: absolute;
-          top: 50%;
-          transform: translateY(-50%);
-          background: #fff;
-          border-radius: 50%;
-          width: 40px;
-          height: 40px;
-          z-index: 10;
-          border: none;
-          i {
-            font-size: 20px;
-            color: #333;
-          }
-        }
+        // .slick-prev,
+        // .slick-next {
+        //   position: absolute;
+        //   top: 50%;
+        //   transform: translateY(-50%);
+        //   background: #fff;
+        //   border-radius: 50%;
+        //   width: 40px;
+        //   height: 40px;
+        //   z-index: 10;
+        //   border: none;
+        //   i {
+        //     font-size: 20px;
+        //     color: #333;
+        //   }
+        // }
       
-        .slick-prev {
-          left: -50px;
-        }
+        // .slick-prev {
+        //   left: -50px;
+        // }
       
-        .slick-next {
-          right: -50px;
-        }
+        // .slick-next {
+        //   right: -50px;
+        // }
       }
 }
-  
+
+.courses-slider{
+    padding-inline-start:40px;  
+    .slick-prev:before {
+        content: "\2039";
+        display: block;
+        font-family: 'FontAwesome';
+        background-color: rgba(248, 245, 245, 1);
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        line-height: 33px;
+        font-size: 12px;
+        color: black;
+        position:absolute;
+        left:25px;
+        top:-41px;
+    }
+    .slick-next:before {
+        content: "\203A";
+        display: block;
+        font-family: 'FontAwesome';
+        background-color: rgba(248, 245, 245, 1);
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        line-height: 33px;
+        font-size: 12px;
+        color: black;
+        position: absolute;
+        top: -41px;
+        right: 23px;
+    
+    }  
+    .slick-list{
+        max-width: 746px;
+        padding-bottom:20px;
+        @include media-breakpoint-down(xxl){
+            max-width: 95%;
+        }
+       
+    }
+    .card{
+     box-shadow: 0px 10px 15px 0px rgb(211 204 204 / 18%);
+    }
+}
+
+
 // related courses
 .related-courses{
     margin-bottom: 64px;
@@ -541,12 +648,12 @@
     }
     .card{
         width: 360px;
-        height: 479px;
+        height: auto;
         .card-image{
             height: auto;
         }
         .card-content{
-            padding: 17px 20px 20px !important;
+            padding: 17px 9px 20px !important;
         }
     }
 }

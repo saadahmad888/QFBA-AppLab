@@ -12692,7 +12692,7 @@ header .header-content .nav-toggler i {
   transition: width 2s linear;
 }
 
-.slick-next:before {
+.hero .slick-next:before {
   content: "›";
   display: block;
   font-family: "FontAwesome";
@@ -12707,8 +12707,7 @@ header .header-content .nav-toggler i {
   top: -5px;
   left: 8px;
 }
-
-.slick-prev:before {
+.hero .slick-prev:before {
   content: "‹";
   display: block;
   font-family: "FontAwesome";
@@ -14687,7 +14686,7 @@ header .header-content .nav-toggler i {
   transition: width 2s linear;
 }
 
-.slick-next:before {
+.hero .slick-next:before {
   content: "›";
   display: block;
   font-family: "FontAwesome";
@@ -14702,8 +14701,7 @@ header .header-content .nav-toggler i {
   top: -5px;
   left: 8px;
 }
-
-.slick-prev:before {
+.hero .slick-prev:before {
   content: "‹";
   display: block;
   font-family: "FontAwesome";
@@ -17055,14 +17053,23 @@ ul {
   font-size: 15px;
 }
 
+.page-content-wrapper {
+  margin-bottom: 160px;
+  column-gap: 18px;
+}
+@media (max-width: 1399.98px) {
+  .page-content-wrapper {
+    flex-direction: column-reverse;
+    justify-content: center;
+  }
+}
+
 .left-content {
   max-width: 829px;
-  overflow-y: auto;
-  padding-right: 18px;
 }
 @media (max-width: 1399.98px) {
   .left-content {
-    max-width: 60%;
+    max-width: 100%;
   }
 }
 @media (max-width: 1199.98px) {
@@ -17073,11 +17080,12 @@ ul {
 
 .right-content {
   max-width: 586px;
-  position: absolute;
-  top: 20px;
-  right: 0;
+  margin-top: -26rem;
+  position: sticky;
+  top: 0rem;
+  height: 891px;
 }
-@media (max-width: 1199.98px) {
+@media (max-width: 1399.98px) {
   .right-content {
     margin: 0 auto;
     position: unset;
@@ -17087,16 +17095,14 @@ ul {
   position: sticky;
   background-color: #FAFAFC;
   width: 542px;
-  height: 732px;
+  height: 875px;
   border-radius: 12px;
   padding: 32px;
-  margin-right: 44px;
 }
 @media (max-width: 1399.98px) {
   .right-content .buy-now-form {
     width: 500px;
     padding: 20px;
-    margin-right: 24px;
   }
 }
 @media (max-width: 1199.98px) {
@@ -17188,7 +17194,7 @@ ul {
 
 .open-calendar-details {
   position: relative;
-  margin-bottom: 160px;
+  margin-bottom: 40px;
   overflow: hidden;
 }
 @media (max-width: 991.98px) {
@@ -17452,6 +17458,9 @@ ul {
   transform: rotate(0deg);
   transition: transform 0.5s;
 }
+.course-pre-requisite .accordion .arrow .toggle-icon {
+  margin-inline-start: 0;
+}
 .course-pre-requisite .accordion .arrow.open {
   transform: rotate(-180deg);
   transition: transform 0.5s;
@@ -17519,6 +17528,47 @@ ul {
     justify-content: center;
   }
 }
+.client-testimonials .video-slider {
+  padding: 0 0 0 40px;
+}
+.client-testimonials .video-slider .slick-list {
+  max-width: 746px;
+}
+@media (max-width: 1399.98px) {
+  .client-testimonials .video-slider .slick-list {
+    max-width: 95%;
+  }
+}
+.client-testimonials .video-slider .slick-prev:before {
+  content: "‹";
+  display: block;
+  font-family: "FontAwesome";
+  background-color: rgb(248, 245, 245);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  line-height: 33px;
+  font-size: 12px;
+  color: black;
+  position: absolute;
+  left: 25px;
+  top: -22px;
+}
+.client-testimonials .video-slider .slick-next:before {
+  content: "›";
+  display: block;
+  font-family: "FontAwesome";
+  background-color: rgb(248, 245, 245);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  line-height: 33px;
+  font-size: 12px;
+  color: black;
+  position: absolute;
+  top: -22px;
+  right: 25px;
+}
 @media (max-width: 767.98px) {
   .client-testimonials .video-slider {
     margin: 0 auto;
@@ -17563,28 +17613,51 @@ ul {
   font-weight: 500;
   color: #293238;
 }
-.client-testimonials .video-slider .slick-prev,
-.client-testimonials .video-slider .slick-next {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background: #fff;
+
+.courses-slider {
+  padding-inline-start: 40px;
+}
+.courses-slider .slick-prev:before {
+  content: "‹";
+  display: block;
+  font-family: "FontAwesome";
+  background-color: rgb(248, 245, 245);
+  width: 32px;
+  height: 32px;
   border-radius: 50%;
-  width: 40px;
-  height: 40px;
-  z-index: 10;
-  border: none;
+  line-height: 33px;
+  font-size: 12px;
+  color: black;
+  position: absolute;
+  left: 25px;
+  top: -41px;
 }
-.client-testimonials .video-slider .slick-prev i,
-.client-testimonials .video-slider .slick-next i {
-  font-size: 20px;
-  color: #333;
+.courses-slider .slick-next:before {
+  content: "›";
+  display: block;
+  font-family: "FontAwesome";
+  background-color: rgb(248, 245, 245);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  line-height: 33px;
+  font-size: 12px;
+  color: black;
+  position: absolute;
+  top: -41px;
+  right: 23px;
 }
-.client-testimonials .video-slider .slick-prev {
-  left: -50px;
+.courses-slider .slick-list {
+  max-width: 746px;
+  padding-bottom: 20px;
 }
-.client-testimonials .video-slider .slick-next {
-  right: -50px;
+@media (max-width: 1399.98px) {
+  .courses-slider .slick-list {
+    max-width: 95%;
+  }
+}
+.courses-slider .card {
+  box-shadow: 0px 10px 15px 0px rgba(211, 204, 204, 0.18);
 }
 
 .related-courses {
@@ -17595,13 +17668,13 @@ ul {
 }
 .related-courses .card {
   width: 360px;
-  height: 479px;
+  height: auto;
 }
 .related-courses .card .card-image {
   height: auto;
 }
 .related-courses .card .card-content {
-  padding: 17px 20px 20px !important;
+  padding: 17px 9px 20px !important;
 }
 
 .blue-muted-badge {

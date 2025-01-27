@@ -446,43 +446,45 @@
     }
 }
 
+.hero{
 
-
-
-.slick-next:before {
-    content: "\203A";
-    display: block;
-    font-family: 'FontAwesome';
-    background-color: rgb(255, 255, 255, 0.75);
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    line-height: 33px;
-    font-size: 12px;
-    color: black;
-    position: absolute;
-    top: -5px;
-    left: 8px;
-
+    .slick-next:before {
+        content: "\203A";
+        display: block;
+        font-family: 'FontAwesome';
+        background-color: rgb(255, 255, 255, 0.75);
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        line-height: 33px;
+        font-size: 12px;
+        color: black;
+        position: absolute;
+        top: -5px;
+        left: 8px;
+    
+    }
+    
+    .slick-prev:before {
+        content: "\2039";
+        display: block;
+        font-family: 'FontAwesome';
+        background-color: rgb(255, 255, 255, 0.75);
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        line-height: 33px;
+        font-size: 12px;
+        color: black;
+        position: absolute;
+        top: -5px;
+        right: 10px;
+    
+    
+    }
 }
 
-.slick-prev:before {
-    content: "\2039";
-    display: block;
-    font-family: 'FontAwesome';
-    background-color: rgb(255, 255, 255, 0.75);
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    line-height: 33px;
-    font-size: 12px;
-    color: black;
-    position: absolute;
-    top: -5px;
-    right: 10px;
 
-
-}
 
 
 // explore courses section

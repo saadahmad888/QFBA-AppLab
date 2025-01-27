@@ -68,8 +68,12 @@
                 .events-list{
                     flex-wrap: wrap;
                     margin-top: 0;
-                    column-gap: 6px;
+                    column-gap: 15px;
                     row-gap: 52px;
+                    .event-item{
+                        max-width: 460px;
+                        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.1), 0 6px 20px 0 rgba(0, 0, 0, 0.1);
+                    }
                 }
             }
         }

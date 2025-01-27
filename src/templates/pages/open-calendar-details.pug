@@ -246,25 +246,25 @@ html(lang="en")
                                     .client-testimonials-content 
                                         .video-slider
                                             .video-slide
-                                                .video-wrapper
+                                                .video-wrapper(data-bs-toggle="modal" data-bs-target="#videoModal" data-video="assets/videos/client-testimonials-1.mp4")
                                                     img(src='assets/images/video-container.png' alt='Video Thumbnail 1')
                                                     .play-button
                                                         i.fa-solid.fa-play
                                                 h5.video-title Al-Arqam Ibn Abi’l-Arqam
                                             .video-slide
-                                                .video-wrapper
+                                                .video-wrapper(data-bs-toggle="modal" data-bs-target="#videoModal" data-video="assets/videos/client-testimonials-2.mp4")
                                                     img(src='assets/images/video-thumbnail-02.png' alt='Video Thumbnail 1')
                                                     .play-button
                                                         i.fa-solid.fa-play
                                                 h5.video-title Abu-Abdullah al-Yamani al-San’ani
                                             .video-slide
-                                                .video-wrapper
+                                                .video-wrapper(data-bs-toggle="modal" data-bs-target="#videoModal" data-video="assets/videos/client-testimonials-1.mp4")
                                                     img(src='assets/images/video-container.png' alt='Video Thumbnail 1')
                                                     .play-button
                                                         i.fa-solid.fa-play
                                                 h5.video-title Al-Arqam Ibn Abi’l-Arqam
                                             .video-slide
-                                                .video-wrapper
+                                                .video-wrapper(data-bs-toggle="modal" data-bs-target="#videoModal" data-video="assets/videos/client-testimonials-2.mp4")
                                                     img(src='assets/images/video-thumbnail-02.png' alt='Video Thumbnail 1')
                                                     .play-button
                                                         i.fa-solid.fa-play
@@ -295,6 +295,8 @@ html(lang="en")
 
                         .right-content
                             .buy-now-form
+                                a(href="#").share-news     
+                                    img.img-fluid(src="assets/images/share-icon.svg", alt="share")
                                 .form-img 
                                     img.img-fluid(src="assets/images/banker1.jpg", alt="banker")
                                 .form-content 
@@ -339,7 +341,16 @@ html(lang="en")
                                         a(href="#").w-100.secondary-btn.mt-3 Buy now 
                                             img(src="assets/images/arrow-right.svg", alt="right-arrow")
 
-                        
+                // Video Modal
+                .modal.fade(id="videoModal" tabindex="-1" aria-labelledby="videoModalLabel" aria-hidden="true")
+                    .modal-dialog.modal-lg
+                        .modal-content
+                            .modal-header
+                                h5.modal-title(id="videoModalLabel") Playing Video
+                                button.btn-close(data-bs-dismiss="modal" aria-label="Close")
+                            .modal-body
+                                iframe#videoFrame(width="100%" height="400" src="" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen)
+
 
 
         

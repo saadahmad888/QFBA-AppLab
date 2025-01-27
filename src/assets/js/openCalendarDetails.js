@@ -89,3 +89,24 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 });
 
+//video popup
+document.addEventListener("DOMContentLoaded", function () {
+  var videoModal = document.getElementById("videoModal");
+  var videoFrame = document.getElementById("videoFrame");
+  var videoTitle = document.getElementById("videoModalLabel");
+
+  document.querySelectorAll(".video-slide").forEach(function (slide) {
+    slide.addEventListener("click", function () {
+      var videoSrc = slide.querySelector(".video-wrapper").getAttribute("data-video");
+      var titleText = slide.querySelector(".video-title").innerText; // Get video title
+
+      videoFrame.src = videoSrc + "?autoplay=1"; 
+      videoTitle.innerText = titleText; // Update modal title
+    });
+  });
+
+  videoModal.addEventListener("hidden.bs.modal", function () {
+    videoFrame.src = ""; // Stop video when modal closes
+  });
+});
+

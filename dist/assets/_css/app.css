@@ -18130,6 +18130,9 @@ ul {
   max-width: 460px;
   box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.1), 0 6px 20px 0 rgba(0, 0, 0, 0.1);
 }
+.all-events .all-events-content .tab-content .upcoming-events .events-list .event-item .share-news {
+  opacity: 60%;
+}
 
 .upcoming-label {
   position: absolute;
@@ -18339,6 +18342,9 @@ ul {
 .event-details-page .more-events .upcoming-events {
   background: none;
   padding: 0;
+}
+.event-details-page .more-events .upcoming-events .event-item {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.1), 0 6px 20px 0 rgba(0, 0, 0, 0.1);
 }
 
 .pagination {

@@ -1,0 +1,731 @@
+doctype html
+html(lang="en")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        link(rel="preconnect", href="https://fonts.googleapis.com")
+        link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin)
+        link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        
+        noscript
+            link(rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap")
+
+        link(rel="stylesheet", href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        //- link(rel="stylesheet", href="assets/css/app.min.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        noscript
+            link(rel="stylesheet", href="assets/_css/app.css")
+            //- link(rel="stylesheet", href="assets/css/app.min.css")
+        title QFBA | National Development Program Details 
+    body
+        include ../partials/_header
+        .main 
+            .container
+                .bread-crumb
+                    ul 
+                        li.enable 
+                            a(href="/") 
+                                img.img-fluid(src="assets/images/home-icon.svg", alt="home")
+                                |Home              
+                        li.disable  
+                            | | Media center
+                        li.enable
+                            a(href="ndp-listing.html") 
+                                || National Development Program    
+                        li.existing-page
+                            | | Kawader Malia
+                section
+                    .ndp-details
+                        .open-calendar-details
+                            .professional-banker
+                                .organizer__logo
+                                    .logo__img
+                                        a(href="#").share-news     
+                                            img.img-fluid(src="assets/images/share-icon.svg", alt="share") 
+                                        .register-badge
+                                            .badge-content
+                                                span.icon 
+                                                    svg(width='19' height='19' viewbox='0 0 19 19' fill='none' xmlns='http://www.w3.org/2000/svg')
+                                                        rect(x='-0.5' y='0.5' width='18' height='18' rx='9' transform='matrix(-1 0 0 1 18 0)' fill='#27AE60')
+                                                        rect(x='-0.5' y='0.5' width='18' height='18' rx='9' transform='matrix(-1 0 0 1 18 0)' stroke='white')
+                                                        path(d='M13.1654 6.75L8.1237 11.7917L5.83203 9.5' stroke='white' stroke-linecap='round' stroke-linejoin='round')
+                                                |  Registration open
+                                        img.img-fluid(src="assets/images/kawader-transparent.png", alt="kawader")
+                                .banker-details 
+                                    h2.h2.fs-white 
+                                        |Professional Banker Certificate by Chartered Banker Institute
+                                    p.p.fs--light-white 
+                                        | The Diploma in International Financial Reporting Standards (DipIFR) enhances your understanding of IFRS, focusing on core concepts and principles for effective global application. It builds on your existing technical expertise and practical experience from country-specific accounting qualifications. By combining theory with practice, DipIFR provides a comprehensive grasp of IFRS, making it essential for professionals navigating international financial reporting.             
+                                    .content-details 
+                                        span
+                                            a(href="#").secondary-btn
+                                                img(src="assets/images/download.svg", alt="download") 
+                                                |Download Brouchure
+                                        span
+                                            a(href="#").secondary-btn
+                                                img(src="assets/images/white-phone.svg", alt="phone") 
+                                                |Inquire now    
+                                        span
+                                            a(href="#").secondary-btn
+                                                img(src="assets/images/white-check.svg", alt="check") 
+                                                |Book an appoinment
+                                        span
+                                            a(href="#").secondary-btn
+                                                img(src="assets/images/white-check.svg", alt="check") 
+                                                |Apply now    
+
+                        .ndp-content
+                            .ndp-content__details 
+                                .tabs.d-flex.align-items-center.justify-content-between   
+                                    ul.nav.nav-pills#pills-tab(role='tablist') 
+                                        li.nav-item(role='presentation')
+                                            button#pills-info-tab.nav-link.active(data-bs-toggle='pill' data-bs-target='#pills-info' type='button' role='tab' aria-controls='pills-info' aria-selected='true') 
+                                                |Course Information
+                                        li.nav-item(role='presentation')
+                                            button.nav-link(type='button' onclick='scrollToSection("pills-eligibility")')
+                                                |Eligibility
+                                        li.nav-item(role='presentation')
+                                            button.nav-link(type='button' onclick='scrollToSection("pills-partners")')
+                                                |Partners
+                                        li.nav-item(role='presentation')
+                                            button.nav-link(type='button' onclick='scrollToSection("pills-gallery")')
+                                                |Gallery
+                                        li.nav-item(role='presentation')
+                                            button#pills-apply-tab.nav-link(data-bs-toggle='pill' data-bs-target='#pills-apply' type='button' role='tab' aria-controls='pills-apply' aria-selected='false') 
+                                                |Apply Now
+
+                                #pills-tabContent.tab-content
+                                    #pills-info.tab-pane.fade.show.active(role='tabpanel' aria-labelledby='pills-info-tab')
+                                        //program benefits section
+                                        .objective-gain
+                                            .objective-heading.d-flex.align-items-center 
+                                                .heading-icon
+                                                    img.img-fluid(src="assets/images/objective.svg", alt="objective")
+                                                h2.h2.fs-secondary.mb-0 Program Benefits
+                                            .objective-content
+                                                ul.mt-4 
+                                                    li.d-flex 
+                                                        .heading-icon
+                                                            img(src="assets/images/check-icon.svg", alt="check")
+                                                        p.p.fs--gray.mb-0 
+                                                            |The Kawader Malia course offers internationally recognized certification, enhancing career prospects and employability. It equips individuals with critical financial and accounting skills, boosting their professional credibility. The certification opens global job opportunities, provides networking benefits, and ensures up-to-date knowledge, all contributing to career growth and long-term success in the industry.
+                                                    li.d-flex 
+                                                        .heading-icon
+                                                            img(src="assets/images/check-icon.svg", alt="check")
+                                                        p.p.fs--gray.mb-0 
+                                                            |Professional Development and Knowledge
+                                                    li.d-flex 
+                                                        .heading-icon
+                                                            img(src="assets/images/check-icon.svg", alt="check")
+                                                        p.p.fs--gray.mb-0 
+                                                            |Completing the Kawader Malia certification significantly boosts employability by equipping individuals with globally recognized financial and accounting skills, making them more competitive in the job market. This certification demonstrates expertise, increases job prospects, and opens up opportunities across various industries.
+                                                    li.d-flex 
+                                                        .heading-icon
+                                                            img(src="assets/images/check-icon.svg", alt="check")
+                                                        p.p.fs--gray.mb-0 
+                                                            |Prepare group financial statements (excluding group cash flows) that include subsidiaries, associates, and joint arrangements.
+                                                    li.d-flex 
+                                                        .heading-icon
+                                                            img(src="assets/images/check-icon.svg", alt="check")
+                                                        p.p.fs--gray.mb-0 
+                                                            |Exposure To Industry Specialists
+                                                    li.d-flex 
+                                                        .heading-icon
+                                                            img(src="assets/images/check-icon.svg", alt="check")
+                                                        p.p.fs--gray.mb-0 
+                                                            |Stipend
+                                        //structure section
+                                        .course-pre-requisite.structure 
+                                            .accordion
+                                                .structure-heading.d-flex.align-items-center 
+                                                    .heading-icon
+                                                        img.img-fluid(src="assets/images/objective.svg", alt="objective")
+                                                    h2.h2.fs-secondary.mb-0 Structure
+                                                .accordion-header.d-flex.justify-content-between.align-items-center
+                                                    h6.mb-0 Course Outline
+                                                ul#course-list.accordion-content
+                                                    // Default 9 items
+                                                    li.default-item 1. IAS 16: Accounting for PPE
+                                                    li.default-item 2. IAS 40-20: Accounting for Investment properties and government grants
+                                                    li.default-item 3. IAS 38-IAS 36: Accounting for Intangibles &amp; Impairment
+                                                    li.default-item 4. IAS 37-21: Accounting for Provisions - Foreign Exchange
+                                                    li.default-item 5. IFRS 15: Revenues from contracts with customers
+                                                    li.default-item 6. IFRS 16: Accounting for Leases
+                                                    li.default-item 7. IFRS 5, IAS 8, IAS 10: Reporting financial performance
+                                                    li.default-item 8. IAS 19-24: Employee benefits - related parties
+                                                    li.default-item 9. IFRS 9: Financial Instruments P1
+                                                    // Additional items (hidden by default)
+                                                    li.extra-item.hidden 10. IFRS 2: Share-based Payment
+                                                    li.extra-item.hidden 11. IFRS 3: Business Combinations
+                                                    li.extra-item.hidden 12. IFRS 4: Insurance Contracts
+                                                    li.extra-item.hidden 13. IFRS 7: Financial Instruments: Disclosures
+                                                    li.extra-item.hidden 14. IAS 1: Presentation of Financial Statements
+                                                    li.extra-item.hidden 15. IAS 2: Inventories
+                                                    li.extra-item.hidden 16. IAS 7: Cash Flow Statements
+                                                    li.extra-item.hidden 17. IAS 12: Income Taxes
+                                                    li.extra-item.hidden 18. IAS 23: Borrowing Costs
+                                                    li.extra-item.hidden 19. IAS 28: Investments in Associates
+                                                button#view-all.view-all View all
+                                        //calendar section
+                                        .extendable__calendar
+                                            .calendar-heading.d-flex.align-items-center.justify-content-between
+                                                .d-flex.align-items-center 
+                                                    .heading-icon
+                                                        img.img-fluid(src="assets/images/blue-calendar.svg", alt="calendar")
+                                                    h2.h2.fs-secondary.mb-0 Calendar
+                                                button#expand-btn1.expand-btn 
+                                                    svg(width='29' height='31' viewbox='0 0 29 31' fill='none' xmlns='http://www.w3.org/2000/svg')
+                                                        rect(width='29' height='30.4872' rx='4.46154' fill='#BBBEC4' fill-opacity='0.2')
+                                                        path(d='M15.6172 10.7812H18.5915V13.7556' stroke='black' stroke-width='1.11538' stroke-linecap='round' stroke-linejoin='round')
+                                                        path(d='M12.6423 19.7087H9.66797V16.7344' stroke='black' stroke-width='1.11538' stroke-linecap='round' stroke-linejoin='round')
+                                                        path(d='M18.5912 10.7812L15.1211 14.2513' stroke='black' stroke-width='1.11538' stroke-linecap='round' stroke-linejoin='round')
+                                                        path(d='M9.66797 19.7045L13.1381 16.2344' stroke='black' stroke-width='1.11538' stroke-linecap='round' stroke-linejoin='round')
+                                            .calendar-wrapper
+                                                div.calendar-details
+                                                    #calendar-container.calendar-container
+                                                        .calendar-header
+                                                            .title__content
+                                                                span.prev-month 
+                                                                    i.fa.fa-angle-left
+                                                                h6#calendar-title.mb-0 January 2024
+                                                                span.next-month 
+                                                                    i.fa.fa-angle-right
+                                                            button#expand-btn.expand-btn 
+                                                                svg(width='29' height='31' viewbox='0 0 29 31' fill='none' xmlns='http://www.w3.org/2000/svg')
+                                                                    rect(width='29' height='30.4872' rx='4.46154' fill='#BBBEC4' fill-opacity='0.2')
+                                                                    path(d='M15.6172 10.7812H18.5915V13.7556' stroke='black' stroke-width='1.11538' stroke-linecap='round' stroke-linejoin='round')
+                                                                    path(d='M12.6423 19.7087H9.66797V16.7344' stroke='black' stroke-width='1.11538' stroke-linecap='round' stroke-linejoin='round')
+                                                                    path(d='M18.5912 10.7812L15.1211 14.2513' stroke='black' stroke-width='1.11538' stroke-linecap='round' stroke-linejoin='round')
+                                                                    path(d='M9.66797 19.7045L13.1381 16.2344' stroke='black' stroke-width='1.11538' stroke-linecap='round' stroke-linejoin='round')
+                                                        #monthly-view.calendar-content
+                                                            table.calendar-table
+                                                                thead
+                                                                    tr
+                                                                        th Mon
+                                                                        th Tue
+                                                                        th Wed
+                                                                        th Thu
+                                                                        th Fri
+                                                                        th Sat
+                                                                        th Sun
+                                                                tbody#calendar-body
+                                                    .calendar__labels 
+                                                        .available__label 
+                                                            span.label-icon
+                                                            span.label-text Available
+                                                        .not-available__label 
+                                                            span.not-label-icon
+                                                            span.label-text Available
+                                                #yearly-view.yearly-view
+                                                    .yearly-grid
+                                                div#buttons-labels
+                                                    #month-buttons.month-buttons
+                                                        button.month-btn.active(data-month='0') January 2025
+                                                        button.month-btn(data-month='1') February 2025
+                                                        //- button.month-btn(data-month='2') March 2025
+                                                        //- button.month-btn(data-month='3') April 2025
+                                                        button.month-btn(data-month='4') May 2025
+                                                        button.month-btn(data-month='5') June 2025
+                                                        //- button.month-btn(data-month='6') July 2025
+                                                        //- button.month-btn(data-month='7') August 2025
+                                                        //- button.month-btn(data-month='8') September 2025
+                                                        //- button.month-btn(data-month='9') October 2025
+                                                        button.month-btn(data-month='10') November 2025
+                                                        button.month-btn(data-month='11') December 2025
+                                                    div#labels-wrapper
+                                                        .label__icons
+                                                            .label-wrapper 
+                                                                span.circle__icon.available 
+                                                                span.label__text Experiential Learning
+                                                            .label-wrapper 
+                                                                span.circle__icon.brown 
+                                                                span.label__text Value
+                                                            .label-wrapper 
+                                                                span.circle__icon.blue 
+                                                                span.label__text value
+                                                            .label-wrapper 
+                                                                span.circle__icon.purple 
+                                                                span.label__text value
+                                                            .label-wrapper 
+                                                                span.circle__icon.orange 
+                                                                span.label__text value
+                                                            .label-wrapper 
+                                                                span.circle__icon.secondary 
+                                                                span.label__text Career Readiness & Soft Skills 
+                                                        .calendar__labels#calendar-labels 
+                                                            .available__label 
+                                                                span.label-icon
+                                                                span.label-text Available
+                                                            .not-available__label 
+                                                                span.not-label-icon
+                                                                span.label-text Available
+                                        //target audience section
+                                        .target-audience 
+                                            .target-heading.d-flex.align-items-center
+                                                .heading-icon.bg-blue
+                                                    img.img-fluid(src="assets/images/target.svg", alt="target")
+                                                h2.h2.fs-white
+                                                        |Target Audience
+                                            .target-content.mb-2 
+                                                .audience-details-wrapper
+                                                    .audience-details 
+                                                        p.p For Qataris and/or Born to a Qatari Mother
+                                                    .audience-details  
+                                                        p.p For Qataris and/or Born to a Qatari Mothers
+                                                    .audience-details  
+                                                        p.p For Qataris and/or Born to a Qatari Mothers
+                                                    .audience-details  
+                                                        p.p Fresh Graduates (of no more than 2-years)
+                                                .audience-details-wrapper.lg-wrapper 
+                                                    .audience-details.lg  
+                                                        p.p Limited work experience of 2 years (must be unemployed during application)
+                                                    .audience-details.lg  
+                                                        p.p Limited work experience of 2 years (must be unemployed during application)
+
+                                        #pills-eligibility.tab-pane(role='tabpanel' aria-labelledby='pills-eligibility-tab')
+                                            //application requirements
+                                            .course-pre-requisite.eligibility 
+                                                .accordion
+                                                    .accordion-details
+                                                        .accordion-header.d-flex.justify-content-between.align-items-center
+                                                            h6.mb-0 Application Requirements
+                                                        ul#course-list.accordion-content
+                                                            // Default 9 items
+                                                            li.default-item 1. Copies of your academic qualifications
+                                                            li.default-item 2. Copies of any professional certifications (if available)
+                                                            li.default-item 3. Your updated CV
+                                                            // Additional items (hidden by default)
+                                                            li.extra-list.hidden 10. IFRS 2: Share-based Payment
+                                                            li.extra-list.hidden 11. IFRS 3: Business Combinations
+                                                            li.extra-list.hidden 12. IFRS 4: Insurance Contracts
+                                                            li.extra-list.hidden 13. IFRS 7: Financial Instruments: Disclosures
+                                                            li.extra-list.hidden 14. IAS 1: Presentation of Financial Statements
+                                                            li.extra-list.hidden 15. IAS 2: Inventories
+                                                            li.extra-list.hidden 16. IAS 7: Cash Flow Statements
+                                                            li.extra-list.hidden 17. IAS 12: Income Taxes
+                                                            li.extra-list.hidden 18. IAS 23: Borrowing Costs
+                                                            li.extra-list.hidden 19. IAS 28: Investments in Associates
+                                                        button#view-content.view-all View all
+                                                    .accordion-img 
+                                                        img.img-fluid(src="assets/images/eligibility.png", alt="eligibility")
+
+                                        #pills-partners.tab-pane.partners(role='tabpanel' aria-labelledby='pills-partners-tab')
+                                            .main-partner 
+                                                .main-partner-heading.d-flex.align-items-center 
+                                                    .heading-icon
+                                                        img.img-fluid(src="assets/images/heart-handshake.svg", alt="heart-handshake")
+                                                    h2.h2.fs-secondary.mb-0 Main Partners
+                                                p.p Our main partners include prominent financial institutions and stakeholders committed to national development. 
+                                                .logos-wrapper 
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qcb.png", alt="qcb")
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qcb.png", alt="qcb")
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qcb.png", alt="qcb")
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qcb.png", alt="qcb")
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qcb.png", alt="qcb")
+                                               
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qcb.png", alt="qcb")
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qcb.png", alt="qcb")
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qcb.png", alt="qcb")
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qcb.png", alt="qcb")
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qcb.png", alt="qcb")
+                                            .main-partner 
+                                                .main-partner-heading.d-flex.align-items-center 
+                                                    .heading-icon
+                                                        img.img-fluid(src="assets/images/heart-handshake.svg", alt="heart-handshake")
+                                                    h2.h2.fs-secondary.mb-0 National Partners
+                                                p.p National Partners of QFBA’s Kawader Malia program collaborate to support Qatar’s national development objectives by equipping graduates with essential skills for the financial sector. 
+                                                .logos-wrapper 
+                                                    .qcb-logo.np 
+                                                        img.img-fluid(src="assets/images/csgb.png", alt="csgb")
+                                                    .qcb-logo.np 
+                                                        img.img-fluid(src="assets/images/mol.png", alt="mol")
+                                                    .qcb-logo.np 
+                                                        img.img-fluid(src="assets/images/csgb.png", alt="csgb")
+                                            .main-partner 
+                                                .main-partner-heading.d-flex.align-items-center 
+                                                    .heading-icon
+                                                        img.img-fluid(src="assets/images/target-blue.svg", alt="target")
+                                                    h2.h2.fs-secondary.mb-0 Strategic Partners
+                                                p.p Strategic Partners in QFBA’s National Development Programs play a critical role in fostering Qatar’s talent development. 
+                                                .logos-wrapper 
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qia.png", alt="qia")
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qia.png", alt="qia")
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qia.png", alt="qia")
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qia.png", alt="qia")
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qia.png", alt="qia")
+                                               
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qia.png", alt="qia")
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qia.png", alt="qia")
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qia.png", alt="qia")
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qia.png", alt="qia")
+                                                    .qcb-logo 
+                                                        img.img-fluid(src="assets/images/qia.png", alt="qia")
+                                            .sponsors.main-partner 
+                                                .sponsors-heading.d-flex.align-items-center 
+                                                    .heading-icon
+                                                        img.img-fluid(src="assets/images/heart-handshake.svg", alt="heart-handshake")
+                                                    h2.h2.fs-secondary.mb-0 Sponsors
+                                                p.p National Partners of QFBA’s Kawader Malia program collaborate to support Qatar’s national development objectives by equipping graduates with essential skills for the financial sector.  
+                                                .logos-wrapper 
+                                                    .qcb-logo.sponsor 
+                                                        img.img-fluid(src="assets/images/dukhan-bank.png", alt="dukhan-bank")
+                                                    .qcb-logo.sponsor 
+                                                        img.img-fluid(src="assets/images/dukhan-bank.png", alt="dukhan-bank")
+                                                    .qcb-logo.sponsor 
+                                                        img.img-fluid(src="assets/images/dukhan-bank.png", alt="dukhan-bank")
+                                                    .qcb-logo.sponsor 
+                                                        img.img-fluid(src="assets/images/dukhan-bank.png", alt="dukhan-bank")
+                                                    .qcb-logo.sponsor 
+                                                        img.img-fluid(src="assets/images/dukhan-bank.png", alt="dukhan-bank")
+                                                    .qcb-logo.sponsor 
+                                                        img.img-fluid(src="assets/images/dukhan-bank.png", alt="dukhan-bank")
+                                                    
+                                        #pills-gallery.tab-pane(role='tabpanel' aria-labelledby='pills-gallery-tab')
+                                            .gallery-imges.main-partner 
+                                                .gallery-heading.d-flex.align-items-center 
+                                                    .heading-icon
+                                                        img.img-fluid(src="assets/images/gallery.svg", alt="gallery")
+                                                    h2.h2.fs-secondary.mb-0 Programme images
+                                                .logos-wrapper 
+                                                    .qcb-logo.gallery-img
+                                                        img.img-fluid(src="assets/images/gallery1.png", alt="gallery")
+                                                    .qcb-logo.gallery-img
+                                                        img.img-fluid(src="assets/images/gallery2.png", alt="gallery")
+                                                    .qcb-logo.gallery-img
+                                                        img.img-fluid(src="assets/images/gallery3.png", alt="gallery")
+                                                    .qcb-logo.gallery-img
+                                                        img.img-fluid(src="assets/images/gallery1.png", alt="gallery")
+                                                    .qcb-logo.gallery-img
+                                                        img.img-fluid(src="assets/images/gallery4.png", alt="gallery")
+                                                    .qcb-logo.gallery-img
+                                                        img.img-fluid(src="assets/images/gallery5.png", alt="gallery")
+                                                    .qcb-logo.gallery-img
+                                                        img.img-fluid(src="assets/images/gallery6.png", alt="gallery")
+                                                    .qcb-logo.gallery-img
+                                                        img.img-fluid(src="assets/images/gallery7.png", alt="gallery")
+
+                                    #pills-apply.tab-pane.fade(role='tabpanel' aria-labelledby='pills-apply-tab')
+                                        .form-info 
+                                            h6.h6 Please complete this form accurately so that we can properly assess your profile. 
+                                            p.p Completing the form will take approximately 10 minutes. You must complete the form in one session, as you will not be able to save your data and return to it later.
+                                        .stepper
+                                            .d-flex.flex-column.steps
+                                                .progress-line.active
+                                                .progress-content.active 
+                                                    span.num 1
+                                                    .progress-text Personal info
+                                            .d-flex.flex-column.steps
+                                                .progress-line
+                                                .progress-content 
+                                                    span.num 2
+                                                    .progress-text Employment details
+                                            .d-flex.flex-column.steps
+                                                .progress-line
+                                                .progress-content 
+                                                    span.num 3
+                                                    .progress-text Document info
+
+                                        form#multiStepForm
+                                            .form-step.active
+                                                .input-wrapper
+                                                    label(for="name") Full name 
+                                                        span *
+                                                    input.form-control(type="text" id="name" placeholder="Enter your full name")
+                                                .input-wrapper
+                                                    label(for="mobile") Mobile 
+                                                        span *
+                                                    input#phoneNum-input.form-control(type="tel" placeholder="Enter your mobile number")
+                                                .input-wrapper
+                                                    label(for="email") Email address 
+                                                        span *
+                                                    input.form-control(type="email" id="email" placeholder="zulfi@user02.gmail.com")
+                                                    .error 
+                                                        span Please provide a proper email address 
+                                                .input-wrapper
+                                                    label(for="name") Nationality 
+                                                        span *
+                                                    select.form-select(aria-label='Default select example')
+                                                        option(selected='') Select option
+                                                        option(value='qatar') Qatar
+                                                        option(value='dubai') Dubai
+                                                        option(value='saudi') Saudi Arabia
+                                                .input-wrapper
+                                                    label(for="name") Year of birth 
+                                                        span *
+                                                    input.form-control(type="number" id="name" placeholder="Number must be between 1960 - 1996")
+                                                .d-flex.align-items-center
+                                                    button.secondary-outline-btn(type="button" disabled="") Back
+                                                    button.secondary-btn.next-btn(type="button") 
+                                                        |Next 
+                                                        img(src="assets/images/arrow-right.svg", alt="right-arrow")
+
+                                            .form-step
+                                                .input-wrapper
+                                                    label(for="employer") Current employer  
+                                                        span *
+                                                    input.form-control(type="text" id="employer" placeholder="Enter here")
+                                                .input-wrapper
+                                                    label(for="job") Current job title 
+                                                        span *
+                                                    input.form-control(type="text" id="job" placeholder="Enter here")
+                                                .input-wrapper
+                                                    label(for="location") Are you currently based in Qatar 
+                                                        span *
+                                                    select.form-select(aria-label='Default select example')
+                                                        option(selected='') Select option
+                                                        option(value='yes') Yes
+                                                        option(value='no') No
+                                                .input-wrapper
+                                                    label(for="name") What is your area of expertise ? (Select upto 5 areas that you are most experienced in) 
+                                                        span *
+                                                    select.form-select(aria-label='Default select example')
+                                                        option(selected='') Select option
+                                                        option(value='yes') Yes
+                                                        option(value='no') No
+                                                .input-wrapper
+                                                    label(for="name") How many years of solid professional experience do you have in your area of expertise ? 
+                                                        span *
+                                                    select.form-select(aria-label='Default select example')
+                                                        option(selected='') Select option
+                                                        option(value='1') 1
+                                                        option(value='2') 2
+                                                        option(value='3') 3
+                                                .input-wrapper
+                                                    label(for="name") What is your highest educational qualification ? (Optional) 
+                                                    select.form-select(aria-label='Default select example')
+                                                        option(selected='') Select option
+                                                        option(value='1') 1
+                                                        option(value='2') 2
+                                                        option(value='3') 3
+                                                .input-wrapper
+                                                    label(for="name") Do you hold any of the following international professional certifications ? (Optional)
+                                                    select.form-select(aria-label='Default select example')
+                                                        option(selected='') Select option
+                                                        option(value='1') 1
+                                                        option(value='2') 2
+                                                        option(value='3') 3
+                                                .input-wrapper
+                                                    label(for="name") Have you ever worked in any of the following international professional organisations ? (Optional)
+                                                    select.form-select(aria-label='Default select example')
+                                                        option(selected='') Select option
+                                                        option(value='1') 1
+                                                        option(value='2') 2
+                                                        option(value='3') 3
+                                                .input-wrapper
+                                                    label(for="name") Describe your training experience ? 
+                                                        span *
+                                                    select.form-select(aria-label='Default select example')
+                                                        option(selected='') Select option
+                                                        option(value='1') 1
+                                                        option(value='2') 2
+                                                        option(value='3') 3
+                                                .input-wrapper
+                                                    label(for="name") How many training programs have you delivered in your area of expertise ? 
+                                                        span *
+                                                    select.form-select(aria-label='Default select example')
+                                                        option(selected='') Select option
+                                                        option(value='1') 1
+                                                        option(value='2') 2
+                                                        option(value='3') 3
+                                                .input-wrapper
+                                                    label(for="name") What is the seniority level of audience you have previously delivered trainings for ? (Optional)
+                                                    select.form-select(aria-label='Default select example')
+                                                        option(selected='') Select option
+                                                        option(value='1') 1
+                                                        option(value='2') 2
+                                                        option(value='3') 3
+                                                .input-wrapper
+                                                    label(for="name") Please list the topics or titles of the training programs you have previously delivered (if any)  
+                                                        span *
+                                                    input.form-control(type="text" id="training" placeholder="Enter here")
+                                                .input-wrapper
+                                                    label(for="name") Have you previously completed "Train the Trainer" course or certification? 
+                                                        span *
+                                                    select.form-select(aria-label='Default select example')
+                                                        option(selected='') Select option
+                                                        option(value='1') 1
+                                                        option(value='2') 2
+                                                        option(value='3') 3
+                                                .input-wrapper
+                                                    label(for="language") Which language of delivery are you confident in? 
+                                                        span *
+                                                    select.form-select(aria-label='Default select example')
+                                                        option(selected='') Select option
+                                                        option(value='english') English
+                                                        option(value='arabic') Arabic
+                                                        option(value='Urdu') Urdu
+                                                .input-wrapper
+                                                    label(for="name") Which mode of delivery are you confident in ? (Interview mode) 
+                                                        span *
+                                                    select.form-select(aria-label='Default select example')
+                                                        option(selected='') Select option
+                                                        option(value='online') Online
+                                                        option(value='remote') Remote
+                                                .input-wrapper
+                                                    label(for="name") Which level of training are you confident in? (Select all that apply) 
+                                                        span *
+                                                    select.form-select(aria-label='Default select example')
+                                                        option(selected='') Select option
+                                                        option(value='online') Online
+                                                        option(value='remote') Remote
+                                                .input-wrapper
+                                                    label(for="name") Do you have/Can you obtain non-objection letter from your current employer to work as a part-time trainer? 
+                                                        span *
+                                                    select.form-select(aria-label='Default select example')
+                                                        option(selected='') Select option
+                                                        option(value='online') Online
+                                                        option(value='remote') Remote
+                                                .d-flex.align-items-center
+                                                    button.secondary-outline-btn.prev-btn(type="button") Back
+                                                    button.secondary-btn.next-btn(type="button") 
+                                                        |Next 
+                                                        img(src="assets/images/arrow-right.svg", alt="right-arrow")
+
+                                            .form-step
+                                                .input-wrapper
+                                                    label(for="name") Link to your LinkedIn profile
+                                                    input.form-control(type="text" id="profile" placeholder="Enter URL")
+                                                .input-wrapper 
+                                                    label(for="fileInput1") Upload CV 
+                                                        span *
+                                                    .upload-input#uploadInput1
+                                                        .upload-content 
+                                                            .upload-icon#uploadIcon 
+                                                                img(src="assets/images/upload-icon.svg", alt="upload-icon")
+                                                            .file-icon#fileIcon1
+                                                                i.fa-regular.fa-file
+                                                            .upload-text#uploadText
+                                                                h6.h6.mb-0#uploadMessage1 Please upload your recent updated CV here 
+                                                                    span *
+                                                                p.p PDF, 
+                                                                    span.file-size File size no more than 3 MB !
+                                                        .upload-container
+                                                            input#fileInput1(type='file' style='display: none;')
+                                                            button#uploadBtn1.upload-btn(type='button') Select File
+                                                .input-wrapper 
+                                                    label(for="fileInput2") Upload CV 
+                                                        span *
+                                                    .upload-input#uploadInput2
+                                                        .upload-content 
+                                                            .upload-icon#uploadIcon2 
+                                                                img(src="assets/images/upload-icon.svg", alt="upload-icon")
+                                                            .file-icon#fileIcon2
+                                                                i.fa-regular.fa-file
+                                                            .upload-text#uploadText2
+                                                                h6.h6.mb-0#uploadMessage2 Please upload your recent updated CV here 
+                                                                    span *
+                                                                p.p PDF, 
+                                                                    span.file-size File size no more than 3 MB !
+                                                        .upload-container
+                                                            input#fileInput2(type='file' style='display: none;')
+                                                            button#uploadBtn2.upload-btn(type='button') Select File
+                                                .input-wrapper 
+                                                    label(for="fileInput3") Upload CV 
+                                                        span *
+                                                    .upload-input#uploadInput3
+                                                        .upload-content 
+                                                            .upload-icon#uploadIcon3 
+                                                                img(src="assets/images/upload-icon.svg", alt="upload-icon")
+                                                            .file-icon#fileIcon3
+                                                                i.fa-regular.fa-file
+                                                            .upload-text#uploadText3
+                                                                h6.h6.mb-0#uploadMessage3 Please upload your recent updated CV here 
+                                                                    span *
+                                                                p.p PDF, 
+                                                                    span.file-size File size no more than 3 MB !
+                                                        .upload-container
+                                                            input#fileInput3(type='file' style='display: none;')
+                                                            button#uploadBtn3.upload-btn(type='button') Select File
+                                                .input-wrapper 
+                                                    label(for="fileInput4") Upload CV 
+                                                        span *
+                                                    .upload-input#uploadInput4
+                                                        .upload-content 
+                                                            .upload-icon#uploadIcon4 
+                                                                img(src="assets/images/upload-icon.svg", alt="upload-icon")
+                                                            .file-icon#fileIcon4
+                                                                i.fa-regular.fa-file
+                                                            .upload-text#uploadText4
+                                                                h6.h6.mb-0#uploadMessage4 Please upload your recent updated CV here 
+                                                                    span *
+                                                                p.p PDF, 
+                                                                    span.file-size File size no more than 3 MB !
+                                                        .upload-container
+                                                            input#fileInput4(type='file' style='display: none;')
+                                                            button#uploadBtn4.upload-btn(type='button') Select File
+                                                .input-wrapper
+                                                    label(for="highlight") Is there anything else you wish to highlight for our consideration? 
+                                                    .lockInput-wrapper.position-relative
+                                                        .lockInput-icon
+                                                            img(src="assets/images/lock.svg", alt="lock")
+                                                        input.form-control(type="text" id="highlight" placeholder="(optional)")
+                                                .input-wrapper
+                                                    label(for="name") By submitting this form, you agree that in case of getting shortlisted, you will obtain non-objection letter from your current employer and share with us any other related documents/details requested to finalize the selection process 
+                                                        span *
+                                                    .lockInput-wrapper.position-relative
+                                                        .lockInput-icon
+                                                            img(src="assets/images/lock.svg", alt="lock")
+                                                        select.form-select(aria-label='Default select example')
+                                                            option(selected='') Select option
+                                                            option(value='online') Online
+                                                            option(value='remote') Remote
+                                                .input-wrapper
+                                                    label(for="name") By submitting this form, you agree that in case of getting selected, you will attend the full program and take proactive role in applying your learning  
+                                                        span *
+                                                    .lockInput-wrapper.position-relative
+                                                        .lockInput-icon
+                                                            img(src="assets/images/lock.svg", alt="lock")
+                                                        select.form-select(aria-label='Default select example')
+                                                            option(selected='') Select option
+                                                            option(value='online') Online
+                                                            option(value='remote') Remote
+
+                                                .d-flex.align-items-center
+                                                    button.secondary-outline-btn.prev-btn(type="button") Back
+                                                    button.secondary-btn.next-btn(type="button") 
+                                                        |Submit 
+                                                        img(src="assets/images/arrow-right.svg", alt="right-arrow")
+
+        
+        include ../partials/_footer
+        script(src='assets/js/vendor/jquery-3.6.3.min.js')
+
+        script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
+        script(src='assets/js/header.js')
+        script(src='assets/js/ndpDetails.js')
+        script(type="importmap" defer).
+            {
+                "imports": {
+                    "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+                    "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+                }
+            }
+        script(type="module" defer).
+            import * as bootstrap from 'bootstrap'
+            new bootstrap.Popover(document.getElementById('popoverButton'))
+
+        script.
+            $(function(){
+                $('[data-bs-toggle="tooltip"]').tooltip();
+            })

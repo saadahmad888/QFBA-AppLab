@@ -470,40 +470,40 @@ $(document).ready(function () {
     autoplay: true,
 
     responsive: [
-      {
-        breakpoint: 1800,
-        settings: {
-          slidesToShow: 6,
-          slidesToScroll: 6,
-        },
-      },
+      // {
+      //   breakpoint: 1800,
+      //   settings: {
+      //     slidesToShow: 6,
+      //     slidesToScroll: 6,
+      //   },
+      // },
       {
         breakpoint: 1600,
         settings: {
-          slidesToShow: 5,
-          slidesToScroll: 5,
+          slidesToShow: 6,
+          slidesToScroll: 6,
         },
       },
 
       {
         breakpoint: 1100,
         settings: {
-          slidesToShow: 4,
-          slidesToScroll: 4,
+          slidesToShow: 5,
+          slidesToScroll: 5,
         },
       },
       {
         breakpoint: 767,
         settings: {
-          slidesToShow: 3,
-          slidesToScroll: 3,
+          slidesToShow: 4,
+          slidesToScroll: 4,
         },
       },
       {
         breakpoint: 650,
         settings: {
-          slidesToShow: 2,
-          slidesToScroll: 2,
+          slidesToShow: 3,
+          slidesToScroll: 3,
         },
       },
       {

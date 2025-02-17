@@ -1,6 +1,6 @@
 .gray-label{
     font-size: 16px;
-    color: gray;
+    color: $gray;
     font-weight: 500;
     margin-bottom: 12px;
     &.sm{
@@ -140,11 +140,11 @@
         color: $white;
     }
     &.fs--light-white{
-        color: #F5F5EF;
+        color: $offWhite;
         opacity: 90%;
     }
     &.fs--gray{
-        color: #76787C;
+        color: $gray;
         opacity: 90%;
     }
     @include media-breakpoint-down(lg){
@@ -333,7 +333,7 @@
             }
             .payment{
                 h3{
-                    color: #F5F5EF;
+                    color: $offWhite;
                     font-size: 23px;
                     @include media-breakpoint-down(lg){
                         font-size: 18px;
@@ -366,7 +366,7 @@
         }
     }
     .accordion{
-        background-color: #F9FAFA;
+        background-color: $light;
         padding: 32px;
         border-radius: 12px;
         margin: 64px 0;
@@ -381,6 +381,9 @@
                 font-weight: 500;
                 color: $secondary;
                 padding: 16px;
+                @include media-breakpoint-down(lg){
+                    font-size: 16px;
+                }
             }
         }
         .accordion-content {
@@ -392,7 +395,10 @@
               font-size: 17px;
               font-weight: 500;
               line-height: 30px;
-              color: gray;
+              color: $gray;
+              @include media-breakpoint-down(lg){
+                    font-size: 14px;
+                }
             }
           }
           
@@ -432,6 +438,9 @@
             display: inline-block;
             background-color: transparent;
             border: none;
+            @include media-breakpoint-down(lg){
+                font-size: 14px;
+            }
           }
     }
       

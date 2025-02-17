@@ -7,7 +7,8 @@ html(lang="en")
         link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin)
         link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
-        link(rel="stylesheet", href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.1/css/swiper.min.css")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         
         noscript
@@ -35,60 +36,51 @@ html(lang="en")
                             | | National Development Program
                 section 
                     .ndp-listing 
-                        .ndp-content 
-                            .ndp-heading 
+                        .ndp-details 
+                            .ndp-content 
                                 h2.h2.fs-secondary National Development Program
                                 p.p The national program "Sadara" is an initiative by the Civil Service and Government Development Bureau, in partnership with Qatar Finance and Business Academy, the General Secretariat of the Council of Ministers, and the Ministry of Justice. It aims to empower and qualify Qatari youth in public policy and legislation drafting, in full alignment with Qatari legislative frameworks and national development requirements.  
                                 p.p Empowering national cadres: Equipping Qatari graduates with the specialized skills and in-depth knowledge necessary to draft legislation and develop policies based on the foundations and principles of Qatari law, enabling them to assume senior positions in the government and ministerial sectors.
                                 p.p Equipping Qatari graduates with the specialized skills and in-depth knowledge necessary to draft legislation and develop policies based on the foundations and principles of Qatari law, enabling them to assume senior positions in the government and ministerial sectors.
                             .ndp-gallery
-                                .swiper
-                                    .swiper-wrapper
-                                        .swiper-slide
-                                            img(src='https://github.com/ecemgo/mini-samples-great-tricks/assets/13468728/b6f5eb64-887c-43b1-aaba-d52a4c59a379' alt='')
-                                            .overlay
-                                                span 8.5
-                                                h2 The Queen&apos;s Gambit
-                                        .swiper-slide
-                                            img.img-position(src='https://github.com/ecemgo/mini-samples-great-tricks/assets/13468728/e906353b-fde0-4518-9a03-16545c1161bd' alt='')
-                                            .overlay
-                                                span 9.5
-                                                h2 Breaking Bad
-                                        .swiper-slide
-                                            img(src='https://github.com/ecemgo/mini-samples-great-tricks/assets/13468728/fc21e481-e28a-41a8-9db3-3b62c1ddc17e' alt='')
-                                            .overlay
-                                                span 8.1
-                                                h2 Wednesday
-                                        .swiper-slide
-                                            img(src='https://github.com/ecemgo/mini-samples-great-tricks/assets/13468728/6b6ad966-79e1-4d3c-8f92-566d0fee8082' alt='')
-                                            .overlay
-                                                span 8.7
-                                                h2 Stranger Things
-                                        .swiper-slide
-                                            img(src='https://github.com/ecemgo/mini-samples-great-tricks/assets/13468728/2ad44f5d-2215-4416-9c9b-2bae3be51a67' alt='')
-                                            .overlay
-                                                span 8.6
-                                                h2 Anne with an E
-                                        .swiper-slide
-                                            img(src='https://github.com/ecemgo/mini-samples-great-tricks/assets/13468728/aa8fe914-741f-4bf4-ad4a-24f19d1f4178' alt='')
-                                            .overlay
-                                                span 8.9
-                                                h2 Friends
-                                        .swiper-slide
-                                            img.img-position(src='https://github.com/ecemgo/mini-samples-great-tricks/assets/13468728/d5f10b4f-7d34-45bd-bb5f-5f1530c2ac1c' alt='')
-                                            .overlay
-                                                span 8.6
-                                                h2 The Crown
-                                        .swiper-slide
-                                            img(src='https://github.com/ecemgo/mini-samples-great-tricks/assets/13468728/7cbac263-7c55-4428-908e-31018dc1bce3' alt='')
-                                            .overlay
-                                                span 8.7
-                                                h2 House M.D.
-                                        .swiper-slide
-                                            img(src='https://github.com/ecemgo/mini-samples-great-tricks/assets/13468728/2929f534-3bc3-4cbd-b84c-80df863d5a38' alt='')
-                                            .overlay
-                                                span 9.2
-                                                h2 Game of Thrones
+                                .gallery-wrapper 
+                                    .gallery-img 
+                                        img.img-fluid(src="assets/images/ndp-gallery.png", alt="ndp-gallery")
+                                    .gallery-slider.mb-0 
+                                        .slide
+                                            .slide-img 
+                                                img.img-fluid(src="assets/images/ndp-gallery1.png", alt="ndp-gallery1")
+                                            .slide-img.d-md-block.d-none 
+                                                img.img-fluid(src="assets/images/ndp-gallery2.png", alt="ndp-gallery2")
+                                        .slide
+                                            .slide-img 
+                                                img.img-fluid(src="assets/images/ndp-gallery1.png", alt="ndp-gallery1")
+                                            .slide-img.d-md-block.d-none  
+                                                img.img-fluid(src="assets/images/ndp-gallery2.png", alt="ndp-gallery2")
+                                        .slide
+                                            .slide-img 
+                                                img.img-fluid(src="assets/images/ndp-gallery1.png", alt="ndp-gallery1")
+                                            .slide-img.d-md-block.d-none  
+                                                img.img-fluid(src="assets/images/ndp-gallery2.png", alt="ndp-gallery2")
+            section
+                .our-programs
+                    .container
+                        .our-programs-heading.d-flex.align-items-center 
+                            h2.h2.fs-secondary Our Programs
+                            span 
+                                a(href="#").secondary-btn
+                                    img(src="assets/images/white-phone.svg", alt="phone") 
+                                    |Inquire now
+                        .our-programs-text
+                            p.p It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here.
+                        include ../mixins/_programCard
+                        .our-programs-cards
+                            +programCard('assets/images/kawader-lg.png', 'Kawader Malia', 'Three month long development program designed for Qatari fresh graduates, within the spectrum of the financial industry,The program equips recent graduates with the necessary skills, competencies, practical and professional knowledge.')
+                            +programCard('assets/images/tawjeeh-lg.png', 'Tawjeeh', 'The Certified Career Counselor Program "Tawjeeh" is an initiative launched by the Civil Service and Government Development Bureau in an academic partnership with Qatar Finance and Business Academy.')
+                            +programCard('assets/images/masraf-lg.png', 'Train the Trainer (TOT) Initiative', 'The TOT National Development Program aims at cultivating a new generation of trainers within the financial sector. This initiative specifically targets Qatari nationals who have demonstrated exceptional knowledge and expertise in their fields.')
+                            +programCard('assets/images/qfba-award-lg.png', 'Finance Researcher Award', "This award is designed to promote excellence in financial research and is aligned with Qatar's National Vision 2030 (QNV2030). This initiative supports QNV2030 by fostering innovation and knowledge creation in the financial and banking sectors")
+                            +programCard('assets/images/sadara-lg.png', 'Sadara', 'The national program "Sadara" is an initiative by the Civil Service and Government Development Bureau, in partnership with Qatar Finance and Business Academy, the General Secretariat of the Council of Ministers, and the Ministry of Justice.')
+                            
 
 
         include ../partials/_footer
@@ -96,8 +88,9 @@ html(lang="en")
 
         script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
         script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
-        script(src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.1/js/swiper.min.js")
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')
         script(src='assets/js/header.js')
+        script(src='assets/js/ndpListing.js')
         script(type="importmap" defer).
             {
                 "imports": {

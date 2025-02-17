@@ -1,0 +1,28 @@
+mixin programCard(image, title, description)
+    .programCard
+        .program-logo 
+            img(src=image, alt=title)
+        .program-details
+            h3.h3.fs-primary.card-title #{title}
+            p.p.card-description.mb-0 #{description}
+            ul.pg-gallery 
+                li 
+                    img(src="assets/images/pg-gallery1.png", alt="gallery")
+                li 
+                    img(src="assets/images/pg-gallery2.png", alt="gallery")
+                li 
+                    img(src="assets/images/pg-gallery3.png", alt="gallery")
+                li 
+                    a(href="#").view-all 
+                        i.fa.fa-angle-right.light-arrow
+                        |View all 
+            a(href="#").primary-btn View more
+            .register-badge
+                .badge-content
+                    span.icon 
+                        svg(width='19' height='19' viewbox='0 0 19 19' fill='none' xmlns='http://www.w3.org/2000/svg')
+                            rect(x='-0.5' y='0.5' width='18' height='18' rx='9' transform='matrix(-1 0 0 1 18 0)' fill='#27AE60')
+                            rect(x='-0.5' y='0.5' width='18' height='18' rx='9' transform='matrix(-1 0 0 1 18 0)' stroke='white')
+                            path(d='M13.1654 6.75L8.1237 11.7917L5.83203 9.5' stroke='white' stroke-linecap='round' stroke-linejoin='round')
+                    |  Registration open
+                

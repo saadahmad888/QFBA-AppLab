@@ -1,0 +1,172 @@
+.news-detail-page{
+    .news-banner{
+        position: relative;
+        border-radius: 20px;
+        .news-content{
+            width: 100%;
+            padding: 37px 120px;
+            position: absolute;
+            bottom: 0;
+            background: linear-gradient(184deg, rgba(255, 255, 255, 0.00) -6.59%, rgba(0, 0, 0, 0.15) 50.21%);
+            backdrop-filter: blur(8px);
+            border-radius: 32px 32px 20px 20px;
+            border: 1px solid rgba(255, 255, 255, 0.10);
+            @include media-breakpoint-down(lg){
+                padding: 20px 60px;
+            }
+            @include media-breakpoint-down(md){
+                padding: 15px 30px;
+            }
+            .h2{
+                font-size: 40px;
+                font-weight: 400;
+                @include media-breakpoint-down(xxl){
+                    font-size: 34px;
+                }
+                @include media-breakpoint-down(xl){
+                    font-size: 28px;
+                }
+                @include media-breakpoint-down(lg){
+                    font-size: 22px;
+                }
+                @include media-breakpoint-down(md){
+                    font-size: 20px;
+                }
+                @include media-breakpoint-down(sm){
+                    font-size: 18px;
+                }
+            }
+        }
+    }
+    .news-content{
+        .p{
+            font-size: 20px;
+            font-weight: 300;
+            color: $gray;
+            line-height: 34px;
+            margin-bottom: 0;
+            @include media-breakpoint-down(xxl){
+                font-size: 18px;
+            }
+            @include media-breakpoint-down(lg){
+                font-size: 16px;
+            }
+            @include media-breakpoint-down(md){
+                font-size: 14px;
+            }
+        }
+        .inner-content{
+            display: flex;
+            column-gap: 22px;
+            margin-top: 30px;
+            @include media-breakpoint-down(md){
+                margin-top: 15px;
+                flex-direction: column-reverse;
+            }
+            .football{
+                max-width: 609px;
+            }
+            .content{
+                max-width: 794px;
+                margin-bottom: 0;
+                @include media-breakpoint-down(xxl){
+                    max-width: 609px;
+                }
+                @include media-breakpoint-down(lg){
+                    max-width: 460px;
+                }
+                @media (max-width: 830px){
+                    max-width: 400px;
+                }
+                @include media-breakpoint-down(md){
+                    max-width: 100%;
+                    margin-top: 12px;
+                }
+            }
+        }
+    }
+    .more-news{
+        padding: 50px 0 194px 0;
+        @include media-breakpoint-down(lg){
+            padding: 32px 0 64px 0;
+        }
+        .more-news-heading{
+            margin-bottom: 49px;
+            @include media-breakpoint-down(xl){
+                margin-bottom: 35px;
+            }
+            @include media-breakpoint-down(md){
+                margin-bottom: 25px;
+            }
+        }
+        .news-items{
+            display: flex;
+            gap: 19px;
+            flex-wrap: wrap;
+            .news-item{
+                max-width: 460px;
+            }
+        }
+        .see-all a{
+            color: $secondary;
+            font-size: 16px;
+            font-weight: 400;
+        }
+    }
+}
+
+//date time label
+.date-time__label{
+    display: inline-block;
+    background-color: $white;
+    opacity: 90%;
+    border-radius: 50px;
+    padding: 5px 10px;
+    margin-bottom: 25px;
+    @include media-breakpoint-down(lg){
+        margin-bottom: 15px;
+    }
+    .p{
+        line-height: 27.18px;
+        margin-inline-start: 8px;
+    }
+}
+
+//left side label
+.left-side__label{
+    border-left: 1px solid $orange;
+    margin: 10px 0 30px 0;
+    @include media-breakpoint-down(md){
+        margin: 10px 0 15px 0;
+    }
+    span i{
+        font-size: 16px;
+        color: $gray;
+        margin-inline-start: 8px;
+        @include media-breakpoint-down(lg){
+            font-size: 14px;
+        }
+        @include media-breakpoint-down(sm){
+            font-size: 12px;
+        }
+    }
+    .social-icons{
+        margin-top: 13px;
+        a{
+            background-color: $dark;
+            border-radius: 50%;
+            width: 26px;
+            height: 26px;
+            border: 1px solid $gray;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 6px;
+            margin-inline-start: 8px;
+            i{
+                font-size: 14px;
+                color: $white;
+            }
+        }
+    }
+}

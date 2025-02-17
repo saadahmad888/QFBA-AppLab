@@ -6,6 +6,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;display=swap">
     </noscript>
@@ -13,10 +15,9 @@
     <noscript>
       <link rel="stylesheet" href="assets/_css/app.css">
     </noscript>
-    <title>Bootstrap | SCSS PUG</title>
+    <title>QFBA | About Us</title>
   </head>
   <body>
-    <div class="bla" id="id">lkjg;lkg;klgl;kglku<img class="img-fluid" src="mimages/kg,k" alt=",jhkjh" width="4999"></div>
     <header class="container-header">
       <div class="header-content d-flex justify-content-start align-items-start align-items-lg-center d-flex flex-column flex-lg-row">
         <div class="logo"><a href="#"> <img class="img-fulid" src="assets/images/QFBA-logo.svg" alt="logo"></a></div>
@@ -138,42 +139,29 @@
         <li class="outerLi"> <a href="#">Contact us</a></li>
       </ul>
     </div>
-    <div class="container-lg">
-      <h4>About</h4>
-      <div class="dropdown">
-        <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">Dropdown button</button>
-        <ul class="dropdown-menu">
-          <li></li><a class="dropdown-item" href="#">Action</a>
-          <li></li><a class="dropdown-item" href="#">Another action</a>
-          <li></li><a class="dropdown-item" href="#">Something else here</a>
-        </ul>
-      </div>
-      <div class="accordion" id="accordionExample">
-        <div class="accordion-item">
-          <h2 class="accordion-header">
-            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">Accordion Item #1</button>
-          </h2>
-          <div class="accordion-collapse collapse show" id="collapseOne" data-bs-parent="#accordionExample">
-            <div class="accordion-body"><strong>This is the first item's accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the </div>
-          </div>
-        </div>
-        <div class="accordion-item">
-          <h2 class="accordion-header">
-            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">Accordion Item #2</button>
-          </h2>
-          <div class="accordion-collapse collapse" id="collapseTwo" data-bs-parent="#accordionExample">
-            <div class="accordion-body"><strong>This is the second item's accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the </div>
-          </div>
-        </div>
-        <div class="accordion-item">
-          <h2 class="accordion-header">
-            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">Accordion Item #3</button>
-          </h2>
-          <div class="accordion-collapse collapse" id="collapseThree" data-bs-parent="#accordionExample">
-            <div class="accordion-body"></div><strong>This is the third item's accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the 
-          </div>
+    <div class="main"> 
+      <div class="container">
+        <div class="bread-crumb">
+          <ul> 
+            <li class="enable"> <a href="/"> <img class="img-fluid" src="assets/images/home-icon.svg" alt="home">Home</a></li>
+            <li class="existing-page">| About us    </li>
+          </ul>
         </div>
       </div>
+      <section>
+        <div class="about-us">                 
+          <div class="container">
+            <div class="about-content">
+              <div class="about-content-heading"> 
+                <h2 class="h2 fs-secondary">
+                   Open calendar courses </h2>
+                <p class="p">Qatar Finance and Business Academy, founded in 2009, specializes in offering training and professional development programs for the Qatari financial sector. It also offers its students a set of the top certified worldwide credentials in the financial and banking sectors, and it excels at offering four types of programs: certification programs, national development programs, tailor-made programes.</p>
+                <p class="p">QFBA’s educational approach is further enriched by its focus on tailor-made programs designed to meet the specific needs of individual organizations or professionals. These customized courses are carefully crafted to address unique challenges and skill gaps within the financial sector, ensuring that participants receive targeted training that is directly relevant to their roles.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
     <footer>
       <div class="footer-content">
@@ -251,7 +239,15 @@
                 <h6>
                    Location Details</h6>
                 <div class="map"> 
-                  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14428.618569488202!2d51.473377019582934!3d25.29900793334214!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45dc7bada88783%3A0xd73e7833ae0e2019!2sDoha%20Expy!5e0!3m2!1sen!2sqa!4v1736751551392!5m2!1sen!2sqa" width="100%" height="192" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                  <figure class="iframe-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14428.618569488202!2d51.473377019582934!3d25.29900793334214!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45dc7bada88783%3A0xd73e7833ae0e2019!2sDoha%20Expy!5e0!3m2!1sen!2sqa!4v1736751551392!5m2!1sen!2sqa" width="100%" height="192" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <div class="location-box">  
+                      <div class="box-left"> 
+                        <div class="qfba">QFBA</div>
+                        <div class="po-box"><img src="assets/images/location.svg" alt="location" srcset="">PO Box 23245 Doha, Qatar </div>
+                      </div>
+                    </div>
+                  </figure>
                 </div>
               </div>
             </div>
@@ -264,9 +260,10 @@
         <p class="mb-0"><span> <img src="assets/images/copyright.png" alt="" srcset=""></span>QFBA - Qatar Finance and Business Academy. All rights reserved</p>
       </div>
     </div>
-    <div class="test cursor-pointer" style="width: 100px; height:150px; background: yellow;">lkhglkg</div>
     <script src="assets/js/vendor/jquery-3.6.3.min.js"></script>
     <script async src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+    <script src="assets/js/header.js"></script>
     <script type="importmap" defer>
       {
           "imports": {

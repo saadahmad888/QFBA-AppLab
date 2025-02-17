@@ -2,9 +2,17 @@
 .bread-crumb{
     ul{
         display: flex;
+        flex-wrap: wrap;
+        align-items: center;
         column-gap: 8px;
         font-size: 18px;
         font-weight: 500;
+        @include media-breakpoint-down(lg){
+            font-size: 16px;
+        }
+        @include media-breakpoint-down(md){
+            font-size: 14px;
+        }
         .enable{
             img{
                 padding-inline-end: 8px;
@@ -14,15 +22,18 @@
             }
         }
         .disable{
-            color: #76787c;
+            color: $gray;
         }
         .existing-page{
             color: #091126;
         }
     }
     padding: 24px 0 54px 0;
+    @include media-breakpoint-down(lg){
+        padding: 96px 0 34px 0;
+    }
     @include media-breakpoint-down(md){
-        padding: 24px 0 34px 0;
+        font-size: 14px;
     }
 }
 
@@ -32,7 +43,7 @@ ul{
 }
 .open-calendar-courses{
     p{
-        color: #76787C;
+        color: $gray;
         font-size: 18px;
         opacity: 90%;
         font-weight: 300;
@@ -127,7 +138,7 @@ ul{
                             p{
                                 font-size: 16px;
                                 font-weight: 300;
-                                color: #F5F5EF;
+                                color: $offWhite;
                                 padding: 24px 0;
                                 line-height: 19.2px;
                                 margin-bottom: 0;
@@ -376,7 +387,7 @@ ul{
 .transforming-futures{
     .transforming-heading{
         p{
-            color: #76787C;
+            color: $gray;
             opacity: 90%;
         }
     }
@@ -470,6 +481,10 @@ ul{
 .language-wrapper .select2-dropdown{
     width: 300px !important;
     left: -160px !important;
+    @include media-breakpoint-down(md){
+        width: 200px !important;
+        left: -20px !important;
+    }
     top: 25px;
     border: none;
     border-radius: 12px;
@@ -478,6 +493,10 @@ ul{
 .certificate-wrapper .select2-dropdown, .knowledge-wrapper .select2-dropdown{
     width: 300px !important;
     left: -108px !important;
+    @include media-breakpoint-down(md){
+        width: 200px !important;
+        left: -30px !important;
+    }
     top: 25px;
     border: none;
     border-radius: 12px;
@@ -508,7 +527,7 @@ ul{
 }
 .select2-container--default .select2-results__option--selected{
     background-color: transparent;
-    color: gray;
+    color: $gray;
     &:first-child{
         border-radius: 12px 12px 0 0;
     }
@@ -608,8 +627,8 @@ ul{
 	padding: 6px 28px;
 	font-size: 15px;
     font-weight: 500;
-	background-color: Grey light;
-	border: 1px solid #BBBEC4;
+	background-color: $grayLight;
+	border: 1px solid $grayLight;
     color: $primary;
 	border-radius: 4px;
 	cursor: pointer;
@@ -658,7 +677,7 @@ ul{
 		background: #f9f9f9;
 		padding: 5px;
 		margin-top: 5px;
-        color: gray;
+        color: $gray;
 		// border: 1px solid #ccc;
 		border-radius: 4px;
 	}

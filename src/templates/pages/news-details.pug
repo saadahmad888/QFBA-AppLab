@@ -1,0 +1,147 @@
+doctype html
+html(lang="en")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        link(rel="preconnect", href="https://fonts.googleapis.com")
+        link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin)
+        link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        
+        noscript
+            link(rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap")
+
+        link(rel="stylesheet", href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        //- link(rel="stylesheet", href="assets/css/app.min.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        noscript
+            link(rel="stylesheet", href="assets/_css/app.css")
+            //- link(rel="stylesheet", href="assets/css/app.min.css")
+        title QFBA | News Details
+    body
+        include ../partials/_header
+        .main 
+            .container
+                .bread-crumb
+                    ul 
+                        li.enable 
+                            a(href="/") 
+                                img.img-fluid(src="assets/images/home-icon.svg", alt="home")
+                                |Home              
+                        li.disable  
+                            | | Media center 
+                        li.enable
+                            a(href="news-listing.html") 
+                                || News    
+                        li.existing-page
+                            | | FIFA World Cup Qatar 2022 boosts retail and services sectors    
+                section
+                    .news-detail-page 
+                        .news-banner 
+                            img.img-fluid(src="assets/images/news-detail.png", alt="news-banner")
+                            .news-content 
+                                .date-time__label
+                                    .d-flex.align-items-center
+                                        img(src="assets/images/calendar.svg", alt="calendar")
+                                        p.p.mb-0 Jan. 11, 2025, 3:00 PM
+                                h2.h2.fs-white FIFA World Cup Qatar 2022 boosts retail and services sectors
+                        .left-side__label 
+                            span 
+                                i Growth of financial services activity accelerates further
+                            .social-icons.d-flex 
+                                a(href="#").facebook.icon-style 
+                                    i.fa-brands.fa-facebook
+                                a(href="#").twitter.icon-style 
+                                    i.fa-brands.fa-x-twitter
+                                a(href="#").instagram.icon-style 
+                                    i.fa-brands.fa-instagram
+                                a(href="#").send.icon-style
+                                    i.fa-solid.fa-paper-plane 
+                                a(href="#").whatsapp.icon-style 
+                                    i.fa-brands.fa-whatsapp
+                        .news-content
+                            p.p The latest Purchasing Managers’ Index™ (PMI™) survey data from Qatar Financial Centre (QFC) indicated further rapid growth of business activity in December as the FIFA World Cup Qatar 2022TM progressed through the month. As was the case in November, wholesale, retail, and service providers in particular registered rapid expansions in activity. These sectors also drove a record overall increase in prices charged for goods and services. Furthermore, the 12-month outlook for business activity strengthened further to the highest since July 2020.  
+                            p.p THE latest Purchasing Managers’ Index™ (PMI™) survey data from Qatar Financial Centre (QFC) indicated further rapid growth of business activity in December as the FIFA World Cup Qatar 2022TM progressed through the month. As was the case in November, wholesale, retail, and service providers in particular registered rapid expansions in activity. 
+                            p.p As observed in November, specific sectors such as wholesale, retail, and service providers experienced particularly significant expansions in activity. These industries continued to capitalize on the heightened demand driven by the event, contributing to the overall positive momentum in the Qatari economy during this period. Economy saw impressive growth in December, fueled by the ongoing FIFA World Cup Qatar 2022™. According to the latest Purchasing Managers’ Index™ (PMI™) data from Qatar Financial Centre (QFC), business activity across several sectors surged, with notable expansions in wholesale, retail, and service industries.
+                            .inner-content
+                                .football 
+                                    img.img-fluid(src="assets/images/football.png", alt="football")
+                                .content
+                                    p.p The latest Purchasing Managers’ Index™ (PMI™) survey data from Qatar Financial Centre (QFC) indicated further rapid growth of business activity in December as the FIFA World Cup Qatar 2022TM progressed through the month. As was the case in November, wholesale, retail, and service providers in particular registered rapid expansions in activity 
+                            .left-side__label 
+                                span 
+                                    i Growth of financial services activity accelerates further
+                            p.p The headline Qatar Financial Centre PMI is a composite single-figure indicator of non-energy private sector performance. It is derived from indicators for new orders, output, employment, suppliers’ delivery times and stocks of purchases. The PMI rose for the second month running from 48.8 in November to 49.6 in December, pointing to a near-stabilization in overall non-energy private sector business conditions at the end of 2022. As was the case in November, a rapid rise in activity – the Output Index posted 62.8 on the back of surging retail trade and services – was countered by a construction-driven pause in new work, as well as improving supply chains. Non-oil private sector output rose for the thirtieth consecutive month in December. The rate of growth was little-changed since November and well above the long-run survey average. Sector data revealed especially marked growth in wholesale & retail and services, reflecting the continued impact of the FIFA World Cup Qatar 2022TM. Across 2022 as a whole, the Output Index trended at 69.0, by far the highest annual figure in the survey history, compared with a long-run trend of 54.8.
+
+                        .more-news.latest-news
+                            .more-news-heading.d-flex.justify-content-between.align-items-center 
+                                h2.h2.fs-secondary.mb-0 More News 
+                                .see-all.w-25.d-flex.justify-content-end  
+                                    a(href="#")
+                                        |See All
+                            .news-items
+                                .news-item 
+                                    img.img-fluid(src="assets/images/more-news.png", alt="news")
+                                    .news-shared-by
+                                        .nu-label 
+                                            |NU
+                                    .news-detail 
+                                        h5 
+                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                                        p 
+                                            |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                                        .news-time 
+                                            img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
+                                            h6.mb-0 
+                                                | 07 Oct 2024,
+                                .news-item 
+                                    img.img-fluid(src="assets/images/more-news.png", alt="news")
+                                    .news-shared-by
+                                        .nu-label 
+                                            |NU
+                                    .news-detail 
+                                        h5 
+                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                                        p 
+                                            |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                                        .news-time 
+                                            img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
+                                            h6.mb-0 
+                                                | 07 Oct 2024,
+                                .news-item 
+                                    img.img-fluid(src="assets/images/more-news.png", alt="news")
+                                    .news-shared-by
+                                        .nu-label 
+                                            |NU
+                                    .news-detail 
+                                        h5 
+                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                                        p 
+                                            |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                                        .news-time 
+                                            img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
+                                            h6.mb-0 
+                                                | 07 Oct 2024,
+
+        
+        include ../partials/_footer
+        script(src='assets/js/vendor/jquery-3.6.3.min.js')
+
+        script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
+        script(src='assets/js/header.js')
+        script(type="importmap" defer).
+            {
+                "imports": {
+                    "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+                    "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+                }
+            }
+        script(type="module" defer).
+            import * as bootstrap from 'bootstrap'
+            new bootstrap.Popover(document.getElementById('popoverButton'))
+
+        script.
+            $(function(){
+                $('[data-bs-toggle="tooltip"]').tooltip();
+            })

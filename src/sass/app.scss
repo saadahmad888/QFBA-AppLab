@@ -20,16 +20,20 @@
 
 @import 'layout/header';
 @import 'layout/homePage';
-@import 'layout/homePage';
 @import 'layout/openCalendar';
 @import 'layout/openCalendarDetails';
 @import 'layout/ndpListing';
+@import 'layout/ndpDetails';
 @import 'layout/customPrograms';
+@import 'layout/newsListing';
+@import 'layout/newsDetails';
 @import 'layout/eventsListing';
 @import 'layout/eventDetails';
+
 @import 'modules/pagination';
 @import 'modules/successItem';
 @import 'modules/card';
+@import 'modules/programCard';
 @import 'layout/footer';
 
 

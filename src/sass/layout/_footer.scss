@@ -129,6 +129,82 @@ footer{
                     border-radius: 20px;
                     border: 2px solid var(--White, #FFF);
                 }
+                .iframe-map {
+                    position: relative;
+                    // width: 600px;
+                    // height: 400px;
+                    .qfba{
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        width: 77.69px;
+                        height: 32px;
+                        border: 1px solid $white;
+                        border-radius: 32px;
+                        color: $orange;
+                        font-size: 18px;
+                        font-weight: 600;
+                        background: linear-gradient(180deg, rgba(252, 143, 91, 0.03) 0%, rgba(255, 255, 255, 0.00) 100%);
+                        box-shadow: 0px 4px 4px 0px rgba(121, 146, 172, 0.28);
+                        backdrop-filter: blur(4px);
+                        @include media-breakpoint-down(lg){
+                            font-size: 16px;
+                            font-weight: 600;
+                        }
+                    }
+                    .po-box{
+                        margin-top: 7px;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        width: 281px;
+                        height: 51px;
+                        border: 1px solid $white;
+                        border-radius: 32px;
+                        color: $orange;
+                        font-size: 18px;
+                        font-weight: 600;
+                        background: linear-gradient(180deg, #FFF3ED 0%, rgba(255, 255, 255, 0.05) 100%);
+                        box-shadow: 0px 4px 4px 0px rgba(121, 146, 172, 0.28);
+                        backdrop-filter: blur(4px);
+                        @include media-breakpoint-down(lg){
+                            font-size: 16px;
+                            font-weight: 600;
+                        }
+                        img{
+                            margin-inline-end: 10px;
+                        }
+                    }
+                  }
+                  .location-box {
+                    position: absolute;
+                    top: 90px;
+                    left: 290px;
+                    @include media-breakpoint-down(xl){
+                        left: 200px;
+                    }
+                    @include media-breakpoint-down(lg){
+                        left: 270px;
+                    }
+                    @include media-breakpoint-down(md){
+                        left: 190px;
+                    }
+                    @include media-breakpoint-down(sm){
+                        left: 130px;
+                    }
+                    @media (max-width: 490px) {
+                        left: 15px;
+                    }
+                  }
+                  .direction {
+                    display: flex;
+                    align-items: center;
+                    cursor: pointer;
+                    margin-top: 10px;
+                  }
+                  .direction img {
+                    margin-right: 5px;
+                  }
             }
         }
     }
@@ -171,6 +247,7 @@ footer{
     font-weight: 100;
     padding: 21px 0;
 }
+
 
 //phone input with flag
 #phone-input{
@@ -242,7 +319,7 @@ footer{
     width: 132px;
   }
   .iti__country-name{
-    color: gray;
+    color: $gray;
   }
   .iti__selected-flag{
     .iti__flag.iti__qa{

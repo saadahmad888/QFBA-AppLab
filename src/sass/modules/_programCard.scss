@@ -1,0 +1,91 @@
+.programCard{
+    display: flex;
+    border: 1px solid #BBBEC41F;
+    border-radius: 16px;
+    margin: 64px 0;
+    @media (max-width: 992px) {
+        margin: 32px 0;
+    }
+    @media (max-width: 768px) {
+        flex-direction: column;
+        justify-content: center;
+    }
+    background-color: $white;
+    position: relative;
+    max-width: 1440px;
+    .program-logo{
+        padding: 16px;
+        @media (max-width: 992px) {
+            img{
+                width: 210px;
+                height: auto;
+            }
+        }
+        @media (max-width: 768px) {
+            text-align: center;
+            padding: 16px 16px 0 16px;
+        }
+    }
+    .program-details{
+        padding: 24px;
+        @media (max-width: 992px) {
+            padding: 20px;
+        }
+        @media (max-width: 768px) {
+            text-align: center;
+        }
+        h3{
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            @media (max-width: 992px) {
+                font-size: 20px;
+                margin-bottom: 8px;
+            }
+        }
+        .p{
+            line-height: 32px;
+            opacity: 90%;
+            font-weight: 300;
+            color: $gray;
+          }
+    }
+    .pg-gallery{
+        display: flex;
+        column-gap: 7.65px;
+        margin: 24px 0;
+        @media (max-width: 992px) {
+            li{
+                &:first-child{
+                    display: none;
+                }
+            }
+        }
+        @media (max-width: 768px) {
+            margin: 12px 0;
+            justify-content: center;
+            li{
+                img{
+                    width: 100px;
+                    height: auto;
+                }
+            }
+        }
+        .view-all{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            width: 99px;
+            height: 104px;
+            @media (max-width: 768px) {
+                height: 74px;
+            }
+            border-radius: 12px;
+            color: $primary;
+            background-color: #EFEFEF;
+            font-size: 14px;
+            font-weight: 500;
+        }
+    }
+}

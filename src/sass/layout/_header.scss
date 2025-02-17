@@ -27,7 +27,7 @@
 	&::before{
 		// content: '';
 		font-family: 'Font Awesome 5 free';
-		color: #76787C;
+		color: $gray;
 		font-size: 28px;
 		// background: url(../../assets/images/account-arrow.svg);
 		// background-repeat: no-repeat;
@@ -150,7 +150,7 @@ header {
 			margin-inline-end: 26px;
 		}
 		a{
-			background-color: #F5F5EF;
+			background-color: $offWhite;
 			width: 46px;
 			height: 46px;
 			border-radius: 50%;
@@ -220,7 +220,7 @@ header {
 			.register-content{
 				font-size: 12px;
 				font-weight: 300;
-				color: gray;
+				color: $gray;
 				font-weight: 300;
 				font-style: normal;
 			}
@@ -279,7 +279,7 @@ header {
 				ul{
 					li{
 						a{
-							color: #76787C;
+							color: $gray;
 							display: block;
 						}
 						:hover{
@@ -444,12 +444,12 @@ header {
 				}
 			}
 			a {
-			  color: #76787C;
+			  color: $gray;
 			  text-decoration: none;
 			  margin-inline-end: 10px;
 			}
 			i{
-				color: #76787C;
+				color: $gray;
 				position: absolute;
 				right: 0;
 			}

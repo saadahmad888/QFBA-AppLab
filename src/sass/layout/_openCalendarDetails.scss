@@ -16,6 +16,9 @@
         justify-content: center;
         
     }
+    @include media-breakpoint-down(lg){
+        margin-bottom: 64px;
+    }
 }
 
 .left-content{

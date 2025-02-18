@@ -1951,12 +1951,16 @@
             border-radius: 24px;
             max-width: 466px;
             height: auto;
+            overflow: hidden;
             .label {
                 position: absolute;
                 top: 24px;
                 right: 24px;
             }
-
+            .event-img{
+                max-width: 100%;
+                min-height: 317px;
+            }
             .event-content {
                 // height: 206px;
                 padding: 30px 28px;
@@ -1992,7 +1996,7 @@
                     img {
                         margin-inline-end: 8px;
                     }
-                }s
+                }
 
                 .secondary-btn {
                     margin-inline-start: 8px;

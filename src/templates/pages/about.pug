@@ -30,16 +30,112 @@ html(lang="en")
                                 |Home
                         li.existing-page
                             | | About us    
-            section
-                .about-us                  
+            .about-us
+                section                  
                     .container
-                        .about-content
-                            .about-content-heading 
-                                h2.h2.fs-secondary 
-                                        |Open calendar courses 
+                        .about-details
+                            .about-content
+                                .about-content-heading 
+                                    h2.h2.fs-secondary Open calendar courses 
                                 p.p Qatar Finance and Business Academy, founded in 2009, specializes in offering training and professional development programs for the Qatari financial sector. It also offers its students a set of the top certified worldwide credentials in the financial and banking sectors, and it excels at offering four types of programs: certification programs, national development programs, tailor-made programes.
                                 p.p QFBA’s educational approach is further enriched by its focus on tailor-made programs designed to meet the specific needs of individual organizations or professionals. These customized courses are carefully crafted to address unique challenges and skill gaps within the financial sector, ensuring that participants receive targeted training that is directly relevant to their roles.
-            
+                            .about-video 
+                                video(src="assets/videos/about-us.mp4" controls autoplay) 
+                section 
+                    .ceo-msg 
+                        .container 
+                            .ceo-heading 
+                                h2.h2.fs-secondary CEO's Message
+                            .ceo-content-wrapper
+                                .ceo-img-wrapper.text-center
+                                    .ceo-image
+                                        img.img-fluid(src='assets/images/ceo-img.png' alt='CEO Image')
+                                .ceo-text-wrapper
+                                    .ceo-text
+                                        .msg-text
+                                            p.p.mb-0 Qatar Finance and Business Academy, with over ten years of experience, plays a pivotal role in advancing Qatar’s National Vision 2030 by focusing on human capital development. As the national provider of finance-related education, customized training, and certifications, we support Qatari youth, businesses, and public institutions. Our mission is to diversify Qatar’s economy beyond oil and gas by enhancing the financial capabilities of its workforce. Under the QFC, we offer a variety of educational programs, from higher education in finance to professional and employee development, through our seven Centers of Excellence. We are dedicated to helping individuals and organizations achieve their professional goals while contributing to the country’s long-term vision.
+                                    h4.h4 Dr. Khalifa Al-Salahi Al-Yafei
+                section 
+                    .qfba-numbers
+                        .container
+                            .qfba-numbers-details   
+                                .qfba-numbers-content
+                                    .qfba-numbers-heading
+                                        h2.h2.fs-white QFBA in 
+                                            span Numbers
+                                    p.p Highlighting our achievements with over a decade of academic excellence, hundreds of finance-related degrees awarded, and a diverse range of training programs shaping Qatar's future workforce."
+                                .qfba-numbers 
+                                    .numbers-items 
+                                        .number-item 
+                                            .heading 
+                                                h3.h3 4000+
+                                            span Students
+                                        .number-item 
+                                            .heading 
+                                                h3.h3 75+
+                                            span Trainers & Academic Members
+                                        .number-item 
+                                            .heading 
+                                                h3.h3 195+
+                                            span Customized Programs
+                                        .number-item 
+                                            .heading 
+                                                h3.h3 14+
+                                            span Partner Universities
+                section
+                    .board
+                        .container
+                            .member
+                                img(src='assets/images/member1.png' alt='Yousuf Al-Jaida')
+                                h3 Yousuf Al-Jaida
+                                p Board Member
+                            .member
+                                img(src='assets/images/member1.png' alt='Abdullah Mubarak Al-Khalifa')
+                                h3 Abdullah Mubarak Al-Khalifa
+                                p Board Member
+                            .member
+                                img(src='assets/images/member1.png' alt='Abdulaziz Bin Nasser Al-Khalifa')
+                                h3 Abdulaziz Bin Nasser Al-Khalifa
+                                p Board Member
+                            .member
+                                img(src='assets/images/member1.png' alt='Hassan Ahmed Al-Afranji')
+                                h3 Hassan Ahmed Al-Afranji
+                                p Board Member
+                            .member.main-member
+                                img(src='assets/images/member5.png' alt='Salem Khalef Al-Mannai')
+                                h3 Salem Khalef Al-Mannai
+                                p Board Member
+                            .member
+                                img(src='assets/images/member1.png' alt='Fahad Abdulla Al Khalifa')
+                                h3 Fahad Abdulla Al Khalifa
+                                p Board Member
+                            .member
+                                img(src='assets/images/member1.png' alt='Khalid Yousef Al-Subeai')
+                                h3 Khalid Yousef Al-Subeai
+                                p Board Member
+                            .member
+                                img(src='assets/images/member1.png' alt='H.E Ibrahim Bin Saleh Al-Nuaimi')
+                                h3 H.E Ibrahim Bin Saleh Al-Nuaimi
+                                p Board Member
+                            .member
+                                img(src='assets/images/member1.png' alt='Raed Ibrahim Al-Emadi')
+                                h3 Raed Ibrahim Al-Emadi
+                                p Board Member
+                section 
+                    .explore-qfba
+                        .container
+                            .row.explore-qfba-content.justify-content-between.align-items-center 
+                                .col-md-6
+                                    .explore-qfba-heading 
+                                        h2.h2.fs-secondary Explore OFBA Portfolio
+                                    p.p The OFBA Portfolio showcases a dynamic and diverse range of investments, initiatives, and projects, aimed at fostering sustainable growth, innovation, and impact across multiple sectors. 
+                                    a(href="#").secondary-btn.next-btn
+                                        |View Portfolio 
+                                        img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                                .col-md-5.text-center
+                                    .explore-qfba-img 
+                                        img.img-fluid(src='assets/images/qfba-porfolio.png' alt='portfolio')
+        
         include ../partials/_footer
         script(src='assets/js/vendor/jquery-3.6.3.min.js')
 

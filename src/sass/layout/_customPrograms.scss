@@ -7,12 +7,22 @@
 }
 //service section
 .service{
+    position: relative;
     background-color: $light;
-    background-image: url("../../assets/images/counting-bg.png");
-    background-repeat: no-repeat;
-    background-size: contain;
     margin: 64px 0;
     padding: 51px 0 45px 0;
+    .left-bg{
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 1;
+    }
+    .right-bg{
+        position: absolute;
+        bottom: -50px;
+        right: 0;
+        z-index: 1;
+    }
     @include media-breakpoint-down(lg){
         margin: 32px 0;
     }
@@ -34,7 +44,7 @@
             align-items: center;
             flex-direction: column;
             h2{
-                margin: 22px 0;
+                margin: 10px 0;
             }
             @include media-breakpoint-down(sm){
                 h2{
@@ -48,8 +58,19 @@
         .service-content{
             display: flex;
             justify-content: space-between;
+            margin-top: 88px;
+            @include media-breakpoint-down(xxl){
+                margin-top: 60px;
+            }
+            @include media-breakpoint-down(xl){
+                margin-top: 50px;
+            }
             @include media-breakpoint-down(md){
                 flex-direction: column;
+                margin-top: 40px;
+            }
+            @include media-breakpoint-down(sm){
+                margin-top: 20px;
             }
             .service-item{
                 position: relative;
@@ -64,8 +85,12 @@
                         font-size: 19px;
                         font-weight: 500;
                         line-height: 23.65px;
+                        @include media-breakpoint-down(xl){
+                            font-size: 16px;
+                        }
                     }
                     p{
+                        color: $gray;
                         transition: all 0.3s ease-in-out;
                         line-height: 22.58px;
                     }
@@ -139,9 +164,9 @@
                         width: 230px;
                     }
                     .item-content{
-                        margin-top: 20px;
+                        margin-top: 25px;
                         p{
-                            margin-top: 10px;
+                            margin-top: 15px;
                         }
                     }
                   }
@@ -326,11 +351,15 @@
                 flex-direction: column;
             }
             h2{
-                margin-bottom: 16px;
+                margin-bottom: 2px;
             }
             p{
                 font-size: 17px;
                 opacity: 100%;
+                margin-bottom: 32px;
+                @include media-breakpoint-down(lg){
+                    margin-bottom: 16px;
+                }
             }
         }
         .area-focus-content{
@@ -342,6 +371,13 @@
                 }
                 gap: 16px;
                 .nav-item{
+                    .success-item{
+                        .success-content{
+                            h6{
+                                opacity: 90%;
+                            }
+                        }
+                    }
                     .active{
                         .success-item{
                             background-color: $orange;
@@ -398,6 +434,8 @@
             margin: 0 40px 0 0;
         }
         .secondary-btn{
+            width: 176px;
+            height: 48px;
             img{
                 margin-inline-end: 10px;
             }
@@ -428,16 +466,28 @@
                 padding: 20.45px;
                 .h3{
                     font-size: 18px;
-                    font-weight: 600;
+                    font-weight: 500;
                 }
                 p{
                     font-size: 14px;
                     font-weight: 300;
                     line-height: 22.29px;
+                    margin-bottom: 0;
+                }
+                .sci{
+                    .secondary-btn, .share-btn{
+                        display: none;
+                    }
                 }
             }
             .date, .time{
                 display: none !important;
+            }
+            &:hover{
+                .h3{
+                    font-size: 20px;
+                }
+                transform: translateY(-30px);
             }
         }
     }

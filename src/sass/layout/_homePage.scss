@@ -1823,7 +1823,7 @@
 
 //labels
 .nu-label {
-    width: 46px;
+    min-width: 46px;
     height: 46px;
     border-radius: 8px;
     background-color: $dark;
@@ -1877,7 +1877,7 @@
 }
 
 .qfba-label {
-    width: 69px;
+    min-width: 69px;
     height: 46px;
     border-radius: 8px;
     background-color: $orange;

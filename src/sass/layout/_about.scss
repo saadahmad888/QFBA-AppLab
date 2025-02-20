@@ -29,6 +29,160 @@
         }
     }
 
+    //our mission 
+    .our-mission{
+        background-color: $secondary;
+        border-radius: 30px;
+        position: relative;
+        height: 604px;
+        @include media-breakpoint-down(lg) {
+            height: 450px;
+        }
+        margin-top: 28px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        .mission-vision{
+            background-image: url("../../assets/images/counting-bg.png");
+            background-repeat: no-repeat;
+            background-size: inherit;
+            width: 595px;
+            height: 370px;
+            @include media-breakpoint-down(lg) {
+                height: auto;
+            }
+            @include media-breakpoint-down(md) {
+                margin: 0 20px;
+            }
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            .mission-heading{
+                width: 213px;
+                margin-bottom: 19.16px;
+                @include media-breakpoint-down(xl) {
+                    width: 170px;
+                }        
+                @include media-breakpoint-down(lg) {
+                    width: 150px;
+                }      
+                @include media-breakpoint-down(md) {
+                    width: 128px;
+                }
+                @include media-breakpoint-down(sm) {
+                    width: 110px;
+                }
+                &.vision{
+                    width: 181px;
+                    margin-left: auto;
+                    @include media-breakpoint-down(xl) {
+                        width: 145px;
+                    }
+                    @include media-breakpoint-down(lg) {
+                        width: 127px;
+                    }
+                
+                    @include media-breakpoint-down(md) {
+                        width: 109px;
+                    }
+                
+                    @include media-breakpoint-down(sm) {
+                        width: 91px;
+                    }
+                }
+                img{
+                    float: right;
+                }
+                .h2{
+                    font-size: 40px;
+                    font-weight: 500 !important;
+                    span{
+                        color: $orange;
+                    }
+                    @include media-breakpoint-down(xl) {
+                        font-size: 32px;
+                    }
+                
+                    @include media-breakpoint-down(lg) {
+                        font-size: 28px;
+                    }
+                
+                    @include media-breakpoint-down(md) {
+                        font-size: 24px;
+                    }
+                
+                    @include media-breakpoint-down(sm) {
+                        font-size: 20px;
+                    }
+                }
+            }
+            .p{
+                font-size: 18px;
+                color: $white;
+                font-weight: 300;
+                line-height: 25px;
+                @include media-breakpoint-down(lg){
+                    font-size: 16px;
+                }
+                @include media-breakpoint-down(md){
+                    font-size: 14px;
+                }
+            }
+        }
+        .eye-icon, .aim-icon{
+            height: 512px;
+            width: 277px;
+            @include media-breakpoint-down(lg) {
+                height: 290px;
+                width: 177px;
+            }
+            border: 1px solid #FFFFFF4D;
+            border-radius: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: absolute;
+            left: 0;
+            bottom: -90px;
+            rotate: -90deg;
+            &.aiming{
+                top: -90px;
+                right: 0;
+                left: unset;
+            }
+            img{
+                rotate: 90deg;
+                @include media-breakpoint-down(lg) {
+                    height: 100px;
+                    width: 100px;
+                }
+            }
+        }
+        .mission-top{
+            position: absolute;
+            top: 0;
+            left: 64px;
+            @include media-breakpoint-down(lg) {
+                height: 160px;
+                width: 126px;
+                left: 24px;
+            }
+        }
+        .mission-bottom{
+            position: absolute;
+            bottom: 0;
+            right: 64px;
+            @include media-breakpoint-down(lg) {
+                height: 160px;
+                width: 126px;
+                right: 24px;
+            }
+        }
+    }
+
     //ceo message section
     .ceo-msg {
         padding: 64px 0;
@@ -39,10 +193,6 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            // .ceo-text-wrapper{
-            //     width: 100%;
-            //     max-width: 829px;
-            // }
             @include media-breakpoint-down(lg){
                 flex-direction: column;
                 justify-content: center;
@@ -61,6 +211,9 @@
             }
             @include media-breakpoint-down(lg){
                 max-width: 100%;
+            }
+            @media (max-width: 420px){
+                height: 475px;
             }
             position: relative;
             img {
@@ -84,6 +237,11 @@
                 @include media-breakpoint-down(lg){
                     max-width: 100%;
                     height: 370px;
+                }
+                @include media-breakpoint-down(sm){
+                    max-width: 100%;
+                    height: 270px;
+                    top: 22%;
                 }
                 left: 0;
                 top: 30%;
@@ -271,42 +429,189 @@
 
     //board members
     .board {
-        display: grid;
-        grid-template-columns: 223px 223px 464px 223px 223px; 
-        gap: 20px;
-        justify-content: center;
+        background-image: url("../../assets/images/counting-bg.png");
+        background-repeat: no-repeat;
+        background-size: inherit;
+        padding: 64px 0;
+        @include media-breakpoint-down(lg){
+            padding: 32px 0;
+        }
+        .board-heading{
+            margin-bottom: 64px;
+            @include media-breakpoint-down(lg){
+                margin-bottom: 32px;
+            }
+        }
+        .boar-wrapper{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 19px;
+            @media (max-width:1440px){
+                flex-direction: column;
+            }
+            h5{
+                color: $dark;
+                font-size: 16px;
+                font-weight: 700;
+            }
+            p{
+                color: $gray;
+                font-size: 14px;
+                font-weight: 500;
+            }
+            @include media-breakpoint-down(xl){
+                flex-wrap: wrap;
+                justify-content: space-between;
+            }
+            @include media-breakpoint-down(lg){
+                justify-content: center;
+            }
+            .member-wrapper{
+                display: flex;
+                flex-wrap: wrap;
+                row-gap: 32px;
+                column-gap: 20px;
+                @include media-breakpoint-down(xxl){
+                    gap: 20px;
+                }
+            }
+            .member{
+                max-width: 223px;
+                min-height: 280px;
+                @include media-breakpoint-down(lg){
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    flex-direction: column;
+                }
+                @media (max-width:1440px){
+                    max-width: 215px;
+                }
+                @include media-breakpoint-down(lg){
+                    max-width: calc(100% / 2 - 16px);
+                    flex: 1 1 calc(50% - 16px);
+                }
+                @include media-breakpoint-down(sm){
+                    max-width: calc(100%);
+                    flex: 1 1 100%;
+                }
+                .member-img{
+                    min-height: 223px;
+                    border-radius: 8px;
+                    overflow: hidden;
+                    img{
+                        transition: transform 500ms ease;
+                        transform: translateZ(0);
+                    }
+                }
+                &:hover{
+                    img{
+                        transform: scale3d(1.2, 1.2, 1.2);
+                    }
+                    h5{
+                        color: $secondary;
+                    }
+                    p{
+                        opacity: 90%;
+                    }
+                }
+                .member-content{
+                    margin-top: 20px;
+                }
+            }
+            .main-member{
+                width: 100%;
+                max-width: 440px;
+                min-height: 593px;
+                .main-member-img{
+                    min-height: 536px;
+                    border-radius: 8px;
+                    overflow: hidden;
+                    img{
+                        min-height: 536px;
+                        transition: transform 500ms ease;
+                        transform: translateZ(0);
+                    }
+                    @include media-breakpoint-down(sm){
+                        min-height: 400px;
+                        img{
+                            min-height: 400px;
+                        }
+                    }
+                }
+                &:hover{
+                    img{
+                        transform: scale3d(1.2, 1.2, 1.2);
+                    }
+                    h5{
+                        color: $secondary;
+                    }
+                    p{
+                        opacity: 90%;
+                    }
+                }
+                .main-member-content{
+                    margin-top: 20px;
+                    text-align: center;
+                }
+            }
+        }
       }
 
     //committee section
     .committee{
         position: relative;
         background-color: $primary;
-        // background-image: url("../../assets/images/counting-bg.png");
-        // background-repeat: no-repeat;
-        // background-size: contain;
-        z-index: -10;
+        z-index: 1;
         .left-bg{
             position: absolute;
             top: 0;
             left: 0;
-            z-index: -5;
+            z-index: 2;
         }
         .right-bg{
             position: absolute;
             bottom: -150px;
-            right: -150px;
-            z-index: -5;
+            right: 0;
+            z-index: 2;
         }
         padding: 64px 0 86px;
         .committe-wrapper{
             display: flex;
             flex-wrap: wrap;
+            justify-content: center;
             column-gap: 20px;
             row-gap: 32px;
             .committe-member{
+                min-height: 270px;
+                z-index: 10;
+                .member-img{
+                    overflow: hidden;
+                    min-height: 250px;
+                    border-radius: 8px;
+                    img{
+                        min-height: 250px;
+                        transition: transform 500ms ease;
+                        transform: translateZ(0);
+                    }
+                    &:hover{
+                        img{
+                            transform: scale3d(1.2, 1.2, 1.2);
+                        }
+                    }
+                }
                 max-width: calc(100% / 4 - 16px); 
                 flex: 1 1 calc(25% - 16px);
+                @include media-breakpoint-down(xl){
+                    max-width: calc(100% / 3 - 16px);
+                    flex: 1 1 calc(33.33% - 16px);
+                }
                 @include media-breakpoint-down(lg){
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: center;
                     max-width: calc(100% / 2 - 16px);
                     flex: 1 1 calc(50% - 16px);
                 }
@@ -319,7 +624,7 @@
                     font-weight: 400;
                     color: $white;
                     opacity: 90%;
-                    margin: 8px 0;
+                    margin-top: 10px;
                 }
                 p{
                     font-size: 16px;

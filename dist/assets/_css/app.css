@@ -17345,7 +17345,7 @@ table tbody td.not-available::after {
   }
 }
 .design .design-details .design-content .design-item .outer-circle {
-  box-shadow: 0px 0px 53.75px 2.24px rgba(0, 0, 0, 0.2);
+  box-shadow: 0px 0px 53.753px rgba(0, 0, 0, 0.15);
   width: 170.22px;
   height: 170.22px;
   border-radius: 50%;
@@ -18193,6 +18193,195 @@ table tbody td.not-available::after {
   width: 100%;
   border-radius: 12px;
 }
+.about-us .our-mission {
+  background-color: #23408E;
+  border-radius: 30px;
+  position: relative;
+  height: 604px;
+  margin-top: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+@media (max-width: 991.98px) {
+  .about-us .our-mission {
+    height: 450px;
+  }
+}
+.about-us .our-mission .mission-vision {
+  background-image: url("../../assets/images/counting-bg.png");
+  background-repeat: no-repeat;
+  background-size: inherit;
+  width: 595px;
+  height: 370px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+@media (max-width: 991.98px) {
+  .about-us .our-mission .mission-vision {
+    height: auto;
+  }
+}
+@media (max-width: 767.98px) {
+  .about-us .our-mission .mission-vision {
+    margin: 0 20px;
+  }
+}
+.about-us .our-mission .mission-vision .mission-heading {
+  width: 213px;
+  margin-bottom: 19.16px;
+}
+@media (max-width: 1199.98px) {
+  .about-us .our-mission .mission-vision .mission-heading {
+    width: 170px;
+  }
+}
+@media (max-width: 991.98px) {
+  .about-us .our-mission .mission-vision .mission-heading {
+    width: 150px;
+  }
+}
+@media (max-width: 767.98px) {
+  .about-us .our-mission .mission-vision .mission-heading {
+    width: 128px;
+  }
+}
+@media (max-width: 575.98px) {
+  .about-us .our-mission .mission-vision .mission-heading {
+    width: 110px;
+  }
+}
+.about-us .our-mission .mission-vision .mission-heading.vision {
+  width: 181px;
+  margin-left: auto;
+}
+@media (max-width: 1199.98px) {
+  .about-us .our-mission .mission-vision .mission-heading.vision {
+    width: 145px;
+  }
+}
+@media (max-width: 991.98px) {
+  .about-us .our-mission .mission-vision .mission-heading.vision {
+    width: 127px;
+  }
+}
+@media (max-width: 767.98px) {
+  .about-us .our-mission .mission-vision .mission-heading.vision {
+    width: 109px;
+  }
+}
+@media (max-width: 575.98px) {
+  .about-us .our-mission .mission-vision .mission-heading.vision {
+    width: 91px;
+  }
+}
+.about-us .our-mission .mission-vision .mission-heading img {
+  float: right;
+}
+.about-us .our-mission .mission-vision .mission-heading .h2 {
+  font-size: 40px;
+  font-weight: 500 !important;
+}
+.about-us .our-mission .mission-vision .mission-heading .h2 span {
+  color: #F26522;
+}
+@media (max-width: 1199.98px) {
+  .about-us .our-mission .mission-vision .mission-heading .h2 {
+    font-size: 32px;
+  }
+}
+@media (max-width: 991.98px) {
+  .about-us .our-mission .mission-vision .mission-heading .h2 {
+    font-size: 28px;
+  }
+}
+@media (max-width: 767.98px) {
+  .about-us .our-mission .mission-vision .mission-heading .h2 {
+    font-size: 24px;
+  }
+}
+@media (max-width: 575.98px) {
+  .about-us .our-mission .mission-vision .mission-heading .h2 {
+    font-size: 20px;
+  }
+}
+.about-us .our-mission .mission-vision .p {
+  font-size: 18px;
+  color: #fff;
+  font-weight: 300;
+  line-height: 25px;
+}
+@media (max-width: 991.98px) {
+  .about-us .our-mission .mission-vision .p {
+    font-size: 16px;
+  }
+}
+@media (max-width: 767.98px) {
+  .about-us .our-mission .mission-vision .p {
+    font-size: 14px;
+  }
+}
+.about-us .our-mission .eye-icon, .about-us .our-mission .aim-icon {
+  height: 512px;
+  width: 277px;
+  border: 1px solid rgba(255, 255, 255, 0.3019607843);
+  border-radius: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  left: 0;
+  bottom: -90px;
+  rotate: -90deg;
+}
+@media (max-width: 991.98px) {
+  .about-us .our-mission .eye-icon, .about-us .our-mission .aim-icon {
+    height: 290px;
+    width: 177px;
+  }
+}
+.about-us .our-mission .eye-icon.aiming, .about-us .our-mission .aim-icon.aiming {
+  top: -90px;
+  right: 0;
+  left: unset;
+}
+.about-us .our-mission .eye-icon img, .about-us .our-mission .aim-icon img {
+  rotate: 90deg;
+}
+@media (max-width: 991.98px) {
+  .about-us .our-mission .eye-icon img, .about-us .our-mission .aim-icon img {
+    height: 100px;
+    width: 100px;
+  }
+}
+.about-us .our-mission .mission-top {
+  position: absolute;
+  top: 0;
+  left: 64px;
+}
+@media (max-width: 991.98px) {
+  .about-us .our-mission .mission-top {
+    height: 160px;
+    width: 126px;
+    left: 24px;
+  }
+}
+.about-us .our-mission .mission-bottom {
+  position: absolute;
+  bottom: 0;
+  right: 64px;
+}
+@media (max-width: 991.98px) {
+  .about-us .our-mission .mission-bottom {
+    height: 160px;
+    width: 126px;
+    right: 24px;
+  }
+}
 .about-us .ceo-msg {
   padding: 64px 0;
 }
@@ -18234,6 +18423,11 @@ table tbody td.not-available::after {
     max-width: 100%;
   }
 }
+@media (max-width: 420px) {
+  .about-us .ceo-msg .ceo-image {
+    height: 475px;
+  }
+}
 .about-us .ceo-msg .ceo-image img {
   border-radius: 19.29px;
   z-index: 5;
@@ -18265,6 +18459,13 @@ table tbody td.not-available::after {
   .about-us .ceo-msg .ceo-image::after {
     max-width: 100%;
     height: 370px;
+  }
+}
+@media (max-width: 575.98px) {
+  .about-us .ceo-msg .ceo-image::after {
+    max-width: 100%;
+    height: 270px;
+    top: 22%;
   }
 }
 .about-us .ceo-msg .ceo-text {
@@ -18486,41 +18687,209 @@ table tbody td.not-available::after {
   border-left: 4px solid #F26522;
 }
 .about-us .board {
-  display: grid;
-  grid-template-columns: 223px 223px 464px 223px 223px;
-  gap: 20px;
+  background-image: url("../../assets/images/counting-bg.png");
+  background-repeat: no-repeat;
+  background-size: inherit;
+  padding: 64px 0;
+}
+@media (max-width: 991.98px) {
+  .about-us .board {
+    padding: 32px 0;
+  }
+}
+.about-us .board .board-heading {
+  margin-bottom: 64px;
+}
+@media (max-width: 991.98px) {
+  .about-us .board .board-heading {
+    margin-bottom: 32px;
+  }
+}
+.about-us .board .boar-wrapper {
+  display: flex;
   justify-content: center;
+  align-items: center;
+  gap: 19px;
+}
+@media (max-width: 1440px) {
+  .about-us .board .boar-wrapper {
+    flex-direction: column;
+  }
+}
+.about-us .board .boar-wrapper h5, .about-us .board .boar-wrapper .h5 {
+  color: #091126;
+  font-size: 16px;
+  font-weight: 700;
+}
+.about-us .board .boar-wrapper p {
+  color: #76787C;
+  font-size: 14px;
+  font-weight: 500;
+}
+@media (max-width: 1199.98px) {
+  .about-us .board .boar-wrapper {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+}
+@media (max-width: 991.98px) {
+  .about-us .board .boar-wrapper {
+    justify-content: center;
+  }
+}
+.about-us .board .boar-wrapper .member-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 32px;
+  column-gap: 20px;
+}
+@media (max-width: 1399.98px) {
+  .about-us .board .boar-wrapper .member-wrapper {
+    gap: 20px;
+  }
+}
+.about-us .board .boar-wrapper .member {
+  max-width: 223px;
+  min-height: 280px;
+}
+@media (max-width: 991.98px) {
+  .about-us .board .boar-wrapper .member {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+}
+@media (max-width: 1440px) {
+  .about-us .board .boar-wrapper .member {
+    max-width: 215px;
+  }
+}
+@media (max-width: 991.98px) {
+  .about-us .board .boar-wrapper .member {
+    max-width: calc(50% - 16px);
+    flex: 1 1 calc(50% - 16px);
+  }
+}
+@media (max-width: 575.98px) {
+  .about-us .board .boar-wrapper .member {
+    max-width: 100%;
+    flex: 1 1 100%;
+  }
+}
+.about-us .board .boar-wrapper .member .member-img {
+  min-height: 223px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.about-us .board .boar-wrapper .member .member-img img {
+  transition: transform 500ms ease;
+  transform: translateZ(0);
+}
+.about-us .board .boar-wrapper .member:hover img {
+  transform: scale3d(1.2, 1.2, 1.2);
+}
+.about-us .board .boar-wrapper .member:hover h5, .about-us .board .boar-wrapper .member:hover .h5 {
+  color: #23408E;
+}
+.about-us .board .boar-wrapper .member:hover p {
+  opacity: 90%;
+}
+.about-us .board .boar-wrapper .member .member-content {
+  margin-top: 20px;
+}
+.about-us .board .boar-wrapper .main-member {
+  width: 100%;
+  max-width: 440px;
+  min-height: 593px;
+}
+.about-us .board .boar-wrapper .main-member .main-member-img {
+  min-height: 536px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.about-us .board .boar-wrapper .main-member .main-member-img img {
+  min-height: 536px;
+  transition: transform 500ms ease;
+  transform: translateZ(0);
+}
+@media (max-width: 575.98px) {
+  .about-us .board .boar-wrapper .main-member .main-member-img {
+    min-height: 400px;
+  }
+  .about-us .board .boar-wrapper .main-member .main-member-img img {
+    min-height: 400px;
+  }
+}
+.about-us .board .boar-wrapper .main-member:hover img {
+  transform: scale3d(1.2, 1.2, 1.2);
+}
+.about-us .board .boar-wrapper .main-member:hover h5, .about-us .board .boar-wrapper .main-member:hover .h5 {
+  color: #23408E;
+}
+.about-us .board .boar-wrapper .main-member:hover p {
+  opacity: 90%;
+}
+.about-us .board .boar-wrapper .main-member .main-member-content {
+  margin-top: 20px;
+  text-align: center;
 }
 .about-us .committee {
   position: relative;
   background-color: #011B70;
-  z-index: -10;
+  z-index: 1;
   padding: 64px 0 86px;
 }
 .about-us .committee .left-bg {
   position: absolute;
   top: 0;
   left: 0;
-  z-index: -5;
+  z-index: 2;
 }
 .about-us .committee .right-bg {
   position: absolute;
   bottom: -150px;
-  right: -150px;
-  z-index: -5;
+  right: 0;
+  z-index: 2;
 }
 .about-us .committee .committe-wrapper {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   column-gap: 20px;
   row-gap: 32px;
 }
 .about-us .committee .committe-wrapper .committe-member {
+  min-height: 270px;
+  z-index: 10;
   max-width: calc(25% - 16px);
   flex: 1 1 calc(25% - 16px);
 }
+.about-us .committee .committe-wrapper .committe-member .member-img {
+  overflow: hidden;
+  min-height: 250px;
+  border-radius: 8px;
+}
+.about-us .committee .committe-wrapper .committe-member .member-img img {
+  min-height: 250px;
+  transition: transform 500ms ease;
+  transform: translateZ(0);
+}
+.about-us .committee .committe-wrapper .committe-member .member-img:hover img {
+  transform: scale3d(1.2, 1.2, 1.2);
+}
+@media (max-width: 1199.98px) {
+  .about-us .committee .committe-wrapper .committe-member {
+    max-width: calc(33.3333333333% - 16px);
+    flex: 1 1 calc(33.33% - 16px);
+  }
+}
 @media (max-width: 991.98px) {
   .about-us .committee .committe-wrapper .committe-member {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     max-width: calc(50% - 16px);
     flex: 1 1 calc(50% - 16px);
   }
@@ -18536,7 +18905,7 @@ table tbody td.not-available::after {
   font-weight: 400;
   color: #fff;
   opacity: 90%;
-  margin: 8px 0;
+  margin-top: 10px;
 }
 .about-us .committee .committe-wrapper .committe-member p {
   font-size: 16px;

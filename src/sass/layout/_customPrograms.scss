@@ -11,24 +11,27 @@
     background-color: $light;
     margin: 64px 0;
     padding: 51px 0 45px 0;
+    z-index: 1;
     .left-bg{
         position: absolute;
         top: 0;
         left: 0;
-        z-index: 1;
+        z-index: 2;
     }
     .right-bg{
         position: absolute;
         bottom: -50px;
         right: 0;
-        z-index: 1;
+        z-index: 2;
     }
     @include media-breakpoint-down(lg){
         margin: 32px 0;
     }
     .service-details{
+        position: relative;
         max-width: 1152px;
         height: 432px;
+        z-index: 10;
         @include media-breakpoint-down(md){
             max-width: 470px;
             height: auto;

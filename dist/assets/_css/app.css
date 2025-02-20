@@ -17056,18 +17056,19 @@ table tbody td.not-available::after {
   background-color: #F9FAFA;
   margin: 64px 0;
   padding: 51px 0 45px 0;
+  z-index: 1;
 }
 .service .left-bg {
   position: absolute;
   top: 0;
   left: 0;
-  z-index: 1;
+  z-index: 2;
 }
 .service .right-bg {
   position: absolute;
   bottom: -50px;
   right: 0;
-  z-index: 1;
+  z-index: 2;
 }
 @media (max-width: 991.98px) {
   .service {
@@ -17075,8 +17076,10 @@ table tbody td.not-available::after {
   }
 }
 .service .service-details {
+  position: relative;
   max-width: 1152px;
   height: 432px;
+  z-index: 10;
   margin: 0 auto;
   overflow: hidden;
 }

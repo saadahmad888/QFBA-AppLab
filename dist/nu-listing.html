@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;display=swap">
+    </noscript>
+    <link rel="stylesheet" href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');">
+    <noscript>
+      <link rel="stylesheet" href="assets/_css/app.css">
+    </noscript>
+    <title>QFBA | NU Listing</title>
+  </head>
+  <body>
+    <header class="container-header">
+      <div class="header-content d-flex justify-content-start align-items-start align-items-lg-center d-flex flex-column flex-lg-row">
+        <div class="logo"><a href="#"> <img class="img-fulid" src="assets/images/QFBA-logo.svg" alt="logo"></a></div>
+        <div class="search-user d-flex flex-column flex-lg-row">    
+          <div class="search-bar">
+            <div class="search-input-wrapper position-relative">
+              <div class="search-content">
+                <div class="search-icon round-blue-btn"><img src="assets/images/searchIcon.png" alt="" srcset=""></div>
+                <input class="search-input" type="text" placeholder="What are you searching for?">
+              </div>
+            </div>
+          </div>
+          <div class="users">
+            <ul class="list-unstyled d-flex justify-content-between align-items-center"> 
+              <li class="lang-switcher"><a class="lang-ar round-blue-btn visible" href="#"> <img class="img-fulid" src="assets/images/Ain.svg" alt="Ain"></a><a class="lang-en round-blue-btn d-none" href="#">En </a></li>
+              <li class="flex-shrink-0 dropdown font-sizing"> <a class="font-close accessibility round-blue-btn dropdown-toggle" href="#" data-bs-toggle="dropdown"><img src="assets/images/font-select-closed.svg" alt="font-close"></a><a class="font-open d-none accessibility round-blue-btn dropdown-toggle" href="#" data-bs-toggle="dropdown"><img src="assets/images/font-select-open.svg" alt="font-open"></a>
+                <div class="dropdown-menu text-small font-sizes">
+                  <div class="d-flex justify-content-center align-items-center"> <a class="font-minus" href="#"><img src="assets/images/font-minus.svg" alt="font-minus"></a><a href="#"><img src="assets/images/font-plus.svg" alt="font-plus"></a></div>
+                  <div class="d-flex justify-content-center align-items-center"><a href="#"><img src="assets/images/font-refresh.svg" alt="font-refresh"></a></div>
+                </div>
+              </li>
+              <li class="flex-shrink-0 dropdown"><a class="d-flex align-items-center link-dark text-decoration-none dropdown-toggle" href="#" id="dropdownUser2" data-bs-toggle="dropdown"><img src="assets/images/user-profile.png" alt="user-profile"><i class="fa fa-angle-down toggle-icon"></i></a>
+                <div class="dropdown-menu text-small shadow register-user" area-labelledby="dropdownUser2">
+                  <div>
+                    <div class="dropdown-header d-flex justify-content-between align-items-center p-0"><img class="logo" src="assets/images/logo.svg" alt="Logo"><a class="text-dark" href="#"> <i class="fa fa-times close-icon cursor-pointer" id="closeDropdown"></i></a></div>
+                  </div>
+                  <div class="register-form">
+                    <h6 class="register-heading">
+                       Welcome !</h6><span class="register-content">
+                       Please login back with your credentials.</span>
+                    <div class="register-inputs">
+                      <div class="name-input">
+                        <div class="name-input-wrapper position-relative">
+                          <div class="name-content">
+                            <div class="name-icon"><i class="fa-regular fa-user"></i></div>
+                            <input class="name-input" type="text" placeholder="Type your name">
+                          </div>
+                        </div>
+                      </div>
+                      <div class="name-input">
+                        <div class="name-input-wrapper position-relative">
+                          <div class="name-content">
+                            <div class="name-icon"><i class="fa-regular fa-envelope"></i></div>
+                            <input class="name-input" type="text" placeholder="Email">
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div>
+                      <button class="secondary-btn w-100" type="button">Register</button>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="accordion w-100 d-lg-none" id="accordionExample">
+          <div class="accordion-item">
+            <h2 class="accordion-header"><a class="accordion-button" href="#">About Us</a></h2>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">Training</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseTwo" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open calendar programmes</a><a href="#"> National development programmes</a><a href="#"> Custom programmes</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">Northumbria University</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseThree" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open calendar programmes</a><a href="#"> National development programmes</a><a href="#"> Custom programmes</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">Media center</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseFour" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open calendar programmes</a><a href="#"> National development programmes</a><a href="#"> Custom programmes</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><a class="accordion-button collapsed" href="#">Contact us</a></h2>
+          </div>
+        </div>
+      </div>
+      <button class="nav-toggler round-blue-btn d-lg-none position-absolute"><i class="fa-solid fa-bars text-white"></i></button>
+    </header>
+    <div class="sub-header">
+      <ul> 
+        <li class="outerLi"> <a href="#">About us</a></li>
+        <li class="outerLi"> <a href="#" id="dropdownLink">Training <i class="fa fa-angle-down light-arrow"> </i></a>
+          <div class="dropdown-menu dropdown-menu-end">
+            <ul>
+              <li> <a href="open-calendar.html">Open Calendar programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
+              <li> <a href="#">National Development programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
+              <li> <a href="#">Custom programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="outerLi"> <a href="#">Northumbria University<i class="fa fa-angle-down light-arrow"></i></a></li>
+        <li class="outerLi"> <a href="#">Media center <i class="fa fa-angle-down light-arrow"></i></a></li>
+        <li class="outerLi"> <a href="#">Contact us</a></li>
+      </ul>
+    </div>
+    <div class="main"> 
+      <div class="northumbria-university"> 
+        <section>
+          <div class="nu-hero"> 
+            <div class="container"> 
+              <div class="row justify-content-between nu-content"> 
+                <div class="col-md-6"> 
+                  <h2 class="h2">Northumbria University  is the most enjoyable time of your life.</h2>
+                </div>
+                <div class="col-md-5">
+                  <p class="p">Northumbria University, with over 135 years of excellence, is one of the UK’s largest and oldest public universities, hosting 35,000+ students. Its globally recognised and accredited programs are endorsed by leading professional bodies. The university is ranked among the UK’s Top 10 for graduate employment within six months of graduation.</p>
+                </div>
+              </div>
+              <div class="nu-hero-img"> <a href="#"><img class="img-fluid apply-btn" src="assets/images/apply-now-btn.svg" alt="apply-btn"></a><img class="img-fluid" src="assets/images/nu-hero.png" alt="nu-hero"></div>
+            </div>
+          </div>
+        </section>
+        <section> 
+          <div class="nu-about-us">
+            <div class="container"> 
+              <div class="nu-about-details justify-content-between"> 
+                <div class="nu-about-content">
+                  <div class="nu-about-heading"> 
+                    <h2 class="h2 fs-dark mb-0">About Us</h2>
+                  </div>
+                  <div class="logo-wrapper">
+                    <div class="nu-logo"> <img class="img-fluid" src="assets/images/nu-logo.svg" alt="nu-logo"></div>
+                    <div class="qfba-logo"><img class="img-fluid" src="assets/images/QFBA-logo.svg" alt="nu-logo"></div>
+                  </div>
+                  <div class="nu-content"> 
+                    <p class="p">With more than 135 years of educational excellence, Northumbria University is one of the largest and oldest public universities in the UK with a student strength of over 35,000. </p>
+                    <p class="p">Its programmes are internationally recognised and accredited by some of the world’s foremost professional accreditation bodies, which have positioned it amongst the Top 10 universities in the UK for graduate employment within 6 months of graduation.</p><a class="dark-btn" href="#">Know more </a>
+                  </div>
+                </div>
+                <div class="nu-about-video"> 
+                  <video src="assets/videos/about-us.mp4" controls autoplay> </video>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section>
+          <div class="nu-numbers"> 
+            <div class="container"> 
+              <div class="nu-numbers-content"> 
+                <div class="nu-numbers-heading"> 
+                  <h2 class="h2 fs-white">NU in <span>Numbers</span></h2>
+                  <p class="p">Stay tuned for comprehensive coverage and balanced reporting.</p>
+                </div>
+                <div class="nu-numbers-wrapper"> 
+                  <div class="nu-numbers-box">
+                    <div class="number-content"> 
+                      <h2 class="h2 fs-white">600 +</h2>
+                      <p class="p mb-0">Students</p>
+                    </div>
+                  </div>
+                  <div class="nu-numbers-box">
+                    <div class="number-content"> 
+                      <h2 class="h2 fs-white">25</h2>
+                      <p class="p mb-0">Classrooms</p>
+                    </div>
+                  </div>
+                  <div class="nu-numbers-box"> 
+                    <div class="number-content">
+                      <h2 class="h2 fs-white">04</h2>
+                      <p class="p mb-0">Study rooms</p>
+                    </div>
+                  </div>
+                  <div class="nu-numbers-box"> 
+                    <div class="number-content">
+                      <h2 class="h2 fs-white">700k+</h2>
+                      <p class="p mb-0">eLibrary Books</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section>
+          <div class="academic-program">
+            <div class="container">
+              <div class="academic-content">
+                <div class="academic-heading"> 
+                  <h2 class="h2 fs-dark">Academic programs </h2>
+                  <p class="p">Stay tuned for comprehensive coverage and balanced reporting. </p>
+                </div>
+                <div class="w-25 d-flex justify-content-end view-all"> <a class="dark-btn" href="#">view all </a></div>
+              </div>
+              <ul class="nav nav-pills" id="pills-tab" role="tablist"> 
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link active" id="bachelor-tab" data-bs-toggle="pill" data-bs-target="#bachelor" type="button" role="tab" aria-controls="bachelor" aria-selected="true">
+                     Bachelor Programmes</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="master-tab" data-bs-toggle="pill" data-bs-target="#master" type="button" role="tab" aria-controls="master" aria-selected="false">Master Programmes</button>
+                </li>
+              </ul>
+              <div class="tab-content" id="pills-tabContent">
+                <div class="tab-pane fade show active" id="bachelor" role="tabpanel" aria-labelledby="bachelor-tab">
+                  <div class="card-wrapper">
+                                  <div class="card">
+                                    <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                                    <div class="card-details">
+                                      <div class="card-image"><img src="assets/images/BA-1.png" alt="BA (Hons) International Banking &amp; Finance."></div>
+                                      <div class="card-content">
+                                        <h3 class="h3 fs-primary card-title">BA (Hons) International Banking &amp; Finance.</h3>
+                                        <p class="card-description">This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer.</p>
+                                        <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                          <h6 class="mb-0">
+                                             04/11/2024 - 06/11/2024</h6>
+                                        </div>
+                                        <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                          <h6 class="mb-0">
+                                             09:00 - 16:00</h6>
+                                        </div>
+                                        <div class="sci">
+                                          <ul class="d-flex justify-content-between align-items-center"> 
+                                            <div class="read-attend d-flex">                       
+                                              <li><a class="primary-btn" href="#">Read More  </a></li>
+                                              <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                            </div>
+                                            <li><a class="share-btn" href="#">  <img src="assets/images/share.svg" alt="" srcset=""></a></li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="card">
+                                    <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                                    <div class="card-details">
+                                      <div class="card-image"><img src="assets/images/BA-2.png" alt="BA (Hons) Entrepreneurship."></div>
+                                      <div class="card-content">
+                                        <h3 class="h3 fs-primary card-title">BA (Hons) Entrepreneurship.</h3>
+                                        <p class="card-description">This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer.</p>
+                                        <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                          <h6 class="mb-0">
+                                             04/11/2024 - 06/11/2024</h6>
+                                        </div>
+                                        <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                          <h6 class="mb-0">
+                                             09:00 - 16:00</h6>
+                                        </div>
+                                        <div class="sci">
+                                          <ul class="d-flex justify-content-between align-items-center"> 
+                                            <div class="read-attend d-flex">                       
+                                              <li><a class="primary-btn" href="#">Read More  </a></li>
+                                              <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                            </div>
+                                            <li><a class="share-btn" href="#">  <img src="assets/images/share.svg" alt="" srcset=""></a></li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="card">
+                                    <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                                    <div class="card-details">
+                                      <div class="card-image"><img src="assets/images/BSc.png" alt="BSc (Hons) Finance &amp; Investment Management"></div>
+                                      <div class="card-content">
+                                        <h3 class="h3 fs-primary card-title">BSc (Hons) Finance &amp; Investment Management</h3>
+                                        <p class="card-description">This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer.</p>
+                                        <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                          <h6 class="mb-0">
+                                             04/11/2024 - 06/11/2024</h6>
+                                        </div>
+                                        <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                          <h6 class="mb-0">
+                                             09:00 - 16:00</h6>
+                                        </div>
+                                        <div class="sci">
+                                          <ul class="d-flex justify-content-between align-items-center"> 
+                                            <div class="read-attend d-flex">                       
+                                              <li><a class="primary-btn" href="#">Read More  </a></li>
+                                              <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                            </div>
+                                            <li><a class="share-btn" href="#">  <img src="assets/images/share.svg" alt="" srcset=""></a></li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="master" role="tabpanel" aria-labelledby="master-tab">
+                  <div class="card-wrapper">
+                                  <div class="card">
+                                    <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                                    <div class="card-details">
+                                      <div class="card-image"><img src="assets/images/BA-1.png" alt="MA (Hons) International Banking &amp; Finance."></div>
+                                      <div class="card-content">
+                                        <h3 class="h3 fs-primary card-title">MA (Hons) International Banking &amp; Finance.</h3>
+                                        <p class="card-description">This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer.</p>
+                                        <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                          <h6 class="mb-0">
+                                             04/11/2024 - 06/11/2024</h6>
+                                        </div>
+                                        <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                          <h6 class="mb-0">
+                                             09:00 - 16:00</h6>
+                                        </div>
+                                        <div class="sci">
+                                          <ul class="d-flex justify-content-between align-items-center"> 
+                                            <div class="read-attend d-flex">                       
+                                              <li><a class="primary-btn" href="#">Read More  </a></li>
+                                              <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                            </div>
+                                            <li><a class="share-btn" href="#">  <img src="assets/images/share.svg" alt="" srcset=""></a></li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="card">
+                                    <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                                    <div class="card-details">
+                                      <div class="card-image"><img src="assets/images/BA-2.png" alt="MA (Hons) Entrepreneurship."></div>
+                                      <div class="card-content">
+                                        <h3 class="h3 fs-primary card-title">MA (Hons) Entrepreneurship.</h3>
+                                        <p class="card-description">This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer.</p>
+                                        <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                          <h6 class="mb-0">
+                                             04/11/2024 - 06/11/2024</h6>
+                                        </div>
+                                        <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                          <h6 class="mb-0">
+                                             09:00 - 16:00</h6>
+                                        </div>
+                                        <div class="sci">
+                                          <ul class="d-flex justify-content-between align-items-center"> 
+                                            <div class="read-attend d-flex">                       
+                                              <li><a class="primary-btn" href="#">Read More  </a></li>
+                                              <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                            </div>
+                                            <li><a class="share-btn" href="#">  <img src="assets/images/share.svg" alt="" srcset=""></a></li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="card">
+                                    <div class="bulb-icon"> <img src="assets/images/bulb-icon.svg" alt="bulb-icon"></div>
+                                    <div class="card-details">
+                                      <div class="card-image"><img src="assets/images/BSc.png" alt="MSc (Hons) Finance &amp; Investment Management"></div>
+                                      <div class="card-content">
+                                        <h3 class="h3 fs-primary card-title">MSc (Hons) Finance &amp; Investment Management</h3>
+                                        <p class="card-description">This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer.</p>
+                                        <div class="date d-flex align-items-center mb-2"> <img src="assets/images/calendar.svg" alt="calendar">
+                                          <h6 class="mb-0">
+                                             04/11/2024 - 06/11/2024</h6>
+                                        </div>
+                                        <div class="time d-flex align-items-center"> <img src="assets/images/time.svg" alt="time">
+                                          <h6 class="mb-0">
+                                             09:00 - 16:00</h6>
+                                        </div>
+                                        <div class="sci">
+                                          <ul class="d-flex justify-content-between align-items-center"> 
+                                            <div class="read-attend d-flex">                       
+                                              <li><a class="primary-btn" href="#">Read More  </a></li>
+                                              <li><a class="secondary-btn" href="#">Attend  </a></li>
+                                            </div>
+                                            <li><a class="share-btn" href="#">  <img src="assets/images/share.svg" alt="" srcset=""></a></li>
+                                          </ul>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section>
+          <div class="ranking"> 
+            <div class="container"> 
+              <div class="ranking-content"> 
+                <div class="ranking-heading"> 
+                  <h2 class="h2 fs-white mb-0">Ranking and Awards</h2>
+                  <div class="border-img"> 
+                    <svg xmlns="http://www.w3.org/2000/svg" width="160" height="9" viewbox="0 0 160 9" fill="none">
+                      <path d="M0.506633 8.42505C-0.13851 7.8212 -0.171981 6.80868 0.431872 6.16354L4.80536 1.49101C5.40922 0.845865 6.42173 0.812394 7.06687 1.41625C7.71201 2.0201 7.74548 3.03261 7.14163 3.67775L2.76814 8.35029C2.16429 8.99543 1.15178 9.0289 0.506633 8.42505Z" fill="#F26522"></path>
+                      <path d="M8.07695 8.42505C7.4318 7.8212 7.39833 6.80868 8.00218 6.16354L12.3757 1.49101C12.9795 0.845865 13.992 0.812394 14.6372 1.41625C15.2823 2.0201 15.3158 3.03261 14.7119 3.67775L10.3385 8.35029C9.7346 8.99543 8.72209 9.0289 8.07695 8.42505Z" fill="#F26522"></path>
+                      <path d="M15.6551 8.42505C15.0099 7.8212 14.9765 6.80868 15.5803 6.16354L19.9538 1.49101C20.5577 0.845865 21.5702 0.812394 22.2153 1.41625C22.8604 2.0201 22.8939 3.03261 22.2901 3.67775L17.9166 8.35029C17.3127 8.99543 16.3002 9.0289 15.6551 8.42505Z" fill="#F26522"></path>
+                      <path d="M23.2254 8.42505C22.5802 7.8212 22.5468 6.80868 23.1506 6.16354L27.5241 1.49101C28.128 0.845865 29.1405 0.812394 29.7856 1.41625C30.4308 2.0201 30.4642 3.03261 29.8604 3.67775L25.4869 8.35029C24.883 8.99543 23.8705 9.0289 23.2254 8.42505Z" fill="#F26522"></path>
+                      <path d="M30.8035 8.42505C30.1584 7.8212 30.1249 6.80868 30.7287 6.16354L35.1022 1.49101C35.7061 0.845865 36.7186 0.812394 37.3637 1.41625C38.0089 2.0201 38.0424 3.03261 37.4385 3.67775L33.065 8.35029C32.4612 8.99543 31.4487 9.0289 30.8035 8.42505Z" fill="#F26522"></path>
+                      <path d="M38.3738 8.42505C37.7287 7.8212 37.6952 6.80868 38.2991 6.16354L42.6726 1.49101C43.2764 0.845865 44.2889 0.812394 44.9341 1.41625C45.5792 2.0201 45.6127 3.03261 45.0088 3.67775L40.6353 8.35029C40.0315 8.99543 39.019 9.0289 38.3738 8.42505Z" fill="#F26522"></path>
+                      <path d="M45.9441 8.42505C45.299 7.8212 45.2655 6.80868 45.8694 6.16354L50.2429 1.49101C50.8467 0.845865 51.8592 0.812394 52.5044 1.41625C53.1495 2.0201 53.183 3.03261 52.5791 3.67775L48.2056 8.35029C47.6018 8.99543 46.5893 9.0289 45.9441 8.42505Z" fill="#F26522"></path>
+                      <path d="M53.5223 8.42505C52.8771 7.8212 52.8436 6.80868 53.4475 6.16354L57.821 1.49101C58.4248 0.845865 59.4374 0.812394 60.0825 1.41625C60.7276 2.0201 60.7611 3.03261 60.1573 3.67775L55.7838 8.35029C55.1799 8.99543 54.1674 9.0289 53.5223 8.42505Z" fill="#F26522"></path>
+                      <path d="M61.0926 8.42505C60.4474 7.8212 60.414 6.80868 61.0178 6.16354L65.3913 1.49101C65.9952 0.845865 67.0077 0.812394 67.6528 1.41625C68.2979 2.0201 68.3314 3.03261 67.7276 3.67775L63.3541 8.35029C62.7502 8.99543 61.7377 9.0289 61.0926 8.42505Z" fill="#F26522"></path>
+                      <path d="M68.6707 8.42505C68.0256 7.8212 67.9921 6.80868 68.5959 6.16354L72.9694 1.49101C73.5733 0.845865 74.5858 0.812394 75.2309 1.41625C75.8761 2.0201 75.9095 3.03261 75.3057 3.67775L70.9322 8.35029C70.3283 8.99543 69.3158 9.0289 68.6707 8.42505Z" fill="#F26522"></path>
+                      <path d="M76.241 8.42505C75.5959 7.8212 75.5624 6.80868 76.1662 6.16354L80.5397 1.49101C81.1436 0.845865 82.1561 0.812394 82.8012 1.41625C83.4464 2.0201 83.4799 3.03261 82.876 3.67775L78.5025 8.35029C77.8987 8.99543 76.8862 9.0289 76.241 8.42505Z" fill="#F26522"></path>
+                      <path d="M83.8113 8.42505C83.1662 7.8212 83.1327 6.80868 83.7366 6.16354L88.1101 1.49101C88.7139 0.845865 89.7264 0.812394 90.3716 1.41625C91.0167 2.0201 91.0502 3.03261 90.4463 3.67775L86.0728 8.35029C85.469 8.99543 84.4565 9.0289 83.8113 8.42505Z" fill="#F26522"></path>
+                      <path d="M91.3894 8.42505C90.7443 7.8212 90.7108 6.80868 91.3147 6.16354L95.6882 1.49101C96.292 0.845865 97.3045 0.812394 97.9497 1.41625C98.5948 2.0201 98.6283 3.03261 98.0244 3.67775L93.651 8.35029C93.0471 8.99543 92.0346 9.0289 91.3894 8.42505Z" fill="#F26522"></path>
+                      <path d="M98.9598 8.42505C98.3146 7.8212 98.2811 6.80868 98.885 6.16354L103.258 1.49101C103.862 0.845865 104.875 0.812394 105.52 1.41625C106.165 2.0201 106.199 3.03261 105.595 3.67775L101.221 8.35029C100.617 8.99543 99.6049 9.0289 98.9598 8.42505Z" fill="#F26522"></path>
+                      <path d="M106.538 8.42505C105.893 7.8212 105.859 6.80868 106.463 6.16354L110.837 1.49101C111.44 0.845865 112.453 0.812394 113.098 1.41625C113.743 2.0201 113.777 3.03261 113.173 3.67775L108.799 8.35029C108.196 8.99543 107.183 9.0289 106.538 8.42505Z" fill="#F26522"></path>
+                      <path d="M114.108 8.42505C113.463 7.8212 113.43 6.80868 114.033 6.16354L118.407 1.49101C119.011 0.845865 120.023 0.812394 120.668 1.41625C121.314 2.0201 121.347 3.03261 120.743 3.67775L116.37 8.35029C115.766 8.99543 114.753 9.0289 114.108 8.42505Z" fill="#F26522"></path>
+                      <path d="M121.686 8.42505C121.041 7.8212 121.008 6.80868 121.612 6.16354L125.985 1.49101C126.589 0.845865 127.601 0.812394 128.247 1.41625C128.892 2.0201 128.925 3.03261 128.321 3.67775L123.948 8.35029C123.344 8.99543 122.331 9.0289 121.686 8.42505Z" fill="#F26522"></path>
+                      <path d="M129.257 8.42505C128.611 7.8212 128.578 6.80868 129.182 6.16354L133.555 1.49101C134.159 0.845865 135.172 0.812394 135.817 1.41625C136.462 2.0201 136.495 3.03261 135.892 3.67775L131.518 8.35029C130.914 8.99543 129.902 9.0289 129.257 8.42505Z" fill="#F26522"></path>
+                      <path d="M136.827 8.42505C136.182 7.8212 136.148 6.80868 136.752 6.16354L141.126 1.49101C141.73 0.845865 142.742 0.812394 143.387 1.41625C144.032 2.0201 144.066 3.03261 143.462 3.67775L139.088 8.35029C138.485 8.99543 137.472 9.0289 136.827 8.42505Z" fill="#F26522"></path>
+                      <path d="M144.405 8.42505C143.76 7.8212 143.726 6.80868 144.33 6.16354L148.704 1.49101C149.308 0.845865 150.32 0.812394 150.965 1.41625C151.61 2.0201 151.644 3.03261 151.04 3.67775L146.667 8.35029C146.063 8.99543 145.05 9.0289 144.405 8.42505Z" fill="#F26522"></path>
+                      <path d="M151.975 8.42505C151.33 7.8212 151.297 6.80868 151.901 6.16354L156.274 1.49101C156.878 0.845865 157.89 0.812394 158.536 1.41625C159.181 2.0201 159.214 3.03261 158.61 3.67775L154.237 8.35029C153.633 8.99543 152.621 9.0289 151.975 8.42505Z" fill="#F26522"></path>
+                    </svg>
+                  </div>
+                </div>
+                <p class="p">Lorem ipsum dolor sit amet consectetur. Dolor non nunc tempor lorem at aenean. Mauris adipiscing nunc et sit quis. Mollis nisl nullam nulla cursus donec scelerisque. Ac in praesent pharetra </p>
+                <div class="ranking-slider"> 
+                  <div class="ranking-box">
+                    <div class="ranking-img"> <img class="img-fluid" src="assets/images/ranking1.png" alt="ranking1"></div>
+                    <div class="ranking-content">
+                      <p class="p mb-0">in the UK for graduate employment within 6 months of graduation</p>
+                    </div>
+                  </div>
+                  <div class="ranking-box"> 
+                    <div class="ranking-img"> <img class="img-fluid" src="assets/images/ranking2.png" alt="ranking2"></div>
+                    <div class="ranking-content">
+                      <p class="p mb-0">in the UK for graduate employment within 6 months of graduation</p>
+                    </div>
+                  </div>
+                  <div class="ranking-box">
+                    <div class="ranking-img"> <img class="img-fluid" src="assets/images/ranking3.png" alt="ranking3"></div>
+                    <div class="ranking-content">
+                      <p class="p mb-0">in the UK for graduate employment within 6 months of graduation</p>
+                    </div>
+                  </div>
+                  <div class="ranking-box">
+                    <div class="ranking-img"> <img class="img-fluid" src="assets/images/ranking1.png" alt="ranking1"></div>
+                    <div class="ranking-content">
+                      <p class="p mb-0">in the UK for graduate employment within 6 months of graduation</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section> 
+          <div class="why-northumbria">
+            <div class="container"> 
+              <div class="why-northumbria-content"> 
+                <div class="why-northumbria-heading"> 
+                  <h2 class="h2 fs-black mb-0">Ranking and Awards</h2>
+                  <div class="border-img"> 
+                    <svg xmlns="http://www.w3.org/2000/svg" width="160" height="9" viewbox="0 0 160 9" fill="none">
+                      <path d="M0.506633 8.42505C-0.13851 7.8212 -0.171981 6.80868 0.431872 6.16354L4.80536 1.49101C5.40922 0.845865 6.42173 0.812394 7.06687 1.41625C7.71201 2.0201 7.74548 3.03261 7.14163 3.67775L2.76814 8.35029C2.16429 8.99543 1.15178 9.0289 0.506633 8.42505Z" fill="#F26522"></path>
+                      <path d="M8.07695 8.42505C7.4318 7.8212 7.39833 6.80868 8.00218 6.16354L12.3757 1.49101C12.9795 0.845865 13.992 0.812394 14.6372 1.41625C15.2823 2.0201 15.3158 3.03261 14.7119 3.67775L10.3385 8.35029C9.7346 8.99543 8.72209 9.0289 8.07695 8.42505Z" fill="#F26522"></path>
+                      <path d="M15.6551 8.42505C15.0099 7.8212 14.9765 6.80868 15.5803 6.16354L19.9538 1.49101C20.5577 0.845865 21.5702 0.812394 22.2153 1.41625C22.8604 2.0201 22.8939 3.03261 22.2901 3.67775L17.9166 8.35029C17.3127 8.99543 16.3002 9.0289 15.6551 8.42505Z" fill="#F26522"></path>
+                      <path d="M23.2254 8.42505C22.5802 7.8212 22.5468 6.80868 23.1506 6.16354L27.5241 1.49101C28.128 0.845865 29.1405 0.812394 29.7856 1.41625C30.4308 2.0201 30.4642 3.03261 29.8604 3.67775L25.4869 8.35029C24.883 8.99543 23.8705 9.0289 23.2254 8.42505Z" fill="#F26522"></path>
+                      <path d="M30.8035 8.42505C30.1584 7.8212 30.1249 6.80868 30.7287 6.16354L35.1022 1.49101C35.7061 0.845865 36.7186 0.812394 37.3637 1.41625C38.0089 2.0201 38.0424 3.03261 37.4385 3.67775L33.065 8.35029C32.4612 8.99543 31.4487 9.0289 30.8035 8.42505Z" fill="#F26522"></path>
+                      <path d="M38.3738 8.42505C37.7287 7.8212 37.6952 6.80868 38.2991 6.16354L42.6726 1.49101C43.2764 0.845865 44.2889 0.812394 44.9341 1.41625C45.5792 2.0201 45.6127 3.03261 45.0088 3.67775L40.6353 8.35029C40.0315 8.99543 39.019 9.0289 38.3738 8.42505Z" fill="#F26522"></path>
+                      <path d="M45.9441 8.42505C45.299 7.8212 45.2655 6.80868 45.8694 6.16354L50.2429 1.49101C50.8467 0.845865 51.8592 0.812394 52.5044 1.41625C53.1495 2.0201 53.183 3.03261 52.5791 3.67775L48.2056 8.35029C47.6018 8.99543 46.5893 9.0289 45.9441 8.42505Z" fill="#F26522"></path>
+                      <path d="M53.5223 8.42505C52.8771 7.8212 52.8436 6.80868 53.4475 6.16354L57.821 1.49101C58.4248 0.845865 59.4374 0.812394 60.0825 1.41625C60.7276 2.0201 60.7611 3.03261 60.1573 3.67775L55.7838 8.35029C55.1799 8.99543 54.1674 9.0289 53.5223 8.42505Z" fill="#F26522"></path>
+                      <path d="M61.0926 8.42505C60.4474 7.8212 60.414 6.80868 61.0178 6.16354L65.3913 1.49101C65.9952 0.845865 67.0077 0.812394 67.6528 1.41625C68.2979 2.0201 68.3314 3.03261 67.7276 3.67775L63.3541 8.35029C62.7502 8.99543 61.7377 9.0289 61.0926 8.42505Z" fill="#F26522"></path>
+                      <path d="M68.6707 8.42505C68.0256 7.8212 67.9921 6.80868 68.5959 6.16354L72.9694 1.49101C73.5733 0.845865 74.5858 0.812394 75.2309 1.41625C75.8761 2.0201 75.9095 3.03261 75.3057 3.67775L70.9322 8.35029C70.3283 8.99543 69.3158 9.0289 68.6707 8.42505Z" fill="#F26522"></path>
+                      <path d="M76.241 8.42505C75.5959 7.8212 75.5624 6.80868 76.1662 6.16354L80.5397 1.49101C81.1436 0.845865 82.1561 0.812394 82.8012 1.41625C83.4464 2.0201 83.4799 3.03261 82.876 3.67775L78.5025 8.35029C77.8987 8.99543 76.8862 9.0289 76.241 8.42505Z" fill="#F26522"></path>
+                      <path d="M83.8113 8.42505C83.1662 7.8212 83.1327 6.80868 83.7366 6.16354L88.1101 1.49101C88.7139 0.845865 89.7264 0.812394 90.3716 1.41625C91.0167 2.0201 91.0502 3.03261 90.4463 3.67775L86.0728 8.35029C85.469 8.99543 84.4565 9.0289 83.8113 8.42505Z" fill="#F26522"></path>
+                      <path d="M91.3894 8.42505C90.7443 7.8212 90.7108 6.80868 91.3147 6.16354L95.6882 1.49101C96.292 0.845865 97.3045 0.812394 97.9497 1.41625C98.5948 2.0201 98.6283 3.03261 98.0244 3.67775L93.651 8.35029C93.0471 8.99543 92.0346 9.0289 91.3894 8.42505Z" fill="#F26522"></path>
+                      <path d="M98.9598 8.42505C98.3146 7.8212 98.2811 6.80868 98.885 6.16354L103.258 1.49101C103.862 0.845865 104.875 0.812394 105.52 1.41625C106.165 2.0201 106.199 3.03261 105.595 3.67775L101.221 8.35029C100.617 8.99543 99.6049 9.0289 98.9598 8.42505Z" fill="#F26522"></path>
+                      <path d="M106.538 8.42505C105.893 7.8212 105.859 6.80868 106.463 6.16354L110.837 1.49101C111.44 0.845865 112.453 0.812394 113.098 1.41625C113.743 2.0201 113.777 3.03261 113.173 3.67775L108.799 8.35029C108.196 8.99543 107.183 9.0289 106.538 8.42505Z" fill="#F26522"></path>
+                      <path d="M114.108 8.42505C113.463 7.8212 113.43 6.80868 114.033 6.16354L118.407 1.49101C119.011 0.845865 120.023 0.812394 120.668 1.41625C121.314 2.0201 121.347 3.03261 120.743 3.67775L116.37 8.35029C115.766 8.99543 114.753 9.0289 114.108 8.42505Z" fill="#F26522"></path>
+                      <path d="M121.686 8.42505C121.041 7.8212 121.008 6.80868 121.612 6.16354L125.985 1.49101C126.589 0.845865 127.601 0.812394 128.247 1.41625C128.892 2.0201 128.925 3.03261 128.321 3.67775L123.948 8.35029C123.344 8.99543 122.331 9.0289 121.686 8.42505Z" fill="#F26522"></path>
+                      <path d="M129.257 8.42505C128.611 7.8212 128.578 6.80868 129.182 6.16354L133.555 1.49101C134.159 0.845865 135.172 0.812394 135.817 1.41625C136.462 2.0201 136.495 3.03261 135.892 3.67775L131.518 8.35029C130.914 8.99543 129.902 9.0289 129.257 8.42505Z" fill="#F26522"></path>
+                      <path d="M136.827 8.42505C136.182 7.8212 136.148 6.80868 136.752 6.16354L141.126 1.49101C141.73 0.845865 142.742 0.812394 143.387 1.41625C144.032 2.0201 144.066 3.03261 143.462 3.67775L139.088 8.35029C138.485 8.99543 137.472 9.0289 136.827 8.42505Z" fill="#F26522"></path>
+                      <path d="M144.405 8.42505C143.76 7.8212 143.726 6.80868 144.33 6.16354L148.704 1.49101C149.308 0.845865 150.32 0.812394 150.965 1.41625C151.61 2.0201 151.644 3.03261 151.04 3.67775L146.667 8.35029C146.063 8.99543 145.05 9.0289 144.405 8.42505Z" fill="#F26522"></path>
+                      <path d="M151.975 8.42505C151.33 7.8212 151.297 6.80868 151.901 6.16354L156.274 1.49101C156.878 0.845865 157.89 0.812394 158.536 1.41625C159.181 2.0201 159.214 3.03261 158.61 3.67775L154.237 8.35029C153.633 8.99543 152.621 9.0289 151.975 8.42505Z" fill="#F26522"></path>
+                    </svg>
+                  </div>
+                </div>
+                <p class="p">Lorem ipsum dolor sit amet consectetur. Dolor non nunc tempor lorem at aenean. Mauris adipiscing nunc et sit quis. Mollis nisl nullam nulla cursus donec scelerisque. Ac in praesent pharetra </p>
+                <div class="why-nu-wrapper"> 
+                  <div class="why-nu-box"> 
+                    <div class="why-nu-img"> <img class="img-fluid" src="assets/images/why-nu1.png" alt="why-nu1"></div>
+                    <div class="why-nu-content"> 
+                      <p class="p">Global recognition and accreditation by the prestigious professional accreditation bodies.</p>
+                    </div>
+                  </div>
+                  <div class="why-nu-box"> 
+                    <div class="why-nu-img"> <img class="img-fluid" src="assets/images/why-nu2.png" alt="why-nu2"></div>
+                    <div class="why-nu-content"> 
+                      <p class="p">Earn a British Master degree in one year.</p>
+                    </div>
+                  </div>
+                  <div class="why-nu-box end"> 
+                    <div class="why-nu-img"> <img class="img-fluid" src="assets/images/why-nu3.png" alt="why-nu3"></div>
+                    <div class="why-nu-content"> 
+                      <p class="p">Two graduation ceremonies, one in Qatar and the other in UK.</p>
+                    </div>
+                  </div>
+                  <div class="why-nu-box"> 
+                    <div class="why-nu-img"> <img class="img-fluid" src="assets/images/why-nu4.png" alt="why-nu4"></div>
+                    <div class="why-nu-content"> 
+                      <p class="p">Global recognition and accreditation by the prestigious professional accreditation bodies.</p>
+                    </div>
+                  </div>
+                  <div class="why-nu-box"> 
+                    <div class="why-nu-img"> <img class="img-fluid" src="assets/images/why-nu5.png" alt="why-nu5"></div>
+                    <div class="why-nu-content"> 
+                      <p class="p">Earn a British Master degree in one year.</p>
+                    </div>
+                  </div>
+                  <div class="why-nu-box end"> 
+                    <div class="why-nu-img"> <img class="img-fluid" src="assets/images/why-nu6.png" alt="why-nu6"></div>
+                    <div class="why-nu-content"> 
+                      <p class="p">Two graduation ceremonies, one in Qatar and the other in UK.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section> 
+          <div class="student-testimonial">
+            <div class="container"> 
+              <div class="student-testimonial-content">
+                <div class="student-heading-content"> 
+                  <div class="student-testimonial-heading"> 
+                    <h2 class="h2 fs-white mb-0">What our students says</h2>
+                  </div>
+                  <p class="p fs--white">Lorem ipsum dolor sit amet consectetur. Dolor non nunc tempor lorem at aenean. Mauris adipiscing</p>
+                </div>
+                <div class="student-testimonial-wrapper">
+                  <div class="student-testimonial-box">
+                    <div class="student-testimonial-img"> <img class="img-fluid" src="assets/images/student1.png" alt="student1"></div>
+                    <div class="student-testimonial-content"> 
+                      <p class="p fs-black mb-0">Lorem ipsum dolor sit amet consectetur. Dolor non nunc tempor lorem at aenean. Mauris adipiscing nunc et sit quis. Mollis nisl nullam nulla cursus donec scelerisque. Ac in praesent pharetra </p>
+                      <div class="student-testimonial-name"> 
+                        <h3 class="h3 fs-black mb-0">John Doe</h3>
+                        <p class="p fs-black mb-0">Student</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="student-testimonial-box">
+                    <div class="student-testimonial-img"> <img class="img-fluid" src="assets/images/student1.png" alt="student1"></div>
+                    <div class="student-testimonial-content"> 
+                      <p class="p fs-black mb-0">Lorem ipsum dolor sit amet consectetur. Dolor non nunc tempor lorem at aenean. Mauris adipiscing nunc et sit quis. Mollis nisl nullam nulla cursus donec scelerisque. Ac in praesent pharetra </p>
+                      <div class="student-testimonial-name"> 
+                        <h3 class="h3 fs-black mb-0">John Doe</h3>
+                        <p class="p fs-black mb-0">Student</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="student-testimonial-box">
+                    <div class="student-testimonial-img"> <img class="img-fluid" src="assets/images/student1.png" alt="student1"></div>
+                    <div class="student-testimonial-content"> 
+                      <p class="p fs-black mb-0">Lorem ipsum dolor sit amet consectetur. Dolor non nunc tempor lorem at aenean. Mauris adipiscing nunc et sit quis. Mollis nisl nullam nulla cursus donec scelerisque. Ac in praesent pharetra </p>
+                      <div class="student-testimonial-name"> 
+                        <h3 class="h3 fs-black mb-0">John Doe</h3>
+                        <p class="p fs-black mb-0">Student</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+    <footer>
+      <div class="footer-content">
+        <div class="container"> 
+          <div class="row"> 
+            <div class="col-lg-5"> 
+              <div class="footer-logo"><img class="mw-100 img-fulid" src="assets/images/white-logo.svg" alt="logo"></div>
+              <div class="social-icons d-flex"> <a class="facebook icon-style" href="#"> <i class="fa-brands fa-facebook"></i></a><a class="twitter icon-style" href="#"> <i class="fa-brands fa-x-twitter"></i></a><a class="instagram icon-style" href="#"> <i class="fa-brands fa-instagram"></i></a><a class="send icon-style" href="#"><i class="fa-solid fa-paper-plane"> </i></a><a class="whatsapp icon-style" href="#"> <i class="fa-brands fa-whatsapp"></i></a></div>
+            </div>
+            <div class="col-lg-7 d-flex justify-content-start justify-content-lg-end">
+              <div class="news-form"> 
+                <h5>
+                   Subscribe to our News letter </h5>
+                <div class="name-input">
+                  <div class="name-input-wrapper position-relative">
+                    <div class="name-content">
+                      <div class="name-icon"><img src="assets/images/footer-form-name-icon.png" alt="" srcset=""></div>
+                      <input class="name-input" type="text" placeholder="Type your name">
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex flex-column flex-sm-row email-phone-gap">
+                  <div class="email-field">
+                    <div class="name-input">
+                      <div class="name-input-wrapper position-relative">
+                        <div class="name-content">
+                          <div class="name-icon"><img src="assets/images/footer-email-icon.png" alt="" srcset=""></div>
+                          <input class="name-input" type="text" placeholder="Email">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="phone-field">
+                    <div class="name-input">
+                      <div class="name-input-wrapper position-relative">
+                        <div class="name-content">
+                          <div class="name-content">
+                            <input class="name-input" id="phone-input" type="tel" placeholder="70960409">
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div><a class="secondary-btn footer-secondary-btn" href="#">Subscribe <img src="assets/images/subscribe-arrow.svg" alt="" srcset=""></a>
+              </div>
+            </div>
+          </div>
+          <div class="row">   
+            <div class="col-lg-5"> 
+              <div class="row quick-links mt-5">
+                <div class="col-sm-6">  
+                  <ul> 
+                    <li> <a class="training" href="#">Training Programs </a></li>
+                    <li> <a href="#">Degree Programs </a></li>
+                    <li> <a href="#">Certification Programs </a></li>
+                    <li> <a href="#">Custom Programs </a></li>
+                    <li> <a href="#">National Development Programs </a></li>
+                    <li> <a href="#">Become a Trainer </a></li>
+                  </ul>
+                </div>
+                <div class="col-sm-6">  
+                  <ul> 
+                    <li> <a class="university" href="#">University Programs </a></li>
+                    <li> <a href="#">Application Process & Timelines </a></li>
+                    <li> <a href="#">Academic studies </a></li>
+                    <li> <a href="#">Educate a student </a></li>
+                    <li> <a href="#">Student facilities </a></li>
+                    <li> <a href="#">Gallery </a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-7 map-content d-flex justify-content-start justify-content-lg-end">
+              <div class="location-details">
+                <h6>
+                   Location Details</h6>
+                <div class="map"> 
+                  <figure class="iframe-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14428.618569488202!2d51.473377019582934!3d25.29900793334214!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45dc7bada88783%3A0xd73e7833ae0e2019!2sDoha%20Expy!5e0!3m2!1sen!2sqa!4v1736751551392!5m2!1sen!2sqa" width="100%" height="192" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <div class="location-box">  
+                      <div class="box-left"> 
+                        <div class="qfba">QFBA</div>
+                        <div class="po-box"><img src="assets/images/location.svg" alt="location" srcset="">PO Box 23245 Doha, Qatar </div>
+                      </div>
+                    </div>
+                  </figure>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="sub-footer">    
+      <div class="sub-footer-content container">
+        <p class="mb-0"><span> <img src="assets/images/copyright.png" alt="" srcset=""></span>QFBA - Qatar Finance and Business Academy. All rights reserved</p>
+      </div>
+    </div>
+    <script src="assets/js/vendor/jquery-3.6.3.min.js"></script>
+    <script async src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+    <script src="assets/js/header.js"></script>
+    <script src="assets/js/nuListing.js"></script>
+    <script type="importmap" defer>
+      {
+          "imports": {
+              "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+              "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+          }
+      }
+    </script>
+    <script type="module" defer>
+      import * as bootstrap from 'bootstrap'
+      new bootstrap.Popover(document.getElementById('popoverButton'))
+      
+    </script>
+    <script>
+      $(function(){
+          $('[data-bs-toggle="tooltip"]').tooltip();
+      })
+    </script>
+  </body>
+</html>

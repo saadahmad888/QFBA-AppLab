@@ -13109,7 +13109,7 @@ header .header-content .nav-toggler i {
   display: flex;
   gap: 16px;
 }
-.custom-programs .clients-slider e .client {
+.custom-programs .clients-slider .client {
   display: flex;
   justify-content: center;
   background-color: #fff;
@@ -18162,6 +18162,678 @@ table tbody td.not-available::after {
   box-shadow: 0px 12px 44px 2px rgba(180, 174, 174, 0.18);
 }
 
+.northumbria-university .nu-hero {
+  background-color: #000;
+  background-image: url("../../assets/images/counting-bg.png");
+  background-repeat: no-repeat;
+  background-size: inherit;
+  padding: 100px 0;
+}
+@media (max-width: 1199.98px) {
+  .northumbria-university .nu-hero {
+    padding: 100px 0 70px 0;
+  }
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .nu-hero {
+    padding: 100px 0 40px 0;
+  }
+}
+.northumbria-university .nu-hero .nu-content .h2 {
+  font-size: 56px;
+  font-weight: 400 !important;
+  line-height: 66.08px;
+  color: #fff;
+}
+@media (max-width: 1399.98px) {
+  .northumbria-university .nu-hero .nu-content .h2 {
+    font-size: 42px;
+    line-height: 46.08px;
+  }
+}
+@media (max-width: 1199.98px) {
+  .northumbria-university .nu-hero .nu-content .h2 {
+    font-size: 38px;
+  }
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .nu-hero .nu-content .h2 {
+    font-size: 30px;
+    margin-bottom: 16px;
+    line-height: 36.08px;
+  }
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .nu-hero .nu-content .h2 {
+    font-size: 26px;
+  }
+}
+@media (max-width: 575.98px) {
+  .northumbria-university .nu-hero .nu-content .h2 {
+    font-size: 22px;
+  }
+}
+.northumbria-university .nu-hero .nu-content .p {
+  opacity: 80%;
+  color: #fff;
+  line-height: 32px;
+}
+.northumbria-university .nu-hero .nu-hero-img {
+  position: relative;
+  padding-top: 100px;
+  border-radius: 20px;
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .nu-hero .nu-hero-img {
+    padding-top: 60px;
+  }
+}
+@media (max-width: 575.98px) {
+  .northumbria-university .nu-hero .nu-hero-img {
+    padding-top: 40px;
+  }
+}
+.northumbria-university .nu-hero .nu-hero-img .apply-btn {
+  position: absolute;
+  top: 4%;
+  left: 45%;
+}
+@media (max-width: 1199.98px) {
+  .northumbria-university .nu-hero .nu-hero-img .apply-btn {
+    top: 6%;
+  }
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .nu-hero .nu-hero-img .apply-btn {
+    top: 8%;
+    left: 43%;
+  }
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .nu-hero .nu-hero-img .apply-btn {
+    top: 4%;
+    left: 41%;
+    width: 135px;
+    height: 135px;
+  }
+}
+@media (max-width: 575.98px) {
+  .northumbria-university .nu-hero .nu-hero-img .apply-btn {
+    top: 0;
+    left: 38%;
+    width: 115px;
+    height: 115px;
+  }
+}
+.northumbria-university .nu-about-us {
+  padding: 140px 0;
+}
+@media (max-width: 1399.98px) {
+  .northumbria-university .nu-about-us {
+    padding: 90px 0;
+  }
+}
+@media (max-width: 1199.98px) {
+  .northumbria-university .nu-about-us {
+    padding: 64px 0;
+  }
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .nu-about-us {
+    padding: 32px 0;
+  }
+}
+.northumbria-university .nu-about-us .nu-about-details {
+  display: flex;
+  align-items: center;
+  gap: 128px;
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .nu-about-us .nu-about-details {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+.northumbria-university .nu-about-us .nu-about-details .nu-about-content {
+  width: calc(55% - 12px);
+}
+.northumbria-university .nu-about-us .nu-about-details .nu-about-content .nu-about-heading {
+  margin-bottom: 30px;
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .nu-about-us .nu-about-details .nu-about-content .nu-about-heading {
+    margin-bottom: 16px;
+  }
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .nu-about-us .nu-about-details .nu-about-content {
+    width: 100%;
+  }
+}
+.northumbria-university .nu-about-us .nu-about-details .nu-about-content .p {
+  color: #76787C;
+  opacity: 80%;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .nu-about-us .nu-about-details .nu-about-content .p {
+    margin-bottom: 20px;
+  }
+}
+.northumbria-university .nu-about-us .nu-about-details .nu-about-content .logo-wrapper {
+  width: 548.42px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 72px;
+  margin-bottom: 40px;
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .nu-about-us .nu-about-details .nu-about-content .logo-wrapper {
+    gap: 40px;
+    margin-bottom: 20px;
+  }
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .nu-about-us .nu-about-details .nu-about-content .logo-wrapper {
+    width: 100%;
+  }
+}
+.northumbria-university .nu-about-us .nu-about-details .nu-about-video {
+  width: calc(38% - 12px);
+  overflow: hidden;
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .nu-about-us .nu-about-details .nu-about-video {
+    width: 100%;
+  }
+}
+.northumbria-university .nu-about-us .nu-about-details .nu-about-video video {
+  width: 100%;
+  border-radius: 12px;
+}
+.northumbria-university .nu-numbers {
+  background-color: #000;
+  color: #fff;
+  padding: 70px 0;
+}
+.northumbria-university .nu-numbers .nu-numbers-content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .nu-numbers .nu-numbers-content {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+.northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-heading {
+  width: 300px;
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-heading {
+    text-align: center;
+  }
+}
+.northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-heading .h2 span {
+  font-weight: 400;
+}
+.northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-heading .p {
+  opacity: 90%;
+  font-weight: 300;
+}
+.northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-wrapper {
+  display: flex;
+  gap: 40px;
+}
+@media (max-width: 1399.98px) {
+  .northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-wrapper {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0 auto;
+  }
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-wrapper {
+    gap: 20px;
+  }
+}
+.northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-wrapper .nu-numbers-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #1D1D1D;
+  border-left: 5px solid #B9B9B9;
+  padding-inline-start: 28px;
+  border-radius: 6px;
+  width: 242.25px;
+  height: 126px;
+  transition: all 0.5s ease;
+}
+@media (max-width: 1399.98px) {
+  .northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-wrapper .nu-numbers-box {
+    width: calc(50% - 16px);
+    flex: 1 1 calc(48% - 16px);
+  }
+}
+.northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-wrapper .nu-numbers-box .h2 {
+  font-weight: 500 !important;
+}
+.northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-wrapper .nu-numbers-box .p {
+  color: #BBBEC4;
+}
+.northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-wrapper .nu-numbers-box:hover {
+  padding-inline-start: 22px;
+  border-left: 5px solid #F26522;
+}
+.northumbria-university .academic-program {
+  padding: 140px 0;
+}
+@media (max-width: 1399.98px) {
+  .northumbria-university .academic-program {
+    padding: 90px 0;
+  }
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .academic-program {
+    padding: 64px 0;
+  }
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .academic-program {
+    padding: 32px 0;
+  }
+}
+.northumbria-university .academic-program .academic-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+@media (max-width: 575.98px) {
+  .northumbria-university .academic-program .academic-content {
+    text-align: center;
+    flex-direction: column;
+  }
+  .northumbria-university .academic-program .academic-content .view-all {
+    width: 40% !important;
+    margin-bottom: 20px;
+  }
+}
+.northumbria-university .academic-program .nav-pills {
+  width: 705px;
+  background-color: #BBBEC4;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  border-radius: 24px;
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .academic-program .nav-pills {
+    width: 600px;
+  }
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .academic-program .nav-pills {
+    width: 400px;
+  }
+}
+@media (max-width: 575.98px) {
+  .northumbria-university .academic-program .nav-pills {
+    margin: 0 auto;
+    width: 340px;
+  }
+}
+.northumbria-university .academic-program .nav-pills .nav-item .nav-link {
+  width: 352.5px;
+  color: #091126;
+  font-size: 18px;
+  font-weight: 400;
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .academic-program .nav-pills .nav-item .nav-link {
+    width: 300px;
+    font-size: 16px;
+  }
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .academic-program .nav-pills .nav-item .nav-link {
+    width: 200px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 575.98px) {
+  .northumbria-university .academic-program .nav-pills .nav-item .nav-link {
+    width: 170px;
+  }
+}
+.northumbria-university .academic-program .nav-pills .nav-item .nav-link.active {
+  border-radius: 24px;
+  height: 48px;
+  background-color: #000 !important;
+  color: #fff !important;
+}
+.northumbria-university .academic-program .tab-content {
+  padding: 64px 0 64px 0;
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .academic-program .tab-content {
+    padding: 32px 0 32px 0;
+  }
+}
+.northumbria-university .academic-program .tab-content .card-wrapper {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  row-gap: 22px;
+}
+.northumbria-university .academic-program .tab-content .card-wrapper .card {
+  border-radius: 6px;
+  height: 492px;
+  width: 449.33px;
+}
+.northumbria-university .academic-program .tab-content .card-wrapper .card .card-image {
+  min-height: 288px;
+}
+.northumbria-university .academic-program .tab-content .card-wrapper .card .card-image img {
+  transform: none;
+  min-height: 288px;
+  border-radius: 6px;
+}
+.northumbria-university .academic-program .tab-content .card-wrapper .card .bulb-icon {
+  display: none;
+}
+.northumbria-university .academic-program .tab-content .card-wrapper .card .card-content .h3 {
+  color: #091126;
+}
+.northumbria-university .academic-program .tab-content .card-wrapper .card .card-content p {
+  margin-bottom: 0;
+}
+@media (max-width: 1199.98px) {
+  .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content p {
+    font-size: 16px;
+  }
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content p {
+    font-size: 14px;
+  }
+}
+.northumbria-university .academic-program .tab-content .card-wrapper .card .card-content .primary-btn {
+  background-color: #091126;
+}
+.northumbria-university .academic-program .tab-content .card-wrapper .card .card-content .date, .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content .time, .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content .secondary-btn, .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content .share-btn {
+  display: none !important;
+}
+.northumbria-university .ranking {
+  background-color: #000;
+  padding: 140px 0;
+}
+@media (max-width: 1199.98px) {
+  .northumbria-university .ranking {
+    padding: 100px 0;
+  }
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .ranking {
+    padding: 32px 0;
+  }
+}
+.northumbria-university .ranking .p {
+  color: #BBBEC4;
+  font-size: 16px;
+  line-height: 24px;
+  margin-top: 24px;
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .ranking .p {
+    font-size: 14px;
+  }
+}
+.northumbria-university .ranking .ranking-content {
+  margin: 0 auto;
+}
+.northumbria-university .ranking .ranking-content .ranking-heading {
+  display: flex;
+  align-items: center;
+}
+.northumbria-university .ranking .ranking-content .ranking-heading .border-img {
+  margin-inline-start: 158px;
+}
+@media (max-width: 1199.98px) {
+  .northumbria-university .ranking .ranking-content .ranking-heading .border-img {
+    margin-inline-start: 80px;
+  }
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .ranking .ranking-content .ranking-heading .border-img {
+    margin-inline-start: 40px;
+  }
+}
+@media (max-width: 575.98px) {
+  .northumbria-university .ranking .ranking-content .ranking-heading .border-img svg {
+    width: 80px;
+  }
+}
+.northumbria-university .ranking .ranking-content .ranking-slider {
+  display: flex;
+  justify-content: center;
+  padding-top: 82px;
+  gap: 32px;
+  width: 100%;
+  max-width: 1323px;
+  margin: 0 auto;
+}
+@media (max-width: 1199.98px) {
+  .northumbria-university .ranking .ranking-content .ranking-slider {
+    padding-top: 52px;
+  }
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .ranking .ranking-content .ranking-slider {
+    padding-top: 32px;
+  }
+}
+.northumbria-university .ranking .ranking-content .ranking-slider .ranking-box {
+  width: 442px;
+}
+.northumbria-university .why-northumbria {
+  padding: 140px 0;
+}
+@media (max-width: 1199.98px) {
+  .northumbria-university .why-northumbria {
+    padding: 100px 0;
+  }
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .why-northumbria {
+    padding: 32px 0;
+  }
+}
+.northumbria-university .why-northumbria .why-northumbria-heading {
+  display: flex;
+  align-items: center;
+}
+.northumbria-university .why-northumbria .why-northumbria-heading .border-img {
+  margin-inline-start: 158px;
+}
+@media (max-width: 1199.98px) {
+  .northumbria-university .why-northumbria .why-northumbria-heading .border-img {
+    margin-inline-start: 80px;
+  }
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .why-northumbria .why-northumbria-heading .border-img {
+    margin-inline-start: 40px;
+  }
+}
+@media (max-width: 575.98px) {
+  .northumbria-university .why-northumbria .why-northumbria-heading .border-img svg {
+    width: 80px;
+  }
+}
+.northumbria-university .why-northumbria .p {
+  color: #000;
+  font-weight: 500;
+  opacity: 80%;
+}
+.northumbria-university .why-northumbria .why-nu-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  column-gap: 24px;
+  row-gap: 64px;
+  width: 100%;
+  max-width: 1264px;
+  margin: 0 auto;
+  padding: 45px 0;
+}
+.northumbria-university .why-northumbria .why-nu-wrapper .why-nu-box {
+  width: 442px;
+  flex: 1 1 calc(33.33% - 20px);
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .why-northumbria .why-nu-wrapper .why-nu-box {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+.northumbria-university .why-northumbria .why-nu-wrapper .why-nu-box.end {
+  width: 320px;
+}
+.northumbria-university .why-northumbria .why-nu-wrapper .why-nu-box .why-nu-content {
+  width: 315px;
+}
+.northumbria-university .why-northumbria .why-nu-wrapper .why-nu-box .why-nu-content .p {
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 24px;
+  margin: 24px 0 0 0;
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .why-northumbria .why-nu-wrapper .why-nu-box .why-nu-content .p {
+    font-size: 14px;
+  }
+}
+.northumbria-university .student-testimonial {
+  padding: 140px 0 350px 0;
+  background-image: url("../../assets/images/testimonials-bg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.northumbria-university .student-testimonial .student-testimonial-content {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1196px;
+  height: 579px;
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-heading-content {
+  text-align: center;
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-heading-content .student-testimonial-heading {
+  margin-bottom: 20px;
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-heading-content .p {
+  opacity: 80%;
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper {
+  border: 1px solid #b9b9b9;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .student-testimonial-box {
+  display: flex;
+  position: relative;
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .student-testimonial-box .student-testimonial-img {
+  width: 452px;
+  height: 578px;
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .student-testimonial-box .student-testimonial-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content {
+  width: 742px;
+  background-color: #1d1d1d;
+  padding: 20px;
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .slick-dots {
+  display: flex !important;
+  justify-content: center;
+  bottom: 10px;
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .slick-dots li {
+  margin: 0 10px;
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .slick-dots li button {
+  width: 11px;
+  height: 7px;
+  border-radius: 4.5px;
+  background-color: #d9d9d9;
+  opacity: 0.2;
+  transition: width 0.3s ease;
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .slick-dots li button::before {
+  content: "";
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .slick-dots li.slick-active button {
+  width: 39px;
+  background-color: white;
+  opacity: 1;
+  z-index: 1;
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .slick-prev,
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .slick-next {
+  position: absolute;
+  top: 93%;
+  transform: translateY(-50%);
+  width: 226px;
+  height: 86px;
+  background-color: rgba(255, 255, 255, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: background-color 0.3s ease;
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .slick-prev span,
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .slick-next span {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .slick-prev img,
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .slick-next img {
+  width: 24px;
+  height: 24px;
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .slick-prev:hover,
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .slick-next:hover {
+  background-color: white;
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .slick-prev {
+  left: 0;
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .slick-prev::before {
+  content: "Previous";
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .slick-prev img {
+  transform: rotate(180deg);
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .slick-next {
+  right: 742px;
+}
+.northumbria-university .student-testimonial .student-testimonial-content .student-testimonial-wrapper .slick-next::before {
+  content: "Next";
+}
+
 .about-us .about-details {
   display: flex;
   align-items: center;
@@ -19149,6 +19821,12 @@ table tbody td.not-available::after {
   transition: transform 500ms linear;
   background-color: white;
 }
+.card .card-details .card-content .card-description {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
 @media (max-width: 1800px) {
   .card .card-details .card-content {
     padding: 10px 24px;
@@ -19869,6 +20547,28 @@ footer .footer-content .map-content .map .direction img {
   display: flex;
   justify-content: center;
   align-items: center;
+}
+
+.dark-btn {
+  text-align: center;
+  background-color: #091126;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 21.6px;
+  width: 142px;
+  height: 46px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@media (max-width: 991.98px) {
+  .dark-btn {
+    font-size: 16px;
+  }
 }
 
 body, html {

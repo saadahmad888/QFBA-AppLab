@@ -148,7 +148,12 @@
             padding: 17px 26px 20px;
             transition: transform 500ms linear;
             background-color: white;
-
+            .card-description{
+                display: -webkit-box;
+                -webkit-line-clamp: 3;
+                -webkit-box-orient: vertical;  
+                overflow: hidden;
+            }
             @media (max-width:1800px) {
                 padding: 10px 24px;
             }

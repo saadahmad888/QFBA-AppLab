@@ -1,0 +1,601 @@
+.northumbria-university{
+    //hero section
+    .nu-hero{
+        background-color: $black;
+        background-image: url("../../assets/images/counting-bg.png");
+        background-repeat: no-repeat;
+        background-size: inherit;
+        padding: 100px 0;
+        @include media-breakpoint-down(xl){
+            padding: 100px 0 70px 0;
+        }
+        @include media-breakpoint-down(lg){
+            padding: 100px 0 40px 0;
+        }
+        .nu-content {
+            .h2{
+                font-size: 56px;
+                font-weight: 400 !important;
+                line-height: 66.08px;
+                color: $white;
+                @include media-breakpoint-down(xxl){
+                    font-size: 42px;
+                    line-height: 46.08px;
+                }
+                @include media-breakpoint-down(xl){
+                    font-size: 38px;
+                }
+                @include media-breakpoint-down(lg){
+                    font-size: 30px;
+                    margin-bottom: 16px;
+                    line-height: 36.08px;
+                }
+                @include media-breakpoint-down(md){
+                    font-size: 26px;
+                }
+                @include media-breakpoint-down(sm){
+                    font-size: 22px;
+                }
+            }
+            .p{
+                opacity: 80%;
+                color: $white;
+                line-height: 32px;
+            }
+        }
+        .nu-hero-img{
+            position: relative;
+            padding-top: 100px;
+            border-radius: 20px;
+            @include media-breakpoint-down(md){
+                padding-top: 60px;
+            }
+            @include media-breakpoint-down(sm){
+                padding-top: 40px;
+            }
+            .apply-btn{
+                position: absolute;
+                top: 4%;
+                left: 45%;
+                @include media-breakpoint-down(xl){
+                    top: 6%;
+                }
+                @include media-breakpoint-down(lg){
+                    top: 8%;
+                    left: 43%;
+                }
+                @include media-breakpoint-down(md){
+                    top: 4%;
+                    left: 41%;
+                    width: 135px;
+                    height: 135px;
+                }
+                @include media-breakpoint-down(sm){
+                    top: 0;
+                    left: 38%;
+                    width: 115px;
+                    height: 115px;
+                }
+            }
+        }
+    }
+
+    //about us section
+    .nu-about-us{
+        padding: 140px 0;
+        @include media-breakpoint-down(xxl){
+            padding: 90px 0;
+        }
+        @include media-breakpoint-down(xl){
+            padding: 64px 0;
+        }
+        @include media-breakpoint-down(lg){
+            padding: 32px 0;
+        }
+        .nu-about-details{
+            display: flex;
+            align-items: center;
+            gap: 128px;
+            @include media-breakpoint-down(lg){
+                flex-direction: column;
+                gap: 30px;
+            }
+            .nu-about-content{
+                .nu-about-heading{
+                    margin-bottom: 30px;
+                    @include media-breakpoint-down(lg){
+                        margin-bottom: 16px;
+                    }
+                }
+                width: calc(55% - 12px);
+                @include media-breakpoint-down(lg){
+                    width: 100%;
+                }
+                .p{
+                    color: $gray;
+                    opacity: 80%;
+                    font-weight: 500;
+                    margin-bottom: 40px;
+                    @include media-breakpoint-down(lg){
+                        margin-bottom: 20px;
+                    }
+                }
+                .logo-wrapper{
+                    width: 548.42px;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    gap: 72px;
+                    margin-bottom: 40px;
+                    @include media-breakpoint-down(lg){
+                        gap: 40px;
+                        margin-bottom: 20px;
+                    }
+                    @include media-breakpoint-down(md){
+                        width: 100%;
+                    }
+                }
+            }
+            .nu-about-video{
+                width: calc(38% - 12px);
+                @include media-breakpoint-down(lg){
+                    width: 100%;
+                }
+                overflow: hidden;
+                video{
+                    width: 100%;
+                    border-radius: 12px;
+                }
+            }
+        }
+    }
+
+    // nu in numbers
+    .nu-numbers{
+        background-color: $black;
+        color: $white;
+        padding: 70px 0;
+        .nu-numbers-content{
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            @include media-breakpoint-down(lg){
+                flex-direction: column;
+                gap: 10px;
+            }
+            .nu-numbers-heading{
+                width: 300px;
+                @include media-breakpoint-down(lg){
+                    text-align: center;
+                }
+                .h2{
+                    span{
+                        font-weight: 400;
+                    }
+                }
+                .p{
+                    opacity: 90%;
+                    font-weight: 300;
+                }
+            }
+            .nu-numbers-wrapper{
+                display: flex;
+                gap: 40px;
+                @include media-breakpoint-down(xxl){
+                    flex-wrap: wrap;
+                    justify-content: center;
+                    margin: 0 auto;
+                }
+                @include media-breakpoint-down(md){
+                    gap: 20px;
+                }
+                .nu-numbers-box{
+                    display: flex;
+                    flex-direction: column; 
+                    justify-content: center;
+                    background-color: #1D1D1D;
+                    border-left: 5px solid #B9B9B9;
+                    padding-inline-start: 28px;
+                    border-radius: 6px;
+                    width: 242.25px;
+                    @include media-breakpoint-down(xxl){
+                        width: calc(100% / 2 - 16px);
+                        flex: 1 1 calc(48% - 16px);
+                    }
+                    height: 126px;
+                    transition: all 0.5s ease;
+                    .h2{
+                        font-weight: 500 !important;
+                    }
+                    .p{
+                        color: $grayLight;
+                    }
+                    &:hover{
+                        padding-inline-start: 22px;
+                        border-left: 5px solid $orange;
+                    }
+                }
+            }
+        }
+    }
+
+    //academic program section
+    .academic-program{
+        padding: 140px 0;
+        @include media-breakpoint-down(xxl){
+            padding: 90px 0;
+        }
+        @include media-breakpoint-down(lg){
+            padding: 64px 0;
+        }
+        @include media-breakpoint-down(md){
+            padding: 32px 0;
+        }
+        .academic-content{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            @include media-breakpoint-down(sm){
+                text-align: center;
+                flex-direction: column;
+                .view-all{
+                    width: 40% !important;
+                    margin-bottom: 20px;
+                }
+            }
+        }
+        .nav-pills{
+            width: 705px;
+            @include media-breakpoint-down(lg){
+                width: 600px;
+            }
+            @include media-breakpoint-down(md){
+                width: 400px;
+            }
+            background-color: $grayLight;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            @include media-breakpoint-down(sm){
+                margin: 0 auto;
+                width: 340px;
+            }
+            border-radius: 24px;
+            .nav-item{
+                .nav-link{
+                    width: 352.5px;
+                    color: $dark;
+                    font-size: 18px;
+                    @include media-breakpoint-down(lg){
+                        width: 300px;
+                        font-size: 16px;
+                    }
+                    @include media-breakpoint-down(md){
+                        width: 200px;
+                        font-size: 14px;
+                    }
+                    @include media-breakpoint-down(sm){
+                        width: 170px;
+                    }
+                    font-weight: 400;
+                    &.active{
+                        border-radius: 24px;
+                        height: 48px;
+                        background-color: $black !important;
+                        color: $white !important;
+                    }
+                }
+            }
+        }
+        .tab-content{
+            padding: 64px 0 64px 0;
+            @include media-breakpoint-down(lg){
+                padding: 32px 0 32px 0;
+            }
+            .card-wrapper{
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+                row-gap: 22px;
+                .card{
+                    border-radius: 6px;
+                    height: 492px;
+                    width: 449.33px;
+                    .card-image{
+                        min-height: 288px;
+                        img{
+                            transform: none;
+                            min-height: 288px;
+                            border-radius: 6px;
+                        }
+                    }
+                    .bulb-icon{
+                        display: none;
+                    }
+                    .card-content{
+                        .h3{
+                            color: $dark;
+                        }
+                        p{
+                            margin-bottom: 0;
+                            @include media-breakpoint-down(xl){
+                                font-size: 16px;
+                            }
+                            @include media-breakpoint-down(md){
+                                font-size: 14px;
+                            }
+                        }
+                        .primary-btn{
+                            background-color: $dark;
+                        }
+                        .date, .time, .secondary-btn , .share-btn{
+                            display: none !important;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    //ranking and awards section
+    .ranking{
+        background-color: $black;
+        padding: 140px 0;
+        @include media-breakpoint-down(xl){
+            padding: 100px 0;
+        }
+        @include media-breakpoint-down(md){
+            padding: 32px 0;
+        }
+        .p{
+            color: $grayLight;
+            font-size: 16px;
+            line-height: 24px;
+            margin-top: 24px;
+            @include media-breakpoint-down(md){
+                font-size: 14px;
+            }
+        }
+        .ranking-content{
+            margin: 0 auto;
+            .ranking-heading{
+                display: flex;
+                align-items: center;
+                .border-img{
+                    margin-inline-start: 158px;
+                    @include media-breakpoint-down(xl){
+                        margin-inline-start: 80px;
+                    }
+                    @include media-breakpoint-down(md){
+                        margin-inline-start: 40px;
+                    }
+                    @include media-breakpoint-down(sm){
+                        svg{
+                            width: 80px;
+                        }
+                    }
+                }
+            }
+            .ranking-slider{
+                display: flex;
+                justify-content: center;
+                padding-top: 82px;
+                @include media-breakpoint-down(xl){
+                    padding-top: 52px;
+                }
+                @include media-breakpoint-down(md){
+                    padding-top: 32px;
+                }
+                gap: 32px;
+                width: 100%;
+                max-width: 1323px;
+                margin: 0 auto;
+                .ranking-box{
+                    width: 442px;
+                }
+            }
+        }
+    }
+
+    //why northumbria section
+    .why-northumbria{
+        padding: 140px 0;
+        @include media-breakpoint-down(xl){
+            padding: 100px 0;
+        }
+        @include media-breakpoint-down(md){
+            padding: 32px 0;
+        }
+        .why-northumbria-heading{
+            display: flex;
+            align-items: center;
+            .border-img{
+                margin-inline-start: 158px;
+                @include media-breakpoint-down(xl){
+                    margin-inline-start: 80px;
+                }
+                @include media-breakpoint-down(md){
+                    margin-inline-start: 40px;
+                }
+                @include media-breakpoint-down(sm){
+                    svg{
+                        width: 80px;
+                    }
+                }
+            }
+        }
+        .p{
+            color: $black;
+            font-weight: 500;
+            opacity: 80%;
+        }
+        .why-nu-wrapper{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            column-gap: 24px;
+            row-gap: 64px;
+            width: 100%;
+            max-width: 1264px;
+            margin: 0 auto;
+            padding: 45px 0;
+            .why-nu-box{
+                width: 442px;
+                flex: 1 1 calc(33.33% - 20px); 
+                @include media-breakpoint-down(md){
+                    display: flex;
+                    align-items: center;
+                    flex-direction: column;
+                    justify-content: center;
+                }
+                &.end{
+                    width: 320px;
+                }
+                .why-nu-content{
+                    width: 315px;
+                    .p{
+                        font-size: 16px;
+                        font-weight: 300;
+                        line-height: 24px;
+                        margin: 24px 0 0 0;
+                        @include media-breakpoint-down(md){
+                            font-size: 14px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    //what our students say section
+    .student-testimonial{
+        padding: 140px 0 350px 0;
+        background-image: url("../../assets/images/testimonials-bg.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+        .student-testimonial-content{
+            margin: 0 auto;
+            width: 100%;
+            max-width: 1196px;
+            height: 579px;
+            .student-heading-content{
+                text-align: center;
+                .student-testimonial-heading{
+                    margin-bottom: 20px;
+                }
+                .p{
+                    opacity: 80%;
+                }
+            }
+            .student-testimonial-wrapper {
+                border: 1px solid #b9b9b9;
+                border-radius: 20px;
+                overflow: hidden;
+            
+                .student-testimonial-box {
+                    display: flex;
+                    position: relative;
+                    .student-testimonial-img {
+                        width: 452px;
+                        height: 578px;
+            
+                        img {
+                            width: 100%;
+                            height: 100%;
+                            object-fit: cover;
+                        }
+                    }
+            
+                    .student-testimonial-content {
+                        width: 742px;
+                        background-color: #1d1d1d;
+                        padding: 20px;
+                    }
+                }
+            
+                // Custom Dots
+                .slick-dots {
+                    display: flex !important;
+                    justify-content: center;
+                    bottom: 10px;
+            
+                    li {
+                        margin: 0 10px;
+            
+                        button {
+                            width: 11px;
+                            height: 7px;
+                            border-radius: 4.5px;
+                            background-color: #d9d9d9;
+                            opacity: 0.2;
+                            transition: width 0.3s ease;
+            
+                            &::before {
+                                content: "";
+                            }
+                        }
+            
+                        &.slick-active button {
+                            width: 39px;
+                            background-color: white;
+                            opacity: 1;
+                            z-index: 1; // Bring the active dot above others
+                        }
+                    }
+                }
+            
+                // Custom Arrows
+                .slick-prev,
+                .slick-next {
+                    position: absolute;
+                    top: 93%;
+                    transform: translateY(-50%);
+                    width: 226px;
+                    height: 86px;
+                    background-color: rgba(255, 255, 255, 0.8);
+                    // border-radius: 30px;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    // gap: 10px;
+                    cursor: pointer;
+                    z-index: 10;
+                    transition: background-color 0.3s ease;
+                    span {
+                        font-size: 16px;
+                        font-weight: 600;
+                        color: #000;
+                    }
+                    img {
+                        width: 24px;
+                        height: 24px;
+                    }
+            
+                    &:hover {
+                        background-color: white;
+                    }
+                }
+            
+                // Rotate the Previous Button
+                .slick-prev {
+                    left: 0;
+                    &::before{
+                        content: "Previous";
+                    }
+                    img {
+                        transform: rotate(180deg);
+                    }
+                }
+            
+                .slick-next {
+                    right: 742px;
+                    &::before{
+                        content: "Next";
+                    }
+                }
+            }
+            
+        }
+    }
+}

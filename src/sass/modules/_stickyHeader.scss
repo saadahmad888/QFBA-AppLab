@@ -1,0 +1,136 @@
+.sticky-menu{
+    position: fixed;
+    bottom: 30px;
+    // opacity: 1;
+    z-index: 33;
+    width: 100%;
+    max-width: 700px;
+    background: rgba(98, 100, 105, 0.73);
+    box-shadow: 0px 42px 50px 0px rgba(0, 0, 0, 0.03);
+    backdrop-filter: blur(8.5px);
+    border-radius: 16px;
+    padding: 10px 10.22px 10px 10px;
+    transition: height 0.5s ease-in-out;
+    transition: max-width 0.5s ease-in-out, transform 0.5s ease-in-out;
+    .menu-wrapper{
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: center;
+        transition: opacity 0.5s ease-in-out;
+        gap: 10px;
+        display: none;
+    }
+    .menu-item{
+        a{
+            color: $white;
+            font-size: 18px;
+            padding: 14px;
+            font-weight: 400;
+            @include media-breakpoint-down(lg){
+                font-size: 16px;
+            }
+            @include media-breakpoint-down(lg){
+                font-size: 14px;
+            }
+        }
+        &.home{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 150px;
+            height: 60px;
+        }
+        &.active {
+            border-radius: 12px; // Rounded corners
+            background: rgba(187, 190, 196, 0.30); // Background color if needed
+            padding: 10px 16px;
+            border: 1px solid transparent; // Transparent border to avoid conflicts
+            background-clip: padding-box; // Makes sure the background follows the border radius
+          
+            position: relative; // Needed for the pseudo-element
+          
+            &::before {
+              content: "";
+              position: absolute;
+              top: 0;
+              left: 0;
+              width: 100%;
+              height: 100%;
+              border-radius: inherit; // Inherits parent border radius
+              padding: 1px; // Thickness of the gradient border
+              background: linear-gradient(146.99deg, #FFFFFF -31.85%, rgba(255, 255, 255, 0) 94.91%);
+              -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0); // Mask to apply the gradient on the border only
+              -webkit-mask-composite: destination-out;
+              mask-composite: exclude;
+              pointer-events: none; // Prevent interaction
+            }
+          
+            a {
+              font-weight: 500;
+              position: relative; // Keep text above gradient
+              z-index: 1; 
+            }
+          }
+          
+        &.close, &.hamburger{
+            border-radius: 12px;
+            width: 68px;
+            height: 60px;
+            background-color: #555860;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            a{
+                font-size: 19.28px;
+            }
+        }
+    }
+    .small-menu{
+        display: flex;
+        transition: opacity 0.5s ease-in-out;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        .msg-wrapper{
+            .msg-icon{
+                margin: 0 24px;
+            }
+            .msg-input{
+                input{
+                    background-color: transparent;
+                    border: none;
+                    &::placeholder{
+                        color: $white;
+                        opacity: 40%;
+                        font-size: 18px;
+                        font-weight: 400;
+                    }
+                    &:focus-visible{
+                        outline: none;
+                    }
+                }
+            }
+        }
+        .menu-item{
+            a{
+                &.dark-btn{
+                    width: 150px;
+                    height: 60px;
+                    border-radius: 12px;
+                    font-weight: 500;
+                }
+            }
+        }
+    }
+    &.collapsed {
+        max-width: 1400px;
+        ul.menu-wrapper {
+          display: flex;
+        }
+        .small-menu {
+          display: none;
+        }
+    }
+}

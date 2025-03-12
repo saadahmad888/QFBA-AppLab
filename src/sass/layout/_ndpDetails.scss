@@ -56,6 +56,7 @@
                     position: relative;
                     width: 360px;
                     height: 250px;
+                    overflow: hidden;
                     @include media-breakpoint-down(xxl){
                         height: 280px;
                     }
@@ -75,7 +76,7 @@
                             bottom: 8px;
                             top: unset;
                         }
-                        right: 8px;
+                        inset-inline-end: 8px;
                         width: 54px;
                         height: 37px;
                         border-radius: 22px;
@@ -86,7 +87,7 @@
                         background-color: $white;
                     }
                     .register-badge{
-                        left: -22px;
+                        inset-inline-start: -22px;
                         &::after{
                             background: linear-gradient(to top, $white 50%, #F3F4F6 50%);
                         }
@@ -516,7 +517,7 @@
             }
         }
     }
-    .month-buttons {
+    .month-buttons { 
         max-width: 678px;
         display: grid;
         grid-template-columns: auto auto;
@@ -584,7 +585,7 @@
             &.not-available{
                 &::before, &::after{
                     top: -6px;
-                    left: 50%;
+                    inset-inline-start: 50%;
                     width: 1px;
                     height: 48px;
                     background-color: #FFB28E;
@@ -624,7 +625,7 @@ table{
                     content: "";
                     position: absolute;
                     top: -17px;
-                    left: 50%;
+                    inset-inline-start: 50%;
                     width: 1px;
                     height: 75px;
                     @include media-breakpoint-down(xl){
@@ -678,7 +679,7 @@ table{
             content: "";
             position: absolute;
             top: -14px;
-            left: 50%;
+            inset-inline-start: 50%;
             width: 1px;
             height: 37px;
             background-color: #F8E287;
@@ -907,7 +908,7 @@ table{
         }
         .iti__flag-container{
             top: 8px;
-            left: 8px !important;
+            inset-inline-start: 8px !important;
             .iti__selected-flag{
                 border-radius: 6px;
             }
@@ -999,7 +1000,7 @@ table{
         .lockInput-icon{
             position: absolute;
             top: 44%;
-            left: 16px;
+            inset-inline-start: 16px;
             transform: translateY(-50%);
         }
     }

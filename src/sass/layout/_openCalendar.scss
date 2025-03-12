@@ -480,10 +480,10 @@ ul{
 }
 .language-wrapper .select2-dropdown{
     width: 300px !important;
-    left: -160px !important;
+    inset-inline-start: -160px !important;
     @include media-breakpoint-down(md){
         width: 200px !important;
-        left: -20px !important;
+        inset-inline-start: -20px !important;
     }
     top: 25px;
     border: none;
@@ -492,10 +492,10 @@ ul{
 }
 .certificate-wrapper .select2-dropdown, .knowledge-wrapper .select2-dropdown{
     width: 300px !important;
-    left: -108px !important;
+    inset-inline-start: -108px !important;
     @include media-breakpoint-down(md){
         width: 200px !important;
-        left: -30px !important;
+        inset-inline-start: -30px !important;
     }
     top: 25px;
     border: none;
@@ -590,7 +590,7 @@ ul{
 .calendar-overlay {
     position: fixed;
     top: 0;
-    left: 0;
+    inset-inline-start: 0;
     width: 100%;
     height: 100%;
     background: rgba(0, 0, 0, 0.4); 

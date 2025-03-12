@@ -68,6 +68,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     let isExpanded = false;
     let currentDate = new Date(); // Current date
+    generateCalendar(currentDate.getMonth(), calendarBody);
 
     const months = [
         "January", "February", "March", "April",
@@ -160,8 +161,19 @@ document.addEventListener("DOMContentLoaded", function () {
         currentDate.setMonth(monthIndex);
         calendarTitle.textContent = `${months[monthIndex]} ${currentDate.getFullYear()}`;
 
-        monthBtns.forEach(btn => btn.classList.remove("active"));
-        document.querySelector(`.month-btn[data-month="${monthIndex}"]`).classList.add("active");
+        monthBtns.forEach(btn => {
+            btn.addEventListener("click", function () {
+                // Remove active class from all buttons
+                monthBtns.forEach(b => b.classList.remove("active"));
+                
+                // Add active class to the clicked button
+                this.classList.add("active");
+    
+                // Show the selected month
+                const monthIndex = parseInt(this.getAttribute("data-month"));
+                showMonth(monthIndex);
+            });
+        });
 
         generateCalendar(monthIndex, calendarBody);
     }

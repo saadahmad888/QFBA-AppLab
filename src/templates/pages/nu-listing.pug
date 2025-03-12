@@ -36,7 +36,10 @@ html(lang="en")
                                 a(href="#")
                                     img.img-fluid.apply-btn(src='assets/images/apply-now-btn.svg' alt='apply-btn')
                                 img.img-fluid(src='assets/images/nu-hero.png' alt='nu-hero')
-                section 
+                            include ../partials/_stickyHeader
+
+
+                section             
                     .nu-about-us
                         .container 
                             .nu-about-details.justify-content-between 
@@ -226,7 +229,7 @@ html(lang="en")
                 section 
                     .student-testimonial
                         .container 
-                            .student-testimonial-content
+                            .student-testimonial-details
                                 .student-heading-content 
                                     .student-testimonial-heading 
                                         h2.h2.fs-white.mb-0 What our students says
@@ -235,27 +238,35 @@ html(lang="en")
                                     .student-testimonial-box
                                         .student-testimonial-img 
                                             img.img-fluid(src='assets/images/student1.png' alt='student1')
-                                        .student-testimonial-content 
-                                            p.p.fs-black.mb-0 Lorem ipsum dolor sit amet consectetur. Dolor non nunc tempor lorem at aenean. Mauris adipiscing nunc et sit quis. Mollis nisl nullam nulla cursus donec scelerisque. Ac in praesent pharetra 
+                                        .student-testimonial-content
+                                            .quote 
+                                                img.img-fluid(src='assets/images/quote.svg' alt='quote')
                                             .student-testimonial-name 
-                                                h3.h3.fs-black.mb-0 John Doe
-                                                p.p.fs-black.mb-0 Student
+                                                .std-img 
+                                                    img(src="assets/images/user-profile.png", alt="user-profile")
+                                                h3.h3.fs-white.mb-0 Jenny Wilson
+                                                p.p.fs-gray.mb-0 BA (Hons) International Banking & Finance, Graduated
+                                            .student-comment
+                                                h4.h4 Northumbria University provided me with excellent teaching, cutting-edge facilities, and a supportive environment. The focus on real-world applications prepared me for my career, and I’m proud to be part of its alumni community! 
+                                    .student-testimonial-box
+                                        .student-video 
+                                            video(src="assets/videos/student.mp4" controls autoplay) 
                                     .student-testimonial-box
                                         .student-testimonial-img 
                                             img.img-fluid(src='assets/images/student1.png' alt='student1')
-                                        .student-testimonial-content 
-                                            p.p.fs-black.mb-0 Lorem ipsum dolor sit amet consectetur. Dolor non nunc tempor lorem at aenean. Mauris adipiscing nunc et sit quis. Mollis nisl nullam nulla cursus donec scelerisque. Ac in praesent pharetra 
+                                        .student-testimonial-content
+                                            .quote 
+                                                img.img-fluid(src='assets/images/quote.svg' alt='quote')
                                             .student-testimonial-name 
-                                                h3.h3.fs-black.mb-0 John Doe
-                                                p.p.fs-black.mb-0 Student
-                                    .student-testimonial-box
-                                        .student-testimonial-img 
-                                            img.img-fluid(src='assets/images/student1.png' alt='student1')
-                                        .student-testimonial-content 
-                                            p.p.fs-black.mb-0 Lorem ipsum dolor sit amet consectetur. Dolor non nunc tempor lorem at aenean. Mauris adipiscing nunc et sit quis. Mollis nisl nullam nulla cursus donec scelerisque. Ac in praesent pharetra 
-                                            .student-testimonial-name 
-                                                h3.h3.fs-black.mb-0 John Doe
-                                                p.p.fs-black.mb-0 Student
+                                                .std-img 
+                                                    img(src="assets/images/user-profile.png", alt="user-profile")
+                                                h3.h3.fs-white.mb-0 Jenny Wilson
+                                                p.p.fs-gray.mb-0 BA (Hons) International Banking & Finance, Graduated
+                                            .student-comment
+                                                h4.h4 Northumbria University provided me with excellent teaching, cutting-edge facilities, and a supportive environment. The focus on real-world applications prepared me for my career, and I’m proud to be part of its alumni community! 
+                                .student-testimonial-counter.text-center.mt-3
+                                    #testimonialCounter 01/
+                                        span 03
         include ../partials/_footer
         script(src='assets/js/vendor/jquery-3.6.3.min.js')
 
@@ -263,6 +274,7 @@ html(lang="en")
         script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')
         script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
         script(src='assets/js/header.js')
+        script(src='assets/js/stickyHeader.js')
         script(src='assets/js/nuListing.js')
         script(type="importmap" defer).
             {

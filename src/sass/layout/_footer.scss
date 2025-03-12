@@ -179,21 +179,21 @@ footer{
                   .location-box {
                     position: absolute;
                     top: 90px;
-                    left: 290px;
+                    inset-inline-start: 290px;
                     @include media-breakpoint-down(xl){
-                        left: 200px;
+                        inset-inline-start: 200px;
                     }
                     @include media-breakpoint-down(lg){
-                        left: 270px;
+                        inset-inline-start: 270px;
                     }
                     @include media-breakpoint-down(md){
-                        left: 190px;
+                        inset-inline-start: 190px;
                     }
                     @include media-breakpoint-down(sm){
-                        left: 130px;
+                        inset-inline-start: 130px;
                     }
                     @media (max-width: 490px) {
-                        left: 15px;
+                        inset-inline-start: 15px;
                     }
                   }
                   .direction {
@@ -303,7 +303,7 @@ footer{
     position: absolute;
     top: 12px;
     bottom: 0;
-    left: 16px !important;
+    inset-inline-start: 16px !important;
     display: flex;
     align-items: center;
     z-index: 10; /* Ensure it's above other elements */
@@ -342,7 +342,7 @@ footer{
         color:rgba(1, 27, 112, 1);
         position: absolute;
         bottom:16px;
-        right: 6px;
+        inset-inline-end: 6px;
         
     }
 

@@ -145,13 +145,13 @@
             justify-content: center;
             align-items: center;
             position: absolute;
-            left: 0;
+            inset-inline-start: 0;
             bottom: -90px;
             rotate: -90deg;
             &.aiming{
                 top: -90px;
-                right: 0;
-                left: unset;
+                inset-inline-end: 0;
+                inset-inline-start: unset;
             }
             img{
                 rotate: 90deg;
@@ -164,21 +164,21 @@
         .mission-top{
             position: absolute;
             top: 0;
-            left: 64px;
+            inset-inline-start: 64px;
             @include media-breakpoint-down(lg) {
                 height: 160px;
                 width: 126px;
-                left: 24px;
+                inset-inline-start: 24px;
             }
         }
         .mission-bottom{
             position: absolute;
             bottom: 0;
-            right: 64px;
+            inset-inline-end: 64px;
             @include media-breakpoint-down(lg) {
                 height: 160px;
                 width: 126px;
-                right: 24px;
+                inset-inline-end: 24px;
             }
         }
     }
@@ -243,7 +243,7 @@
                     height: 270px;
                     top: 22%;
                 }
-                left: 0;
+                inset-inline-start: 0;
                 top: 30%;
                 z-index: -5;
                 border-radius: 19.29px;
@@ -258,12 +258,12 @@
             .msg-frame1{
                 position: absolute;
                 top: 0;
-                left: 0;
+                inset-inline-start: 0;
             }
             .msg-frame2{
                 position: absolute;
                 bottom: -25px;
-                left: 0;
+                inset-inline-start: 0;
             }
             @include media-breakpoint-down(xxl){
                 max-width: 770px;
@@ -567,13 +567,13 @@
         .left-bg{
             position: absolute;
             top: 0;
-            left: 0;
+            inset-inline-start: 0;
             z-index: 2;
         }
         .right-bg{
             position: absolute;
             bottom: -150px;
-            right: 0;
+            inset-inline-end: 0;
             z-index: 2;
         }
         padding: 64px 0 86px;

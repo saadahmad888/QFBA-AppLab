@@ -113,3 +113,14 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 
+//phone number
+document.addEventListener('DOMContentLoaded', () => {
+  const phoneInput = document.querySelector('#phoneNum-input');
+
+  // Initialize intl-tel-input
+  window.intlTelInput(phoneInput, {
+    initialCountry: "qa", // Default country
+    separateDialCode: true, // Separate dial code from the number
+    utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
+  });
+});

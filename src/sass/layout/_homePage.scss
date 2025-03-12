@@ -212,7 +212,7 @@
                         padding: 16px 23px;
                         transition: all 300ms ease;
                         position: absolute;
-                        left: 57%;
+                        inset-inline-start: 57%;
                         top: 0;
                         border-radius: 32px;
                         z-index: -1;
@@ -263,8 +263,8 @@
             align-items: center;
             width: 100%;
             max-width: 1340px;
-            left: 0;
-            right: 0;
+            inset-inline-start: 0;
+            inset-inline-end: 0;
             margin: 0 auto;
 
 
@@ -431,7 +431,7 @@
     .progress-bar {
         position: absolute;
         bottom: 0;
-        left: 0;
+        inset-inline-start: 0;
         width: 100%;
         height: 8px;
         background-color: rgba(255, 255, 255, 0.3);
@@ -461,7 +461,7 @@
         color: black;
         position: absolute;
         top: -5px;
-        left: 8px;
+        inset-inline-start: 8px;
     
     }
     
@@ -478,7 +478,7 @@
         color: black;
         position: absolute;
         top: -5px;
-        right: 10px;
+        inset-inline-end: 10px;
     }
 }
 
@@ -498,7 +498,7 @@
         content: "";
         position: absolute;
         top: -6px;
-        left: 0;
+        inset-inline-start: 0;
         height: 8px;
         width: 0;
         background-color: $orange;
@@ -1087,7 +1087,7 @@
                
                 position: absolute;
                 top: 20%;
-                left: 78%;
+                inset-inline-start: 78%;
 
                 p {
                     margin-bottom: 0;
@@ -1099,7 +1099,7 @@
 
                 @include media-breakpoint-down(xxl) {
 
-                    // left: 78%;
+                    // inset-inline-start: 78%;
                     p {
                         font-size: 16px !important;
                         margin-bottom: 8px !important;
@@ -1150,7 +1150,7 @@
             .slides-N {
                 position: absolute;
                 top: 0;
-                // left: 0;
+                // inset-inline-start: 0;
                 inset-inline-end: -101%;
                 width: 100%;
                 height: 100%;
@@ -1176,7 +1176,7 @@
                 justify-content: center;
                 position: absolute;
                 top: 0;
-                left: 96px;
+                inset-inline-start: 96px;
                 width: 100%;
                 height: 100%;
                 z-index: 0;
@@ -1265,7 +1265,7 @@
                 @include media-breakpoint-down(lg) {
                     position: relative;
                     top: 0;
-                    left: 0;
+                    inset-inline-start: 0;
                     width: auto;
                     height: 0;
                     display: none;
@@ -1282,7 +1282,7 @@
                 position: absolute;
                 
                 top: 50%;
-                left: 90%;
+                inset-inline-start: 90%;
                 transform: translate(-50%, -50%);
                 z-index: 1;
                 width: 640px;
@@ -1297,7 +1297,7 @@
 
                 // background: #fff url(/Style Library/DI-Styles/css/../images/rotate-bg.png) no-repeat center center;
                 @include media-breakpoint-down(lg) {
-                    left: 50%;
+                    inset-inline-start: 50%;
                     width: 510px;
                     height: 620px;
                     background-size: 660px;
@@ -1325,7 +1325,7 @@
                     justify-content: center;
                     position: absolute;
                     top: 0;
-                    left: 50%;
+                    inset-inline-start: 50%;
                     transform: translate(-50%, -38%);
                     width: 135px;
                     height: 135px;
@@ -1349,7 +1349,7 @@
                 .item-N {
                     position: absolute;
                     top: 0;
-                    left: 0;
+                    inset-inline-start: 0;
                     width: 100%;
                     height: 100%;
                     border-radius: 50%;
@@ -1432,19 +1432,19 @@
             }
 
             .next-N {
-                right: 5%;
+                inset-inline-end: 5%;
 
                 &:before {
-                    left: 65%;
+                    inset-inline-start: 65%;
                     border-width: 30px 0 30px 70px;
                 }
             }
 
             .prev-N {
-                left: 5%;
+                inset-inline-start: 5%;
 
                 &:before {
-                    left: 35%;
+                    inset-inline-start: 35%;
                     border-width: 30px 70px 30px 0;
                 }
             }
@@ -1856,7 +1856,7 @@
 //     transform: scale(-1);
 //     border: 1px solid black;
 //     position: absolute;
-//     left: 91px;
+//     inset-inline-start: 91px;
 //     z-index: -1;
     
 //   }
@@ -1955,7 +1955,7 @@
             .label {
                 position: absolute;
                 top: 24px;
-                right: 24px;
+                inset-inline-end: 24px;
             }
             .event-img{
                 max-width: 100%;
@@ -2223,7 +2223,7 @@
     position: relative;
 }
 .swiper-container-horizontal>.swiper-scrollbar{
-    left:13%;
+    inset-inline-start:13%;
     width:74%;
     @media (max-width:742px){
         bottom:28px;

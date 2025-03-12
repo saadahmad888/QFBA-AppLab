@@ -1,0 +1,77 @@
+.inquire-card {
+    margin: 64px 0;
+    background-image: url("../../assets/images/counting-bg.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: right;
+    @include media-breakpoint-down(md) {
+        margin: 32px 0;
+        flex-direction: column-reverse;
+        gap: 10px;
+    }
+    background-color: $primary;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    .inquire-card__content{
+        width: 100%;
+        max-width: 870px;
+        padding: 64px 0 64px 64px;
+        @include media-breakpoint-down(md) {
+            padding: 32px 32px 32px 32px;
+        }
+        .h2{
+            font-weight: 500 !important;
+        }
+        .p{
+            color: $offWhite;
+            line-height: 32px;
+            margin-bottom: 32px;
+            opacity: 90%;
+        }
+    }
+    .inquire-card__image{
+        width: 100%;
+        max-width: 446px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: -38px 20px 54.08px 0;
+        @include media-breakpoint-down(md) {
+            max-width: 100%;
+            margin: 20px 0 0 0;
+        }
+        .inquire-card__img{
+            width: 100%;
+            max-width: 317.01px;
+            @include media-breakpoint-down(sm){
+                max-width: 217px;
+            }
+            background-color: $white;
+            border-radius: 250.74px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+    .inquire-btn{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 48px;
+        width: 160px;
+        height: 50px;
+        background-color: $white;
+        .secondary-btn{
+            width: 104px;
+            height: 34px;
+            font-size: 15px;
+            font-weight: 300;
+            padding: 12px;
+        }
+        .headphone-icon{
+            margin-inline-start: 8px;
+        }
+    }
+}

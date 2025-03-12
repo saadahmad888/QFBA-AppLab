@@ -1,0 +1,115 @@
+.oc-buy-now{
+    .register{
+        .registration-form{
+            .form-container{
+                margin-top: 0;
+                padding: 0;
+                #step1{
+                    .schedule-wrapper{
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                        border: 1px solid #BBBEC433;
+                        border-radius: 6px;
+                        overflow: hidden;
+                        // padding: 25.2px 32px;
+                        margin: 64px 48px;
+                        @include media-breakpoint-down(lg){
+                            margin: 32px 24px;
+                        }
+                        .date-time{
+                            padding: 25.2px 32px;
+                            .time{
+                                span{
+                                    color: $orange;
+                                }
+                            }
+                            img{
+                                width: 16.8px;
+                                height: 16.8px;
+                                margin-inline-end: 8.4px;
+                            }
+                        }
+                        .total-cost{
+                            display: flex;
+                            align-items: center;
+                            .cost-details{
+                                margin-inline-end: 32px;
+                                .cost-wrapper{
+                                    display: flex;
+                                    align-items: center;
+                                    .pricing{
+                                        margin-inline-start: 8px;
+                                    }
+                                }
+                            }
+                            .language-input{
+                                padding: 24px 32px;
+                                background-color: $primary;
+                                .language{
+                                    .select2{
+                                        width: 100% !important;
+                                    }
+                                }
+                                .language-wrapper{
+                                    background-color: $white;
+                                    width: 280px;
+                                    height: 56px;
+                                    border-radius: 10px;
+                                    .select2-dropdown{
+                                        width: 300px !important;
+                                        inset-inline-start: -160px !important;
+                                        @include media-breakpoint-down(md){
+                                            width: 200px !important;
+                                            inset-inline-start: -20px !important;
+                                        }
+                                        top: 25px;
+                                        border: none;
+                                        border-radius: 12px;
+                                        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    .declaration{
+                        .heading{
+                            margin-bottom: 12px;
+                            color: $dark;
+                        }
+                        .p{
+                            font-size: 16px;
+                            line-height: 28px;
+                            margin-bottom: 32px;
+                            @include media-breakpoint-down(lg){
+                                margin-bottom: 16px;
+                            }
+                            @include media-breakpoint-down(md){
+                                margin-bottom: 14px;
+                            }
+                        }
+                    }
+                }
+                .card-holder-details{
+                    .card-input-wrapper{
+                        display: flex;
+                        justify-content: space-between;
+                        .input-wrapper{
+                            width: 49%;
+                        }
+                    }
+                }
+                #step2{
+                    // input[type="checkbox"].custom-input::before {
+                    //     transform-origin: bottom left;
+                    //     clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+                    //     transform: scale(0);
+                    //   }
+                      .accent-orange {
+                        accent-color: $orange;
+                      }
+                }
+            }
+        }
+    }
+}

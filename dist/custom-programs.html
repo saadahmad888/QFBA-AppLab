@@ -41,35 +41,31 @@
                   <div class="d-flex justify-content-center align-items-center"><a href="#"><img src="assets/images/font-refresh.svg" alt="font-refresh"></a></div>
                 </div>
               </li>
-              <li class="flex-shrink-0 dropdown"><a class="d-flex align-items-center link-dark text-decoration-none dropdown-toggle" href="#" id="dropdownUser2" data-bs-toggle="dropdown"><img src="assets/images/user-profile.png" alt="user-profile"><i class="fa fa-angle-down toggle-icon"></i></a>
-                <div class="dropdown-menu text-small shadow register-user" area-labelledby="dropdownUser2">
-                  <div>
-                    <div class="dropdown-header d-flex justify-content-between align-items-center p-0"><img class="logo" src="assets/images/logo.svg" alt="Logo"><a class="text-dark" href="#"> <i class="fa fa-times close-icon cursor-pointer" id="closeDropdown"></i></a></div>
-                  </div>
-                  <div class="register-form">
-                    <h6 class="register-heading">
-                       Welcome !</h6><span class="register-content">
-                       Please login back with your credentials.</span>
-                    <div class="register-inputs">
-                      <div class="name-input">
-                        <div class="name-input-wrapper position-relative">
-                          <div class="name-content">
-                            <div class="name-icon"><i class="fa-regular fa-user"></i></div>
-                            <input class="name-input" type="text" placeholder="Type your name">
-                          </div>
-                        </div>
-                      </div>
-                      <div class="name-input">
-                        <div class="name-input-wrapper position-relative">
-                          <div class="name-content">
-                            <div class="name-icon"><i class="fa-regular fa-envelope"></i></div>
-                            <input class="name-input" type="text" placeholder="Email">
-                          </div>
-                        </div>
+              <!-- The old design of the login user dropdown -->
+              <!-- The new design of the login user dropdown -->
+              <!-- New design of unregister user -->
+              <li class="flex-shrink-0 dropdown">
+                <div class="d-flex align-items-center dropdown-toggle" id="dropdownUser2" data-bs-toggle="dropdown"><a class="round-blue-btn link-dark text-decoration-none" href="#">
+                    <svg width="25" height="25" viewbox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M19.5 21.5V19.5C19.5 18.4391 19.0786 17.4217 18.3284 16.6716C17.5783 15.9214 16.5609 15.5 15.5 15.5H9.5C8.43913 15.5 7.42172 15.9214 6.67157 16.6716C5.92143 17.4217 5.5 18.4391 5.5 19.5V21.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      <path d="M12.5 11.5C14.7091 11.5 16.5 9.70914 16.5 7.5C16.5 5.29086 14.7091 3.5 12.5 3.5C10.2909 3.5 8.5 5.29086 8.5 7.5C8.5 9.70914 10.2909 11.5 12.5 11.5Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></a><i class="fa fa-angle-down toggle-icon"></i></div>
+                <div class="dropdown-menu text-small shadow unregister-user p-0" area-labelledby="dropdownUser2">
+                  <div class="position-relative">
+                    <div class="blue-bg"></div>
+                    <div class="outer-circle">
+                      <div class="inner-circle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="23" height="23" viewbox="0 0 23 23" fill="none">
+                          <path d="M2.23438 19.6545C2.23424 18.4685 2.52176 17.3001 3.07228 16.2497C3.6228 15.1992 4.41988 14.2979 5.39518 13.6231C6.37048 12.9483 7.4949 12.5201 8.67202 12.3752C9.84913 12.2304 11.0438 12.3732 12.1536 12.7914" stroke="#23408E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                          <path d="M19.9992 15.6443C20.3644 15.2791 20.5695 14.7839 20.5695 14.2674C20.5695 13.751 20.3644 13.2558 19.9992 12.8906C19.6341 12.5255 19.1388 12.3203 18.6224 12.3203C18.106 12.3203 17.6107 12.5255 17.2456 12.8906L13.5697 16.5683C13.3518 16.7861 13.1923 17.0553 13.1059 17.3511L12.3386 19.9819C12.3156 20.0608 12.3143 20.1444 12.3347 20.224C12.355 20.3036 12.3965 20.3763 12.4546 20.4344C12.5127 20.4925 12.5853 20.5339 12.6649 20.5543C12.7445 20.5747 12.8281 20.5733 12.907 20.5503L15.5378 19.783C15.8336 19.6967 16.1028 19.5371 16.3206 19.3192L19.9992 15.6443Z" stroke="#23408E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                          <path d="M9.56771 12.3151C12.099 12.3151 14.151 10.2631 14.151 7.73177C14.151 5.20047 12.099 3.14844 9.56771 3.14844C7.0364 3.14844 4.98438 5.20047 4.98438 7.73177C4.98438 10.2631 7.0364 12.3151 9.56771 12.3151Z" stroke="#23408E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
                       </div>
                     </div>
-                    <div>
-                      <button class="secondary-btn w-100" type="button">Register</button>
+                    <div class="registration-btns">
+                      <div class="login-btns"><a class="primary-btn w-100 mb-2" href="#">Login as Student</a><a class="primary-btn w-100 mb-2" href="#">Login as Trainer</a></div>
+                      <div class="divider"> <span class="seprater"> </span><span class="or">or</span><span class="seprater"></span></div>
+                      <div class="register-btn"> <a class="secondary-btn w-100 my-2" href="#">Register as Student</a><a class="secondary-btn w-100 mb-2" href="#">Apply as a Trainer</a></div>
                     </div>
                   </div>
                 </div>
@@ -307,6 +303,26 @@
         </div>
       </section>
       <section> 
+        <div class="container"> 
+          <div class="inquire-card"> 
+            <div class="inquire-card__content">
+              <h2 class="h2 fs-white">Connect with Mohamed AKL</h2>
+              <p class="p fs--white">Reach out today to discover how my expertise in digital transformation and innovation can drive impactful change and growth for your organisation. This keeps it engaging while conveying the value you bring. Would this work for you?</p><a class="inquire-btn" href="#">
+                <div class="secondary-btn">Inquire now</div>
+                <div class="headphone-icon"> 
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="25" viewbox="0 0 24 25" fill="none">
+                    <path d="M5 11.3906H7.33333C7.74589 11.3906 8.14155 11.5618 8.43328 11.8666C8.725 12.1713 8.88889 12.5846 8.88889 13.0156V15.4531C8.88889 15.8841 8.725 16.2974 8.43328 16.6022C8.14155 16.9069 7.74589 17.0781 7.33333 17.0781H6.55556C6.143 17.0781 5.74733 16.9069 5.45561 16.6022C5.16389 16.2974 5 15.8841 5 15.4531V11.3906ZM5 11.3906C5 10.4303 5.18106 9.47945 5.53284 8.59225C5.88463 7.70506 6.40024 6.89893 7.05025 6.21991C7.70026 5.54088 8.47194 5.00224 9.32122 4.63476C10.1705 4.26727 11.0807 4.07813 12 4.07812C12.9193 4.07812 13.8295 4.26727 14.6788 4.63476C15.5281 5.00224 16.2997 5.54088 16.9497 6.21991C17.5998 6.89893 18.1154 7.70506 18.4672 8.59225C18.8189 9.47945 19 10.4303 19 11.3906M19 11.3906V15.4531C19 15.8841 18.8361 16.2974 18.5444 16.6022C18.2527 16.9069 17.857 17.0781 17.4444 17.0781H16.6667C16.2541 17.0781 15.8584 16.9069 15.5667 16.6022C15.275 16.2974 15.1111 15.8841 15.1111 15.4531V13.0156C15.1111 12.5846 15.275 12.1713 15.5667 11.8666C15.8584 11.5618 16.2541 11.3906 16.6667 11.3906H19Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M19 15.0781V16.7448C19 17.6288 18.6722 18.4767 18.0888 19.1018C17.5053 19.7269 16.714 20.0781 15.8889 20.0781H12" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </div></a>
+            </div>
+            <div class="inquire-card__image">
+              <div class="inquire-card__img"><img class="img-fluid" src="assets/images/akl.png"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section> 
         <div class="area-of-focus"> 
           <div class="container">
             <div class="area-of-focus-details mb-3">
@@ -513,25 +529,25 @@
                   <div class="tab-pane fade" id="pills-insurance" role="tabpanel" aria-labelledby="pills-insurance-tab">
                     <div class="tab-heading"> 
                       <h2 class="h2 fs-secondary">
-                         Insurance</h2><span> <a class="secondary-btn" href="#"><img src="assets/images/white-phone.svg" alt="phone">Inquire now</a></span>
+                         Insurance</h2>
                     </div>
                   </div>
                   <div class="tab-pane fade" id="pills-cisi" role="tabpanel" aria-labelledby="pills-cisi-tab">
                     <h class="tab-heading"> 
                       <h2 class="h2 fs-secondary">
-                         Certificate - CISI</h2><span> <a class="secondary-btn" href="#"><img src="assets/images/white-phone.svg" alt="phone">Inquire now</a></span>
+                         Certificate - CISI</h2>
                     </h>
                   </div>
                   <div class="tab-pane fade" id="pills-islamic-finance" role="tabpanel" aria-labelledby="pills-islamic-finance-tab">
                     <div class="tab-heading"> 
                       <h2 class="h2 fs-secondary">
-                         Islamic Finance</h2><span> <a class="secondary-btn" href="#"><img src="assets/images/white-phone.svg" alt="phone">Inquire now</a></span>
+                         Islamic Finance</h2>
                     </div>
                   </div>
                   <div class="tab-pane fade show active" id="pills-self-management" role="tabpanel" aria-labelledby="pills-self-management-tab">
                     <div class="tab-heading"> 
                       <h2 class="h2 fs-secondary">
-                         Self management</h2><span> <a class="secondary-btn" href="#"><img src="assets/images/white-phone.svg" alt="phone">Inquire now</a></span>
+                         Self management</h2>
                     </div>
                     <div class="cards-wrapper"> 
                                           <div class="card">

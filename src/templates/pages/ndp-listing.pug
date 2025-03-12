@@ -62,15 +62,18 @@ html(lang="en")
                                                 img.img-fluid(src="assets/images/ndp-gallery1.png", alt="ndp-gallery1")
                                             .slide-img.d-md-block.d-none  
                                                 img.img-fluid(src="assets/images/ndp-gallery2.png", alt="ndp-gallery2")
+            section 
+                .container 
+                    include ../partials/_inquireCard
             section
                 .our-programs
                     .container
                         .our-programs-heading.d-flex.align-items-center 
                             h2.h2.fs-secondary Our Programs
-                            span 
-                                a(href="#").secondary-btn
-                                    img(src="assets/images/white-phone.svg", alt="phone") 
-                                    |Inquire now
+                            //- span 
+                            //-     a(href="#").secondary-btn
+                            //-         img(src="assets/images/white-phone.svg", alt="phone") 
+                            //-         |Inquire now
                         .our-programs-text
                             p.p It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here.
                         include ../mixins/_programCard

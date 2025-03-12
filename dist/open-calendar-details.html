@@ -41,35 +41,31 @@
                   <div class="d-flex justify-content-center align-items-center"><a href="#"><img src="assets/images/font-refresh.svg" alt="font-refresh"></a></div>
                 </div>
               </li>
-              <li class="flex-shrink-0 dropdown"><a class="d-flex align-items-center link-dark text-decoration-none dropdown-toggle" href="#" id="dropdownUser2" data-bs-toggle="dropdown"><img src="assets/images/user-profile.png" alt="user-profile"><i class="fa fa-angle-down toggle-icon"></i></a>
-                <div class="dropdown-menu text-small shadow register-user" area-labelledby="dropdownUser2">
-                  <div>
-                    <div class="dropdown-header d-flex justify-content-between align-items-center p-0"><img class="logo" src="assets/images/logo.svg" alt="Logo"><a class="text-dark" href="#"> <i class="fa fa-times close-icon cursor-pointer" id="closeDropdown"></i></a></div>
-                  </div>
-                  <div class="register-form">
-                    <h6 class="register-heading">
-                       Welcome !</h6><span class="register-content">
-                       Please login back with your credentials.</span>
-                    <div class="register-inputs">
-                      <div class="name-input">
-                        <div class="name-input-wrapper position-relative">
-                          <div class="name-content">
-                            <div class="name-icon"><i class="fa-regular fa-user"></i></div>
-                            <input class="name-input" type="text" placeholder="Type your name">
-                          </div>
-                        </div>
-                      </div>
-                      <div class="name-input">
-                        <div class="name-input-wrapper position-relative">
-                          <div class="name-content">
-                            <div class="name-icon"><i class="fa-regular fa-envelope"></i></div>
-                            <input class="name-input" type="text" placeholder="Email">
-                          </div>
-                        </div>
+              <!-- The old design of the login user dropdown -->
+              <!-- The new design of the login user dropdown -->
+              <!-- New design of unregister user -->
+              <li class="flex-shrink-0 dropdown">
+                <div class="d-flex align-items-center dropdown-toggle" id="dropdownUser2" data-bs-toggle="dropdown"><a class="round-blue-btn link-dark text-decoration-none" href="#">
+                    <svg width="25" height="25" viewbox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M19.5 21.5V19.5C19.5 18.4391 19.0786 17.4217 18.3284 16.6716C17.5783 15.9214 16.5609 15.5 15.5 15.5H9.5C8.43913 15.5 7.42172 15.9214 6.67157 16.6716C5.92143 17.4217 5.5 18.4391 5.5 19.5V21.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      <path d="M12.5 11.5C14.7091 11.5 16.5 9.70914 16.5 7.5C16.5 5.29086 14.7091 3.5 12.5 3.5C10.2909 3.5 8.5 5.29086 8.5 7.5C8.5 9.70914 10.2909 11.5 12.5 11.5Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></a><i class="fa fa-angle-down toggle-icon"></i></div>
+                <div class="dropdown-menu text-small shadow unregister-user p-0" area-labelledby="dropdownUser2">
+                  <div class="position-relative">
+                    <div class="blue-bg"></div>
+                    <div class="outer-circle">
+                      <div class="inner-circle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="23" height="23" viewbox="0 0 23 23" fill="none">
+                          <path d="M2.23438 19.6545C2.23424 18.4685 2.52176 17.3001 3.07228 16.2497C3.6228 15.1992 4.41988 14.2979 5.39518 13.6231C6.37048 12.9483 7.4949 12.5201 8.67202 12.3752C9.84913 12.2304 11.0438 12.3732 12.1536 12.7914" stroke="#23408E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                          <path d="M19.9992 15.6443C20.3644 15.2791 20.5695 14.7839 20.5695 14.2674C20.5695 13.751 20.3644 13.2558 19.9992 12.8906C19.6341 12.5255 19.1388 12.3203 18.6224 12.3203C18.106 12.3203 17.6107 12.5255 17.2456 12.8906L13.5697 16.5683C13.3518 16.7861 13.1923 17.0553 13.1059 17.3511L12.3386 19.9819C12.3156 20.0608 12.3143 20.1444 12.3347 20.224C12.355 20.3036 12.3965 20.3763 12.4546 20.4344C12.5127 20.4925 12.5853 20.5339 12.6649 20.5543C12.7445 20.5747 12.8281 20.5733 12.907 20.5503L15.5378 19.783C15.8336 19.6967 16.1028 19.5371 16.3206 19.3192L19.9992 15.6443Z" stroke="#23408E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                          <path d="M9.56771 12.3151C12.099 12.3151 14.151 10.2631 14.151 7.73177C14.151 5.20047 12.099 3.14844 9.56771 3.14844C7.0364 3.14844 4.98438 5.20047 4.98438 7.73177C4.98438 10.2631 7.0364 12.3151 9.56771 12.3151Z" stroke="#23408E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
                       </div>
                     </div>
-                    <div>
-                      <button class="secondary-btn w-100" type="button">Register</button>
+                    <div class="registration-btns">
+                      <div class="login-btns"><a class="primary-btn w-100 mb-2" href="#">Login as Student</a><a class="primary-btn w-100 mb-2" href="#">Login as Trainer</a></div>
+                      <div class="divider"> <span class="seprater"> </span><span class="or">or</span><span class="seprater"></span></div>
+                      <div class="register-btn"> <a class="secondary-btn w-100 my-2" href="#">Register as Student</a><a class="secondary-btn w-100 mb-2" href="#">Apply as a Trainer</a></div>
                     </div>
                   </div>
                 </div>
@@ -552,7 +548,7 @@
                     </div>
                   </div>
                   <div class="appointment-btns">
-                    <div class="d-flex align-items-center outline-btns"> <a class="secondary-outline-btn" href="#"><img src="assets/images/phone-icon.svg" alt="right-arrow">Inquire now</a><a class="secondary-outline-btn" href="#"> <img src="assets/images/circle-check.svg" alt="right-arrow">Book an appoinment</a></div><a class="w-100 secondary-btn mt-3" href="#">Buy now <img src="assets/images/arrow-right.svg" alt="right-arrow"></a>
+                    <div class="d-flex align-items-center outline-btns"> <a class="secondary-outline-btn" href="#" data-bs-toggle="modal" data-bs-target="#inquireNow"><img src="assets/images/phone-icon.svg" alt="right-arrow">Inquire now</a><a class="secondary-outline-btn" href="#"> <img src="assets/images/circle-check.svg" alt="right-arrow">Book an appoinment</a></div><a class="w-100 secondary-btn mt-3" href="#">Buy now <img src="assets/images/arrow-right.svg" alt="right-arrow"></a>
                   </div>
                 </div>
               </div>
@@ -569,6 +565,97 @@
               </div>
               <div class="modal-body">
                 <video id="videoPlayer" width="100%" controls playsinline></video>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Inquire Now Modal-->
+        <div class="modal inquire-modal fade" id="inquireNow" tabindex="-1" aria-labelledby="inquireNowLabel" aria-hidden="true">
+          <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+              <div class="modal-header-wrapper">
+                <div class="modal-header">
+                  <div class="modal-title" id="inquireNow"> 
+                    <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="87" height="46" viewbox="0 0 87 46" fill="none">
+                      <rect width="87" height="46" rx="8" fill="#314C96"></rect>
+                      <rect x="0.5" y="0.5" width="86" height="45" rx="7.5" stroke="#E8EEFF" stroke-opacity="0.03"></rect>
+                      <rect x="16" y="15" width="55" height="23" fill="url(#pattern0_15263_166502)"></rect>
+                      <defs>
+                        <pattern id="pattern0_15263_166502" patterncontentunits="objectBoundingBox" width="1" height="1">
+                          <use xlink:href="#image0_15263_166502" transform="matrix(0.00383593 0 0 0.00869565 0.0149254 0)"></use>
+                        </pattern>
+                        <image id="image0_15263_166502" width="730" height="115" preserveaspectratio="none" xlink:href="data:image/png;base64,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"></image>
+                      </defs>
+                    </svg>
+                  </div>
+                  <button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="header-content"> 
+                  <h3 class="h3">Register an Inquiry</h3>
+                  <p class="p">"Thank you for reaching out to us. We’ve received your message and want to assure you that we are reviewing it carefully, Your inquiry or request is important to us, and we’re working to provide you with the most accurate and helpful response</p>
+                </div>
+              </div>
+              <div class="modal-body">
+                <form>
+                  <div class="register">
+                    <div class="registration-form">
+                      <div class="form-container">
+                        <div class="input-name-wrapper"> 
+                          <div class="salutation"> 
+                            <div class="input-wrapper">
+                              <label for="Salutation">Salutation <span>*</span></label>
+                              <select class="form-select" aria-label="Default select example">
+                                <option selected="Mr">Mr</option>
+                                <option value="Mrs">Mrs</option>
+                              </select>
+                            </div>
+                          </div>
+                          <div class="first-name">
+                            <div class="input-wrapper">
+                              <label for="first-name">First name <span>*</span></label>
+                              <input class="form-control" type="text" id="first-name" placeholder="Enter here">
+                            </div>
+                          </div>
+                          <div class="last-name">
+                            <div class="input-wrapper">
+                              <label for="last-name">Last name <span>*</span></label>
+                              <input class="form-control" type="text" id="last-name" placeholder="Enter here">
+                            </div>
+                          </div>
+                        </div>
+                        <div class="inputs-wrapper d-flex"> 
+                          <div class="input-wrapper">
+                            <label for="mobile">Mobile <span>*</span></label>
+                            <input class="form-control" id="phoneNum-input" type="tel" placeholder="Mobile  number">
+                          </div>
+                          <div class="input-wrapper">
+                            <label for="last-name">Email ID  <span>*</span></label>
+                            <input class="form-control" type="email" id="email" placeholder="Enter here">
+                          </div>
+                        </div>
+                        <div class="inputs-wrapper d-flex flex-column">
+                          <div class="input-wrapper preferred">
+                            <label for="preferred">Preferred contact chanel  <span>*</span></label>
+                            <select class="form-select" aria-label="Default select example">
+                              <option selected="">Select option</option>
+                              <option value="linkedin">LinkedIn</option>
+                              <option value="website">Website</option>
+                            </select>
+                          </div>
+                          <div class="input-wrapper comment">
+                            <label for="last-name">Comment <span>*</span></label>
+                            <textarea class="form-control text-area" id="comment" row="5" placeholder="Enter here"></textarea>
+                          </div>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                          <button class="secondary-outline-btn w-50" id="backBtn" type="button">Back</button>
+                          <button class="secondary-btn next-btn w-50" type="button">
+                             Submit <img src="assets/images/arrow-right.svg" alt="right-arrow"></button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </form>
               </div>
             </div>
           </div>

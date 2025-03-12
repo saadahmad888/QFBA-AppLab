@@ -117,7 +117,7 @@
 .upcoming-label{
     position: absolute;
     top: 16px;
-    left: -9.25px;
+    inset-inline-start: -9.25px;
     width: 86.43px;
     height: 28px;
     background: $orange;
@@ -134,7 +134,7 @@
         content: "";
         position: absolute;
         bottom: -10px;
-        left: 0;
+        inset-inline-start: 0;
         width: 0;
         height: 0;
         border-left: 10px solid transparent; 

@@ -1,0 +1,355 @@
+.register{
+    .register-content{
+        position: relative;
+        overflow: hidden;
+        background-color: $primary;
+        height: 300px;
+        z-index: 1;
+        .left-bg{
+            position: absolute;
+            z-index: 2;
+            inset-inline-start: 0;
+        }
+        .right-bg{
+            position: absolute;
+            z-index: 2;
+            inset-inline-end: 0;
+        }
+        .heading-wrapper{
+            padding: 64px 0 0 0;
+            @include media-breakpoint-down(lg){
+                padding: 132px 0 0 0;
+            }
+            @include media-breakpoint-down(md){
+                flex-direction: column;
+            }
+            position: relative;
+            z-index: 5;
+            .register-heading{
+                h2{
+                    font-weight: 500 !important;
+                }
+            }
+            .login-btn{
+                display: flex;
+                align-items: center;
+                @include media-breakpoint-down(md){
+                    margin: 10px;
+                }
+                .secondary-btn{
+                    margin-inline-start: 12px;
+                    svg{
+                        margin-inline-end: 8px;
+                    }
+                }
+                .already-account{
+                    color: $grayLight;
+                }
+            }
+        }
+    }
+
+    //form fields
+    .registration-form{
+        position: relative;
+        z-index: 11;
+        #step1{
+            .p{
+                opacity: 90%;
+                color: $gray;
+                margin-bottom: 64px;
+                @include media-breakpoint-down(lg){
+                    margin-bottom: 32px;
+                }
+            }
+        }
+        .form-container{
+            background-color: $white;
+            padding: 32px;
+            margin-top: -150px;
+            margin-bottom: 194px;
+            @include media-breakpoint-down(lg){
+                margin-top: -80px;
+                margin-bottom: 64px;
+            }
+            @include media-breakpoint-down(md){
+                margin-top: -70px;
+            }
+            border-radius: 20px;
+            .input-name-wrapper {
+                display: flex;
+                align-items: center;
+                gap: 32px;
+                .salutation{
+                    width: 110px;
+                    @include media-breakpoint-down(xl){
+                        width: 120px;
+                    }
+                }
+                .first-name{
+                    width: 536px;
+                    @include media-breakpoint-down(xl){
+                        width: 526px;
+                    }
+                    @include media-breakpoint-down(lg){
+                        width: 100%;
+                    }
+                }
+            }
+            .input-wrapper{
+                margin-bottom: 32px;
+                @include media-breakpoint-down(md){
+                    margin-bottom: 16px;
+                }
+                label{
+                    font-size: 14px;
+                    font-weight: 500;
+                    color: $gray;
+                    margin-bottom: 12px;
+                    span{
+                        color: $orange;
+                    }
+                }
+                input, select, textarea{
+                    height: 56px;
+                    background-color: #f6f6f7;
+                    border-radius: 10px;
+                    border: 1px solid $grayLight;
+                    &::placeholder{
+                        font-size: 14px;
+                        font-weight: 500;
+                        color: $gray;
+                        opacity: 65%;
+                    }
+                    &.text-area{
+                        height: 78px;
+                    }
+                }
+                select{
+                    font-size: 14px;
+                    font-weight: 500;
+                    color: $gray;
+                }
+                #phoneNum-input{
+                    padding-left: 150px !important;
+                }
+                .error{
+                    span{
+                        font-size: 12px;
+                        margin-top: 12px;
+                        font-weight: 500;
+                        color: #F44336;
+                    }
+                }
+                .iti__flag-container{
+                    top: 8px;
+                    inset-inline-start: 8px !important;
+                    .iti__selected-flag{
+                        border-radius: 32px;
+                    }
+                }
+                .eye-icon{
+                    cursor: pointer;
+                }
+            }
+            button{
+                width: 290px;
+                height: 56px;
+                &.secondary-outline-btn{
+                    background-color: $white;
+                    margin-inline-end: 8px;
+                }
+                &.secondary-btn{
+                    img{
+                        margin-inline-start: 16px;
+                    }
+                }
+            }
+            .eye-icon{
+                position: absolute;
+                top: 50%;
+                inset-inline-end: 16px;
+                transform: translateY(-50%);
+            }
+            .form-checks{
+                font-size: 12px;
+                font-weight: 500;
+                color: $gray;
+                @include media-breakpoint-down(sm){
+                    flex-wrap: wrap;
+                }
+                span{
+                    font-weight: 600;
+                }
+                i{
+                    margin: 0 6.6px 0 10px;
+                    &.red-check{
+                        color: #F4433699;
+                    }
+                    &.green-check{
+                        color: #07B450;
+                    }
+                }
+            }
+        }
+        .otp-verification{
+            height: 734px;
+            @include media-breakpoint-down(lg){
+                height: 400px;
+            }
+            .p{
+                span{
+                    font-weight: 500;
+                }
+            }
+        }
+        .otp-input-wrapper{
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding-top: 64px;
+            @include media-breakpoint-down(lg){
+                padding-top: 32px;
+            }
+            .otp-input{
+                text-align: center;
+                width: 103px;
+                font-size: 22px;
+                @include media-breakpoint-down(xl){
+                    font-size: 18px;
+                }
+                @include media-breakpoint-down(lg){
+                    font-size: 16px;
+                }
+            }
+        }
+        .circle-img {
+            position: relative;
+            display: inline-block;
+            overflow: hidden;
+            img {
+              display: block;
+              width: 100%;
+              border-radius: 50%; 
+            }
+          
+            .circle-border {
+              position: absolute;
+              top: 11%;
+              inset-inline-start: 7%;
+              width: 85%;
+              height: 85%;
+              border: 1px dashed #4C5D87;
+              opacity: 24%;
+              border-radius: 50%;
+              animation: rotate-clockwise 15s linear infinite alternate;
+              pointer-events: none;
+              border-style: dashed;
+              border-width: 2px;
+            }
+            .inner-circle-border{
+                position: absolute;
+                top: 19%;
+                inset-inline-start: 14%;
+                width: 70%;
+                height: 70%;
+                border: 1px dashed #4C5D87;
+                opacity: 24%;
+                border-radius: 50%;
+                animation: rotate-clockwise 15s linear infinite alternate;
+                pointer-events: none;
+                border-style: dashed;
+              border-width: 2px;
+            }
+          }
+          
+          @keyframes rotate-clockwise {
+            0% {
+              transform: rotate(0deg);
+            }
+            100% {
+              transform: rotate(360deg);
+            }
+          }
+          
+          @keyframes rotate-anticlockwise {
+            0% {
+              transform: rotate(360deg);
+            }
+            100% {
+              transform: rotate(0deg);
+            }
+          }
+          
+        .resent-otp{
+            .p{
+                font-size: 14px;
+                font-weight: 500;
+                color: $gray;
+                a{
+                    color: $orange;
+                    text-decoration: underline;
+                    margin-inline-start: 10px;
+                }
+            }
+        }
+    }
+}
+
+//policy checkbox
+.policy-check{
+    margin:  32px 0 64px 0;
+    @include media-breakpoint-down(md){
+        margin:  16px 0 32px 0;
+    }
+    .custom-checkbox {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        cursor: pointer;
+    
+        input {
+            display: none;
+        }
+    
+        .checkmark {
+            width: 20px;
+            height: 20px;
+            border: 2px solid $dark;
+            border-radius: 2px;
+            position: relative;
+    
+            &::after {
+                content: "";
+                width: 6px;
+                height: 10px;
+                border: solid $dark;
+                border-width: 0 2px 2px 0;
+                position: absolute;
+                top: 2px;
+                inset-inline-start: 6px;
+                transform: rotate(45deg);
+                display: none; // Hidden by default
+            }
+        }
+    
+        input:checked + .checkmark {
+            background: $white;
+    
+            &::after {
+                display: block; // Show tick on checked
+            }
+        }
+    }                
+    .p{
+        font-size: 14px;
+        font-weight: 500;
+        color: $gray;
+        line-height: 23.8px;
+        margin-inline-start: 10px;
+        a{
+            color: $orange;
+            text-decoration: underline;
+        }
+    }
+}

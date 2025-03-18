@@ -16,7 +16,7 @@
     <noscript>
       <link rel="stylesheet" href="assets/_css/app.css">
     </noscript>
-    <title>QFBA | OC - Request Course</title>
+    <title>QFBA | OC - Buy Now</title>
   </head>
   <body>
     <header class="container-header">
@@ -140,8 +140,13 @@
       <div class="container">
         <div class="bread-crumb">
           <ul> 
-            <li class="enable"> <a href="/"> <img class="img-fluid" src="assets/images/home-icon.svg" alt="home">Home</a></li>
-            <li class="existing-page">| About us    </li>
+            <li class="enable"> <a href="/"> <img class="img-fluid" src="assets/images/home-icon.svg" alt="home">Home              </a></li>
+            <li class="disable">
+               | Training               </li>
+            <li class="enable"><a href="open-calendar.html">
+                  | Open calendar courses               </a></li>
+            <li class="existing-page">
+               | Kawader Malia    </li>
           </ul>
         </div>
       </div>
@@ -197,6 +202,7 @@
                         </div>
                       </div>
                       <div class="language-input">
+                        <label class="label-language text-white mb-1">Language</label>
                         <div class="name-input language">
                           <div class="name-input-wrapper position-relative">
                             <div class="name-content input-select2 language-wrapper d-flex justify-content-between">
@@ -230,35 +236,42 @@
                   </div>
                 </div>
                 <!-- Step 2: OTP Verification (Initially Hidden)-->
-                <div class="d-none card-holder-details" id="step2">
-                  <div class="checboxes"> 
-                    <input class="accent-orange accent-color" id="accent-orange" type="checkbox" checked="" switch="" name="accent-group">
-                  </div>
-                  <form>
-                    <div class="input-wrapper">
-                      <label for="card-holder-name">Card Holder Name <span>*</span></label>
-                      <input class="form-control" type="text" id="card-holder-name" placeholder="Enter card holder name">
+                <div class="d-none" id="step2">
+                  <div class="card-holder-details">
+                    <div class="checkboxes">
+                      <div class="pay-by-card d-flex align-items-center"> 
+                        <input class="accent-orange accent-color" id="accent-orange" type="checkbox" checked="" switch="" name="accent-group"><span>Pay By Card</span>
+                      </div>
+                      <div class="sponsored d-flex align-items-center"> 
+                        <input class="accent-orange accent-color" id="accent-orange" type="checkbox" switch="" name="accent-group"><span>Pay By Card</span>
+                      </div>
                     </div>
-                    <div class="card-input-wrapper"> 
+                    <form>
+                      <div class="input-wrapper">
+                        <label for="card-holder-name">Card Holder Name <span>*</span></label>
+                        <input class="form-control" type="text" id="card-holder-name" placeholder="Enter card holder name">
+                      </div>
+                      <div class="card-input-wrapper"> 
+                        <div class="input-wrapper">
+                          <label for="card-holder-name">Card Number <span>*</span></label>
+                          <input class="form-control" type="password" id="card-holder-name" placeholder="Enter card holder name">
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="card-holder-name">Expire Date  <span>*</span></label>
+                          <input class="form-control" type="text" id="card-holder-name" placeholder="02 - 2027">
+                        </div>
+                      </div>
                       <div class="input-wrapper">
                         <label for="card-holder-name">Card Number <span>*</span></label>
                         <input class="form-control" type="password" id="card-holder-name" placeholder="Enter card holder name">
                       </div>
-                      <div class="input-wrapper">
-                        <label for="card-holder-name">Expire Date  <span>*</span></label>
-                        <input class="form-control" type="text" id="card-holder-name" placeholder="02 - 2027">
-                      </div>
-                    </div>
-                    <div class="input-wrapper">
-                      <label for="card-holder-name">Card Number <span>*</span></label>
-                      <input class="form-control" type="password" id="card-holder-name" placeholder="Enter card holder name">
-                    </div>
-                    <div class="d-flex align-items-center justify-content-between">
-                      <button class="secondary-outline-btn" id="backBtn" type="button">Back</button>
-                      <button class="secondary-btn next-btn" type="button">
-                         Next <img src="assets/images/arrow-right.svg" alt="right-arrow"></button>
-                    </div>
-                  </form>
+                    </form>
+                  </div>
+                  <div class="d-flex align-items-center justify-content-between">
+                    <button class="secondary-outline-btn" id="backBtn" type="button">Back</button>
+                    <button class="secondary-btn next-btn" type="button">
+                       Next <img src="assets/images/arrow-right.svg" alt="right-arrow"></button>
+                  </div>
                 </div>
               </div>
             </div>

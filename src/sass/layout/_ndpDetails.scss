@@ -7,6 +7,8 @@
             padding: 35px 44px;
             @include media-breakpoint-down(lg){
                 flex-direction: column;
+                column-gap: 32px;
+                padding: 16px 22px;
             }
             .p{
                 color: $grayLight;
@@ -16,6 +18,11 @@
                 font-size: 17px;
                 @include media-breakpoint-down(lg){
                     margin-bottom: 22px;
+                    font-size: 16px;
+                }
+                @include media-breakpoint-down(md){
+                    margin-bottom: 22px;
+                    font-size: 14px;
                 }
             }
             .banker-details{
@@ -799,18 +806,9 @@ table{
     }
   
     .steps{
-        width: 437px;
-        @include media-breakpoint-down(xxl){
-            width: 350px;
-        }
-        @include media-breakpoint-down(xl){
-            width: 300px;
-        }
-        @include media-breakpoint-down(lg){
-            width: 210px;
-        }
+        width: 32%;
         @include media-breakpoint-down(md){
-            width: 100%;
+            width: 90%;
         }
     }
     .progress-line {
@@ -847,7 +845,7 @@ table{
     }
   }
 
-  #pills-apply{
+  #pills-apply, .cp-form{
     padding: 32px;
     background-color: #FBFBFB;
     border-radius: 32px;

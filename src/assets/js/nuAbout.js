@@ -1,0 +1,19 @@
+$(document).ready(function () {
+    $(".slider-container").slick({
+      slidesToShow: 5,
+      slidesToScroll: 1,
+      dots: false,
+      infinite: true,
+      arrows: false,
+      autoplay: true,
+      autoplaySpeed: 0, 
+      speed: 4000, 
+      cssEase: "linear",
+      responsive: [
+        { breakpoint: 1440, settings: { slidesToShow: 4, slidesToScroll: 1 } },
+        { breakpoint: 1100, settings: { slidesToShow: 3, slidesToScroll: 1 } },
+        { breakpoint: 745, settings: { slidesToShow: 2, slidesToScroll: 1 } },
+      ],
+    });
+  });
+  

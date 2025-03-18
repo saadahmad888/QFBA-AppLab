@@ -1,0 +1,101 @@
+.become-trainer{
+    .become-trainer-details{
+        background-image: url("../../assets/images/Become_trainer_bg.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        padding: 101px 0 130px 0;
+        @include media-breakpoint-down(lg){
+            padding: 140px 0 130px 0;
+        }
+        .become-trainer-content{
+            width: 100%;
+            max-width: 1069px;
+            .h2{
+                font-weight: 500 !important;
+            }
+        }
+    }
+    .opportunity-card{
+        margin-top: -5%;
+        width: 349px;
+        height: 202px;
+        border-radius: 6px;
+        padding: 32px;
+        background-color: $secondary;
+        box-shadow: 0px 1px 50px 0px #B4AEAE14;
+        .card-location{
+            margin: 24px 0;
+        }
+        .icon{
+            margin-inline-end: 12px;
+        }
+    }
+
+    .responsibilities-requirements{
+        padding-top: 64px;
+        @include media-breakpoint-down(lg){
+            padding-top: 32px;
+        }
+        .rr-wrapper{
+            display: flex;
+            @include media-breakpoint-down(lg){
+                flex-direction: column;
+            }
+            gap: 20px;
+            .responsibilities, .requirements{
+                width: 100%;
+                max-width: 758px;
+                background-color: #BBBEC408;
+                border: 1px solid #0000000D;
+                border-radius: 6px;
+                padding: 32px;
+                @include media-breakpoint-down(lg){
+                    max-width: 100%;
+                }
+            }
+            .requirements{
+                max-width: 660px;
+                @include media-breakpoint-down(lg){
+                    max-width: 100%;
+                }
+            }
+            ol{
+                li{
+                    list-style: decimal;
+                    .p{
+                        font-weight: 500;
+                        color: $gray;
+                    }
+                }
+            }
+        }
+    }
+
+    //form style
+    .cp-request-course{
+        .cp-form{
+            .stepper{
+                .steps{
+                    width: 32%;
+                    @include media-breakpoint-down(md){
+                        width: 90%;
+                    }
+                }
+            }
+            .form-step{
+                .input-wrapper{
+                    @include media-breakpoint-down(md){
+                        width: 100%;
+                    }
+                    input, select{
+                        border: 1px solid #0911264D;
+                    }
+                    .iti__flag-container .iti__selected-flag{
+                        border-radius: 32px;
+                    }
+                }
+            }
+        }
+    }
+}

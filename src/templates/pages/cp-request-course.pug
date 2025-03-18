@@ -1,0 +1,300 @@
+doctype html
+html(lang="en")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        link(rel="preconnect", href="https://fonts.googleapis.com")
+        link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin)
+        link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-daterangepicker/2.1.24/daterangepicker.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        
+        noscript
+            link(rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap")
+
+        link(rel="stylesheet", href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        //- link(rel="stylesheet", href="assets/css/app.min.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        noscript
+            link(rel="stylesheet", href="assets/_css/app.css")
+            //- link(rel="stylesheet", href="assets/css/app.min.css")
+        title QFBA | CP - Request a Course
+    body
+        include ../partials/_header
+        .main 
+            .container
+                .bread-crumb
+                    ul 
+                        li.enable 
+                            a(href="/") 
+                                img.img-fluid(src="assets/images/home-icon.svg", alt="home")
+                                |Home              
+                        li.disable  
+                            | | Training               
+                        li.enable
+                            a(href="custom-program.html")   
+                                | | Custom programs               
+                        li.existing-page  
+                            | | Stress Management     
+            .cp-request-course.ndp-details
+                section                  
+                    .container
+                        .open-calendar-details
+                            .professional-banker
+                                .organizer__logo
+                                    .logo__img
+                                        a(href="#").share-news     
+                                            img.img-fluid(src="assets/images/share-icon.svg", alt="share") 
+                                        img.img-fluid(src="assets/images/cp.png", alt="banker")
+                                .banker-details 
+                                    h2.h2.fs-white 
+                                        |Stress Management
+                                    p.p.fs--light-white 
+                                        | This stress management course is designed to help professionals understand, manage, and reduce stress in their lives. Participants will learn about the concept of stress, its effects on health and productivity, and effective strategies for coping with stress. Through interactive sessions, self-assessment tools, and group discussions, participants will develop personalized stress management plans tailored to their unique needs.The course covers a range of topics, including identifying stressors, relaxation techniques, time management, and building resilience. Participants will also learn how to create a supportive work environment that promotes well-being and reduces stress levels.             
+                                    .content-details 
+                                        span
+                                            a(href="#").secondary-btn
+                                                img(src="assets/images/white-phone.svg", alt="phone") 
+                                                |Inquire now    
+                                        span
+                                            a(href="#").secondary-btn
+                                                img(src="assets/images/white-check.svg", alt="check") 
+                                                |Book an appoinment
+                section
+                    .container
+                        .cp-form 
+                            .form-info 
+                                h6.h6 Request a Course 
+                                p.p Completing the form will take approximately 10 minutes. You must complete the form in one session, as you will not be able to save your data and return to it later.
+                            .stepper
+                                .d-flex.flex-column.steps
+                                    .progress-line.active
+                                    .progress-content.active 
+                                        span.num 1
+                                        .progress-text Organisation Details
+                                .d-flex.flex-column.steps
+                                    .progress-line
+                                    .progress-content 
+                                        span.num 2
+                                        .progress-text Course Details
+                                .d-flex.flex-column.steps
+                                    .progress-line
+                                    .progress-content 
+                                        span.num 3
+                                        .progress-text Candidate Details
+                                .d-flex.flex-column.steps
+                                    .progress-line
+                                    .progress-content 
+                                        span.num 4
+                                        .progress-text Documents
+
+                            form#multiStepForm
+                                .form-step.active
+                                    .input-wrapper
+                                        label(for="company-name") Company Name   
+                                            span *
+                                        input.form-control(type="text" id="company-name" placeholder="Enter here")
+                                    .inputs-wrapper
+                                        .input-wrapper
+                                            label(for="contact-person") Contact Person   
+                                                span *
+                                            input.form-control(type="text" id="contact-person" placeholder="Enter name")
+                                        .input-wrapper
+                                            label(for="w-email") Work Email   
+                                                span *
+                                            input.form-control(type="email" id="w-email" placeholder="Enter here")
+                                    .inputs-wrapper
+                                        .input-wrapper
+                                            label(for="work-phone") Work Phone   
+                                                span *
+                                            input.form-control(type="text" id="work-phone" placeholder="Eg: 983898989")
+                                        .input-wrapper
+                                            label(for="mobile") Work Email    
+                                                span *
+                                            input.form-control(type="mobile" id="Mobile" placeholder="Eg: 983898989")
+                                        .input-wrapper
+                                            label(for="name") Industry type     
+                                                span *
+                                            select.form-select(aria-label='Default select example')
+                                                option(selected='') Select option
+                                                option(value='qatar') Qatar
+                                                option(value='dubai') Dubai
+                                                option(value='saudi') Saudi Arabia
+                                    .d-flex.align-items-center
+                                        button.secondary-outline-btn.prev-btn(type="button" disabled="") Back
+                                        button.secondary-btn.next-btn(type="button") 
+                                            |Next 
+                                            img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                                .form-step
+                                    .input-wrapper
+                                        label(for="name") Course Preferred  
+                                            span *
+                                        select.form-select(aria-label='Default select example')
+                                            option(selected='') Select option
+                                            option(value='qatar') Qatar
+                                            option(value='dubai') Dubai
+                                            option(value='saudi') Saudi Arabia
+                                    .input-wrapper
+                                        label(for="name") Others   
+                                            span *
+                                        input.form-control(type="number" id="name" placeholder="Enter here")
+                                    .input-wrapper
+                                        label(for="name") Required Actions    
+                                            span *
+                                        input.form-control(type="number" id="name" placeholder="Enter here")
+                                    .inputs-wrapper
+                                        .input-wrapper
+                                            label(for="name") Knowledge Area     
+                                                span *
+                                            select.form-select(aria-label='Default select example')
+                                                option(selected='') Select option
+                                                option(value='qatar') Qatar
+                                                option(value='dubai') Dubai
+                                                option(value='saudi') Saudi Arabia
+                                        .input-wrapper
+                                            label(for="name") Delivery Language    
+                                                span *
+                                            select.form-select(aria-label='Default select example')
+                                                option(selected='') Select option
+                                                option(value='qatar') Qatar
+                                                option(value='dubai') Dubai
+                                                option(value='saudi') Saudi Arabia
+                                    .inputs-wrapper
+                                        .input-wrapper
+                                            label(for="name") Material Language      
+                                                span *
+                                            select.form-select(aria-label='Default select example')
+                                                option(selected='') Select option
+                                                option(value='qatar') Qatar
+                                                option(value='dubai') Dubai
+                                                option(value='saudi') Saudi Arabia
+                                        .input-wrapper
+                                            label(for="name") Location     
+                                                span *
+                                            select.form-select(aria-label='Default select example')
+                                                option(selected='') Select option
+                                                option(value='qatar') Qatar
+                                                option(value='dubai') Dubai
+                                                option(value='saudi') Saudi Arabia
+                                    .inputs-wrapper
+                                        .input-wrapper
+                                            label(for="name") Catering Required      
+                                                span *
+                                            select.form-select(aria-label='Default select example')
+                                                option(selected='') Select option
+                                                option(value='qatar') Qatar
+                                                option(value='dubai') Dubai
+                                                option(value='saudi') Saudi Arabia
+                                        .input-wrapper
+                                            label(for="name") Proposed Start date      
+                                                span *
+                                            .date-range.position-relative
+                                                input.form-control(type="text" name="value_from_start_date" placeholder="Select Date" data-datepicker="separateRange")
+                                                span.calendar-icon
+                                                    svg(xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewbox='0 0 24 24' fill='none')
+                                                        path(d='M7.25 17.5534V17.4688M12.3125 17.5534V17.4688M12.3125 12.9688V12.8842M16.8125 12.9688V12.8842M3.875 8.46875H19.625M5.91071 2V3.68771M17.375 2V3.6875M17.375 3.6875H6.125C4.26104 3.6875 2.75 5.19854 2.75 7.0625V18.3126C2.75 20.1766 4.26104 21.6876 6.125 21.6876H17.375C19.239 21.6876 20.75 20.1766 20.75 18.3126L20.75 7.0625C20.75 5.19854 19.239 3.6875 17.375 3.6875Z' stroke='black' stroke-opacity='0.8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                        .input-wrapper
+                                            label(for="name") Proposed End date      
+                                                span *
+                                            .date-range.position-relative
+                                                input.form-control(type="text" name="value_from_end_date" placeholder="Select Date" data-datepicker="separateRange")
+                                                span.calendar-icon
+                                                    svg(xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewbox='0 0 24 24' fill='none')
+                                                        path(d='M7.25 17.5534V17.4688M12.3125 17.5534V17.4688M12.3125 12.9688V12.8842M16.8125 12.9688V12.8842M3.875 8.46875H19.625M5.91071 2V3.68771M17.375 2V3.6875M17.375 3.6875H6.125C4.26104 3.6875 2.75 5.19854 2.75 7.0625V18.3126C2.75 20.1766 4.26104 21.6876 6.125 21.6876H17.375C19.239 21.6876 20.75 20.1766 20.75 18.3126L20.75 7.0625C20.75 5.19854 19.239 3.6875 17.375 3.6875Z' stroke='black' stroke-opacity='0.8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                    .d-flex.align-items-center
+                                        button.secondary-outline-btn.prev-btn(type="button") Back
+                                        button.secondary-btn.next-btn(type="button") 
+                                            |Next 
+                                            img(src="assets/images/arrow-right.svg", alt="right-arrow")
+
+                                .form-step
+                                    .input-wrapper
+                                        label(for="name") Course Preferred  
+                                            span *
+                                        select.form-select(aria-label='Default select example')
+                                            option(selected='') Select option
+                                            option(value='qatar') Qatar
+                                            option(value='dubai') Dubai
+                                            option(value='saudi') Saudi Arabia
+
+                                    .inputs-wrapper
+                                        .input-wrapper
+                                            label(for="name") Number of Candidates  
+                                                span *
+                                            input.form-control(type="number" id="name" placeholder="Enter here")
+                                        .input-wrapper
+                                            label(for="name") Candidates Experience Level   
+                                                span *
+                                            select.form-select(aria-label='Default select example')
+                                                option(selected='') Select option
+                                                option(value='qatar') Qatar
+                                                option(value='dubai') Dubai
+                                                option(value='saudi') Saudi Arabia
+                                    .input-wrapper
+                                        label(for="name") Academic Background & Experience    
+                                            span *
+                                        select.form-select(aria-label='Default select example')
+                                            option(selected='') Select option
+                                            option(value='qatar') Qatar
+                                            option(value='dubai') Dubai
+                                            option(value='saudi') Saudi Arabia
+                                    .d-flex.align-items-center
+                                        button.secondary-outline-btn.prev-btn(type="button") Back
+                                        button.secondary-btn.next-btn(type="button") 
+                                            |Next 
+                                            img(src="assets/images/arrow-right.svg", alt="right-arrow")
+
+                                .form-step
+                                    .input-wrapper 
+                                        label(for="fileInput1") Upload Document  
+                                            span *
+                                        .upload-input#uploadInput1
+                                            .upload-content 
+                                                .upload-icon#uploadIcon 
+                                                    img(src="assets/images/upload-icon.svg", alt="upload-icon")
+                                                .file-icon#fileIcon1
+                                                    i.fa-regular.fa-file
+                                                .upload-text#uploadText
+                                                    h6.h6.mb-0#uploadMessage1 Please upload your recent updated CV here 
+                                                        span *
+                                                    p.p PDF, 
+                                                        span.file-size File size no more than 3 MB !
+                                            .upload-container
+                                                input#fileInput1(type='file' style='display: none;')
+                                                button#uploadBtn1.upload-btn(type='button') Select File
+                                    .input-wrapper
+                                        label(for="name") Remarks
+                                        input.form-control(type="text" id="profile" placeholder="Enter here")
+
+                                    .d-flex.align-items-center
+                                        button.secondary-outline-btn.prev-btn(type="button") Back
+                                        button.secondary-btn.next-btn(type="button") 
+                                            |Submit 
+                                            img(src="assets/images/arrow-right.svg", alt="right-arrow")
+        
+        include ../partials/_footer
+        script(src='assets/js/vendor/jquery-3.6.3.min.js')
+
+        script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
+        script(src='https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js')
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/bootstrap-daterangepicker/2.1.24/moment.min.js')
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/bootstrap-daterangepicker/2.1.24/daterangepicker.min.js')
+        script(src='assets/js/header.js')
+        script(src='assets/js/cpReuestCourse.js')
+        script(type="importmap" defer).
+            {
+                "imports": {
+                    "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+                    "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+                }
+            }
+        script(type="module" defer).
+            import * as bootstrap from 'bootstrap'
+            new bootstrap.Popover(document.getElementById('popoverButton'))
+
+        script.
+            $(function(){
+                $('[data-bs-toggle="tooltip"]').tooltip();
+            })

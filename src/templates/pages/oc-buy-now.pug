@@ -18,7 +18,7 @@ html(lang="en")
         noscript
             link(rel="stylesheet", href="assets/_css/app.css")
             //- link(rel="stylesheet", href="assets/css/app.min.css")
-        title QFBA | OC - Request Course
+        title QFBA | OC - Buy Now
     body
         include ../partials/_header
         .main 
@@ -28,9 +28,14 @@ html(lang="en")
                         li.enable 
                             a(href="/") 
                                 img.img-fluid(src="assets/images/home-icon.svg", alt="home")
-                                |Home
-                        li.existing-page
-                            | | About us    
+                                |Home              
+                        li.disable  
+                            | | Training               
+                        li.enable
+                            a(href="open-calendar.html")   
+                                | | Open calendar courses               
+                        li.existing-page  
+                            | | Kawader Malia    
             .oc-buy-now.ndp-details
                 section                  
                     .container
@@ -88,6 +93,7 @@ html(lang="en")
                                                     .pricing 
                                                         h3.h3.fs-primary.mb-0 6,950 QAR 
                                             .language-input
+                                                label.label-language.text-white.mb-1 Language
                                                 .name-input.language
                                                     .name-input-wrapper.position-relative
                                                         .name-content.input-select2.language-wrapper.d-flex.justify-content-between
@@ -117,32 +123,38 @@ html(lang="en")
                                             |Next 
                                             img(src="assets/images/arrow-right.svg", alt="right-arrow")
                                 // Step 2: OTP Verification (Initially Hidden)
-                                #step2.d-none.card-holder-details
-                                    .checboxes 
-                                        input#accent-orange.accent-orange.accent-color(type='checkbox' checked='' switch='' name='accent-group')
-                                    form
-                                        .input-wrapper
-                                            label(for="card-holder-name") Card Holder Name 
-                                                span *
-                                            input.form-control(type="text" id="card-holder-name" placeholder="Enter card holder name")
-                                        .card-input-wrapper 
+                                #step2.d-none
+                                    .card-holder-details
+                                        .checkboxes
+                                            .pay-by-card.d-flex.align-items-center 
+                                                input#accent-orange.accent-orange.accent-color(type='checkbox' checked='' switch='' name='accent-group')
+                                                span Pay By Card
+                                            .sponsored.d-flex.align-items-center 
+                                                input#accent-orange.accent-orange.accent-color(type='checkbox'  switch='' name='accent-group')
+                                                span Pay By Card
+                                        form
                                             .input-wrapper
-                                                label(for="card-holder-name") Card Number 
+                                                label(for="card-holder-name") Card Holder Name 
                                                     span *
-                                                input.form-control(type="password" id="card-holder-name" placeholder="Enter card holder name")
+                                                input.form-control(type="text" id="card-holder-name" placeholder="Enter card holder name")
+                                            .card-input-wrapper 
+                                                .input-wrapper
+                                                    label(for="card-holder-name") Card Number 
+                                                        span *
+                                                    input.form-control(type="password" id="card-holder-name" placeholder="Enter card holder name")
+                                                .input-wrapper
+                                                    label(for="card-holder-name") Expire Date  
+                                                        span *
+                                                    input.form-control(type="text" id="card-holder-name" placeholder="02 - 2027")
                                             .input-wrapper
-                                                label(for="card-holder-name") Expire Date  
-                                                    span *
-                                                input.form-control(type="text" id="card-holder-name" placeholder="02 - 2027")
-                                        .input-wrapper
-                                                label(for="card-holder-name") Card Number 
-                                                    span *
-                                                input.form-control(type="password" id="card-holder-name" placeholder="Enter card holder name")
-                                        .d-flex.align-items-center.justify-content-between
-                                            button.secondary-outline-btn#backBtn(type="button") Back
-                                            button.secondary-btn.next-btn(type="button") 
-                                                |Next 
-                                                img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                                                    label(for="card-holder-name") Card Number 
+                                                        span *
+                                                    input.form-control(type="password" id="card-holder-name" placeholder="Enter card holder name")
+                                    .d-flex.align-items-center.justify-content-between
+                                        button.secondary-outline-btn#backBtn(type="button") Back
+                                        button.secondary-btn.next-btn(type="button") 
+                                            |Next 
+                                            img(src="assets/images/arrow-right.svg", alt="right-arrow")
         
         include ../partials/_footer
         script(src='assets/js/vendor/jquery-3.6.3.min.js')

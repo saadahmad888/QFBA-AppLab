@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;display=swap">
+    </noscript>
+    <link rel="stylesheet" href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');">
+    <noscript>
+      <link rel="stylesheet" href="assets/_css/app.css">
+    </noscript>
+    <title>QFBA | Become a trainer</title>
+  </head>
+  <body>
+    <header class="container-header">
+      <div class="header-content d-flex justify-content-start align-items-start align-items-lg-center d-flex flex-column flex-lg-row">
+        <div class="logo"><a href="#"> <img class="img-fulid" src="assets/images/QFBA-logo.svg" alt="logo"></a></div>
+        <div class="search-user d-flex flex-column flex-lg-row">    
+          <div class="search-bar">
+            <div class="search-input-wrapper position-relative">
+              <div class="search-content">
+                <div class="search-icon round-blue-btn"><img src="assets/images/searchIcon.png" alt="" srcset=""></div>
+                <input class="search-input" type="text" placeholder="What are you searching for?">
+              </div>
+            </div>
+          </div>
+          <div class="users">
+            <ul class="list-unstyled d-flex justify-content-between align-items-center"> 
+              <li class="lang-switcher"><a class="lang-ar round-blue-btn visible" href="#"> <img class="img-fulid" src="assets/images/Ain.svg" alt="Ain"></a><a class="lang-en round-blue-btn d-none" href="#">En </a></li>
+              <li class="flex-shrink-0 dropdown font-sizing"> <a class="font-close accessibility round-blue-btn dropdown-toggle" href="#" data-bs-toggle="dropdown"><img src="assets/images/font-select-closed.svg" alt="font-close"></a><a class="font-open d-none accessibility round-blue-btn dropdown-toggle" href="#" data-bs-toggle="dropdown"><img src="assets/images/font-select-open.svg" alt="font-open"></a>
+                <div class="dropdown-menu text-small font-sizes">
+                  <div class="d-flex justify-content-center align-items-center"> <a class="font-minus" href="#"><img src="assets/images/font-minus.svg" alt="font-minus"></a><a href="#"><img src="assets/images/font-plus.svg" alt="font-plus"></a></div>
+                  <div class="d-flex justify-content-center align-items-center"><a href="#"><img src="assets/images/font-refresh.svg" alt="font-refresh"></a></div>
+                </div>
+              </li>
+              <!-- The old design of the login user dropdown -->
+              <!-- The new design of the login user dropdown -->
+              <!-- New design of unregister user -->
+              <li class="flex-shrink-0 dropdown">
+                <div class="d-flex align-items-center dropdown-toggle" id="dropdownUser2" data-bs-toggle="dropdown"><a class="round-blue-btn link-dark text-decoration-none" href="#">
+                    <svg width="25" height="25" viewbox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M19.5 21.5V19.5C19.5 18.4391 19.0786 17.4217 18.3284 16.6716C17.5783 15.9214 16.5609 15.5 15.5 15.5H9.5C8.43913 15.5 7.42172 15.9214 6.67157 16.6716C5.92143 17.4217 5.5 18.4391 5.5 19.5V21.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      <path d="M12.5 11.5C14.7091 11.5 16.5 9.70914 16.5 7.5C16.5 5.29086 14.7091 3.5 12.5 3.5C10.2909 3.5 8.5 5.29086 8.5 7.5C8.5 9.70914 10.2909 11.5 12.5 11.5Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></a><i class="fa fa-angle-down toggle-icon"></i></div>
+                <div class="dropdown-menu text-small shadow unregister-user p-0" area-labelledby="dropdownUser2">
+                  <div class="position-relative">
+                    <div class="blue-bg"></div>
+                    <div class="outer-circle">
+                      <div class="inner-circle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="23" height="23" viewbox="0 0 23 23" fill="none">
+                          <path d="M2.23438 19.6545C2.23424 18.4685 2.52176 17.3001 3.07228 16.2497C3.6228 15.1992 4.41988 14.2979 5.39518 13.6231C6.37048 12.9483 7.4949 12.5201 8.67202 12.3752C9.84913 12.2304 11.0438 12.3732 12.1536 12.7914" stroke="#23408E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                          <path d="M19.9992 15.6443C20.3644 15.2791 20.5695 14.7839 20.5695 14.2674C20.5695 13.751 20.3644 13.2558 19.9992 12.8906C19.6341 12.5255 19.1388 12.3203 18.6224 12.3203C18.106 12.3203 17.6107 12.5255 17.2456 12.8906L13.5697 16.5683C13.3518 16.7861 13.1923 17.0553 13.1059 17.3511L12.3386 19.9819C12.3156 20.0608 12.3143 20.1444 12.3347 20.224C12.355 20.3036 12.3965 20.3763 12.4546 20.4344C12.5127 20.4925 12.5853 20.5339 12.6649 20.5543C12.7445 20.5747 12.8281 20.5733 12.907 20.5503L15.5378 19.783C15.8336 19.6967 16.1028 19.5371 16.3206 19.3192L19.9992 15.6443Z" stroke="#23408E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                          <path d="M9.56771 12.3151C12.099 12.3151 14.151 10.2631 14.151 7.73177C14.151 5.20047 12.099 3.14844 9.56771 3.14844C7.0364 3.14844 4.98438 5.20047 4.98438 7.73177C4.98438 10.2631 7.0364 12.3151 9.56771 12.3151Z" stroke="#23408E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                      </div>
+                    </div>
+                    <div class="registration-btns">
+                      <div class="login-btns"><a class="primary-btn w-100 mb-2" href="#">Login as Student</a><a class="primary-btn w-100 mb-2" href="#">Login as Trainer</a></div>
+                      <div class="divider"> <span class="seprater"> </span><span class="or">or</span><span class="seprater"></span></div>
+                      <div class="register-btn"> <a class="secondary-btn w-100 my-2" href="#">Register as Student</a><a class="secondary-btn w-100 mb-2" href="#">Apply as a Trainer</a></div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="accordion w-100 d-lg-none" id="accordionExample">
+          <div class="accordion-item">
+            <h2 class="accordion-header"><a class="accordion-button" href="#">About Us</a></h2>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">Training</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseTwo" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open calendar programmes</a><a href="#"> National development programmes</a><a href="#"> Custom programmes</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">Northumbria University</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseThree" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open calendar programmes</a><a href="#"> National development programmes</a><a href="#"> Custom programmes</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">Media center</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseFour" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open calendar programmes</a><a href="#"> National development programmes</a><a href="#"> Custom programmes</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><a class="accordion-button collapsed" href="#">Contact us</a></h2>
+          </div>
+        </div>
+      </div>
+      <button class="nav-toggler round-blue-btn d-lg-none position-absolute"><i class="fa-solid fa-bars text-white"></i></button>
+    </header>
+    <div class="sub-header">
+      <ul> 
+        <li class="outerLi"> <a href="#">About us</a></li>
+        <li class="outerLi"> <a href="#" id="dropdownLink">Training <i class="fa fa-angle-down light-arrow"> </i></a>
+          <div class="dropdown-menu dropdown-menu-end">
+            <ul>
+              <li> <a href="open-calendar.html">Open Calendar programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
+              <li> <a href="#">National Development programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
+              <li> <a href="#">Custom programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="outerLi"> <a href="#">Northumbria University<i class="fa fa-angle-down light-arrow"></i></a></li>
+        <li class="outerLi"> <a href="#">Media center <i class="fa fa-angle-down light-arrow"></i></a></li>
+        <li class="outerLi"> <a href="#">Contact us</a></li>
+      </ul>
+    </div>
+    <div class="main">
+      <div class="become-trainer"> 
+        <section> 
+          <div class="become-trainer-details">
+            <div class="container">
+              <div class="become-trainer-content"> 
+                <h2 class="h2 fs-white">
+                   Become a trainer</h2>
+                <p class="p fs--light-white">
+                   As part of our support for the organization's growth plans, we are constantly looking for competent and passionate individuals to join our team of part-time trainers at Qatar Finance and Business Academy, so If you have a desire to share your experiences and skills, have the ability to inspire others, and have appropriate expertise in a particular field, we invite you to apply for this role.</p>
+              </div>
+            </div>
+          </div>
+          <div class="container">
+            <div class="opportunity-card"> 
+              <div class="d-flex align-items-center"> 
+                <div class="icon"> 
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none">
+                    <path d="M12 12H12.01" stroke="#F26522" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M16 6V4C16 3.46957 15.7893 2.96086 15.4142 2.58579C15.0391 2.21071 14.5304 2 14 2H10C9.46957 2 8.96086 2.21071 8.58579 2.58579C8.21071 2.96086 8 3.46957 8 4V6" stroke="#F26522" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M22 13C19.0328 14.959 15.5555 16.0033 12 16.0033C8.44445 16.0033 4.96721 14.959 2 13" stroke="#F26522" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M20 6H4C2.89543 6 2 6.89543 2 8V18C2 19.1046 2.89543 20 4 20H20C21.1046 20 22 19.1046 22 18V8C22 6.89543 21.1046 6 20 6Z" stroke="#F26522" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </div>
+                <p class="p fs--white mb-0">Opportunity:	Part-Time Trainer  </p>
+              </div>
+              <div class="d-flex align-items-center card-location"> 
+                <div class="icon"> 
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none">
+                    <path d="M20 10C20 14.993 14.461 20.193 12.601 21.799C12.4277 21.9293 12.2168 21.9998 12 21.9998C11.7832 21.9998 11.5723 21.9293 11.399 21.799C9.539 20.193 4 14.993 4 10C4 7.87827 4.84285 5.84344 6.34315 4.34315C7.84344 2.84285 9.87827 2 12 2C14.1217 2 16.1566 2.84285 17.6569 4.34315C19.1571 5.84344 20 7.87827 20 10Z" stroke="#F26522" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M12 13C13.6569 13 15 11.6569 15 10C15 8.34315 13.6569 7 12 7C10.3431 7 9 8.34315 9 10C9 11.6569 10.3431 13 12 13Z" stroke="#F26522" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </div>
+                <p class="p fs--white mb-0">Location:	Doha, Qatar  </p>
+              </div>
+              <div class="d-flex align-items-center"> 
+                <div class="icon"> 
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none">
+                    <path d="M5 22H19" stroke="#F26522" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M5 2H19" stroke="#F26522" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M17 22V17.828C16.9999 17.2976 16.7891 16.789 16.414 16.414L12 12L7.586 16.414C7.2109 16.789 7.00011 17.2976 7 17.828V22" stroke="#F26522" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M7 2V6.172C7.00011 6.70239 7.2109 7.21101 7.586 7.586L12 12L16.414 7.586C16.7891 7.21101 16.9999 6.70239 17 6.172V2" stroke="#F26522" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </div>
+                <p class="p fs--white mb-0">Duration:	On demand  </p>
+              </div>
+            </div>
+          </div>
+          <section>
+            <div class="responsibilities-requirements">                 
+              <div class="container">
+                <div class="rr-wrapper"> 
+                  <div class="responsibilities"> 
+                    <p class="p fs--m fs--dark">Responsibilities </p>
+                    <ol> 
+                      <li> 
+                        <p class="p mb-0">Develop and deliver engaging training sessions in your area of expertise.</p>
+                      </li>
+                      <li> 
+                        <p class="p mb-0">Develop training materials such as presentations, handouts, and practical exercises.</p>
+                      </li>
+                      <li> 
+                        <p class="p mb-0">Tailor training materials to meet the needs of diverse audiences.</p>
+                      </li>
+                      <li> 
+                        <p class="p mb-0">Utilise various training methods to enhance participants' learning experiences.</p>
+                      </li>
+                      <li> 
+                        <p class="p mb-0">Assess participants' progress and provide constructive feedback.</p>
+                      </li>
+                      <li> 
+                        <p class="p mb-0">Collaborate with the professional training team to continually enhance training programs.</p>
+                      </li>
+                      <li> 
+                        <p class="p mb-0">Stay informed about industry trends and integrate them into training content.</p>
+                      </li>
+                    </ol>
+                  </div>
+                  <div class="requirements"> 
+                    <p class="p fs--m fs--dark">Requirements </p>
+                    <ol> 
+                      <li> 
+                        <p class="p mb-0">Demonstrated experience and expertise in your training field.</p>
+                      </li>
+                      <li> 
+                        <p class="p mb-0">Strong communication, presentation, and public speaking skills.</p>
+                      </li>
+                      <li> 
+                        <p class="p mb-0">Excellent organisational and time management abilities.</p>
+                      </li>
+                      <li> 
+                        <p class="p mb-0">Ability to engage and motivate participants.</p>
+                      </li>
+                      <li> 
+                        <p class="p mb-0">Flexibility to adapt training materials based on participants' needs.</p>
+                      </li>
+                      <li> 
+                        <p class="p mb-0">Proficiency in using training tools and technologies.</p>
+                      </li>
+                      <li> 
+                        <p class="p mb-0">Fluency in English, Arabic, or both.</p>
+                      </li>
+                    </ol>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section>
+            <div class="cp-request-course">
+              <div class="container">
+                <div class="cp-form"> 
+                  <div class="form-info"> 
+                    <h6 class="h6">Application Form for Part-Time Trainer</h6>
+                  </div>
+                  <div class="stepper">
+                    <div class="d-flex flex-column steps">
+                      <div class="progress-line active"></div>
+                      <div class="progress-content active"> <span class="num">1</span>
+                        <div class="progress-text">Organisation Details</div>
+                      </div>
+                    </div>
+                    <div class="d-flex flex-column steps">
+                      <div class="progress-line"></div>
+                      <div class="progress-content"> <span class="num">2</span>
+                        <div class="progress-text">Course Details</div>
+                      </div>
+                    </div>
+                    <div class="d-flex flex-column steps">
+                      <div class="progress-line"></div>
+                      <div class="progress-content"> <span class="num">3</span>
+                        <div class="progress-text">Candidate Details</div>
+                      </div>
+                    </div>
+                  </div>
+                  <form id="multiStepForm">
+                    <div class="form-step active">
+                      <div class="inputs-wrapper">
+                        <div class="input-wrapper">
+                          <label for="fname">First name    <span>*</span></label>
+                          <input class="form-control" type="text" placeholder="Enter name">
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="lname">Last name    <span>*</span></label>
+                          <input class="form-control" type="text" placeholder="Enter here">
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="mobile">Mobile  <span>*</span></label>
+                          <input class="form-control" id="phoneNum-input" type="tel" placeholder="Mobile  number">
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="email">Email ID     <span>*</span></label>
+                          <input class="form-control" type="text" placeholder="Enter here">
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="name">Nationality      <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="qatar">Qatar</option>
+                            <option value="dubai">Dubai</option>
+                            <option value="saudi">Saudi Arabia</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="name">Year of birth       <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="qatar">Qatar</option>
+                            <option value="dubai">Dubai</option>
+                            <option value="saudi">Saudi Arabia</option>
+                          </select>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <button class="secondary-outline-btn prev-btn" type="button" disabled="">Back</button>
+                        <button class="secondary-btn next-btn" type="button">
+                           Next <img src="assets/images/arrow-right.svg" alt="right-arrow"></button>
+                      </div>
+                    </div>
+                    <div class="form-step">
+                      <div class="inputs-wrapper">
+                        <div class="input-wrapper">
+                          <label for="employer">Current employer    <span>*</span></label>
+                          <input class="form-control" type="text" id="employer" placeholder="Enter here">
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="job">Current job title     <span>*</span></label>
+                          <input class="form-control" type="text" id="job" placeholder="Enter here">
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="job">Current job title     <span>*</span></label>
+                          <input class="form-control" type="text" id="job" placeholder="Enter here">
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="name">Are you currently based in Qatar   <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="qatar">Qatar</option>
+                            <option value="dubai">Dubai</option>
+                            <option value="saudi">Saudi Arabia</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="expertise">What is your area of expertise? (Select all that apply)    <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="qatar">Qatar</option>
+                            <option value="dubai">Dubai</option>
+                            <option value="saudi">Saudi Arabia</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="area">Other Area of Expertise (Optional)  </label>
+                          <input class="form-control" type="text" id="area" placeholder="Enter here">
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="experience">How many years of solid professional/work experience do you have in your area of expertise?      <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="qatar">Qatar</option>
+                            <option value="dubai">Dubai</option>
+                            <option value="saudi">Saudi Arabia</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="qualification">What is your highest educational qualification       <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="qatar">Qatar</option>
+                            <option value="dubai">Dubai</option>
+                            <option value="saudi">Saudi Arabia</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="professional">Do you hold any of the following international professional certifications? (Select all that apply)        <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="qatar">Qatar</option>
+                            <option value="dubai">Dubai</option>
+                            <option value="saudi">Saudi Arabia</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="Other">Other professional certifications (Optional)</label>
+                          <input class="form-control" type="text" id="Other" placeholder="Enter here">
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="professional">Have you ever worked in any of the following international professional organizations? (Select all that apply)         <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="qatar">Qatar</option>
+                            <option value="dubai">Dubai</option>
+                            <option value="saudi">Saudi Arabia</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="Other">Other international professional organizations (Optional) </label>
+                          <input class="form-control" type="text" id="Other" placeholder="Enter here">
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="professional">Which of the following statements best describe your training experience?          <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="qatar">Qatar</option>
+                            <option value="dubai">Dubai</option>
+                            <option value="saudi">Saudi Arabia</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="professional">How many training programs have you designed and/or facilitated in your area of expertise?           <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="qatar">Qatar</option>
+                            <option value="dubai">Dubai</option>
+                            <option value="saudi">Saudi Arabia</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="professional">Please list the topics or titles of the training programs you have previously delivered            <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="qatar">Qatar</option>
+                            <option value="dubai">Dubai</option>
+                            <option value="saudi">Saudi Arabia</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="professional">Have you previously completed "Train the Trainer" course or certification?             <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="qatar">Qatar</option>
+                            <option value="dubai">Dubai</option>
+                            <option value="saudi">Saudi Arabia</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="professional">Which language of delivery are you confident in?              <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="qatar">Qatar</option>
+                            <option value="dubai">Dubai</option>
+                            <option value="saudi">Saudi Arabia</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="professional">Which mode of delivery are you confident in?               <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="qatar">Qatar</option>
+                            <option value="dubai">Dubai</option>
+                            <option value="saudi">Saudi Arabia</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="professional">Which level of training are you confident in?                <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="qatar">Qatar</option>
+                            <option value="dubai">Dubai</option>
+                            <option value="saudi">Saudi Arabia</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="professional">Do you have/Can you obtain non-objection letter from your current employer to work as a part-time trainer?                 <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="qatar">Qatar</option>
+                            <option value="dubai">Dubai</option>
+                            <option value="saudi">Saudi Arabia</option>
+                          </select>
+                        </div>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <button class="secondary-outline-btn prev-btn" type="button">Back</button>
+                        <button class="secondary-btn next-btn" type="button">
+                           Next <img src="assets/images/arrow-right.svg" alt="right-arrow"></button>
+                      </div>
+                    </div>
+                    <div class="form-step">
+                      <div class="input-wrapper">
+                        <label for="name">Link to your LinkedIn profile</label>
+                        <input class="form-control" type="text" id="profile" placeholder="Enter here">
+                      </div>
+                      <div class="input-wrapper">
+                        <label for="job">Is there anything else you wish to highlight for our consideration?      <span>*</span></label>
+                        <input class="form-control" type="text" id="job" placeholder="Enter here">
+                      </div>
+                      <div class="input-wrapper"> 
+                        <label for="fileInput1">Upload CV   <span>*</span></label>
+                        <div class="upload-input" id="uploadInput1">
+                          <div class="upload-content"> 
+                            <div class="upload-icon" id="uploadIcon"> <img src="assets/images/upload-icon.svg" alt="upload-icon"></div>
+                            <div class="file-icon" id="fileIcon1"><i class="fa-regular fa-file"></i></div>
+                            <div class="upload-text" id="uploadText">
+                              <h6 class="h6 mb-0" id="uploadMessage1">Please upload your recent updated CV here <span>*</span></h6>
+                              <p class="p">PDF, <span class="file-size">File size no more than 3 MB !</span></p>
+                            </div>
+                          </div>
+                          <div class="upload-container">
+                            <input id="fileInput1" type="file" style="display: none;">
+                            <button class="upload-btn" id="uploadBtn1" type="button">Select File</button>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="input-wrapper"> 
+                        <label for="fileInput1">Experience Letters (Optional) </label>
+                        <div class="upload-input" id="uploadInput1">
+                          <div class="upload-content"> 
+                            <div class="upload-icon" id="uploadIcon"> <img src="assets/images/upload-icon.svg" alt="upload-icon"></div>
+                            <div class="file-icon" id="fileIcon1"><i class="fa-regular fa-file"></i></div>
+                            <div class="upload-text" id="uploadText">
+                              <h6 class="h6 mb-0" id="uploadMessage1">Please upload your recent updated CV here <span>*</span></h6>
+                              <p class="p">PDF, <span class="file-size">File size no more than 3 MB !</span></p>
+                            </div>
+                          </div>
+                          <div class="upload-container">
+                            <input id="fileInput1" type="file" style="display: none;">
+                            <button class="upload-btn" id="uploadBtn1" type="button">Select File</button>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="input-wrapper"> 
+                        <label for="fileInput1">Other supporting documents (Optional)  </label>
+                        <div class="upload-input" id="uploadInput1">
+                          <div class="upload-content"> 
+                            <div class="upload-icon" id="uploadIcon"> <img src="assets/images/upload-icon.svg" alt="upload-icon"></div>
+                            <div class="file-icon" id="fileIcon1"><i class="fa-regular fa-file"></i></div>
+                            <div class="upload-text" id="uploadText">
+                              <h6 class="h6 mb-0" id="uploadMessage1">Please upload your recent updated CV here <span>*</span></h6>
+                              <p class="p">PDF, <span class="file-size">File size no more than 3 MB !</span></p>
+                            </div>
+                          </div>
+                          <div class="upload-container">
+                            <input id="fileInput1" type="file" style="display: none;">
+                            <button class="upload-btn" id="uploadBtn1" type="button">Select File</button>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="input-wrapper">
+                        <label for="professional">By submitting this form, you agree that in case of getting shortlisted, you will provide references, certifications, non-objection letter from your current employer and any other related documents/details requested to finalise the selection process.</label>
+                        <select class="form-select" aria-label="Default select example">
+                          <option selected="">Select option</option>
+                          <option value="qatar">Qatar</option>
+                          <option value="dubai">Dubai</option>
+                          <option value="saudi">Saudi Arabia</option>
+                        </select>
+                      </div>
+                      <div class="d-flex align-items-center">
+                        <button class="secondary-outline-btn prev-btn" type="button">Back</button>
+                        <button class="secondary-btn next-btn" type="button">
+                           Submit <img src="assets/images/arrow-right.svg" alt="right-arrow"></button>
+                      </div>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </section>
+        </section>
+      </div>
+    </div>
+    <footer>
+      <div class="footer-content">
+        <div class="container"> 
+          <div class="row"> 
+            <div class="col-lg-5"> 
+              <div class="footer-logo"><img class="mw-100 img-fulid" src="assets/images/white-logo.svg" alt="logo"></div>
+              <div class="social-icons d-flex"> <a class="facebook icon-style" href="#"> <i class="fa-brands fa-facebook"></i></a><a class="twitter icon-style" href="#"> <i class="fa-brands fa-x-twitter"></i></a><a class="instagram icon-style" href="#"> <i class="fa-brands fa-instagram"></i></a><a class="send icon-style" href="#"><i class="fa-solid fa-paper-plane"> </i></a><a class="whatsapp icon-style" href="#"> <i class="fa-brands fa-whatsapp"></i></a></div>
+            </div>
+            <div class="col-lg-7 d-flex justify-content-start justify-content-lg-end">
+              <div class="news-form"> 
+                <h5>
+                   Subscribe to our News letter </h5>
+                <div class="name-input">
+                  <div class="name-input-wrapper position-relative">
+                    <div class="name-content">
+                      <div class="name-icon"><img src="assets/images/footer-form-name-icon.png" alt="" srcset=""></div>
+                      <input class="name-input" type="text" placeholder="Type your name">
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex flex-column flex-sm-row email-phone-gap">
+                  <div class="email-field">
+                    <div class="name-input">
+                      <div class="name-input-wrapper position-relative">
+                        <div class="name-content">
+                          <div class="name-icon"><img src="assets/images/footer-email-icon.png" alt="" srcset=""></div>
+                          <input class="name-input" type="text" placeholder="Email">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="phone-field">
+                    <div class="name-input">
+                      <div class="name-input-wrapper position-relative">
+                        <div class="name-content">
+                          <div class="name-content">
+                            <input class="name-input" id="phone-input" type="tel" placeholder="70960409">
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div><a class="secondary-btn footer-secondary-btn" href="#">Subscribe <img src="assets/images/subscribe-arrow.svg" alt="" srcset=""></a>
+              </div>
+            </div>
+          </div>
+          <div class="row">   
+            <div class="col-lg-5"> 
+              <div class="row quick-links mt-5">
+                <div class="col-sm-6">  
+                  <ul> 
+                    <li> <a class="training" href="#">Training Programs </a></li>
+                    <li> <a href="#">Degree Programs </a></li>
+                    <li> <a href="#">Certification Programs </a></li>
+                    <li> <a href="#">Custom Programs </a></li>
+                    <li> <a href="#">National Development Programs </a></li>
+                    <li> <a href="#">Become a Trainer </a></li>
+                  </ul>
+                </div>
+                <div class="col-sm-6">  
+                  <ul> 
+                    <li> <a class="university" href="#">University Programs </a></li>
+                    <li> <a href="#">Application Process & Timelines </a></li>
+                    <li> <a href="#">Academic studies </a></li>
+                    <li> <a href="#">Educate a student </a></li>
+                    <li> <a href="#">Student facilities </a></li>
+                    <li> <a href="#">Gallery </a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-7 map-content d-flex justify-content-start justify-content-lg-end">
+              <div class="location-details">
+                <h6>
+                   Location Details</h6>
+                <div class="map"> 
+                  <figure class="iframe-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14428.618569488202!2d51.473377019582934!3d25.29900793334214!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45dc7bada88783%3A0xd73e7833ae0e2019!2sDoha%20Expy!5e0!3m2!1sen!2sqa!4v1736751551392!5m2!1sen!2sqa" width="100%" height="192" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <div class="location-box">  
+                      <div class="box-left"> 
+                        <div class="qfba">QFBA</div>
+                        <div class="po-box"><img src="assets/images/location.svg" alt="location" srcset="">PO Box 23245 Doha, Qatar </div>
+                      </div>
+                    </div>
+                  </figure>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="sub-footer">    
+      <div class="sub-footer-content container">
+        <p class="mb-0"><span> <img src="assets/images/copyright.png" alt="" srcset=""></span>QFBA - Qatar Finance and Business Academy. All rights reserved</p>
+      </div>
+    </div>
+    <script src="assets/js/vendor/jquery-3.6.3.min.js"></script>
+    <script async src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <script src="assets/js/header.js"></script>
+    <script src="assets/js/becomTrainer.js"></script>
+    <script type="importmap" defer>
+      {
+          "imports": {
+              "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+              "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+          }
+      }
+    </script>
+    <script type="module" defer>
+      import * as bootstrap from 'bootstrap'
+      new bootstrap.Popover(document.getElementById('popoverButton'))
+      
+    </script>
+    <script>
+      $(function(){
+          $('[data-bs-toggle="tooltip"]').tooltip();
+      })
+    </script>
+  </body>
+</html>

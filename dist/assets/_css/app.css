@@ -14795,7 +14795,9 @@ ul {
   display: flex;
 }
 .training-programs .filters .name-input::placeholder {
-  opacity: 50%;
+  font-size: 16px;
+  font-weight: 500;
+  color: #76787C;
 }
 .training-programs .filters .name-input:focus-visible {
   outline: none;
@@ -14825,14 +14827,28 @@ ul {
   width: 456px;
 }
 .training-programs .filters .search .name-input {
+  padding: 10px 15px 10px 54px;
   background: rgba(239, 242, 255, 0.5);
   border: 1px solid rgba(239, 242, 255, 0.5019607843) !important;
+}
+.training-programs .filters .search .name-input::placeholder {
+  font-size: 16px;
+  font-weight: 500;
+  color: #76787C;
+  opacity: 90%;
 }
 .training-programs .filters .calendar {
   width: 288px;
 }
 .training-programs .filters .calendar .name-input {
+  padding: 10px 15px 10px 54px;
   background: rgba(239, 242, 255, 0.5);
+}
+.training-programs .filters .calendar .name-input::placeholder {
+  font-size: 16px;
+  font-weight: 500;
+  color: #76787C;
+  opacity: 90%;
 }
 .training-programs .filters .frame {
   width: 233px;
@@ -14864,8 +14880,8 @@ ul {
 .training-programs .all-trainings .cards-wrapper {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
-  row-gap: 26px;
+  column-gap: 9px;
+  row-gap: 32px;
 }
 .training-programs .all-trainings .cards-wrapper .card {
   flex: 1 1 calc(33.33% - 26px);
@@ -14886,6 +14902,9 @@ ul {
 
 .transforming-futures {
   margin: 32px 0 205px 0;
+}
+.transforming-futures .transforming-heading .h2 {
+  margin-bottom: 12px;
 }
 .transforming-futures .transforming-heading p {
   color: #76787C;
@@ -15075,9 +15094,15 @@ ul {
   width: 165px !important;
 }
 
+.select2-container--default .select2-selection--single .select2-selection__placeholder {
+  font-size: 16px;
+  font-weight: 500;
+  color: #76787C;
+}
+
 .select2-container--default .select2-selection--multiple {
   background-color: transparent;
-  border: none;
+  border: none !important;
 }
 .select2-container--default .select2-selection--multiple .select2-container input[type=search] {
   font-size: 16px !important;
@@ -15333,7 +15358,7 @@ ul {
   margin-inline-end: 16px;
 }
 .heading-icon.bg-blue {
-  background-color: #23408E;
+  background-color: rgba(35, 64, 142, 0.5490196078);
 }
 .heading-icon img {
   height: 18px;
@@ -15390,6 +15415,7 @@ ul {
 .professional-banker {
   background-color: #011B70;
   border-radius: 12px;
+  min-height: 382px;
   padding: 44px;
 }
 .professional-banker .banker-details {
@@ -15541,6 +15567,9 @@ ul {
   border-radius: 100px;
   margin: 16px 0 8px 0;
 }
+.examination .examintaion-content .language-badge svg {
+  margin-inline-end: 8px;
+}
 .examination .examintaion-content .language-badge p {
   font-size: 16px;
   font-weight: 300;
@@ -15556,13 +15585,8 @@ ul {
 }
 .examination .examintaion-content .duration p {
   color: #fff;
-  font-size: 16px;
+  font-size: 14px;
   opacity: 90%;
-}
-@media (max-width: 767.98px) {
-  .examination .examintaion-content .duration p {
-    font-size: 14px;
-  }
 }
 .examination .examintaion-content .duration p span {
   opacity: 100%;
@@ -15654,6 +15678,7 @@ ul {
 }
 .course-pre-requisite .accordion .arrow .toggle-icon {
   margin-inline-start: 0;
+  margin-inline-end: 16px;
 }
 .course-pre-requisite .accordion .arrow.open {
   transform: rotate(-180deg);
@@ -15802,8 +15827,9 @@ ul {
   overflow: hidden;
   max-width: 353px;
 }
-.client-testimonials .video-slider .video-slide .video-wrapper img {
+.client-testimonials .video-slider .video-slide .video-wrapper img, .client-testimonials .video-slider .video-slide .video-wrapper video {
   width: 100%;
+  min-height: 200.64px;
   border-radius: 10px;
 }
 .client-testimonials .video-slider .video-slide .video-wrapper .play-button {
@@ -15903,6 +15929,13 @@ ul {
   border-radius: 32px;
   font-size: 18px;
   font-weight: 500;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 42px;
+}
+.blue-muted-badge strong {
+  margin: 0 5px;
 }
 .blue-muted-badge img {
   width: 18px;
@@ -20386,8 +20419,11 @@ table tbody td.not-available::after {
 .northumbria-university .nu-hero .nu-hero-img {
   position: relative;
   padding-top: 100px;
-  border-radius: 20px;
   z-index: 2;
+}
+.northumbria-university .nu-hero .nu-hero-img .img-wrapper {
+  border-radius: 12px;
+  overflow: hidden;
 }
 @media (max-width: 767.98px) {
   .northumbria-university .nu-hero .nu-hero-img {
@@ -21294,6 +21330,36 @@ table tbody td.not-available::after {
     margin-top: 32px;
   }
 }
+.nu-about .about-us .about-details .about-img {
+  width: calc(38% - 12px);
+  overflow: hidden;
+  border-radius: 16px;
+}
+.nu-about .about-us .ceo-msg {
+  padding: 0 0 194px 0;
+}
+@media (max-width: 991.98px) {
+  .nu-about .about-us .ceo-msg {
+    padding: 0 0 64px 0;
+  }
+}
+.nu-about .about-us .ceo-msg .ceo-content-wrapper {
+  align-items: unset;
+}
+.nu-about .about-us .ceo-msg .h4 {
+  color: #000;
+}
+.nu-about .about-us .ceo-msg .ceo-image {
+  height: auto;
+}
+.nu-about .about-us .ceo-msg .ceo-image::after {
+  background-color: #091126;
+  top: 25%;
+}
+
+.nu-academic-program .academic-program .img-banner img {
+  width: 100%;
+}
 
 .pagination {
   margin-top: 32px;
@@ -21721,7 +21787,7 @@ table tbody td.not-available::after {
   position: fixed;
   bottom: 30px;
   z-index: 33;
-  width: 100%;
+  width: 98%;
   max-width: 700px;
   background: rgba(98, 100, 105, 0.73);
   box-shadow: 0px 42px 50px 0px rgba(0, 0, 0, 0.03);

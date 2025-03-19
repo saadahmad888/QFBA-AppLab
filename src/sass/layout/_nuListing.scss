@@ -46,8 +46,13 @@
         .nu-hero-img{
             position: relative;
             padding-top: 100px;
-            border-radius: 20px;
+            // border-radius: 12px;
+            // overflow: hidden;
             z-index: 2;
+            .img-wrapper{
+                border-radius: 12px;
+                overflow: hidden;
+            }
             @include media-breakpoint-down(md){
                 padding-top: 60px;
             }

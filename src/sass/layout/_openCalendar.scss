@@ -288,7 +288,9 @@ ul{
                 // align-items: center;
             }
             &::placeholder{
-                opacity: 50%;
+                font-size: 16px;
+                font-weight: 500;
+                color: $gray;
             }
             &:focus-visible{
                 outline: none;
@@ -320,14 +322,28 @@ ul{
         .search{
             width: 456px;
             .name-input{
+                padding: 10px 15px 10px 54px;
                 background: rgba(239, 242, 255, 0.5);
                 border: 1px solid #EFF2FF80 !important;
+                &::placeholder{
+                    font-size: 16px;
+                    font-weight: 500;
+                    color: $gray;
+                    opacity: 90%;
+                }
             }
         }
         .calendar{
             width: 288px;
             .name-input{
+                padding: 10px 15px 10px 54px;
                 background: rgba(239, 242, 255, 0.5);
+                &::placeholder{
+                    font-size: 16px;
+                    font-weight: 500;
+                    color: $gray;
+                    opacity: 90%;
+                }
             }
         }
         .frame{
@@ -362,8 +378,9 @@ ul{
         .cards-wrapper {
             display: flex;
             flex-wrap: wrap; 
-            justify-content: space-between;
-            row-gap: 26px; 
+            // justify-content: space-between;
+            column-gap: 9px;
+            row-gap: 32px; 
             .card {
                 flex: 1 1 calc(33.33% - 26px); 
                 max-width: calc(34.33% - 26px);
@@ -386,6 +403,9 @@ ul{
 //transforming futures section
 .transforming-futures{
     .transforming-heading{
+        .h2{
+            margin-bottom: 12px;
+        }
         p{
             color: $gray;
             opacity: 90%;
@@ -551,7 +571,7 @@ ul{
         width: 241px;
     }
 }
-
+  
 .language{
     .select2{
         width: 120px !important;
@@ -568,10 +588,16 @@ ul{
     }
 }
 
+.select2-container--default .select2-selection--single .select2-selection__placeholder {
+    font-size: 16px;
+    font-weight: 500;
+    color: $gray;
+}
+
 // multi select style
 .select2-container--default .select2-selection--multiple{
     background-color: transparent;
-    border: none;
+    border: none !important;
     .select2-container input[type="search"] {
         font-size: 16px !important;
         font-weight: 500 !important;

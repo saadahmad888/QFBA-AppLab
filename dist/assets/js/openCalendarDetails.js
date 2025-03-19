@@ -24,9 +24,9 @@ document.addEventListener("DOMContentLoaded", function () {
       slidesToShow: 2,
       slidesToScroll: 1,
       arrows: true,
-      autoplay: true,
+      autoplay: false,
       infinite:true,
-      autoplaySpeed: 3000,
+      // autoplaySpeed: 3000,
       responsive: [
         {
           breakpoint: 1400,
@@ -61,8 +61,8 @@ document.addEventListener("DOMContentLoaded", function () {
         dots: false,
         infinite: true,
         arrows: true,
-        autoplay: true,
-        autoplaySpeed: 3000,
+        autoplay: false,
+        // autoplaySpeed: 3000,
         responsive: [
           {
             breakpoint: 1400,

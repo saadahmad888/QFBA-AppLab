@@ -14578,8 +14578,8 @@ ul {
   }
 }
 .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-img {
-  height: 240px;
-  width: 100%;
+  max-height: 240px;
+  max-width: 100%;
 }
 @media (max-width: 1199.98px) {
   .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-img {

@@ -92,9 +92,9 @@ ul{
                     .slide-img{
                         max-height: 240px;
                         max-width: 100%;
-                        @include media-breakpoint-down(xl){
-                            height: auto;
-                        }
+                        // @include media-breakpoint-down(xl){
+                        //     height: auto;
+                        // }
                     }
                     img{
                         border-radius: 16px 16px 0 0 !important;

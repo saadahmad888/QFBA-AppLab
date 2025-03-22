@@ -1,0 +1,69 @@
+.international-students{
+    position: relative;
+    z-index: 1;
+    .left-bg{
+        position: absolute;
+        top: 0;
+        inset-inline-start: 0;
+        z-index: 2;
+    }
+    .right-bg{
+        position: absolute;
+        bottom: -50px;
+        inset-inline-end: 0;
+        z-index: 2;
+    }
+}
+
+//why qatar section
+.why-qatar{
+    background-color: $black;
+    padding: 80px 0;
+    margin-top: 64px;
+    .why-qatar-content{
+        .why-qatar-wrapper{
+            display: flex;
+            padding-top: 32px;
+            flex-wrap: wrap;
+            .why-qatar-item{
+                width: calc(100% / 6);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+                @include media-breakpoint-down(xl){
+                    width: calc(100%/3);
+                }
+                @include media-breakpoint-down(lg){
+                    width: calc(100%/2);
+                }
+                @include media-breakpoint-down(sm){
+                    width: calc(100%);
+                }
+            }
+        }
+    }
+}
+
+//faqs section
+.faqs{
+    padding: 64px 0 194px 0;
+    background-image: url("../../assets/images/counting-bg.png");
+            background-repeat: no-repeat;
+            background-size: inherit;
+    .faqs-content{
+        .faqs-heading{
+            width: 100%;
+            max-width: 955px;
+            margin: 0 auto;
+            .h4{
+                color: $orange;
+            }
+        }
+        .faqs-accordion{
+            background-color: $grayLight;
+            border-radius: 8px;
+            padding: 24px 32px;
+        }
+    }
+}

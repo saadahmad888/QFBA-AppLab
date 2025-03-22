@@ -20,6 +20,9 @@
             }
             .ceo-content-wrapper{
                 align-items: unset;
+                @include media-breakpoint-down(lg){
+                    align-items: center;
+                }
             }
             .h4{
                 color: $black;
@@ -30,18 +33,61 @@
             .ceo-image::after{
                 background-color: $dark;
                 top: 25%;
+                @include media-breakpoint-down(xxl){
+                    top: 37%;
+                }
+                @include media-breakpoint-down(lg){
+                    height: 250px;
+                }
+                @include media-breakpoint-down(md){
+                    height: 200px;
+                }
+                @include media-breakpoint-down(sm){
+                    height: 150px;
+                }
             }
         }
     }
 }
 
+//academic program page
 .nu-academic-program{
-
     .academic-program{
+        padding: 0 0 140px 0;
+        @include media-breakpoint-down(lg){
+            padding: 0;
+        }
         .img-banner{
             img{
                 width: 100%;
             }
+        }
+        .tab-content{
+            padding: 0;
+        }
+    }
+    .programs-details{
+        margin-top: -15%;
+        background-color: $white;
+        position: relative;
+        z-index: 333;
+        .programs-heading{
+            @include media-breakpoint-down(md){
+                text-align: center;
+            }
+            padding-top: 110px;
+            &.ms{
+                padding-top: 64px;
+            }
+        }
+        .apply-now{
+            position: absolute;
+            top: -5%;
+            @include media-breakpoint-down(lg){
+                top: -2%;
+                inset-inline-start: 40%;
+            }
+            inset-inline-start: 45%;
         }
     }
 }

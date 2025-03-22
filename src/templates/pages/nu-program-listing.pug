@@ -40,25 +40,41 @@ html(lang="en")
                         .container
                             .about-details
                                 .about-content
-                                    .about-content-heading.mb-3 
+                                    .about-content-heading.mb-4 
                                         h2.h2.fs-dark Academic programs  
                         .img-banner 
                             img(src='assets/images/nu-hero.png' alt='nu-hero')
 
                         .programs-details
-                            a(href="#")
-                                img.img-fluid.apply-btn(src='assets/images/apply-now-btn.svg' alt='apply-btn')
-                            .programs-heading
-                                h2.h2.fs-dark Bachelor programs 
-                                p.p Explore Northumbria University’s Academic Programs at QFBA
+                            .container
+                                a(href="#").apply-now
+                                    img.img-fluid.apply-btn(src='assets/images/apply-now-btn.svg' alt='apply-btn')
+                                .programs-heading
+                                    h2.h2.fs-dark Bachelor programs 
+                                    p.p Explore Northumbria University’s Academic Programs at QFBA
                             include ../mixins/_card
                             .tab-content
-                                .card-wrapper
-                                    +card("assets/images/BA-1.png", `BA (Hons) International Banking & Finance.`, "This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer.")
-                                    +card("assets/images/BA-2.png", "BA (Hons) Entrepreneurship.", "This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer.")
-                                    +card("assets/images/BSc.png", "BSc (Hons) Finance & Investment Management", "This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer.")
+                                .container
+                                    .card-wrapper
+                                        +card("assets/images/BA-1.png", `BA (Hons) International Banking & Finance.`, "This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer.")
+                                        +card("assets/images/BA-2.png", "BA (Hons) Entrepreneurship.", "This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer.")
+                                        +card("assets/images/BSc.png", "BSc (Hons) Finance & Investment Management", "This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer.")
+                            .container
+                                .programs-heading.ms
+                                    h2.h2.fs-dark Master programs 
+                                    p.p Explore Northumbria University’s Academic Programs at QFBA
+                            .tab-content
+                                .container
+                                    .card-wrapper
+                                        +card("assets/images/BA-1.png", `BA (Hons) International Banking & Finance.`, "This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer.")
+                                        +card("assets/images/BA-2.png", "BA (Hons) Entrepreneurship.", "This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer.")
+                                        +card("assets/images/BSc.png", "BSc (Hons) Finance & Investment Management", "This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer.")
+                                        +card("assets/images/BSc.png", "BSc (Hons) Finance & Investment Management", "This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer.")
                             .position-relative 
                                 include ../partials/_stickyHeader
+                    section 
+                        .container 
+                            include ../partials/_inquireCard
                     
                     
         include ../partials/_footer

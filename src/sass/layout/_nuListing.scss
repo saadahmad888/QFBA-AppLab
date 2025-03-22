@@ -300,13 +300,16 @@
             }
             .card-wrapper{
                 display: flex;
-                justify-content: center;
+                @include media-breakpoint-down(md){
+                    justify-content: center;
+                }
                 flex-wrap: wrap;
-                row-gap: 22px;
+                gap: 22px;
                 .card{
                     border-radius: 6px;
                     height: 492px;
-                    width: 449.33px;
+                    width: 455.33px;
+                    margin: 0;
                     .card-image{
                         min-height: 288px;
                         img{

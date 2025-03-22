@@ -494,6 +494,11 @@ ul{
     background: transparent;
 }
 
+.select2-container--default .select2-selection--multiple .select2-selection__choice{
+    background-color: transparent;
+    font-size: 14px;
+}
+
 .select2-container .select2-selection__rendered {
     display: flex;
     align-items: center;

@@ -1,15 +1,16 @@
 .inquire-card {
     margin: 64px 0;
-    background-image: url("../../assets/images/counting-bg.png");
-    background-repeat: no-repeat;
-    background-size: contain;
-    background-position: right;
+    background: $primary url("../../assets/images/counting-bg.png") no-repeat right / contain;
     @include media-breakpoint-down(md) {
         margin: 32px 0;
         flex-direction: column-reverse;
         gap: 10px;
     }
-    background-color: $primary;
+    // background-color: $primary;
+    &.dark-bg{
+        background: $black url("../../assets/images/counting-bg.png") no-repeat right / contain;
+        // background-color: $black;
+    }
     border-radius: 12px;
     display: flex;
     justify-content: space-between;
@@ -69,6 +70,9 @@
             font-size: 15px;
             font-weight: 300;
             padding: 12px;
+            &.btn-dark{
+                background-color: $black;
+            }
         }
         .headphone-icon{
             margin-inline-start: 8px;

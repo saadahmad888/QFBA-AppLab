@@ -132,7 +132,7 @@
                     }
                 }
                 @include media-breakpoint-down(xl){
-                    margin-right: 0;
+                    margin-inline-end: 0;
                 }
                 .share-news {
                     position: absolute;

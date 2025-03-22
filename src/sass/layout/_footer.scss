@@ -203,7 +203,7 @@ footer{
                     margin-top: 10px;
                   }
                   .direction img {
-                    margin-right: 5px;
+                    margin-inline-end: 5px;
                   }
             }
         }
@@ -217,7 +217,11 @@ footer{
       .name-input {
         margin-bottom: 10px;
         width: 100%;
-        padding: 10px 15px 10px 76px;
+        // padding: 10px 15px 10px 76px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-inline-start: 76px;
+        padding-inline-end: 15px;
         border-radius: 43px;
         border: none;
         background: linear-gradient(180deg, rgba(255, 255, 255, 0.6) 0%, rgba(255, 255, 255, 0.6) 100%);
@@ -251,14 +255,16 @@ footer{
 
 //phone input with flag
 #phone-input{
-    padding-left: 169px !important;
+    padding-inline-start: 169px !important;
      color:Grey;
      &::placeholder{
          color:Grey;
 
      }
 }
-
+[dir="rtl"] #phone-input{
+    padding-inline-start: 56px !important;
+  }
 .email-phone-gap{
 
     column-gap: 12px;

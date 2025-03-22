@@ -77,7 +77,7 @@
                 }
                 &.vision{
                     width: 181px;
-                    margin-left: auto;
+                    margin-inline-start: auto;
                     @include media-breakpoint-down(xl) {
                         width: 145px;
                     }

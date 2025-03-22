@@ -118,7 +118,11 @@ header {
 		}
 	  .search-input {
 		width: 100%;
-		padding: 10px 15px 10px 70px;
+		// padding: 10px 15px 10px 70px;
+		padding-top: 10px;
+		padding-bottom: 10px;
+		padding-inline-start: 70px;
+		padding-inline-end: 15px;
 		border-radius: 43px;
 		border: 0.5px solid rgba(1, 27, 112, 0.20);
 		background: rgba(239, 242, 255, 0.50);

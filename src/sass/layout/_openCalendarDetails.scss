@@ -34,7 +34,7 @@
         max-width: 100%;
     }
     // overflow-y: auto;
-    // padding-right: 18px;
+    // padding-inline-end: 18px;
 }
 .right-content{
     max-width: 586px;
@@ -55,7 +55,7 @@
         @include media-breakpoint-down(xxl){
             max-width: 500px;
             padding: 20px;
-            // margin-right: 24px;
+            // margin-inline-end: 24px;
         }
         @include media-breakpoint-down(xl){
             height: 762px;
@@ -69,7 +69,7 @@
         }
         border-radius: 12px;
         padding: 32px;
-        // margin-right: 44px;
+        // margin-inline-end: 44px;
         .form-img{
             img{
                 border-radius: 8px;

@@ -13720,10 +13720,6 @@ header .header-content .nav-toggler i {
   border-width: 30px 70px 30px 0;
 }
 
-[dir=rtl] .national-development .round-slide .circle-carousel-N .pagination-N {
-  inset-inline-start: 0;
-}
-
 .university-programs {
   background-image: url("../../assets/images/university-banner.png");
   background-size: contain;

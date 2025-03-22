@@ -953,7 +953,7 @@
         .client {
             display: flex;
             justify-content: center;
-            background-color: $white;
+            // background-color: $white;
             border-radius: 12px;
             backdrop-filter: blur(5px);
             // padding: 15px 23px;
@@ -1277,7 +1277,6 @@
                     padding: 10px 30px;
                 }
             }
-
             .pagination-N {
                 position: absolute;
                 
@@ -1452,7 +1451,9 @@
     }
 }
 
-
+[dir="rtl"] .national-development .round-slide .circle-carousel-N .pagination-N{
+    inset-inline-start: 0;
+  }
 //university progrmas section
 .university-programs {
     background-image: url("../../assets/images/university-banner.png");

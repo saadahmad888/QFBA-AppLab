@@ -446,6 +446,15 @@
     }
 }
 
+[dir="rtl"] .hero .slider-content .slider-nav .nav-item{
+        &:nth-of-type(1) {
+            border-radius: 0 12px 12px 0;
+        }
+
+        &:nth-of-type(4) {
+            border-radius: 12px 0 0 12px;
+        }
+}
 .hero{
 
     .slick-next:before {
@@ -867,6 +876,14 @@
 }
 
 //custom programs section
+[dir="rtl"] .custom-programs{
+    direction: ltr;
+    transform: scaleX(-1);
+    .custom-programs-content{
+        transform: scaleX(-1);
+        direction: rtl;
+    }
+}
 .custom-program-wrapper{
     background:url("../../assets/images/featured-training-bg.png");
 }
@@ -1451,9 +1468,21 @@
     }
 }
 
-// [dir="rtl"] .national-development .round-slide .circle-carousel-N .pagination-N{
-//     inset-inline-start: 0;
-//   }
+[dir="rtl"] .national-development{
+    direction: ltr;
+    transform: scaleX(-1);
+    .round-slide .circle-carousel-N .circle-heading{
+        transform: scaleX(-1);
+    }
+    .round-slide .circle-carousel-N .slide-N .slide-content{
+        transform: scaleX(-1);
+        text-align: right;
+    }
+    .round-slide .circle-carousel-N .circle-btn{
+        transform: scaleX(-1);
+        top: 38%;
+    }
+  }
 //university progrmas section
 .university-programs {
     background-image: url("../../assets/images/university-banner.png");

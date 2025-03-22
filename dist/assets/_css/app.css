@@ -12856,6 +12856,13 @@ header .header-content .nav-toggler i {
   transition: width 2s linear;
 }
 
+[dir=rtl] .hero .slider-content .slider-nav .nav-item:nth-of-type(1) {
+  border-radius: 0 12px 12px 0;
+}
+[dir=rtl] .hero .slider-content .slider-nav .nav-item:nth-of-type(4) {
+  border-radius: 12px 0 0 12px;
+}
+
 .hero .slick-next:before {
   content: "›";
   display: block;
@@ -13198,6 +13205,15 @@ header .header-content .nav-toggler i {
   overflow: hidden;
   clip: rect(0, 0, 0, 0);
   border: 0;
+}
+
+[dir=rtl] .custom-programs {
+  direction: ltr;
+  transform: scaleX(-1);
+}
+[dir=rtl] .custom-programs .custom-programs-content {
+  transform: scaleX(-1);
+  direction: rtl;
 }
 
 .custom-program-wrapper {
@@ -13718,6 +13734,22 @@ header .header-content .nav-toggler i {
 .national-development .round-slide .circle-carousel-N .prev-N:before {
   inset-inline-start: 35%;
   border-width: 30px 70px 30px 0;
+}
+
+[dir=rtl] .national-development {
+  direction: ltr;
+  transform: scaleX(-1);
+}
+[dir=rtl] .national-development .round-slide .circle-carousel-N .circle-heading {
+  transform: scaleX(-1);
+}
+[dir=rtl] .national-development .round-slide .circle-carousel-N .slide-N .slide-content {
+  transform: scaleX(-1);
+  text-align: right;
+}
+[dir=rtl] .national-development .round-slide .circle-carousel-N .circle-btn {
+  transform: scaleX(-1);
+  top: 38%;
 }
 
 .university-programs {

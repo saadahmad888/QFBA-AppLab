@@ -17,9 +17,11 @@
 
 //why qatar section
 .why-qatar{
+    position: relative;
     background-color: $black;
     padding: 80px 0;
     margin-top: 64px;
+    z-index: 22;
     .why-qatar-content{
         .why-qatar-wrapper{
             display: flex;
@@ -49,8 +51,8 @@
 .faqs{
     padding: 64px 0 194px 0;
     background-image: url("../../assets/images/counting-bg.png");
-            background-repeat: no-repeat;
-            background-size: inherit;
+    background-repeat: no-repeat;
+    background-size: inherit;
     .faqs-content{
         .faqs-heading{
             width: 100%;
@@ -59,11 +61,38 @@
             .h4{
                 color: $orange;
             }
+            margin-bottom: 64px;
         }
         .faqs-accordion{
-            background-color: $grayLight;
+            background-color: $light;
             border-radius: 8px;
             padding: 24px 32px;
+            .accordion{
+                --bs-accordion-bg: $light;
+                .accordion-item{
+                    background-color: $light;
+                    .p{
+                        button{
+                            font-weight: 500;
+                            display: flex;
+                            justify-content: space-between;
+                            align-items: center;
+                            i{
+                                font-size: 14px;
+                            }
+                            &::after{
+                                display: none;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        .accordion-button:not(.collapsed){
+            background-color: transparent !important;
+        }
+        .accordion-button:focus{
+            box-shadow: none;
         }
     }
 }

@@ -86,8 +86,8 @@ ul{
                 width: 100%;
                 .slide{
                     height: 458px;
-                    @include media-breakpoint-down(lg){
-                        height: 535px;
+                    @include media-breakpoint-down(md){
+                        height: auto;
                     }
                     .slide-img{
                         max-height: 240px;
@@ -276,6 +276,7 @@ ul{
     .filters{
         display: flex;
         column-gap: 8px;
+        row-gap: 8px;
         margin-bottom: 32px;
         
         .name-input {
@@ -394,6 +395,14 @@ ul{
                 @include media-breakpoint-down(md) { 
                     flex: 1 1 100%; 
                     max-width: 100%;
+                }
+                .card-image {
+                    img {
+                        @media (max-width:530px) {
+                            width: 100%;
+                            min-height: 246px;
+                        }
+                    }
                 }
             }
         }

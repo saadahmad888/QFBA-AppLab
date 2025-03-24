@@ -79,6 +79,7 @@
                             align-items: center;
                             i{
                                 font-size: 14px;
+                                transition:transform 500ms ease;
                             }
                             &::after{
                                 display: none;
@@ -90,6 +91,9 @@
         }
         .accordion-button:not(.collapsed){
             background-color: transparent !important;
+            i{
+                transform: rotate(-180deg);
+            }
         }
         .accordion-button:focus{
             box-shadow: none;

@@ -80,7 +80,7 @@
 
     .card-image {
         overflow: hidden;
-        height: 266px;
+        min-height: 266px;
 
         @include media-breakpoint-down(md){
             height: 246px;

@@ -397,7 +397,16 @@ header {
 		}
 	}
   }
-  
+
+// for arabic styling  
+[dir="rtl"] .users{
+	.unregister-user, .register-user, .login-user{
+		transform: translate(0px, 48px) !important;
+		@include media-breakpoint-down(sm){
+			transform: translate(-75px, 48px) !important;
+		}
+	}
+}
   @media (max-width: 992px) {
     .header-content {
 		height: 50px;

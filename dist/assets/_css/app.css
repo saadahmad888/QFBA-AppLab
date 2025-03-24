@@ -12309,6 +12309,15 @@ header .header-content .nav-toggler i {
   background-color: rgba(187, 190, 196, 0.5019607843);
 }
 
+[dir=rtl] .users .unregister-user, [dir=rtl] .users .register-user, [dir=rtl] .users .login-user {
+  transform: translate(0px, 48px) !important;
+}
+@media (max-width: 575.98px) {
+  [dir=rtl] .users .unregister-user, [dir=rtl] .users .register-user, [dir=rtl] .users .login-user {
+    transform: translate(-75px, 48px) !important;
+  }
+}
+
 @media (max-width: 992px) {
   .header-content {
     height: 50px;
@@ -13562,7 +13571,7 @@ header .header-content .nav-toggler i {
   overflow: hidden;
 }
 .national-development .round-slide .circle-carousel-N .slide-N.active {
-  z-index: 1;
+  z-index: 10;
   opacity: 1;
 }
 @media (max-width: 991.98px) {
@@ -14018,12 +14027,15 @@ header .header-content .nav-toggler i {
   padding: 24px 36px !important;
 }
 .latest-news .news-items .large .large-news {
-  height: 612px;
+  min-height: 612px;
 }
 .latest-news .news-items .news-item {
   position: relative;
   max-width: 346px;
   border-radius: 24px;
+}
+.latest-news .news-items .news-item .sm-news {
+  min-height: 308px;
 }
 .latest-news .news-items .news-item img {
   border-radius: 24px;
@@ -21828,7 +21840,7 @@ table tbody td.not-available::after {
 }
 .card .card-image {
   overflow: hidden;
-  height: 266px;
+  min-height: 266px;
 }
 @media (max-width: 767.98px) {
   .card .card-image {

@@ -188,7 +188,7 @@
 .professional-banker{
     background-color: $primary;
     border-radius: 12px;
-    min-height: 382px;
+    min-height: 400px;
     padding: 44px;
     .banker-details{
         max-width: 774px;
@@ -223,9 +223,9 @@
 }
 //target audience
 .target-audience{
-    margin: 64px 0;
+    margin-top: 64px;
     @include media-breakpoint-down(lg){
-        margin: 20px;
+        margin-top: 64px;
     }
     background-color: $primary;
     padding: 32px;
@@ -286,6 +286,10 @@
 
 //objective section
 .objective-gain{
+    margin-top: 64px;
+    @include media-breakpoint-down(lg){
+        margin-top: 64px;
+    }
     .objective-content{
         ul li{
             margin-bottom: 26px;
@@ -298,7 +302,7 @@
 
 //examination section
 .examination{
-    padding: 64px 0;
+    padding-top: 64px;
     .examination-heading{
         .heading-icon{
             img{
@@ -377,6 +381,7 @@
 
 //course pre-requisite section
 .course-pre-requisite{
+    padding-top: 64px;
     ul li{
         margin-inline-end: 40px;
     }

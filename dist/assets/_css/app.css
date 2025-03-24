@@ -15441,7 +15441,7 @@ ul {
 .professional-banker {
   background-color: #011B70;
   border-radius: 12px;
-  min-height: 382px;
+  min-height: 400px;
   padding: 44px;
 }
 .professional-banker .banker-details {
@@ -15481,14 +15481,14 @@ ul {
 }
 
 .target-audience {
-  margin: 64px 0;
+  margin-top: 64px;
   background-color: #011B70;
   padding: 32px;
   border-radius: 12px;
 }
 @media (max-width: 991.98px) {
   .target-audience {
-    margin: 20px;
+    margin-top: 64px;
   }
 }
 .target-audience .target-content {
@@ -15550,6 +15550,14 @@ ul {
   padding-inline-start: 16px;
 }
 
+.objective-gain {
+  margin-top: 64px;
+}
+@media (max-width: 991.98px) {
+  .objective-gain {
+    margin-top: 64px;
+  }
+}
 .objective-gain .objective-content ul li {
   margin-bottom: 26px;
 }
@@ -15560,7 +15568,7 @@ ul {
 }
 
 .examination {
-  padding: 64px 0;
+  padding-top: 64px;
 }
 .examination .examination-heading .heading-icon img {
   fill: #011B70;
@@ -15637,6 +15645,9 @@ ul {
   font-weight: 500;
 }
 
+.course-pre-requisite {
+  padding-top: 64px;
+}
 .course-pre-requisite ul li {
   margin-inline-end: 40px;
 }

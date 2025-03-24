@@ -14624,7 +14624,7 @@ ul {
   width: 100%;
 }
 .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide {
-  height: 458px;
+  min-height: 458px;
 }
 @media (max-width: 767.98px) {
   .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide {
@@ -14642,19 +14642,19 @@ ul {
   background-color: #23408E;
   padding: 32px;
   border-radius: 0 0 16px 16px;
-  height: 218px;
+  min-height: 218px;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 @media (max-width: 575.98px) {
   .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content {
-    height: 235px;
+    min-height: 235px;
   }
 }
 .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper {
   width: 645px;
-  height: 155px;
+  min-height: 155px;
 }
 @media (max-width: 767.98px) {
   .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper {
@@ -14663,7 +14663,7 @@ ul {
 }
 @media (max-width: 430px) {
   .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper {
-    height: 195px;
+    min-height: 195px;
   }
 }
 .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper h5, .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper .h5 {
@@ -14693,41 +14693,6 @@ ul {
   padding: 24px 0;
   line-height: 19.2px;
   margin-bottom: 0;
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-@media (max-width: 1399.98px) {
-  .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper p {
-    -webkit-line-clamp: 2;
-    max-height: 3.6em;
-    padding: 16px 0;
-  }
-}
-@media (max-width: 1199.98px) {
-  .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper p {
-    max-height: 3.3em;
-    font-size: 16px;
-  }
-}
-@media (max-width: 991.98px) {
-  .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper p {
-    max-height: 3.6em;
-    font-size: 16px;
-  }
-}
-@media (max-width: 767.98px) {
-  .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper p {
-    padding: 12px 0;
-    font-size: 14px;
-  }
-}
-@media (max-width: 575.98px) {
-  .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper p {
-    max-height: 3.6em;
-  }
 }
 .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper .date-and-time {
   display: flex;

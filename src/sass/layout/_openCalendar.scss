@@ -85,7 +85,7 @@ ul{
             .slider-container {
                 width: 100%;
                 .slide{
-                    height: 458px;
+                    min-height: 458px;
                     @include media-breakpoint-down(md){
                         height: auto;
                     }
@@ -103,21 +103,21 @@ ul{
                         background-color: $secondary;
                         padding: 32px;
                         border-radius: 0 0 16px 16px;
-                        height: 218px;
+                        min-height: 218px;
                         display: flex;
                         justify-content: center;
                         align-items: center;
                         @include media-breakpoint-down(sm){
-                            height: 235px;
+                            min-height: 235px;
                         }
                         .content-wrapper{
                             width: 645px;
-                            height: 155px;
+                            min-height: 155px;
                             @include media-breakpoint-down(md){
                                 width: auto;
                             }
                             @media(max-width:430px){
-                                height: 195px;
+                                min-height: 195px;
                             }
                             h5{
                                 font-size: 21px;
@@ -142,31 +142,6 @@ ul{
                                 padding: 24px 0;
                                 line-height: 19.2px;
                                 margin-bottom: 0;
-                                display: -webkit-box;
-                                -webkit-line-clamp: 3;
-                                -webkit-box-orient: vertical;
-                                overflow: hidden;
-                                text-overflow: ellipsis;
-                                @include media-breakpoint-down(xxl){
-                                    -webkit-line-clamp: 2;
-                                    max-height: calc(1.2em * 3);
-                                    padding: 16px 0;
-                                }
-                                @include media-breakpoint-down(xl){
-                                    max-height: calc(1.1em * 3);
-                                    font-size: 16px;
-                                }
-                                @include media-breakpoint-down(lg){
-                                    max-height: calc(1.2em * 3);
-                                    font-size: 16px;
-                                }
-                                @include media-breakpoint-down(md){
-                                    padding: 12px 0;
-                                    font-size: 14px;
-                                }
-                                @include media-breakpoint-down(sm){
-                                    max-height: calc(1.2em * 3);
-                                }
                             }
                             .date-and-time{
                                 display: flex;

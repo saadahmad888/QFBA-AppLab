@@ -1030,6 +1030,7 @@
     .progress-circle {
         width: 360px;
         height: 360px;
+        z-index: -10;
     }
 
     .progress-circle-bar {

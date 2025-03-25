@@ -13370,6 +13370,7 @@ header .header-content .nav-toggler i {
 .national-development .progress-circle {
   width: 360px;
   height: 360px;
+  z-index: -10;
 }
 .national-development .progress-circle-bar {
   fill: none;

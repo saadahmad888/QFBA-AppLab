@@ -8,9 +8,21 @@
     .about-us{
         .about-details{
             .about-img{
+                position: relative;
                 width: calc(38% - 12px);
                 overflow: hidden;
                 border-radius: 16px;
+            }
+            .apply-btn{
+                position: absolute;
+                bottom: -12%;
+                inset-inline-end: 37%;
+                width: 115px;
+                height: 115px;
+                @include media-breakpoint-down(md){
+                    width: 75px;
+                    height: 75px;
+                }
             }
         }
         .ceo-msg{

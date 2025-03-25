@@ -87,7 +87,7 @@ ul{
                 .slide{
                     min-height: 458px;
                     @include media-breakpoint-down(md){
-                        height: auto;
+                        min-height: auto;
                     }
                     .slide-img{
                         max-height: 240px;
@@ -107,6 +107,9 @@ ul{
                         display: flex;
                         justify-content: center;
                         align-items: center;
+                        @include media-breakpoint-down(lg){
+                            padding: 16px;
+                        }
                         @include media-breakpoint-down(sm){
                             min-height: 235px;
                         }
@@ -142,6 +145,12 @@ ul{
                                 padding: 24px 0;
                                 line-height: 19.2px;
                                 margin-bottom: 0;
+                                @include media-breakpoint-down(lg){
+                                    padding: 12px 0;
+                                }
+                                @include media-breakpoint-down(md){
+                                    font-size: 14px;
+                                }
                             }
                             .date-and-time{
                                 display: flex;
@@ -242,6 +251,9 @@ ul{
 //training programs section
 .training-programs{
     padding: 64px 0;
+    @include media-breakpoint-down(lg){
+        padding: 32px 0; 
+    }
     .training-heading{
         display: flex;
         justify-content: space-between;
@@ -401,6 +413,9 @@ ul{
     }
     .transforming-lists{
         margin-top: 44px;
+        @include media-breakpoint-down(lg){
+            margin-top: 22px;
+        }
         .transforming-item-wrapper{
             display: flex;
             flex-wrap: wrap;
@@ -432,6 +447,10 @@ ul{
                     align-items: center;
                     border-radius: 46px;
                     background-color: $secondary;
+                    img{
+                        width: 25px;
+                        height: 25px;
+                    }
                 }
                 .transforming-content{
                     h6{

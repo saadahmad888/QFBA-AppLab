@@ -1,5 +1,5 @@
 .faculty-and-staff{
-    .faculty-hero{
+    .faculty-hero, .faculty-staff-hero{
         background-color: $black;
         background-image: url("../../assets/images/counting-bg.png");
         background-repeat: no-repeat;
@@ -10,6 +10,73 @@
         }
         @include media-breakpoint-down(lg){
             padding: 100px 0 40px 0;
+        }
+        &.staff-hero{
+            @include media-breakpoint-down(lg){
+                padding: 40px 0;
+            }
+        }
+    }
+    .faculty-staff-hero{
+        .faculty-staff-wrapper{
+            display: flex;
+            @include media-breakpoint-down(xxl){
+                width: 98%;
+            }
+            @include media-breakpoint-down(lg){
+                flex-direction: column-reverse;
+                justify-content: center;
+            }
+            .faculty-staff-content{
+                width: 50%;
+                max-width: 730px;
+                min-height: 430px;
+                padding: 50px 70px 0 50px;
+                @include media-breakpoint-down(xl){
+                    padding: 50px 50px 0 50px;
+                }
+                @include media-breakpoint-down(lg){
+                    width: 100%;
+                    margin-top: 16px;
+                }
+                @include media-breakpoint-down(xl){
+                    padding: 50px 50px 0 50px;
+                }
+                border-radius: 20px;
+                overflow: hidden;
+                border: 2px solid;
+                background: linear-gradient(245.55deg, rgba(177, 204, 232, 0) 6.33%, rgba(177, 204, 232, 0.36) 84.48%, rgba(177, 204, 232, 0) 94.19%);
+                border-image-source: linear-gradient(245.55deg, rgba(177, 204, 232, 0) 6.33%, rgba(177, 204, 232, 0.36) 84.48%, rgba(177, 204, 232, 0) 94.19%);
+                .faculty-content-details{
+                    max-width: 610px;
+                    .h2{
+                        font-weight: 500 !important;
+                    }
+                    .p{
+                        color: $offWhite;
+                        line-height: 150%;
+                    }
+                    .border-img{
+                        margin-top: 11%;
+                        @include media-breakpoint-down(xl){
+                            margin-top: 6%;
+                        }
+                    }
+                }
+            }
+            .faculty-staff-img{
+                width: 50%;
+                @include media-breakpoint-down(lg){
+                    width: 100%;
+                }
+                max-width: 730px;
+                min-height: 430px;
+                border-radius: 20px;
+                img{
+                    max-width: 100%;
+                    min-height: 430px;
+                }
+            }
         }
     }
     .meet-faculty{
@@ -33,6 +100,7 @@
                         border-radius: 16px;
                         overflow: hidden;
                         img{
+                            width: 100%;
                             transition: transform 500ms ease;
                             transform: translateZ(0);
                         }
@@ -70,6 +138,90 @@
                                 transform: scale3d(1.1, 1.1, 1.1);
                             }
                         }
+                    }
+                }
+            }
+            .meet-faculty-heading{
+                &.meet-details{
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    .dark-btn{
+                        background-color: $black;
+                        width: 111px;
+                        height: 46px;
+                        padding: 0;
+                    }
+                }
+            }
+        }
+        &.details-page{
+            background: none;
+        }
+    }
+
+    //details page
+    .faculty-details{
+        background-image: url("../../assets/images/counting-bg.png");
+        background-repeat: no-repeat;
+        background-size: inherit;
+        .faculty-content-wrapper{
+            display: flex;
+            gap: 80px;
+            @include media-breakpoint-down(lg){
+                flex-direction: column-reverse;
+                gap: 40px;
+            }
+            .faculty-content{
+                .h3{
+                    font-size: 24px;
+                    @include media-breakpoint-down(lg){
+                        font-size: 22px;
+                    }
+                    @include media-breakpoint-down(md){
+                        font-size: 20px;
+                    }
+                }
+                .h4{
+                    font-size: 20px;
+                    font-weight: 500;
+                    margin: 16px 0 22px 0;
+                    @include media-breakpoint-down(lg){
+                        font-size: 18px;
+                    }
+                    @include media-breakpoint-down(md){
+                        font-size: 16px;
+                    }
+                }
+                .p{
+                    color: $gray;
+                }
+                .social-icons-list{
+                    display: flex;
+                    gap: 10px;
+                    .social-icon{
+                        margin-top: 17px;
+                        width: 40px;
+                        height: 40px;
+                        background-color: #F4F4F4;
+                        border: 1px solid #DDDDDD00;
+                        border-radius: 50%;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                    }
+                }
+            }
+            .faculty-img {
+                @include media-breakpoint-down(lg){
+                    margin: 0 auto;
+                }
+                img{
+                    max-width: 377px;
+                    min-height: 572px;
+                    @include media-breakpoint-down(md){
+                        max-width: 100%;
+                        min-height: auto;
                     }
                 }
             }

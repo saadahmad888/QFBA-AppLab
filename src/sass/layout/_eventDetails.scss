@@ -37,6 +37,7 @@
     .main-content{
         display: flex;
         position: relative;
+        gap: 30px;
         @include media-breakpoint-down(lg){
             flex-direction: column-reverse;
         }
@@ -94,6 +95,7 @@
                 max-width: 100%;
             }
             .buy-now-form{
+                height: auto;
                 @include media-breakpoint-down(lg){
                     width: 100%;
                 }

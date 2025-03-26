@@ -101,6 +101,10 @@
         .card-title {
             margin-bottom: 6px;
             line-height: 30px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;  
+            overflow: hidden;
         }
         .date, .time{
             h6{

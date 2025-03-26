@@ -310,7 +310,11 @@ ul{
         .search{
             width: 456px;
             .name-input{
-                padding: 10px 15px 10px 54px;
+                // padding: 10px 15px 10px 54px;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                padding-inline-start: 54px;
+                padding-inline-end: 15px;
                 background: rgba(239, 242, 255, 0.5);
                 border: 1px solid #EFF2FF80 !important;
                 &::placeholder{
@@ -324,7 +328,10 @@ ul{
         .calendar{
             width: 288px;
             .name-input{
-                padding: 10px 15px 10px 54px;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                padding-inline-start: 54px;
+                padding-inline-end: 15px;
                 background: rgba(239, 242, 255, 0.5);
                 &::placeholder{
                     font-size: 16px;
@@ -518,6 +525,9 @@ ul{
     border-radius: 12px;
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
 }
+[dir="rtl"] .language-wrapper .select2-dropdown{
+    inset-inline-start: -15px !important;
+}
 .certificate-wrapper .select2-dropdown, .knowledge-wrapper .select2-dropdown{
     width: 300px !important;
     inset-inline-start: -108px !important;
@@ -529,6 +539,9 @@ ul{
     border: none;
     border-radius: 12px;
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+[dir="rtl"] .certificate-wrapper .select2-dropdown, .knowledge-wrapper .select2-dropdown{
+    inset-inline-start: -15px !important;
 }
 
 .select2-container--default .select2-results__option {

@@ -252,4 +252,10 @@
     font-size: 18px;
   }
 }
-
+[dir="rtl"] .register-badge{
+  direction: ltr;
+  .badge-content{
+    direction: rtl;
+    width: 139.68px;
+  }
+}

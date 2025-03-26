@@ -1,4 +1,5 @@
 //student testimonial
+const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
 $(document).ready(function () {
     let totalSlides = $(".student-testimonial-box").length;
     $(".student-testimonial-wrapper").on("init", function () {
@@ -7,6 +8,7 @@ $(document).ready(function () {
     });
 
     $(".student-testimonial-wrapper").slick({
+        rtl: isRTL,
         slidesToShow: 1,
         slidesToScroll: 1,
         dots: true,

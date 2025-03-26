@@ -1,9 +1,12 @@
 $(document).ready(function () {
+
     let direction = 1; // 1 for forward, -1 for reverse
     let currentIndex = 0;
+    const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
     const clientSlider = $('.clients-slider');
 
     clientSlider.slick({
+        rtl: isRTL,
         slidesToShow: 7,
         slidesToScroll: 7,
         speed: 2000,

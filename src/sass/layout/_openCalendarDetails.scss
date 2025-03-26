@@ -45,6 +45,7 @@
     @include media-breakpoint-down(xxl){
         margin: 0 auto;
         position: unset;
+        height: auto;
     }
     
     .buy-now-form{
@@ -58,10 +59,10 @@
             // margin-inline-end: 24px;
         }
         @include media-breakpoint-down(xl){
-            height: 762px;
+            height: auto;
         }
         @include media-breakpoint-down(sm){
-            max-width: 370px;
+            max-width: 100%;
         }
         height: 875px;
         &.small-form{
@@ -170,6 +171,9 @@
     &.fs--dark{
         color: $dark;
     }
+    &.fs--black{
+        color: $black;
+    }
     @include media-breakpoint-down(lg){
         font-size: 16px;
     }
@@ -181,9 +185,6 @@
     position: relative;
     margin-bottom: 40px;
     overflow: hidden;
-    @include media-breakpoint-down(lg){
-        margin-bottom: 60px;
-    }
 }
 .professional-banker{
     background-color: $primary;
@@ -214,6 +215,9 @@
 .course-info{
     // display: flex;
     padding-top: 40px;
+    @include media-breakpoint-down(lg){
+        padding-top: 20px;
+    }
     .course-heading{
         margin-bottom: 30px;
     }
@@ -225,7 +229,7 @@
 .target-audience{
     margin-top: 64px;
     @include media-breakpoint-down(lg){
-        margin-top: 64px;
+        margin-top: 32px;
     }
     background-color: $primary;
     padding: 32px;
@@ -234,6 +238,9 @@
         display: flex;
         gap: 8px;
         margin-top: 32px;
+        @include media-breakpoint-down(lg){
+            margin-top: 16px;
+        }
         @include media-breakpoint-down(sm){
             flex-direction: column;
         }
@@ -271,6 +278,9 @@
                 font-weight: 300;
                 color: $white;
                 opacity: 90%;
+                @include media-breakpoint-down(md){
+                    font-size: 14px;
+                }
             }
         }
         ul li{
@@ -280,6 +290,9 @@
             list-style: disc;
             list-style-position: inside; 
             padding-inline-start: 16px;
+            @include media-breakpoint-down(md){
+                font-size: 14px;
+            }
         }
     }
 }
@@ -288,7 +301,7 @@
 .objective-gain{
     margin-top: 64px;
     @include media-breakpoint-down(lg){
-        margin-top: 64px;
+        margin-top: 32px;
     }
     .objective-content{
         ul li{
@@ -303,6 +316,9 @@
 //examination section
 .examination{
     padding-top: 64px;
+    @include media-breakpoint-down(lg){
+        padding-top: 32px;
+    }
     .examination-heading{
         .heading-icon{
             img{
@@ -315,6 +331,9 @@
         padding: 32px 40px;
         border-radius: 12px;
         margin-top: 32px;
+        @include media-breakpoint-down(lg){
+            margin-top: 16px;
+        }
         h6{
             color: $white;
             font-size: 18px;
@@ -334,6 +353,9 @@
             padding: 8px;
             border-radius: 100px;
             margin: 16px 0 8px 0;
+            @include media-breakpoint-down(md){
+                width: 100%;
+            }
             svg{
                 margin-inline-end: 8px;
             }
@@ -342,6 +364,9 @@
                 font-weight: 300;
                 @include media-breakpoint-down(md){
                     font-size: 14px;
+                }
+                @include media-breakpoint-down(sm){
+                    font-size: 12px;
                 }
                 span{
                     font-weight: 500;
@@ -382,6 +407,9 @@
 //course pre-requisite section
 .course-pre-requisite{
     padding-top: 64px;
+    @include media-breakpoint-down(lg){
+        padding-top: 32px;
+    }
     ul li{
         margin-inline-end: 40px;
     }
@@ -489,6 +517,9 @@
     }
     .other-timings-content{
         padding: 32px 40px;
+        @include media-breakpoint-down(md){
+            padding: 16px;
+        }
         border-radius: 12px;
         background-color: #FAFAFC;
         &.bg-light-dark{
@@ -541,9 +572,6 @@
     }
     .client-testimonials-heading{
         margin-bottom: 32px;
-        @include media-breakpoint-down(md){
-            justify-content: center;
-        }
     }
     .video-slider {
         padding:0 0 0 40px;

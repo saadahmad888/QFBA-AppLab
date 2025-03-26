@@ -63,7 +63,6 @@
                     position: relative;
                     width: 360px;
                     height: 250px;
-                    overflow: hidden;
                     @include media-breakpoint-down(xxl){
                         height: 280px;
                     }
@@ -366,9 +365,25 @@
 
     }
 }
-
+[dir="rtl"] .ndp-details .open-calendar-details .professional-banker .organizer__logo .logo__img .register-badge{
+    &::before{
+        background: linear-gradient(to top, #F3F4F6 50%, $white 50%);
+    }
+    &::after{
+        background: white;
+    }
+}
 .nav-pills{
     --bs-nav-pills-border-radius: 0;
+}
+
+[dir="rtl"] .ndp-details .ndp-content .ndp-content__details .tabs .nav-pills{
+    #pills-info-tab{
+        border-radius: 0 24px 24px 0;
+    }
+    #pills-apply-tab{
+        border-radius: 24px 0 0 24px;
+    }
 }
 
 //extendable calendar

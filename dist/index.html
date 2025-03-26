@@ -1033,7 +1033,7 @@
             </div>
             <div class="news-items d-flex">
               <div class="news-list"> 
-                <div class="news-item"> <img class="sm-news" src="assets/images/news1.png" alt="news">
+                <div class="news-item sm"> <img class="sm-news" src="assets/images/news1.png" alt="news">
                   <div class="news-shared-by">
                     <div class="nu-label">
                        NU</div><a class="share-news" href="#">    <img src="assets/images/share-icon.svg" alt="share"></a>
@@ -1049,7 +1049,7 @@
                     </div>
                   </div>
                 </div>
-                <div class="news-item mt-2"> <img class="sm-news" src="assets/images/news2.png" alt="news">
+                <div class="news-item mt-2 sm"> <img class="sm-news" src="assets/images/news2.png" alt="news">
                   <div class="news-shared-by">
                     <div class="qfba-label">
                        QFBA</div><a class="share-news" href="#">    <img src="assets/images/share-icon.svg" alt="share"></a>
@@ -1070,7 +1070,7 @@
                 <div class="news-item large"> <img class="large-news" src="assets/images/latest-news-hero.png" alt="news">
                   <div class="news-shared-by">
                     <div class="nu-label">
-                       NU</div><a class="share-news" href="#">    <img src="assets/images/share-icon.svg" alt="share"></a>
+                       NU</div><a class="share-news" href="#" data-bs-toggle="modal" data-bs-target="#share">    <img src="assets/images/share-icon.svg" alt="share"></a>
                   </div>
                   <div class="news-detail"> 
                     <h5>
@@ -1085,7 +1085,7 @@
                 </div>
               </div>
               <div class="news-list"> 
-                <div class="news-item"> <img class="sm-news" src="assets/images/latest-news-right-01.png" alt="news">
+                <div class="news-item sm"> <img class="sm-news" src="assets/images/latest-news-right-01.png" alt="news">
                   <div class="news-shared-by">
                     <div class="qfba-label">
                        QFBA</div><a class="share-news" href="#">    <img src="assets/images/share-icon.svg" alt="share"></a>
@@ -1101,7 +1101,7 @@
                     </div>
                   </div>
                 </div>
-                <div class="news-item mt-2"> <img class="sm-news" src="assets/images/latest-news-right-02.png" alt="news">
+                <div class="news-item mt-2 sm"> <img class="sm-news" src="assets/images/latest-news-right-02.png" alt="news">
                   <div class="news-shared-by">
                     <div class="nu-label">
                        NU</div><a class="share-news" href="#">    <img src="assets/images/share-icon.svg" alt="share"></a>
@@ -1135,7 +1135,8 @@
               <div class="see-all w-25 d-flex justify-content-end"> <a href="#">See All</a></div>
             </div>
             <div class="events-list"> 
-              <div class="event-item"> <img class="event-img" src="assets/images/event1.png" alt="events">
+              <div class="event-item">
+                <div class="event-img-wrapper"> <img class="event-img" src="assets/images/event1.png" alt="events"></div>
                 <div class="label"> 
                   <div class="nu-label">
                      NU</div>
@@ -1158,7 +1159,8 @@
                   <div class="event-btns"><a class="primary-btn" href="#">View more</a><a class="secondary-btn" href="#">Attend </a></div>
                 </div>
               </div>
-              <div class="event-item"> <img class="event-img" src="assets/images/event2.png" alt="events">
+              <div class="event-item"> 
+                <div class="event-img-wrapper"><img class="event-img" src="assets/images/event2.png" alt="events"></div>
                 <div class="label"> 
                   <div class="qfba-label">
                      QFBA</div>
@@ -1181,7 +1183,8 @@
                   <div class="event-btns"><a class="primary-btn" href="#">View more</a><a class="secondary-btn" href="#">Attend </a></div>
                 </div>
               </div>
-              <div class="event-item"> <img class="event-img" src="assets/images/event2.png" alt="events">
+              <div class="event-item"> 
+                <div class="event-img-wrapper"><img class="event-img" src="assets/images/event2.png" alt="events"></div>
                 <div class="label"> 
                   <div class="nu-label">
                      NU</div>
@@ -1235,7 +1238,10 @@
                  Qatar Finance and Business Academy, founded in 2009, specializes in offering training and professional development programs for the Qatari financial sector. It also offers its students a set of the top certified worldwide credentials in the financial and banking sectors, and it excels at offering four types of programs: certification programs, national development programs, tailor-made programs, and Degree programs in collaboration with Northumbria University. </p>
               <p>The Academy aims to support the process of localization in Qatar through its programs by providing the labor market with competencies and professional leaders equipped with the most up-to- date theoretical and applied knowledge and skills in the financial and banking fields, working alongside with its partners from government and private entities.</p><a class="mt-2 primary-btn" href="#">View more</a>
             </div>
-            <div class="about-img"><img class="small-img" src="assets/images/about-02.png" alt="about-1"><img class="large-img" src="assets/images/about2.png" alt="about-2"></div>
+            <div class="about-img">
+              <div class="small-img-wrapper"><img class="small-img" src="assets/images/about-02.png" alt="about-1"></div>
+              <div class="large-img-wrapper"><img class="large-img" src="assets/images/about2.png" alt="about-2"></div>
+            </div>
             <div class="sponsers">
               <h3 class="h3 fs--2 fs-secondary">
                  Academic & Partner's</h3>
@@ -1256,7 +1262,31 @@
           </div>
         </div>
       </section>
-      <section> </section>
+      <div class="modal share-modal fade" id="share" tabindex="-1" aria-labelledby="shareLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+          <div class="modal-content">
+            <div class="modal-header-wrapper">
+              <div class="modal-header">
+                <h3 class="h3 mb-0">Share </h3>
+                <button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+            </div>
+            <div class="modal-body">
+              <p class="p fs--gray my-3">This qualification includes a single course, Foundations of Responsible Banking, designed to enhance learners' knowledge and skills in banking. </p>
+              <div class="input-wrapper copy">
+                <div class="password-wrapper position-relative">
+                  <input class="form-control" type="text" id="url" value="www.qfba.com/qfba-course"><a class="copy-link-btn" href="#">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none">
+                      <path d="M6.00156 14.4016L3.60156 14.4016C2.93882 14.4016 2.40156 13.8643 2.40156 13.2016L2.40156 4.40156C2.40157 3.29699 3.297 2.40156 4.40157 2.40156L13.2016 2.40156C13.8643 2.40156 14.4016 2.93882 14.4016 3.60156L14.4016 6.00156M12.0016 21.6016L19.2016 21.6016C20.527 21.6016 21.6016 20.527 21.6016 19.2016L21.6016 12.0016C21.6016 10.6761 20.527 9.60156 19.2016 9.60156L12.0016 9.60156C10.6761 9.60156 9.60156 10.6761 9.60156 12.0016L9.60156 19.2016C9.60156 20.527 10.6761 21.6016 12.0016 21.6016Z" stroke="white" stroke-width="1.2" stroke-linecap="round"></path>
+                    </svg>Copy Link</a>
+                </div>
+              </div>
+              <p class="p fs--black my-3">Share Via</p>
+              <div class="social-icons"> <a class="facebook icon-style" href="#"> <i class="fa-brands fa-facebook"></i></a><a class="twitter icon-style" href="#"> <i class="fa-brands fa-x-twitter"></i></a><a class="instagram icon-style" href="#"> <i class="fa-brands fa-instagram"></i></a><a class="send icon-style" href="#"><i class="fa-solid fa-paper-plane"> </i></a><a class="whatsapp icon-style" href="#"> <i class="fa-brands fa-whatsapp"></i></a></div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
     <footer>
       <div class="footer-content">
@@ -1363,6 +1393,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.1/js/swiper.min.js"></script>
     <script src="assets/js/header.js"></script>
     <script src="assets/js/home.js"></script>
+    <script src="assets/js/share.js"></script>
     <script type="importmap" defer>
       {
           "imports": {

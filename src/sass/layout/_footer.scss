@@ -209,6 +209,11 @@ footer{
         }
     }
 }
+[dir="rtl"] .footer-secondary-btn{
+    img{
+        rotate: 180deg;
+    }
+  }
 
 .name-input {
     .name-input-wrapper {

@@ -499,7 +499,7 @@ html(lang="en" dir="ltr")
                                     |See All 
                         .news-items.d-flex
                             .news-list 
-                                .news-item 
+                                .news-item.sm 
                                     img.sm-news(src="assets/images/news1.png", alt="news")
                                     .news-shared-by
                                         .nu-label 
@@ -515,7 +515,7 @@ html(lang="en" dir="ltr")
                                             img(src="assets/images/news-time.svg", alt="news-time")
                                             h6.mb-0 
                                                 | 07 Oct 2024,
-                                .news-item.mt-2 
+                                .news-item.mt-2.sm 
                                     img.sm-news(src="assets/images/news2.png", alt="news")
                                     .news-shared-by
                                         .qfba-label 
@@ -537,7 +537,7 @@ html(lang="en" dir="ltr")
                                     .news-shared-by
                                         .nu-label 
                                             |NU
-                                        a(href="#").share-news     
+                                        a(href="#" data-bs-toggle='modal' data-bs-target='#share').share-news     
                                             img(src="assets/images/share-icon.svg", alt="share")
                                     .news-detail 
                                         h5 
@@ -549,7 +549,7 @@ html(lang="en" dir="ltr")
                                             h6.mb-0 
                                                 | 07 Oct 2024,
                             .news-list 
-                                .news-item 
+                                .news-item.sm 
                                     img.sm-news(src="assets/images/latest-news-right-01.png", alt="news")
                                     .news-shared-by
                                         .qfba-label 
@@ -565,7 +565,7 @@ html(lang="en" dir="ltr")
                                             img(src="assets/images/news-time.svg", alt="news-time")
                                             h6.mb-0 
                                                 | 07 Oct 2024,
-                                .news-item.mt-2 
+                                .news-item.mt-2.sm 
                                     img.sm-news(src="assets/images/latest-news-right-02.png", alt="news")
                                     .news-shared-by
                                         .nu-label 
@@ -594,8 +594,9 @@ html(lang="en" dir="ltr")
                                     a(href="#")
                                         |See All
                         .events-list 
-                            .event-item 
-                                 img.event-img(src="assets/images/event1.png", alt="events")
+                            .event-item
+                                 .event-img-wrapper 
+                                    img.event-img(src="assets/images/event1.png", alt="events")
                                  .label 
                                     .nu-label 
                                         |NU
@@ -618,7 +619,8 @@ html(lang="en" dir="ltr")
                                         a(href="#").secondary-btn
                                             |Attend 
                             .event-item 
-                                 img.event-img(src="assets/images/event2.png", alt="events")
+                                 .event-img-wrapper
+                                    img.event-img(src="assets/images/event2.png", alt="events")
                                  .label 
                                     .qfba-label 
                                         |QFBA
@@ -641,7 +643,8 @@ html(lang="en" dir="ltr")
                                         a(href="#").secondary-btn
                                             |Attend 
                             .event-item 
-                                 img.event-img(src="assets/images/event2.png", alt="events")
+                                 .event-img-wrapper
+                                    img.event-img(src="assets/images/event2.png", alt="events")
                                  .label 
                                     .nu-label 
                                         |NU
@@ -699,8 +702,10 @@ html(lang="en" dir="ltr")
                                 |The Academy aims to support the process of localization in Qatar through its programs by providing the labor market with competencies and professional leaders equipped with the most up-to- date theoretical and applied knowledge and skills in the financial and banking fields, working alongside with its partners from government and private entities.
                             a(href="#").mt-2.primary-btn View more
                         .about-img
-                            img.small-img(src="assets/images/about-02.png", alt="about-1")
-                            img.large-img(src="assets/images/about2.png", alt="about-2")
+                            .small-img-wrapper
+                                img.small-img(src="assets/images/about-02.png", alt="about-1")
+                            .large-img-wrapper
+                                img.large-img(src="assets/images/about2.png", alt="about-2")
                         .sponsers
                             h3.h3.fs--2.fs-secondary 
                                 |Academic & Partner's
@@ -727,7 +732,37 @@ html(lang="en" dir="ltr")
                                         img(src='assets/images/sponser3.png' alt='Slide 3')
                                         
 
-            section 
+           
+            .modal.share-modal.fade(id="share" tabindex="-1" aria-labelledby="shareLabel" aria-hidden="true")
+                .modal-dialog.modal-lg
+                    .modal-content
+                        .modal-header-wrapper
+                            .modal-header
+                                h3.h3.mb-0 Share 
+                                button.btn-close(data-bs-dismiss="modal" aria-label="Close")
+                            //- .header-content 
+                            //-     h3.h3 Register an Inquiry
+                        .modal-body
+                            p.p.fs--gray.my-3 This qualification includes a single course, Foundations of Responsible Banking, designed to enhance learners' knowledge and skills in banking. 
+                            .input-wrapper.copy
+                                .password-wrapper.position-relative
+                                    input.form-control(type="text" id="url" value="www.qfba.com/qfba-course")
+                                    a(href="#").copy-link-btn
+                                        svg(xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewbox='0 0 24 24' fill='none')
+                                            path(d='M6.00156 14.4016L3.60156 14.4016C2.93882 14.4016 2.40156 13.8643 2.40156 13.2016L2.40156 4.40156C2.40157 3.29699 3.297 2.40156 4.40157 2.40156L13.2016 2.40156C13.8643 2.40156 14.4016 2.93882 14.4016 3.60156L14.4016 6.00156M12.0016 21.6016L19.2016 21.6016C20.527 21.6016 21.6016 20.527 21.6016 19.2016L21.6016 12.0016C21.6016 10.6761 20.527 9.60156 19.2016 9.60156L12.0016 9.60156C10.6761 9.60156 9.60156 10.6761 9.60156 12.0016L9.60156 19.2016C9.60156 20.527 10.6761 21.6016 12.0016 21.6016Z' stroke='white' stroke-width='1.2' stroke-linecap='round')
+                                        |Copy Link
+                            p.p.fs--black.my-3 Share Via
+                            .social-icons 
+                                a(href="#").facebook.icon-style 
+                                    i.fa-brands.fa-facebook
+                                a(href="#").twitter.icon-style 
+                                    i.fa-brands.fa-x-twitter
+                                a(href="#").instagram.icon-style 
+                                    i.fa-brands.fa-instagram
+                                a(href="#").send.icon-style
+                                    i.fa-solid.fa-paper-plane 
+                                a(href="#").whatsapp.icon-style 
+                                    i.fa-brands.fa-whatsapp
                 
         include ../partials/_footer
         script(src='assets/js/vendor/jquery-3.6.3.min.js')
@@ -738,6 +773,7 @@ html(lang="en" dir="ltr")
         script(src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.1/js/swiper.min.js")
         script(src='assets/js/header.js')
         script(src='assets/js/home.js')
+        script(src='assets/js/share.js')
       
         script(type="importmap" defer).
             {

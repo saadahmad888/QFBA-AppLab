@@ -1,5 +1,7 @@
+const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
 $(document).ready(function () {
     $(".slider-container").slick({
+      rtl: isRTL,
       slidesToShow: 5,
       slidesToScroll: 1,
       dots: false,

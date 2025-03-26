@@ -2,8 +2,10 @@ $(document).ready(function () {
     let direction = 1; // 1 for forward, -1 for reverse
     let currentIndex = 0;
     const rankingSlider = $('.ranking-slider');
+    const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
 
     rankingSlider.slick({
+        rtl: isRTL,
         slidesToShow: 3,
         slidesToScroll: 3,
         speed: 2000,
@@ -58,6 +60,7 @@ $(document).ready(function () {
 
 //student testimonial
 $(document).ready(function () {
+    const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
     let totalSlides = $(".student-testimonial-box").length;
     $(".student-testimonial-wrapper").on("init", function () {
         // Append the counter inside the slick dots
@@ -65,6 +68,7 @@ $(document).ready(function () {
     });
 
     $(".student-testimonial-wrapper").slick({
+        rtl: isRTL,
         slidesToShow: 1,
         slidesToScroll: 1,
         dots: true,

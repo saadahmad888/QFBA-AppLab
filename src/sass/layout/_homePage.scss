@@ -1764,7 +1764,8 @@
 
         .large {
             max-width: 724px !important;
-
+            max-height: 620px;
+            overflow: hidden;
             @media (max-width: 1420px) {
                 display: none;
             }
@@ -1774,15 +1775,21 @@
             }
 
             .large-news {
-                min-height: 612px;
+                min-width: 724px;
+                min-height: 620px;
             }
         }
 
         .news-item {
             position: relative;
-            max-width: 346px;
             border-radius: 24px;
+            overflow: hidden;
+            &.sm{
+                max-width: 346px;
+                max-height: 308px;
+            }
             .sm-news{
+                min-width: 346px;
                 min-height: 308px;
             }
             img {
@@ -2005,8 +2012,13 @@
                 top: 24px;
                 inset-inline-end: 24px;
             }
+            .event-img-wrapper{
+                max-width: 453px;
+                max-height: 317px;
+                overflow: hidden;
+            }
             .event-img{
-                max-width: 100%;
+                min-width: 453px;
                 min-height: 317px;
             }
             .event-content {
@@ -2221,12 +2233,21 @@
 }
 
 .about-img {
-    .small-img{
+    .small-img-wrapper{
         max-width: 443px;
+        max-height: 312px;
+        overflow: hidden;
+    }
+    .small-img{
+        min-width: 443px;
         min-height: 312px;
     }
-    .large-img{
+    .large-img-wrapper{
         max-width: 443px;
+        max-height: 504px;
+    }
+    .large-img{
+        min-width: 443px;
         min-height: 504px;
     }
     @include media-breakpoint-down(xl){
@@ -2314,4 +2335,67 @@
     width: 85%;
     height: 180px;
     object-fit: contain;
+  }
+
+
+  //share modal style
+  .share-modal{
+    .modal-content{
+        padding: 24px;
+        @include media-breakpoint-down(lg){
+            padding: 12px;
+        }
+        .modal-header{
+            padding: 0;
+            border: none;
+        }
+        .modal-body{
+            padding: 0;
+            .p{
+                font-weight: 500;
+            }
+            .input-wrapper{
+                input{
+                    background-color: #09112605;
+                    height: 56px;
+                    border: 0.5px solid #0911264D;
+                    border-radius: 10px;
+                }
+                .copy-link-btn{
+                    width: 134px;
+                    height: 44px;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    border-radius: 8px;
+                    position: absolute;
+                    background-color: $orange;
+                    color: $white;
+                    inset-inline-end: 8px;
+                    top: 6px;
+                    font-size: 16px;
+                    svg{
+                        margin-inline-end: 8px;
+                    }
+                }
+            }
+            .social-icons{
+                display: flex;
+                gap: 12px;
+                a{
+                    width: 47.27px;
+                    height: 47.27px;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    border-radius: 50%;
+                    background-color: $secondary;
+                    i{
+                        color: $white;
+                        font-size: 18px;
+                    }
+                }
+            }
+        }
+    }
   }

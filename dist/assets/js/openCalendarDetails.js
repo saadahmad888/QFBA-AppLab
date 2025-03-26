@@ -1,3 +1,5 @@
+const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
+
 document.addEventListener("DOMContentLoaded", function () {
     const toggleButton = document.getElementById("toggle-button");
     const viewAllButton = document.getElementById("view-all");
@@ -21,6 +23,7 @@ document.addEventListener("DOMContentLoaded", function () {
   //video slider
   $(document).ready(function () {
     $('.video-slider').slick({
+      rtl: isRTL,
       slidesToShow: 2,
       slidesToScroll: 1,
       arrows: true,
@@ -56,6 +59,7 @@ document.addEventListener("DOMContentLoaded", function () {
   //related courses
   $(document).ready(function () {
     $(".courses-slider").slick({
+        rtl: isRTL,
         slidesToShow: 2,
         slidesToScroll: 1,
         dots: false,
@@ -64,20 +68,20 @@ document.addEventListener("DOMContentLoaded", function () {
         autoplay: false,
         // autoplaySpeed: 3000,
         responsive: [
-          {
-            breakpoint: 1400,
-            settings:{
-              slidesToShow: 3,
-            }
+        //   {
+        //     breakpoint: 1400,
+        //     settings:{
+        //       slidesToShow: 3,
+        //     }
   
-          },
-            {
-          breakpoint: 1240,
-          settings:{
-            slidesToShow: 2,
-          }
+        //   },
+        //     {
+        //   breakpoint: 1240,
+        //   settings:{
+        //     slidesToShow: 2,
+        //   }
 
-        },
+        // },
           {
             breakpoint: 850,
             settings: {

@@ -42,8 +42,10 @@
             flex-direction: column-reverse;
         }
         .left-content{
+            width: 60%;
             max-width: 829px;
             @include media-breakpoint-down(lg){
+                width: 100%;
                 max-width: 100%;
             }
             .about-event{
@@ -88,11 +90,17 @@
             }
         }
         .right-content{
+            width: 40%;
             max-width: 586px;
             margin-top: -165px;
             @include media-breakpoint-down(lg){
-                margin-top: 0;
+                width: 100%;
+                margin-top: 20px;
                 max-width: 100%;
+                height: auto;
+                display: flex;
+                justify-content: center;
+                align-items: center;
             }
             .buy-now-form{
                 height: auto;
@@ -116,6 +124,12 @@
                                         font-weight: 500;
                                         color: #161A1D;
                                         margin-inline-start: 11px;
+                                        @include media-breakpoint-down(lg){
+                                            font-size: 16px;
+                                        }
+                                        @include media-breakpoint-down(md){
+                                            font-size: 14px;
+                                        }
                                     }
                                 }
                             }

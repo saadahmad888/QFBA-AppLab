@@ -460,7 +460,10 @@
             height: 381.44px;
             margin: 0;
             .card-image{
-                height: 236px;
+                max-height: 236px;
+                img{
+                    min-height: 236px;
+                }
             }
             .bulb-icon{
                 display: none;
@@ -490,7 +493,7 @@
                 .h3{
                     font-size: 20px;
                 }
-                transform: translateY(-30px);
+                // transform: translateY(-30px);
             }
         }
     }

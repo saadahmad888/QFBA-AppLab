@@ -19,6 +19,13 @@
             row-gap: 36px;
             .news-item{
                 max-width: 460px;
+                max-height: 489px;
+                overflow: hidden;
+                border-radius: 24px;
+                .news{
+                    min-width: 460px;
+                    min-height: 489px;
+                }
                 cursor: pointer;
                 .news-shared-by{
                     .nu-label, .qfba-label{

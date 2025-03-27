@@ -526,10 +526,11 @@
                     flex: 1 1 100%;
                 }
                 .member-img{
-                    min-height: 223px;
+                    max-height: 223px;
                     border-radius: 8px;
                     overflow: hidden;
                     img{
+                        min-height: 223px;
                         transition: transform 500ms ease;
                         transform: translateZ(0);
                     }
@@ -554,18 +555,21 @@
                 max-width: 440px;
                 min-height: 593px;
                 .main-member-img{
-                    min-height: 536px;
+                    max-height: 536px;
+                    max-width: 440px;
                     border-radius: 8px;
                     overflow: hidden;
                     img{
                         min-height: 536px;
+                        min-width: 440px;
                         transition: transform 500ms ease;
                         transform: translateZ(0);
                     }
                     @include media-breakpoint-down(sm){
-                        min-height: 400px;
+                        max-height: 400px;
                         img{
                             min-height: 400px;
+                            min-width: 440px;
                         }
                     }
                 }
@@ -617,7 +621,7 @@
                 z-index: 10;
                 .member-img{
                     overflow: hidden;
-                    min-height: 250px;
+                    max-height: 250px;
                     border-radius: 8px;
                     img{
                         min-height: 250px;

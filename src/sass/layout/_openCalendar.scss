@@ -92,6 +92,10 @@ ul{
                     .slide-img{
                         max-height: 240px;
                         max-width: 100%;
+                        img{
+                            min-height: 240px;
+                            width: 100%;
+                        }
                         // @include media-breakpoint-down(xl){
                         //     height: auto;
                         // }
@@ -541,7 +545,7 @@ ul{
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
 }
 [dir="rtl"] .certificate-wrapper .select2-dropdown, .knowledge-wrapper .select2-dropdown{
-    inset-inline-start: -15px !important;
+    inset-inline-start: 5px !important;
 }
 
 .select2-container--default .select2-results__option {

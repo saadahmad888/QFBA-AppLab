@@ -562,14 +562,17 @@
 
 //client testimonials section
 .client-testimonials{
-    padding: 64px 0;
+    padding-top: 64px;
     @include media-breakpoint-down(md){
-        padding: 24px 0;
-        // display: flex;
-        // justify-content: center;
-        // align-items: center;
-        // flex-direction: column;
+        padding-top: 32px;
     }
+    // @include media-breakpoint-down(md){
+    //     padding: 24px 0;
+    //     display: flex;
+    //     justify-content: center;
+    //     align-items: center;
+    //     flex-direction: column;
+    // }
     .client-testimonials-heading{
         margin-bottom: 32px;
     }
@@ -734,7 +737,12 @@
 
 // related courses
 .related-courses{
+    margin-top: 64px;
     margin-bottom: 64px;
+    @include media-breakpoint-down(lg){
+        margin-top: 32px;
+        margin-bottom: 32px;
+    }
     .related-courses-heading{
         margin-bottom: 32px;
     }

@@ -311,11 +311,15 @@
                     width: 455.33px;
                     margin: 0;
                     .card-image{
-                        min-height: 288px;
+                        max-height: 288px;
+                        max-width: 455px;
+                        overflow: hidden;
                         img{
                             transform: none;
                             min-height: 288px;
                             border-radius: 6px;
+                            min-height: 288px;
+                            min-width: 455px;
                         }
                     }
                     .bulb-icon{
@@ -803,6 +807,12 @@
             padding: 32px 0 64px 0;
         }
         .news-item{
+            &.large{
+                max-height: 608px;
+                .large-news{
+                    min-height: 608px;
+                }
+            }
             .news-time{
                 justify-content: space-between;
             }

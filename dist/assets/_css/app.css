@@ -15447,7 +15447,7 @@ ul {
   background-color: #FAFAFC;
   width: 100%;
   max-width: 542px;
-  height: 875px;
+  min-height: 875px;
   border-radius: 12px;
   padding: 32px;
 }
@@ -15468,7 +15468,7 @@ ul {
   }
 }
 .right-content .buy-now-form.small-form {
-  height: 540px;
+  min-height: 540px;
 }
 .right-content .buy-now-form .form-img img {
   border-radius: 8px;

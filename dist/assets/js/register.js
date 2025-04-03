@@ -1,18 +1,35 @@
 document.addEventListener("DOMContentLoaded", function () {
-    const nextBtn = document.getElementById("nextBtn");
-    const backBtn = document.getElementById("backBtn");
-    const step1 = document.getElementById("step1");
-    const step2 = document.getElementById("step2");
+  const steps = document.querySelectorAll(".step"); // Select all steps dynamically
+  const nextBtns = document.querySelectorAll(".next-btn"); // Select all "Next" buttons
+  const backBtns = document.querySelectorAll(".back-btn"); // Select all "Back" buttons
 
-    nextBtn.addEventListener("click", function () {
-        step1.classList.add("d-none");
-        step2.classList.remove("d-none");
-    });
+  let currentStep = 0;
 
-    backBtn.addEventListener("click", function () {
-        step2.classList.add("d-none");
-        step1.classList.remove("d-none");
-    });
+  function showStep(stepIndex) {
+      steps.forEach((step, index) => {
+          step.classList.toggle("d-none", index !== stepIndex);
+      });
+  }
+
+  nextBtns.forEach((btn) => {
+      btn.addEventListener("click", function () {
+          if (currentStep < steps.length - 1) {
+              currentStep++;
+              showStep(currentStep);
+          }
+      });
+  });
+
+  backBtns.forEach((btn) => {
+      btn.addEventListener("click", function () {
+          if (currentStep > 0) {
+              currentStep--;
+              showStep(currentStep);
+          }
+      });
+  });
+
+  showStep(currentStep); // Show the first step initially
 });
 
 

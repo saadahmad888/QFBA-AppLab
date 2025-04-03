@@ -43,7 +43,7 @@ html(lang="en")
                                 // Left: Form Section
                                 .col-lg-6
                                     // Step 1: User Details
-                                    #step1
+                                    #step1.step
                                         p.p Join today to access a wide range of professional development opportunities, cuttin-edge training programs, and a community of industry leaders.
                                         form
                                             .input-name-wrapper 
@@ -129,12 +129,12 @@ html(lang="en")
                                                         a(href="#") 
                                                             |Read more
                                             .d-flex.align-items-center
-                                                button.secondary-outline-btn(type="button" disabled="") Back
+                                                button.secondary-outline-btn.back-btn(type="button" disabled="") Back
                                                 button.secondary-btn.next-btn#nextBtn(type="button") 
                                                     |Next 
                                                     img(src="assets/images/arrow-right.svg", alt="right-arrow")
                                     // Step 2: OTP Verification (Initially Hidden)
-                                    #step2.d-none.otp-verification
+                                    #step2.d-none.otp-verification.step
                                         p.p
                                             span OTP Verification
                                         p.p Enter the otp sent to your mobile 
@@ -149,7 +149,7 @@ html(lang="en")
                                                 p.p Don't receive the OTP? 
                                                     a(href="#") Resend OTP
                                             .d-flex.align-items-center
-                                                button.secondary-outline-btn#backBtn(type="button") Back
+                                                button.secondary-outline-btn#backBtn.back-btn(type="button") Back
                                                 button.secondary-btn.next-btn(type="button") 
                                                     |Submit 
                                                     img(src="assets/images/arrow-right.svg", alt="right-arrow")

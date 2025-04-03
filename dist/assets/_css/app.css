@@ -18866,7 +18866,7 @@ table tbody td.not-available::after {
   position: relative;
   overflow: hidden;
   background-color: #011B70;
-  height: 300px;
+  min-height: 300px;
   z-index: 1;
 }
 .register .register-content .left-bg {
@@ -18930,7 +18930,7 @@ table tbody td.not-available::after {
   }
 }
 .register .registration-form .form-container {
-  background-color: #fff;
+  background-color: #FBFBFB;
   padding: 32px;
   margin-top: -150px;
   margin-bottom: 194px;
@@ -19169,6 +19169,16 @@ table tbody td.not-available::after {
   text-decoration: underline;
   margin-inline-start: 10px;
 }
+.register .forgot-password {
+  margin: 32px 0;
+  font-size: 18px;
+  font-weight: 500;
+}
+@media (max-width: 991.98px) {
+  .register .forgot-password {
+    font-size: 16px;
+  }
+}
 
 .policy-check {
   margin: 32px 0 64px 0;
@@ -19222,6 +19232,10 @@ table tbody td.not-available::after {
 .policy-check .p a {
   color: #F26522;
   text-decoration: underline;
+}
+
+[dir=rtl] .register .registration-form .form-container button.secondary-btn img {
+  rotate: 180deg;
 }
 
 .contact {

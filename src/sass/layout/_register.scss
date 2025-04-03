@@ -3,7 +3,7 @@
         position: relative;
         overflow: hidden;
         background-color: $primary;
-        height: 300px;
+        min-height: 300px;
         z-index: 1;
         .left-bg{
             position: absolute;
@@ -64,7 +64,7 @@
             }
         }
         .form-container{
-            background-color: $white;
+            background-color: #FBFBFB;
             padding: 32px;
             margin-top: -150px;
             margin-bottom: 194px;
@@ -294,6 +294,16 @@
             }
         }
     }
+
+    //reset password styling
+    .forgot-password{
+        margin: 32px 0;
+        font-size: 18px;
+        font-weight: 500;
+        @include media-breakpoint-down(lg){
+            font-size: 16px;
+        }
+    }
 }
 
 //policy checkbox
@@ -351,5 +361,13 @@
             color: $orange;
             text-decoration: underline;
         }
+    }
+}
+
+
+//arabic style
+[dir="rtl"] .register .registration-form .form-container button.secondary-btn{
+    img{
+        rotate: 180deg;
     }
 }

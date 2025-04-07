@@ -896,3 +896,80 @@
         }
     }
 }
+
+//appoinment modal
+.appoinment-modal{
+    .modal-dialog.modal-lg{
+        width: 100%;
+        max-width: 669px;
+        .modal-content{
+            padding: 16px;
+            .modal-content-wrapper{
+                display: flex;
+                gap: 17px;
+                .appoinment-img{
+                    border-radius: 12px;
+                }
+                .modal-content-details{
+                    button{
+                        float: right;
+                    }
+                    .modal-body{
+                        padding: 0;
+                        .p{
+                            &.title{
+                                color: $primary;
+                            }
+                            &.sm{
+                                font-size: 13px;
+                                font-weight: 300;
+                                line-height: 150%;
+                            }
+                        }
+                        .name-input{
+                            .name-input-wrapper{
+                                .name-icon{
+                                    padding-inline-start: 16px;
+                                }
+                                .name-input{
+                                    background: #BBBEC41A;
+                                    border-radius: 10px;
+                                    padding-inline-start: 50px;
+                                    &::placeholder {
+                                        font-size: 14px;
+                                        color: #76787C;
+                                    }
+                                    &:focus-visible{
+                                        outline: none;
+                                    }
+                                }
+                            }
+                        }
+                        .button-wrapper{
+                            display: flex;
+                            gap: 6px;
+                            margin-top: 24px;
+                            margin-bottom: 16px;
+                            .secondary-btn{
+                                width: 86px;
+                                height: 36px;
+                                border-radius: 8px;
+                                font-size: 14px;
+                            }
+                            .secondary-outline-btn{
+                                width: 79px;
+                                height: 36px;
+                                border-radius: 8px;
+                                font-size: 14px;
+                            }
+                        }
+                    }
+                }
+                .cross-btn{
+                    position: absolute;
+                    inset-inline-end: 16px;
+                }
+            }
+        }
+    }
+}

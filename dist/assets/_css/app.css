@@ -12524,7 +12524,7 @@ header .header-content .nav-toggler i {
 }
 .h2.fs-secondary {
   color: #23408E;
-  margin-bottom: 16px;
+  margin-bottom: 12px;
 }
 .h2.fs-white {
   color: #fff;
@@ -14620,7 +14620,7 @@ header .header-content .nav-toggler i {
 }
 
 .bread-crumb {
-  padding: 24px 0 54px 0;
+  padding: 24px 0 44px 0;
 }
 .bread-crumb ul {
   display: flex;
@@ -14673,16 +14673,19 @@ ul {
   opacity: 90%;
   font-weight: 300;
   line-height: 32px;
+  margin-bottom: 32px;
 }
 @media (max-width: 991.98px) {
   .open-calendar-courses p {
     font-size: 16px;
+    margin-bottom: 22px;
   }
 }
 @media (max-width: 767.98px) {
   .open-calendar-courses p {
     font-size: 14px;
     line-height: 28px;
+    margin-bottom: 16px;
   }
 }
 .open-calendar-courses .oc-wrapper {
@@ -14723,6 +14726,9 @@ ul {
 }
 .open-calendar-courses .oc-wrapper .oc-slider .slider-container {
   width: 100%;
+}
+.open-calendar-courses .oc-wrapper .oc-slider .slider-container .slick-list {
+  border-radius: 16px;
 }
 .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide {
   min-height: 458px;
@@ -16309,6 +16315,72 @@ ul {
 }
 .inquire-modal .modal-dialog.modal-lg .modal-content .modal-body .register .registration-form .form-container .inputs-wrapper .input-wrapper.comment {
   width: 100%;
+}
+
+.appoinment-modal .modal-dialog.modal-lg {
+  width: 100%;
+  max-width: 669px;
+}
+.appoinment-modal .modal-dialog.modal-lg .modal-content {
+  padding: 16px;
+}
+.appoinment-modal .modal-dialog.modal-lg .modal-content .modal-content-wrapper {
+  display: flex;
+  gap: 17px;
+}
+.appoinment-modal .modal-dialog.modal-lg .modal-content .modal-content-wrapper .appoinment-img {
+  border-radius: 12px;
+}
+.appoinment-modal .modal-dialog.modal-lg .modal-content .modal-content-wrapper .modal-content-details button {
+  float: right;
+}
+.appoinment-modal .modal-dialog.modal-lg .modal-content .modal-content-wrapper .modal-content-details .modal-body {
+  padding: 0;
+}
+.appoinment-modal .modal-dialog.modal-lg .modal-content .modal-content-wrapper .modal-content-details .modal-body .p.title {
+  color: #011B70;
+}
+.appoinment-modal .modal-dialog.modal-lg .modal-content .modal-content-wrapper .modal-content-details .modal-body .p.sm {
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 150%;
+}
+.appoinment-modal .modal-dialog.modal-lg .modal-content .modal-content-wrapper .modal-content-details .modal-body .name-input .name-input-wrapper .name-icon {
+  padding-inline-start: 16px;
+}
+.appoinment-modal .modal-dialog.modal-lg .modal-content .modal-content-wrapper .modal-content-details .modal-body .name-input .name-input-wrapper .name-input {
+  background: rgba(187, 190, 196, 0.1019607843);
+  border-radius: 10px;
+  padding-inline-start: 50px;
+}
+.appoinment-modal .modal-dialog.modal-lg .modal-content .modal-content-wrapper .modal-content-details .modal-body .name-input .name-input-wrapper .name-input::placeholder {
+  font-size: 14px;
+  color: #76787C;
+}
+.appoinment-modal .modal-dialog.modal-lg .modal-content .modal-content-wrapper .modal-content-details .modal-body .name-input .name-input-wrapper .name-input:focus-visible {
+  outline: none;
+}
+.appoinment-modal .modal-dialog.modal-lg .modal-content .modal-content-wrapper .modal-content-details .modal-body .button-wrapper {
+  display: flex;
+  gap: 6px;
+  margin-top: 24px;
+  margin-bottom: 16px;
+}
+.appoinment-modal .modal-dialog.modal-lg .modal-content .modal-content-wrapper .modal-content-details .modal-body .button-wrapper .secondary-btn {
+  width: 86px;
+  height: 36px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.appoinment-modal .modal-dialog.modal-lg .modal-content .modal-content-wrapper .modal-content-details .modal-body .button-wrapper .secondary-outline-btn {
+  width: 79px;
+  height: 36px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.appoinment-modal .modal-dialog.modal-lg .modal-content .modal-content-wrapper .cross-btn {
+  position: absolute;
+  inset-inline-end: 16px;
 }
 
 .ndp-listing .ndp-details {
@@ -19593,6 +19665,7 @@ table tbody td.not-available::after {
 .oc-buy-now .register .registration-form .form-container {
   margin-top: 0;
   padding: 0;
+  background-color: transparent;
 }
 .oc-buy-now .register .registration-form .form-container .secondary-outline-btn {
   width: 168px;
@@ -23022,6 +23095,10 @@ footer .footer-content .map-content .map .direction img {
 
 [dir=rtl] .footer-secondary-btn img {
   rotate: 180deg;
+}
+
+[dir=rtl] .iti__country-list {
+  left: 0;
 }
 
 .name-input .name-input-wrapper {

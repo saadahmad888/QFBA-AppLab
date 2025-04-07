@@ -13,47 +13,55 @@ document.addEventListener("DOMContentLoaded", function () {
       });
       toggleButton.classList.toggle("open");
       isExpanded = !isExpanded;
-      viewAllButton.textContent = isExpanded ? "View less" : "View all";
+      viewAllButton.textContent = isExpanded ? __("View less") : __("View all");
     }
   
-    toggleButton.addEventListener("click", toggleItems);
-    viewAllButton.addEventListener("click", toggleItems);
+    if (typeof toggleButton != 'undefined' && toggleButton) {
+      toggleButton.addEventListener("click", toggleItems);
+    }
+    
+    if (typeof viewAllButton != 'undefined' && viewAllButton) {
+      viewAllButton.addEventListener("click", toggleItems);
+    }
   });
   
   //video slider
   $(document).ready(function () {
-    $('.video-slider').slick({
-      rtl: isRTL,
-      slidesToShow: 2,
-      slidesToScroll: 1,
-      arrows: true,
-      autoplay: false,
-      infinite:true,
-      // autoplaySpeed: 3000,
-      responsive: [
-        {
-          breakpoint: 1400,
-          settings:{
-            slidesToShow: 3,
-          }
-        },
-        {
-          breakpoint: 1240,
-          settings:{
-            slidesToShow: 2,
-          }
-
-        },
-        {
-          breakpoint: 850,
-          settings: {
-            slidesToShow: 1,
-            arrows: false,
+    //if ($('.video-slider .video-slide').length > 2) {
+      $('.video-slider').slick({
+        rtl: isRTL,
+        slidesToShow: 2,
+        slidesToScroll: 1,
+        arrows: true,
+        autoplay: false,
+        infinite:true,
+        // autoplaySpeed: 3000,
+        responsive: [
+          {
+            breakpoint: 1400,
+            settings:{
+              slidesToShow: 3,
+            }
           },
-        },
-      ],
-    });
+          {
+            breakpoint: 1240,
+            settings:{
+              slidesToShow: 2,
+            }
+
+          },
+          {
+            breakpoint: 850,
+            settings: {
+              slidesToShow: 1,
+              arrows: false,
+            },
+          },
+        ],
+      });
+    //}
   });
+   
   
 
   //related courses
@@ -63,7 +71,7 @@ document.addEventListener("DOMContentLoaded", function () {
         slidesToShow: 2,
         slidesToScroll: 1,
         dots: false,
-        infinite: true,
+        infinite: false,
         arrows: true,
         autoplay: false,
         // autoplaySpeed: 3000,
@@ -109,11 +117,12 @@ document.addEventListener("DOMContentLoaded", function () {
           videoTitle.innerText = titleText;
       });
   });
-
-  videoModal.addEventListener("hidden.bs.modal", function () {
-      videoPlayer.pause();
-      videoPlayer.src = "";
-  });
+  if (typeof videoModal != 'undefined' && videoModal) {
+    videoModal.addEventListener("hidden.bs.modal", function () {
+        videoPlayer.pause();
+        videoPlayer.src = "";
+    });
+  }
 });
 
 
@@ -122,9 +131,31 @@ document.addEventListener('DOMContentLoaded', () => {
   const phoneInput = document.querySelector('#phoneNum-input');
 
   // Initialize intl-tel-input
-  window.intlTelInput(phoneInput, {
-    initialCountry: "qa", // Default country
-    separateDialCode: true, // Separate dial code from the number
-    utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
+  if (phoneInput) { 
+        window.intlTelInput(phoneInput, {
+      initialCountry: "qa", // Default country
+      separateDialCode: true, // Separate dial code from the number
+      utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
+    });
+  }
+});
+
+$(function () {
+  $('#date_range').daterangepicker({
+    autoUpdateInput: false,
+    locale: {
+      format: 'DD-MM-YYYY',
+      separator: ' - ',
+      cancelLabel: 'Clear'
+    }
+  });
+
+  $('#date_range').on('apply.daterangepicker', function(ev, picker) {
+    $(this).val(picker.startDate.format('DD-MM-YYYY') + ' - ' + picker.endDate.format('DD-MM-YYYY'));
+  });
+
+  $('#date_range').on('cancel.daterangepicker', function(ev, picker) {
+    $(this).val('');
   });
 });
+

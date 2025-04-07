@@ -213,7 +213,11 @@ footer{
     img{
         rotate: 180deg;
     }
-  }
+}
+[dir="rtl"] .iti__country-list {
+    left: 0;
+}
+
 
 .name-input {
     .name-input-wrapper {

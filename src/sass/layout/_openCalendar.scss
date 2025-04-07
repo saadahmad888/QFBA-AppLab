@@ -28,7 +28,7 @@
             color: #091126;
         }
     }
-    padding: 24px 0 54px 0;
+    padding: 24px 0 44px 0;
     @include media-breakpoint-down(lg){
         padding: 96px 0 34px 0;
     }
@@ -48,12 +48,15 @@ ul{
         opacity: 90%;
         font-weight: 300;
         line-height: 32px;
+        margin-bottom: 32px;
         @include media-breakpoint-down(lg){
             font-size: 16px;
+            margin-bottom: 22px;
         }
         @include media-breakpoint-down(md){
             font-size: 14px;
             line-height: 28px;
+            margin-bottom: 16px;
         }
     }
     .oc-wrapper{
@@ -84,6 +87,9 @@ ul{
             padding-inline-end: 0;
             .slider-container {
                 width: 100%;
+                .slick-list{
+                    border-radius: 16px;
+                }
                 .slide{
                     min-height: 458px;
                     @include media-breakpoint-down(md){

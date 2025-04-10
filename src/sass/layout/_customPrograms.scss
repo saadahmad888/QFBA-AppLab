@@ -183,24 +183,36 @@
     position: relative;
     background: transparent;
     height: 625px;
-    &::before,
-    &::after {
-      content: "";
-      position: absolute;
-      top: 0;
-      width: 100%; // Adjust width of left & right background
-      height: 100%;
-      background: url('../../assets/images/counting-bg.png') no-repeat center center;
-      background-size: contain;
-    }
-  
-    &::before {
+    .left-bg{
+        position: absolute;
+        top: 0;
         inset-inline-start: 0;
+        z-index: 2;
     }
-  
-    &::after {
+    .right-bg{
+        position: absolute;
+        bottom: -50px;
         inset-inline-end: 0;
+        z-index: 2;
     }
+    // &::before,
+    // &::after {
+    //   content: "";
+    //   position: absolute;
+    //   top: 0;
+    //   width: 100%; // Adjust width of left & right background
+    //   height: 100%;
+    //   background: url('../../assets/images/counting-bg.png') no-repeat center center;
+    //   background-size: contain;
+    // }
+  
+    // &::before {
+    //     inset-inline-start: 0;
+    // }
+  
+    // &::after {
+    //     inset-inline-end: 0;
+    // }
     .design-details{
         max-width: 1164px;
         height: 482px;
@@ -426,7 +438,13 @@
 
 //tab content
 .tab-content{
-    padding: 96px 0 160px 0;
+    padding: 96px 0 194px 0;
+    @include media-breakpoint-down(lg){
+        padding: 46px 0 64px 0;
+    }
+    @include media-breakpoint-down(md){
+        padding: 22px 0 32px 0;
+    }
     .tab-heading{
         display: flex;
         align-items: center;

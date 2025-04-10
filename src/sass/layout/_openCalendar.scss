@@ -6,7 +6,6 @@
         align-items: center;
         column-gap: 8px;
         font-size: 18px;
-        font-weight: 500;
         @include media-breakpoint-down(lg){
             font-size: 16px;
         }
@@ -14,6 +13,7 @@
             font-size: 14px;
         }
         .enable{
+            font-weight: 400;
             img{
                 padding-inline-end: 8px;
             }
@@ -22,9 +22,11 @@
             }
         }
         .disable{
+            font-weight: 400;
             color: $gray;
         }
         .existing-page{
+            font-weight: 500;
             color: #091126;
         }
     }
@@ -136,7 +138,7 @@ ul{
                                 font-size: 21px;
                                 font-weight: 600;
                                 margin-bottom: 0;
-                                line-height: 7px;
+                                // line-height: 7px;
                                 color: $white;
                                 opacity: 90%;
                                 @include media-breakpoint-down(xxl){
@@ -148,12 +150,15 @@ ul{
                                     line-height: 17px;
                                 }
                             }
+                            .discription{
+                                min-height: 96px;
+                            }
                             p{
                                 font-size: 16px;
                                 font-weight: 300;
                                 color: $offWhite;
-                                padding: 24px 0;
-                                line-height: 19.2px;
+                                padding: 20px 0 24px 0;
+                                line-height: 100%;
                                 margin-bottom: 0;
                                 @include media-breakpoint-down(lg){
                                     padding: 12px 0;
@@ -202,7 +207,7 @@ ul{
                                 }
                                 h6{
                                     font-size: 15px;
-                                    // font-weight: 500;
+                                    font-weight: 400;
                                     color: $white;
                                     line-height: 18px;
                                 }
@@ -259,6 +264,11 @@ ul{
     }
 }
 //training programs section
+.training-section{
+    background-image: url("../../assets/images/counting-bg.png");
+    background-repeat: no-repeat;
+    background-size: inherit;
+}
 .training-programs{
     padding: 64px 0;
     @include media-breakpoint-down(lg){
@@ -268,7 +278,10 @@ ul{
         display: flex;
         justify-content: space-between;
         align-items: center;
-        margin-bottom: 32px;
+        margin-bottom: 22px;
+        @include media-breakpoint-down(md){
+            margin-bottom: 16px; 
+        }
     }
     .filters{
         display: flex;
@@ -384,12 +397,18 @@ ul{
             display: flex;
             flex-wrap: wrap; 
             // justify-content: space-between;
-            column-gap: 9px;
+            column-gap: 26.17px;
             row-gap: 32px; 
             .card {
                 flex: 1 1 calc(33.33% - 26px); 
                 max-width: calc(34.33% - 26px);
-                // margin-bottom: 32px;
+                margin: 0;
+                .h3{
+                    font-weight: 600;
+                }
+                .card-description{
+                    line-height: 28.35px;
+                }
     
                 @include media-breakpoint-down(xl) {
                     flex: 1 1 calc(50% - 26px); 
@@ -408,16 +427,28 @@ ul{
                         }
                     }
                 }
+                .primary-btn{
+                    width: 144px;
+                    height: 44px;
+                }
+                .share-btn, .secondary-btn{
+                    display: none;
+                }
             }
         }
     }
 }
 
 //transforming futures section
+.transforming-section{
+    background-image: url("../../assets/images/counting-bg.png");
+    background-repeat: no-repeat;
+    background-size: inherit;
+}
 .transforming-futures{
     .transforming-heading{
         .h2{
-            margin-bottom: 12px;
+            margin-bottom: 5px;
         }
         p{
             color: $gray;
@@ -429,7 +460,7 @@ ul{
         margin: 32px 0 64px 0;
     }
     .transforming-lists{
-        margin-top: 44px;
+        margin-top: 36px;
         @include media-breakpoint-down(lg){
             margin-top: 22px;
         }
@@ -438,8 +469,8 @@ ul{
             flex-wrap: wrap;
             gap: 16px;
             .transforming-item{
-                flex: 1 1 calc(33.33% - 16px);
-                max-width: calc(33.33% - 16px);
+                flex: 1 1 calc(33.33% - 11px);
+                max-width: calc(33.33% - 11px);
 
                 @include media-breakpoint-down(xl) {
                     flex: 1 1 calc(50% - 16px); 
@@ -471,9 +502,13 @@ ul{
                 }
                 .transforming-content{
                     h6{
-                        font-size: 16px;
+                        font-size: 18px;
                         color: $white;
-                        font-weight: 400;
+                        font-weight: 500;
+                        opacity: 90%;
+                        @include media-breakpoint-down(md){
+                            font-size: 16px;
+                        }
                     }
                     p{
                         font-size: 16px;
@@ -551,7 +586,7 @@ ul{
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
 }
 [dir="rtl"] .certificate-wrapper .select2-dropdown, .knowledge-wrapper .select2-dropdown{
-    inset-inline-start: 5px !important;
+    inset-inline-start: 5px;
 }
 
 .select2-container--default .select2-results__option {
@@ -629,6 +664,13 @@ ul{
 .select2-container--default .select2-selection--multiple{
     background-color: transparent;
     border: none !important;
+    // class="select2-search "
+    .select2-search--inline{
+        display: flex;
+        .select2-search__field{
+            margin-top: 0;
+        }
+    }
     .select2-container input[type="search"] {
         font-size: 16px !important;
         font-weight: 500 !important;

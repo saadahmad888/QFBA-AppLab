@@ -7,9 +7,14 @@
                 background-color: transparent;
                 .secondary-outline-btn{
                     width: 168px;
+                    height: 56px;
                 }
                 .secondary-btn{
                     width: 202px;
+                    height: 56px;
+                    img{
+                        margin-inline-start: 16px;
+                    }
                 }
                 #step1{
                     .schedule-wrapper{
@@ -21,9 +26,9 @@
                         border-radius: 6px;
                         overflow: visible;
                         // padding: 25.2px 32px;
-                        margin: 64px 48px;
+                        margin: 32px 48px;
                         @include media-breakpoint-down(lg){
-                            margin: 32px 24px;
+                            margin: 16px 24px;
                             flex-wrap: wrap;
                         }
                         @include media-breakpoint-down(sm){
@@ -124,6 +129,53 @@
                         }
                     }
                 }
+                .sponsored-students{
+                    margin-bottom: 32px;
+                    background-color: #FBFBFB;
+                    border: 1px solid #BBBEC433;
+                    border-radius: 12px;
+                    padding: 32px;
+                    .inputs-wrapper{
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                        flex-wrap: wrap;
+                        .input-wrapper{
+                            width: 49%;
+                            @include media-breakpoint-down(md){
+                                width: 100%;
+                            }
+                        }
+                    }
+                    @include media-breakpoint-down(lg){
+                        padding: 16px;
+                        margin-bottom: 16px;
+                    }
+                    input[type=checkbox].accent-orange:checked + label::before{
+                        font-size: 12px;
+                    }
+                    .accent-orange {
+                        position: relative;
+                        border-radius: 4px;
+                        width: 24px;
+                        height: 24px;
+                        accent-color: $orange;
+                        margin-inline-end: 16px;
+                        opacity: 65%;
+
+                        // &:checked::after {
+                        //     content: "";
+                        //     position: absolute;
+                        //     left: 4px;
+                        //     top: 1px;
+                        //     width: 6px;
+                        //     height: 10px;
+                        //     border: solid $white;
+                        //     border-width: 0 2px 2px 0;
+                        //     transform: rotate(45deg);
+                        //   }
+                      }
+                }
                 .card-holder-details{
                     .card-input-wrapper{
                         display: flex;
@@ -163,4 +215,8 @@
             }
         }
     }
+}
+
+.select2-container--default.select2-container--disabled .select2-selection--single{
+    background-color: transparent;
 }

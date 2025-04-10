@@ -207,15 +207,40 @@
                           <div class="name-input-wrapper position-relative">
                             <div class="name-content input-select2 language-wrapper d-flex justify-content-between">
                               <div class="logo-switcher d-flex align-items-center select2-arrow w-100">
-                                <select id="country-select" style="width: 144px;">
+                                <select id="country-select" style="width: 144px;" disabled>
                                   <option value="en" data-image="assets/images/us.svg">English</option>
                                   <option value="ar" data-image="assets/images/ar.svg">عربي</option>
                                 </select>
                               </div>
-                              <div class="arrow-icon"><img src="assets/images/arrow-down.svg" alt="down-arrow"></div>
                             </div>
                           </div>
                         </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="sponsored-students">
+                    <div class="inputs-wrapper"> 
+                      <div class="input-wrapper">
+                        <label for="professional">Are you a sponsored student ? <span>*</span></label>
+                        <select class="form-select" id="sponsored" aria-label="Default select example">
+                          <option value="">Select option</option>
+                          <option value="yes">Yes</option>
+                          <option value="no">No</option>
+                        </select>
+                      </div>
+                      <div class="input-wrapper d-none" id="sponsor-select">
+                        <label for="professional">Select a sponsor ? <span>*</span></label>
+                        <select class="form-select" aria-label="Default select example">
+                          <option value="">Select option</option>
+                          <option value="sponsor">Sponsor</option>
+                        </select>
+                      </div>
+                      <div class="input-wrapper d-none" id="other-sponsor">
+                        <label for="other">Other </label>
+                        <input class="form-control" type="text" id="other" placeholder="Sponsor">
+                      </div>
+                      <div class="input-wrapper pay-by-card d-flex align-items-center mb-0 d-none" id="no-input"> 
+                        <input class="accent-orange accent-color" id="accent-orange" type="checkbox" checked="" switch="" name="accent-group"><span>Pay By Card</span>
                       </div>
                     </div>
                   </div>
@@ -229,50 +254,9 @@
                     </label>
                     <p class="p mb-0">By selecting "I agree" to the terms and conditions.</p>
                   </div>
-                  <div class="d-flex align-items-center justify-content-between">
-                    <button class="secondary-outline-btn" type="button" disabled="">Back</button>
-                    <button class="secondary-btn next-btn" id="nextBtn" type="button">
-                       Next <img src="assets/images/arrow-right.svg" alt="right-arrow"></button>
-                  </div>
+                  <div class="d-flex align-items-center justify-content-between"><a class="secondary-outline-btn" href="#">Back</a><a class="secondary-btn next-btn" href="#" id="nextBtn">Next <img src="assets/images/arrow-right.svg" alt="right-arrow"></a></div>
                 </div>
                 <!-- Step 2: OTP Verification (Initially Hidden)-->
-                <div class="d-none" id="step2">
-                  <div class="card-holder-details">
-                    <div class="checkboxes">
-                      <div class="pay-by-card d-flex align-items-center"> 
-                        <input class="accent-orange accent-color" id="accent-orange" type="checkbox" checked="" switch="" name="accent-group"><span>Pay By Card</span>
-                      </div>
-                      <div class="sponsored d-flex align-items-center"> 
-                        <input class="accent-orange accent-color" id="accent-orange" type="checkbox" switch="" name="accent-group"><span>Pay By Card</span>
-                      </div>
-                    </div>
-                    <form>
-                      <div class="input-wrapper">
-                        <label for="card-holder-name">Card Holder Name <span>*</span></label>
-                        <input class="form-control" type="text" id="card-holder-name" placeholder="Enter card holder name">
-                      </div>
-                      <div class="card-input-wrapper"> 
-                        <div class="input-wrapper">
-                          <label for="card-holder-name">Card Number <span>*</span></label>
-                          <input class="form-control" type="password" id="card-holder-name" placeholder="Enter card holder name">
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="card-holder-name">Expire Date  <span>*</span></label>
-                          <input class="form-control" type="text" id="card-holder-name" placeholder="02 - 2027">
-                        </div>
-                      </div>
-                      <div class="input-wrapper">
-                        <label for="card-holder-name">Card Number <span>*</span></label>
-                        <input class="form-control" type="password" id="card-holder-name" placeholder="Enter card holder name">
-                      </div>
-                    </form>
-                  </div>
-                  <div class="d-flex align-items-center justify-content-between">
-                    <button class="secondary-outline-btn" id="backBtn" type="button">Back</button>
-                    <button class="secondary-btn next-btn" type="button">
-                       Next <img src="assets/images/arrow-right.svg" alt="right-arrow"></button>
-                  </div>
-                </div>
               </div>
             </div>
           </div>

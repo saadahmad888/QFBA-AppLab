@@ -99,15 +99,35 @@ html(lang="en")
                                                         .name-content.input-select2.language-wrapper.d-flex.justify-content-between
                                                             .logo-switcher.d-flex.align-items-center.select2-arrow.w-100
                                                                 //- img(src="assets/images/language.svg", alt="language")
-                                                                select#country-select(style="width: 144px;")
+                                                                select#country-select(style="width: 144px;" disabled)
                                                                     //- option
                                                                     option(value="en" data-image="assets/images/us.svg")
                                                                         | English
                                                                     option(value="ar" data-image="assets/images/ar.svg")
                                                                         | عربي
-                                                            .arrow-icon
-                                                                img(src="assets/images/arrow-down.svg", alt="down-arrow")
-
+                                                            //- .arrow-icon
+                                                            //-     img(src="assets/images/arrow-down.svg", alt="down-arrow")
+                                    .sponsored-students
+                                        .inputs-wrapper 
+                                            .input-wrapper
+                                                label(for="professional") Are you a sponsored student ? 
+                                                    span *
+                                                select.form-select#sponsored(aria-label='Default select example')
+                                                    option(value='') Select option
+                                                    option(value='yes') Yes
+                                                    option(value='no') No
+                                            .input-wrapper.d-none#sponsor-select
+                                                label(for="professional") Select a sponsor ? 
+                                                    span *
+                                                select.form-select(aria-label='Default select example')
+                                                    option(value='') Select option
+                                                    option(value='sponsor') Sponsor
+                                            .input-wrapper.d-none#other-sponsor
+                                                label(for="other") Other 
+                                                input.form-control(type="text" id="other" placeholder="Sponsor")
+                                            .input-wrapper.pay-by-card.d-flex.align-items-center.mb-0.d-none#no-input 
+                                                input#accent-orange.accent-orange.accent-color(type='checkbox' checked='' switch='' name='accent-group')
+                                                span Pay By Card
                                             
                                     .declaration 
                                         p.heading Declaration
@@ -118,43 +138,43 @@ html(lang="en")
                                             span.checkmark 
                                         p.p.mb-0 By selecting "I agree" to the terms and conditions.
                                     .d-flex.align-items-center.justify-content-between
-                                        button.secondary-outline-btn(type="button" disabled="") Back
-                                        button.secondary-btn.next-btn#nextBtn(type="button") 
+                                        a(href="#").secondary-outline-btn Back
+                                        a(href="#").secondary-btn.next-btn#nextBtn
                                             |Next 
                                             img(src="assets/images/arrow-right.svg", alt="right-arrow")
                                 // Step 2: OTP Verification (Initially Hidden)
-                                #step2.d-none
-                                    .card-holder-details
-                                        .checkboxes
-                                            .pay-by-card.d-flex.align-items-center 
-                                                input#accent-orange.accent-orange.accent-color(type='checkbox' checked='' switch='' name='accent-group')
-                                                span Pay By Card
-                                            .sponsored.d-flex.align-items-center 
-                                                input#accent-orange.accent-orange.accent-color(type='checkbox'  switch='' name='accent-group')
-                                                span Pay By Card
-                                        form
-                                            .input-wrapper
-                                                label(for="card-holder-name") Card Holder Name 
-                                                    span *
-                                                input.form-control(type="text" id="card-holder-name" placeholder="Enter card holder name")
-                                            .card-input-wrapper 
-                                                .input-wrapper
-                                                    label(for="card-holder-name") Card Number 
-                                                        span *
-                                                    input.form-control(type="password" id="card-holder-name" placeholder="Enter card holder name")
-                                                .input-wrapper
-                                                    label(for="card-holder-name") Expire Date  
-                                                        span *
-                                                    input.form-control(type="text" id="card-holder-name" placeholder="02 - 2027")
-                                            .input-wrapper
-                                                    label(for="card-holder-name") Card Number 
-                                                        span *
-                                                    input.form-control(type="password" id="card-holder-name" placeholder="Enter card holder name")
-                                    .d-flex.align-items-center.justify-content-between
-                                        button.secondary-outline-btn#backBtn(type="button") Back
-                                        button.secondary-btn.next-btn(type="button") 
-                                            |Next 
-                                            img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                                //- #step2.d-none
+                                //-     .card-holder-details
+                                //-         .checkboxes
+                                //-             .pay-by-card.d-flex.align-items-center 
+                                //-                 input#accent-orange.accent-orange.accent-color(type='checkbox' checked='' switch='' name='accent-group')
+                                //-                 span Pay By Card
+                                //-             .sponsored.d-flex.align-items-center 
+                                //-                 input#accent-orange.accent-orange.accent-color(type='checkbox'  switch='' name='accent-group')
+                                //-                 span Pay By Card
+                                //-         form
+                                //-             .input-wrapper
+                                //-                 label(for="card-holder-name") Card Holder Name 
+                                //-                     span *
+                                //-                 input.form-control(type="text" id="card-holder-name" placeholder="Enter card holder name")
+                                //-             .card-input-wrapper 
+                                //-                 .input-wrapper
+                                //-                     label(for="card-holder-name") Card Number 
+                                //-                         span *
+                                //-                     input.form-control(type="password" id="card-holder-name" placeholder="Enter card holder name")
+                                //-                 .input-wrapper
+                                //-                     label(for="card-holder-name") Expire Date  
+                                //-                         span *
+                                //-                     input.form-control(type="text" id="card-holder-name" placeholder="02 - 2027")
+                                //-             .input-wrapper
+                                //-                     label(for="card-holder-name") Card Number 
+                                //-                         span *
+                                //-                     input.form-control(type="password" id="card-holder-name" placeholder="Enter card holder name")
+                                //-     .d-flex.align-items-center.justify-content-between
+                                //-         button.secondary-outline-btn#backBtn(type="button") Back
+                                //-         button.secondary-btn.next-btn(type="button") 
+                                //-             |Next 
+                                //-             img(src="assets/images/arrow-right.svg", alt="right-arrow")
         
         include ../partials/_footer
         script(src='assets/js/vendor/jquery-3.6.3.min.js')

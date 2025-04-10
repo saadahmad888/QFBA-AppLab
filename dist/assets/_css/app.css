@@ -19078,7 +19078,7 @@ table tbody td.not-available::after {
 }
 .register .registration-form {
   position: relative;
-  z-index: 11;
+  z-index: 9;
 }
 .register .registration-form #step1 .p {
   opacity: 90%;

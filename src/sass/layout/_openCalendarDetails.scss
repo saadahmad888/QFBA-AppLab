@@ -25,8 +25,10 @@
 }
 
 .left-content{
+    width: 58%;
     max-width: 829px;
     @include media-breakpoint-down(xxl){
+        width: 100%;
         max-width: 100%;
         
     }
@@ -37,12 +39,14 @@
     // padding-inline-end: 18px;
 }
 .right-content{
+    width: 40%;
     max-width: 586px;
     margin-top: -26rem;
     position: sticky;
     top: 0rem;
     height: 891px;
     @include media-breakpoint-down(xxl){
+        width: auto;
         margin: 0 auto;
         position: unset;
         height: auto;
@@ -191,14 +195,19 @@
     border-radius: 12px;
     min-height: 400px;
     padding: 44px;
+    @include media-breakpoint-down(xxl){
+        min-height: auto;
+    }
     .banker-details{
+        width: 58%;
         max-width: 774px;
         @include media-breakpoint-down(xxl){
-            max-width: 60%;
-        }
-        @include media-breakpoint-down(xl){
+            width: 100%;
             max-width: 100%;
         }
+        // @include media-breakpoint-down(xl){
+        //     max-width: 100%;
+        // }
     }
     .content-details{
         display: flex;

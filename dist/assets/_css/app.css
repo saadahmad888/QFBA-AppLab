@@ -15497,10 +15497,12 @@ ul {
 }
 
 .left-content {
+  width: 58%;
   max-width: 829px;
 }
 @media (max-width: 1399.98px) {
   .left-content {
+    width: 100%;
     max-width: 100%;
   }
 }
@@ -15511,6 +15513,7 @@ ul {
 }
 
 .right-content {
+  width: 40%;
   max-width: 586px;
   margin-top: -26rem;
   position: sticky;
@@ -15519,6 +15522,7 @@ ul {
 }
 @media (max-width: 1399.98px) {
   .right-content {
+    width: auto;
     margin: 0 auto;
     position: unset;
     height: auto;
@@ -15673,16 +15677,18 @@ ul {
   min-height: 400px;
   padding: 44px;
 }
+@media (max-width: 1399.98px) {
+  .professional-banker {
+    min-height: auto;
+  }
+}
 .professional-banker .banker-details {
+  width: 58%;
   max-width: 774px;
 }
 @media (max-width: 1399.98px) {
   .professional-banker .banker-details {
-    max-width: 60%;
-  }
-}
-@media (max-width: 1199.98px) {
-  .professional-banker .banker-details {
+    width: 100%;
     max-width: 100%;
   }
 }

@@ -14770,6 +14770,7 @@ ul {
 .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-img {
   max-height: 240px;
   max-width: 100%;
+  overflow: hidden;
 }
 .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-img img {
   min-height: 240px;

@@ -18299,7 +18299,7 @@ table tbody td.not-available::after {
   padding: 32px 0 0 0;
   display: flex;
   flex-wrap: wrap;
-  column-gap: 12px;
+  column-gap: 22px;
   row-gap: 32px;
 }
 @media (max-width: 991.98px) {
@@ -18319,12 +18319,19 @@ table tbody td.not-available::after {
 }
 .tab-content .cards-wrapper .card .card-image img {
   min-height: 236px;
+  transition: transform 0.3s ease, height 0.3s ease;
 }
 .tab-content .cards-wrapper .card .bulb-icon {
   display: none;
 }
 .tab-content .cards-wrapper .card .card-content {
   padding: 20.45px;
+}
+.tab-content .cards-wrapper .card .card-content .card-description {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 .tab-content .cards-wrapper .card .card-content .h3 {
   font-size: 18px;
@@ -18344,6 +18351,9 @@ table tbody td.not-available::after {
 }
 .tab-content .cards-wrapper .card:hover .h3 {
   font-size: 20px;
+}
+.tab-content .cards-wrapper .card:hover .card-image img {
+  transform: scale(1);
 }
 
 .cp-details .related-courses .card .date, .cp-details .related-courses .card .time {
@@ -18371,19 +18381,19 @@ table tbody td.not-available::after {
 .all-news .latest-news .news-items {
   display: flex;
   flex-wrap: wrap;
-  column-gap: 14px;
+  column-gap: 20px;
   row-gap: 36px;
 }
 .all-news .latest-news .news-items .news-item {
-  max-width: 460px;
-  max-height: 489px;
+  max-width: 465px;
+  max-height: 500px;
   overflow: hidden;
   border-radius: 24px;
   cursor: pointer;
 }
 .all-news .latest-news .news-items .news-item .news {
-  min-width: 460px;
-  min-height: 489px;
+  min-width: 465px;
+  min-height: 500px;
 }
 .all-news .latest-news .news-items .news-item .news-shared-by {
   width: auto;

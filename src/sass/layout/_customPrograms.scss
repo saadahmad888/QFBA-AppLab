@@ -471,7 +471,7 @@
             padding: 20px 0;
             row-gap: 20px;
         }
-        column-gap: 12px;
+        column-gap: 22px;
         row-gap: 32px; 
         .card {
             width: 342.87px;
@@ -481,6 +481,7 @@
                 max-height: 236px;
                 img{
                     min-height: 236px;
+                    transition: transform 0.3s ease, height 0.3s ease;
                 }
             }
             .bulb-icon{
@@ -488,6 +489,12 @@
             }
             .card-content{
                 padding: 20.45px;
+                .card-description{
+                    display: -webkit-box;
+                    -webkit-line-clamp: 3;
+                    -webkit-box-orient: vertical;  
+                    overflow: hidden;
+                }
                 .h3{
                     font-size: 18px;
                     font-weight: 500;
@@ -511,7 +518,11 @@
                 .h3{
                     font-size: 20px;
                 }
-                // transform: translateY(-30px);
+                .card-image{
+                    img{
+                        transform: scale(1.0);
+                    }
+                }
             }
         }
     }

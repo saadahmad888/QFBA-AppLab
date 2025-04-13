@@ -588,7 +588,7 @@
     .video-slider {
         padding:0 0 0 40px;
         .slick-list{
-            max-width: 746px;
+            // max-width: 746px;
             @include media-breakpoint-down(xxl){
                 max-width: 95%;
             }
@@ -727,11 +727,11 @@
         color: black;
         position: absolute;
         top: -41px;
-        inset-inline-end: 23px;
+        inset-inline-end: 18px;
     
     }  
     .slick-list{
-        max-width: 746px;
+        // max-width: 746px;
         padding-bottom:20px;
         @include media-breakpoint-down(xxl){
             max-width: 95%;
@@ -739,6 +739,7 @@
        
     }
     .card{
+     margin: 0;
      box-shadow: 0px 10px 15px 0px rgb(211 204 204 / 18%);
     }
 }

@@ -16092,9 +16092,6 @@ ul {
 .client-testimonials .video-slider {
   padding: 0 0 0 40px;
 }
-.client-testimonials .video-slider .slick-list {
-  max-width: 746px;
-}
 @media (max-width: 1399.98px) {
   .client-testimonials .video-slider .slick-list {
     max-width: 95%;
@@ -16207,10 +16204,9 @@ ul {
   color: black;
   position: absolute;
   top: -41px;
-  inset-inline-end: 23px;
+  inset-inline-end: 18px;
 }
 .courses-slider .slick-list {
-  max-width: 746px;
   padding-bottom: 20px;
 }
 @media (max-width: 1399.98px) {
@@ -16219,6 +16215,7 @@ ul {
   }
 }
 .courses-slider .card {
+  margin: 0;
   box-shadow: 0px 10px 15px 0px rgba(211, 204, 204, 0.18);
 }
 

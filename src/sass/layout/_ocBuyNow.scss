@@ -38,6 +38,7 @@
                 .input-wrapper{
                     label{
                         margin-bottom: 6px;
+                        font-size: 16px;
                     }
                     &.pay-by-card{
                         span{
@@ -166,9 +167,13 @@
                     }
                     .declaration{
                         .heading{
+                            font-size: 18px;
                             margin-bottom: 4px;
                             font-weight: 500;
                             color: $dark;
+                            @include media-breakpoint-down(lg){
+                                font-size: 16px;
+                            }
                         }
                         .p{
                             font-size: 16px;
@@ -182,6 +187,9 @@
                                 margin-bottom: 14px;
                             }
                         }
+                    }
+                    .policy-check{
+                        margin: 32px 0;
                     }
                 }
                 .sponsored-students{
@@ -274,6 +282,7 @@
         height: 24px;
         border-radius: 4px;
         position: relative;
+        border: 2px solid $orange;
 
         &::after {
             content: "";
@@ -282,8 +291,8 @@
             border: solid $white;
             border-width: 0 2px 2px 0;
             position: absolute;
-            top: 4px;
-            inset-inline-start: 9px;
+            top: 2px;
+            inset-inline-start: 8px;
             transform: rotate(45deg);
             display: none; // Hidden by default
         }

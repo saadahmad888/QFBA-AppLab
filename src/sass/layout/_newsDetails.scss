@@ -116,13 +116,13 @@
         }
         .news-items{
             display: flex;
-            gap: 19px;
+            gap: 28px;
             flex-wrap: wrap;
             .news-item{
-                max-width: 457px;
+                max-width: 461px;
                 max-height: 474px;
                 .news{
-                    min-width: 457px;
+                    min-width: 461px;
                     min-height: 474px;
                 }
             }

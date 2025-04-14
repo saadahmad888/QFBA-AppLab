@@ -265,6 +265,10 @@ ul{
     }
 }
 //training programs section
+.select2-checkbox{
+    position: relative;
+    accent-color: $gray;
+}
 .training-section{
     background-image: url("../../assets/images/counting-bg.png");
     background-repeat: no-repeat;
@@ -291,10 +295,10 @@ ul{
         margin-bottom: 32px;
         
         .name-input {
-            font-size: 16px !important;
-            font-weight: 500;
+            // font-size: 16px !important;
+            // font-weight: 500;
             .name-content{
-                height: 56px;
+                height: 60px;
                 display: flex;
                 // justify-content: center;
                 // align-items: center;
@@ -333,8 +337,10 @@ ul{
         }
         .search{
             width: 456px;
+            height: 60px;
             .name-input{
                 // padding: 10px 15px 10px 54px;
+                height: 60px;
                 padding-top: 10px;
                 padding-bottom: 10px;
                 padding-inline-start: 54px;
@@ -352,6 +358,7 @@ ul{
         .calendar{
             width: 288px;
             .name-input{
+                height: 60px;
                 padding-top: 10px;
                 padding-bottom: 10px;
                 padding-inline-start: 54px;
@@ -367,6 +374,7 @@ ul{
         }
         .frame{
             width: 233px;
+            height: 60px;
             .name-input{
                 appearance: none;
                 color: #888;
@@ -375,6 +383,7 @@ ul{
             }
         }
         .knowledge{
+            height: 60px;
             width: 241px;
             .name-input{
                 appearance: none;
@@ -382,8 +391,10 @@ ul{
                 background-color: rgba(239, 242, 255, 0.50) !important;
                 background: url('../../assets/images/arrow-down.svg') no-repeat right 24px center;
             }
+            
         }
         .language{
+            height: 60px;
             width: 189px;
             .name-input{
                 appearance: none;
@@ -656,6 +667,7 @@ ul{
 }
 
 .select2-container--default .select2-selection--single .select2-selection__placeholder {
+    font-family: 'Paralucent';
     font-size: 16px;
     font-weight: 500;
     color: $gray;
@@ -667,9 +679,13 @@ ul{
     border: none !important;
     // class="select2-search "
     .select2-search--inline{
+        font-family: 'Paralucent';
         display: flex;
+        font-size: 16px;
+        font-weight: 600;
         .select2-search__field{
             margin-top: 0;
+            height: 20px;
         }
     }
     .select2-container input[type="search"] {
@@ -699,20 +715,43 @@ ul{
     display: none; 
 }
 
-
-.calendar-container {
-	background: white;
+.calendar-wrapper{
+    background: white;
 	border-radius: 8px;
-	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-	width: 285px;
-	overflow: hidden;
+	// box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    width: 340px;
+    height: 350px;
+}
+.calendar-container {
+    margin-top: 23px;
+	width: 326px;
+    height: 325px;
+	overflow-y: auto;
 	font-size: 14px;
+    &::-webkit-scrollbar {
+        width: 6px;
+    }
+    &::-webkit-scrollbar-track {
+        background: transparent;
+    }
+    &::-webkit-scrollbar-thumb {
+        background-color: $primary; 
+        border-radius: 18px;
+        margin-inline-end: 10px;
+        min-height: 56px; 
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    &::-webkit-scrollbar-button {
+        display: none; 
+    }
 }
 .calendar-header {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
-	padding: 16px 16px 0 16px;
+	padding: 0 16px;
 }
 .calendar-body{
     padding: 0 8px 16px 8px;
@@ -724,14 +763,19 @@ ul{
     color: $primary;
 }
 #submit-button {
+    width: 142px;
+    height: 32px;
 	padding: 6px 28px;
 	font-size: 15px;
     font-weight: 500;
-	background-color: $grayLight;
+	background-color: #011B701A;
 	border: 1px solid $grayLight;
     color: $primary;
-	border-radius: 4px;
+	border-radius: 8px;
 	cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 	// &:hover {
 	// 	background-color: $primary;
 	// }
@@ -740,6 +784,9 @@ ul{
 	margin: 10px 0;
 }
 .year {
+    display: flex;
+    align-items: center;
+    height: 42px;
 	padding: 5px 8px;
 	cursor: pointer;
 	position: relative;
@@ -747,6 +794,24 @@ ul{
     border-bottom: 1px solid #BBBEC433;
     &:last-child{
         border-bottom: none;
+    }
+    &.active{
+        display: block;
+        height: auto;
+        padding: 0;
+        span{
+            padding: 0 8px;
+            display: flex;
+            align-items: center;
+            height: 42px;
+            width: 100%;
+            border-bottom: 1px solid #BBBEC433;
+        }
+    }
+    span{
+        font-size: 15px;
+        font-weight: 500;
+        color: $dark;
     }
 	// &:hover {
 	// 	background-color: $primary;
@@ -763,6 +828,9 @@ ul{
 	text-align: center;
 	border-radius: 4px;
 	cursor: pointer;
+    color: $gray;
+    font-size: 15px;
+    font-weight: 500;
 	// &:hover {
 	// 	background-color: $primary;
 	// }
@@ -774,9 +842,8 @@ ul{
 .year.active {
 	.month-section {
 		display: grid;
-		background: #f9f9f9;
-		padding: 5px;
-		margin-top: 5px;
+		background: $white;
+		padding: 8px;
         color: $gray;
 		// border: 1px solid #ccc;
 		border-radius: 4px;

@@ -205,6 +205,9 @@
             width: 100%;
             max-width: 100%;
         }
+        .para-content{
+            min-height: 196px;
+        }
         // @include media-breakpoint-down(xl){
         //     max-width: 100%;
         // }

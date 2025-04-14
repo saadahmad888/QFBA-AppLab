@@ -140,6 +140,7 @@
 
     .bulb-icon {
         transition: opacity 800ms linear;
+        background: linear-gradient(180deg, rgba(229.49, 229.49, 229.49, 0.32) 0%, rgba(189.96, 189.96, 189.96, 0.32) 100%)
     }
 
     .card-details {
@@ -185,7 +186,12 @@
 
     &:hover {
         .bulb-icon {
-            opacity: 0;
+            // opacity: 0;
+            svg{
+                path{
+                    fill: $orange;
+                }
+            }
         }
 
         .card-details {

@@ -1,0 +1,525 @@
+doctype html
+html(lang="en")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        link(rel="preconnect", href="https://fonts.googleapis.com")
+        link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin)
+        link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        
+        noscript
+            link(rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap")
+
+        link(rel="stylesheet", href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        //- link(rel="stylesheet", href="assets/css/app.min.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        noscript
+            link(rel="stylesheet", href="assets/_css/app.css")
+            //- link(rel="stylesheet", href="assets/css/app.min.css")
+        title QFBA | NU Student Life
+    body
+        include ../partials/_header
+        .main 
+            .container
+                .bread-crumb
+                    ul 
+                        li.enable 
+                            a(href="/") 
+                                img.img-fluid(src="assets/images/home-icon.svg", alt="home")
+                                |Home
+                            li.disable  
+                                | | Northumbria university               
+                            li.existing-page  
+                                | | Student life
+            .student-life
+                .slider-student-life.bg-black
+                    img.left-bg.img-fluid(src="/assets/images/counting-bg.png", alt="bg lines")
+                    .container
+                        .child-student-life
+                            h2.h2.fs-white Student Life
+                            p.p Lorem ipsum dolor sit amet consectetur. Ullamcorper sed dolor in viverra faucibus. Volutpat massa adipiscing vitae mauris purus senectus facilisi magna egestas. Pellentesque quam urna aliquam senectus fusce iaculis felis.
+                            .sl-slider-box
+                                .sl-slider
+                                    .sl-slide
+                                        img.img-fluid(src="assets/images/student-life-slider1.png", alt="student life")
+                                    .sl-slide
+                                        img.img-fluid(src="assets/images/student-life-slider2.png", alt="student life")
+                                    .sl-slide
+                                        img.img-fluid(src="assets/images/student-life-slider3.png", alt="student life")
+                                    .sl-slide
+                                        img.img-fluid(src="assets/images/student-life-slider4.png", alt="student life")
+                                    .sl-slide
+                                        img.img-fluid(src="assets/images/student-life-slider2.png", alt="student life")
+                            a.sl-top-btn(href="javascript:")
+                    include ../partials/_stickyHeader
+                .student-life-tabs
+                    .container
+                        .sl-tabs-wrap
+                            nav
+                                .nav.nav-tabs#sl-tabs(role="tablist")
+                                    a.nav-link.active(id="sl-tab1" data-bs-toggle="tab" href="#sl-tab1-content" role="tab" aria-controls="sl-tab1-content" aria-selected="true") Our Campus and Facilities
+                                    a.nav-link(id="sl-tab2" data-bs-toggle="tab" href="#sl-tab2-content" role="tab" aria-controls="sl-tab2-content" aria-selected="false") Internship Opportunities
+                                    a.nav-link(id="sl-tab3" data-bs-toggle="tab" href="#sl-tab3-content" role="tab" aria-controls="sl-tab3-content" aria-selected="false") Educate a Student
+                                    a.nav-link(id="sl-tab4" data-bs-toggle="tab" href="#sl-tab4-content" role="tab" aria-controls="sl-tab4-content" aria-selected="false") Our Alumni
+                                    a.nav-link(id="sl-tab5" data-bs-toggle="tab" href="#sl-tab5-content" role="tab" aria-controls="sl-tab5-content" aria-selected="false") Student Club
+                                    a.nav-link(id="sl-tab6" data-bs-toggle="tab" href="#sl-tab6-content" role="tab" aria-controls="sl-tab6-content" aria-selected="false") Student Activities
+                                .tab-content#sl-tabContent
+                                    .tab-pane.fade.active.show(id="sl-tab1-content" role="tabpanel" aria-labelledby="sl-tab1")
+                                        .campus-facilitites
+                                            h2.h2 Our Campus
+                                            p.p.light QFBA-NU has an entertainment friendly student lounge. Here, you may work in the meeting room or mini library while enjoying a cup of coffee, or challenge your friends to a game of fooseball, table tennis, billiards, or board games. QFBA-NU offers you with an excellent set of facilities, such as Bloomberg lab, study rooms, coffee machines, vending machines, and prayer rooms.
+                                            p.p.light Our professors are always ready to answer students' inquiries, you may also request an office hour with your preferred professor for any assistance.<br> Students can access the NU e-library services, a search tool with over 700,00 e-books and 50,000 articles to support your ace your assessments! The e-library helps you improve your academic abilities with utilizing your skills with it’s training sites like Skills Plus. Browse the Graduates Future site, for guidance on preparing your CV to land to your ideal job. In addition, our career advisors can facilitate to explore your career and work options. <br> In addition to having the option to apply for a variety of careers, you will also receive guidance on whether you want to pursue a postgraduate study.
+                                            .campus-ex-grid
+                                                .campus-ex-grid-item.active
+                                                    img.img-fluid(src="assets/images/sl-campus-grid1.png", alt="student life" data-index="0" style="grid-column: span 4;")
+                                                .campus-ex-grid-item
+                                                    img.img-fluid(src="assets/images/sl-campus-grid2.png", alt="student life" data-index="1" style="grid-column: span 2;")
+                                                .campus-ex-grid-item
+                                                    img.img-fluid(src="assets/images/sl-campus-grid1.png", alt="student life" data-index="2" style="grid-column: span 2;")
+                                                .campus-ex-grid-item
+                                                    img.img-fluid(src="assets/images/sl-campus-grid2.png", alt="student life" data-index="3" style="grid-column: span 2;")
+                                            h2.h2 Our Facilities
+                                            p.p.light Our Facilities QFBA-NU has an entertainment friendly student lounge. Here, you may work in the meeting room or mini library while enjoying a cup of coffee, or challenge your friends to a game of fooseball, table tennis, billiards, or board games. QFBA-NU offers you with an excellent set of facilities, such as Bloomberg lab, study rooms, coffee machines, vending machines, and prayer rooms. <br>Our professors are always ready to answer students' inquiries, you may also request an office hour with your preferred professor for any assistance. <br>Students can access the NU e-library services, a search tool with over 700,00 e-books and 50,000 articles to support your ace your assessments! The e-library helps you improve your academic abilities with utilizing your skills with it’s training sites like Skills Plus. Browse the Graduates Future site, for guidance on preparing your CV to land to your ideal job. In addition, our career advisors can facilitate to explore your career and work options. <br>In addition to having the option to apply for a variety of careers, you will also receive guidance on whether you want to pursue a postgraduate study.
+                                            .facilities-grid 
+                                                .row
+                                                    .col-md-3
+                                                        .facilities-grid-item.bg-black
+                                                            img.img-fluid(src="assets/images/sl-facility-img1.png", alt="student life")
+                                                            h4.fs-white Plasma TVs and Smart boards.
+                                                            p.p.fs-white Enhance learning with Plasma TVs and Smart Boards, offering interactive and engaging classroom experiences
+                                                    .col-md-3
+                                                        .facilities-grid-item.bg-black
+                                                            img.img-fluid(src="assets/images/sl-facility-img2.png", alt="student life")
+                                                            h4.fs-white Seamless wireless access for everyone.
+                                                            p.p.fs-white "Enjoy seamless wireless access, ensuring connectivity for all.
+                                                    .col-md-3 
+                                                        .facilities-grid-item.bg-black
+                                                            img.img-fluid(src="assets/images/sl-facility-img3.png", alt="student life")
+                                                            h4.fs-white Parking available for visitors and participants
+                                                            p.p.fs-white Convenient parking available for both visitors and participants.
+                                                    .col-md-3
+                                                        .facilities-grid-item.bg-black
+                                                            img.img-fluid(src="assets/images/sl-facility-img4.png", alt="student life")
+                                                            h4.fs-white Pantry area offering coffee and snacks
+                                                            p.p.fs-white Relax and recharge in the pantry area with coffee and snacks.
+                                    .tab-pane.fade(id="sl-tab2-content" role="tabpanel" aria-labelledby="sl-tab2")
+                                        .internship-opportunities
+                                            .heading-btn
+                                                h2.h2 Available Internships
+                                                a.dark-btn(href="javascript:")
+                                                    img(src="assets/images/file-upload-icon.png")
+                                                    |Upload CV
+                                            p.p.light Internships opportunities will offer hands-on experience, industry exposure, and skill development, helping students bridge the gap between academics and careers. At QFBA-Northumbria University, we encourage students to pursue internships to enhance their employability and professional growth.
+                                            .filters
+                                                .name-input.search
+                                                    .name-input-wrapper.position-relative
+                                                        .name-content
+                                                            .name-icon.filters-icon
+                                                                img(src="assets/images/search-icon.svg", alt="search")
+                                                            input.name-input.mb-0(type="text" placeholder="Searching for courses you are looking for !")
+                                                .name-input
+                                                    .name-input-wrapper.position-relative
+                                                        .name-content.input-select2.md.certificate-wrapper
+                                                            .select2-arrow.d-flex.align-items-center
+                                                                img(src="assets/images/frame.svg", alt="frame")
+                                                                select#internship-type
+                                                                    option
+                                                                    option(value="all") All
+                                                                    option(value="certificate") Certificate
+                                                                    option(value="non-certificate") None - Certificate
+                                                                .arrow-icon
+                                                                    img(src="assets/images/arrow-down.svg", alt="down-arrow")
+
+                                                .name-input
+                                                    .name-input-wrapper.position-relative
+                                                        .name-content.input-select2.lg.knowledge-wrapper
+                                                            .d-flex.align-items-center.select2-arrow
+                                                                img(src="assets/images/knowledge.svg", alt="knowledge")
+                                                                select#knowledge-select
+                                                                    option
+                                                                    option(value="all") All
+                                                                    option(value="certificate") Business
+                                                                    option(value="non-certificate") Finance
+                                                                .arrow-icon
+                                                                    img(src="assets/images/arrow-down.svg", alt="down-arrow")
+                                        .io-rows
+                                            .row.align-items-stretch.mt-5
+                                                .col-md-5.d-flex.flex-column.justify-content-top
+                                                    .io-row-img
+                                                        img.img-fluid(src="assets/images/internship-opp-img.png", alt="internship opportunities")
+                                                .col-md-7.d-flex.flex-column.justify-content-center.rounded-4.p-5
+                                                    .io-row-content
+                                                        h3.h3 Corporate Finance
+                                                        p.p Join a dynamic internship program where you’ll have the opportunity to work directly with leading financial institutions. Gain invaluable hands-on experience in the world of corporate finance, from analyzing financial reports to working on real-world financial strategies. This immersive experience will allow you to sharpen your skills, learn from industry professionals, and get a deeper understanding of the financial industry. By the end of the program, you’ll be well-equipped with the knowledge and experience to kickstart your career in finance.
+                                                        a.dark-btn Apply Now
+                                            .row.align-items-stretch.mt-5.mb-5
+                                                .col-md-5.d-flex.flex-column.justify-content-top
+                                                    .io-row-img
+                                                        img.img-fluid(src="assets/images/internship-opp-img.png", alt="internship opportunities")
+                                                .col-md-7.d-flex.flex-column.justify-content-center.rounded-4.p-5
+                                                    .io-row-content
+                                                        h3.h3 Corporate Finance
+                                                        p.p Join a dynamic internship program where you’ll have the opportunity to work directly with leading financial institutions. Gain invaluable hands-on experience in the world of corporate finance, from analyzing financial reports to working on real-world financial strategies. This immersive experience will allow you to sharpen your skills, learn from industry professionals, and get a deeper understanding of the financial industry. By the end of the program, you’ll be well-equipped with the knowledge and experience to kickstart your career in finance.
+                                                        a.dark-btn Apply Now
+                                    .tab-pane.fade(id="sl-tab3-content" role="tabpanel" aria-labelledby="sl-tab3")
+                                        .educate-student
+                                            h2.h2 A Future Filled with Hope
+                                            p.p Join us in making a difference! "Educate a student" project in collaboration with Qatar Charity offers you the opportunity to support fellow classmates facing financial difficulties. Your donation, no matter the amount, can help ensure that every student has the chance to continue their education. Together, we can create a stronger, more supportive community. Donate today and be the reason someone thrives!
+                                            p.p We will have QC donation link (this is renewed every year) 
+                                            .donate-to-qatar-bar.bg-black
+                                                .row
+                                                    .col-6 
+                                                        .dtq-images 
+                                                            img(src="assets/images/qfba-logo.png", alt="QFBA")
+                                                            img(src="assets/images/qatar-charity-logo.png", alt="Qatar Charity")
+                                                    .col-6 
+                                                        .dtq-cta 
+                                                            h4.h4.fs-white Donate to Qatar Charity
+                                                            a.secondary-btn.next-btn(href="#")
+                                                                |Qatar Charity
+                                                                img(src="assets/images/arrow-right.svg", alt="arrow right")
+                                    .tab-pane.fade(id="sl-tab4-content" role="tabpanel" aria-labelledby="sl-tab4")
+                                        .our-alumni
+                                            .alumni-grades
+                                                .row 
+                                                    .col-7
+                                                        h2.h2 Alumni
+                                                        p.p Lorem ipsum dolor sit amet consectetur. At sit magna libero sapien. Luctus quam dictumst eu vel tincidunt gravida vitae at adipiscing. Purus ut dignissim natoque massa vulputate sapien enim. Arcu neque netus integer turpis. Facilisis nunc nunc enim et mauris sit neque vulputate. Imperdiet mauris sit nunc nullam commodo scelerisque vitae proin fames.
+                                                    .col-5
+                                                        .ag-scores 
+                                                            .ag-scorebox
+                                                                p.p
+                                                                    strong 120+
+                                                                        small Graduation Programs
+                                                            .ag-scorebox
+                                                                p.p
+                                                                    strong 3342+
+                                                                        small Alumni till date
+                                                            .ag-scorebox
+                                                                p.p
+                                                                    strong 05+
+                                                                        small Degree Programs
+                                                            .ag-scorebox
+                                                                p.p
+                                                                    strong 25
+                                                                        small Employement Opportunities
+                                            .alumni-gallary.bg-black
+                                                .board
+                                                    .container
+                                                        .boar-wrapper
+                                                            .member-wrapper
+                                                                .member
+                                                                    .member-img
+                                                                        img.img-fluid(src='assets/images/alumni-gallary1.png' alt='alumni')
+                                                                .member
+                                                                    .member-img
+                                                                        img.img-fluid(src='assets/images/alumni-gallary2.png' alt='alumni')
+                                                                .member
+                                                                    .member-img
+                                                                        img.img-fluid(src='assets/images/alumni-gallary3.png' alt='alumni')
+                                                                .member
+                                                                    .member-img
+                                                                        img.img-fluid(src='assets/images/alumni-gallary4.png' alt='alumni')
+                                                            .member.main-member
+                                                                .main-member-img
+                                                                    img.img-fluid(src='assets/images/alumni-gallary5.png' alt='alumni')
+                                                            .member-wrapper
+                                                                .member
+                                                                    .member-img
+                                                                        img.img-fluid(src='assets/images/alumni-gallary6.png' alt='alumni')
+                                                                .member
+                                                                    .member-img
+                                                                        img.img-fluid(src='assets/images/alumni-gallary7.png' alt='alumni')
+                                                                .member
+                                                                    .member-img
+                                                                        img.img-fluid(src='assets/images/alumni-gallary8.png' alt='alumni')
+                                                                .member
+                                                                    .member-img
+                                                                        img.img-fluid(src='assets/images/alumni-gallary9.png' alt='alumni')
+                                            .stay-connected-form 
+                                                .cp-form 
+                                                    .form-info 
+                                                        h6.h6 Stay connected
+                                                        p.p Fill this Alumni form and get connected with the QFBA Alumni forum
+                                                    form#multiStepForm
+                                                        .form-step.active
+                                                            .inputs-wrapper
+                                                                .input-wrapper
+                                                                    label(for="company-name") Full Name
+                                                                        span *
+                                                                    input.form-control(type="text" id="Enter your Name Here" placeholder="Enter here")
+                                                                .input-wrapper
+                                                                    label(for="w-email") Email  
+                                                                        span *
+                                                                    input.form-control(type="email" id="w-email" placeholder="Enter your Email here")
+                                                            .inputs-wrapper
+                                                                .input-wrapper
+                                                                    label(for="work-phone") Mobile Number
+                                                                        span *
+                                                                    input.form-control(type="text" id="mobile-phone" placeholder="Eg: 983898989")
+                                                                .input-wrapper
+                                                                    label(for="name") Degree
+                                                                        span *
+                                                                    select.form-select(aria-label='Select')
+                                                                        option(selected='') Select option
+                                                                        option(value='BSCS') BSCS
+                                                                        option(value='BSCS') BSCS
+                                                                        option(value='BSCS') BSCS
+                                                            .inputs-wrapper
+                                                                .input-wrapper
+                                                                    label(for="name") Class of Graduation
+                                                                        span *
+                                                                    select.form-select(aria-label='Select')
+                                                                        option(selected='') Select option
+                                                                        option(value='BSCS') BSCS
+                                                                        option(value='BSCS') BSCS
+                                                                        option(value='BSCS') BSCS
+                                                                .input-wrapper
+                                                                    label(for="name") Employement Status
+                                                                        span *
+                                                                    select.form-select(aria-label='Select')
+                                                                        option(selected='') Select option
+                                                                        option(value='BSCS') BSCS
+                                                                        option(value='BSCS') BSCS
+                                                                        option(value='BSCS') BSCS
+                                                            .inputs-wrapper
+                                                                .input-wrapper
+                                                                    label(for="name") Employer Name
+                                                                        span *
+                                                                    select.form-select(aria-label='Select')
+                                                                        option(selected='') Select option
+                                                                        option(value='BSCS') BSCS
+                                                                        option(value='BSCS') BSCS
+                                                                        option(value='BSCS') BSCS
+                                                                .input-wrapper
+                                                                    label(for="name") Type
+                                                                        span *
+                                                                    select.form-select(aria-label='Select')
+                                                                        option(selected='') Select option
+                                                                        option(value='BSCS') BSCS
+                                                                        option(value='BSCS') BSCS
+                                                                        option(value='BSCS') BSCS
+                                                            .inputs-wrapper
+                                                                .input-wrapper
+                                                                    label(for="name") What career services are you interested in?
+                                                                        span *
+                                                                    select.form-select(aria-label='Select')
+                                                                        option(selected='') Select option
+                                                                        option(value='BSCS') BSCS
+                                                                        option(value='BSCS') BSCS
+                                                                        option(value='BSCS') BSCS
+                                                                .input-wrapper
+                                                                    label(for="name") What career topics are you interested in?
+                                                                        span *
+                                                                    select.form-select(aria-label='Select')
+                                                                        option(selected='') Select option
+                                                                        option(value='BSCS') BSCS
+                                                                        option(value='BSCS') BSCS
+                                                                        option(value='BSCS') BSCS
+                                                            .input-wrapper.Comments 
+                                                                label(for="Comments") Additional Comments
+                                                                    span *
+                                                                textarea.form-control(type="text" id="Comments" placeholder="Write your comment" rows="4" cols="50")
+
+                                                            .d-flex.align-items-center
+                                                                button.dark-btn(type="button") 
+                                                                    |Stay Connected 
+                                                                    img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                                    .tab-pane.fade(id="sl-tab5-content" role="tabpanel" aria-labelledby="sl-tab5")
+                                        .student-club
+                                            .sc-rows
+                                                .row.align-items-stretch
+                                                    .col-md-7.d-flex.flex-column.justify-content-center.rounded-4
+                                                        .sc-row-content
+                                                            h2.h2 Student Club
+                                                            p.p At QFBA, our student clubs are where passion meets purpose! Whether you’re into tech, arts, business, or social impact, there’s a club for every interest. These dynamic groups bring together like-minded students to collaborate, innovate, and make a real difference. From hackathons to creative workshops, leadership opportunities to community outreach – being part of a student club means shaping your experience and leaving a lasting impact. Get involved, make new friends, and unlock your potential with the vibrant community of student clubs at QFBA!
+                                                            p.p It’s more than just extracurricular – it’s where you can turn ideas into action and build memories that last a lifetime. With countless opportunities to get involved, QFBA’s student clubs empower you to make your mark, develop your leadership abilities, and build connections that will support you long after you graduate. Join the movement and become part of something bigger!
+                                                    .col-md-5.d-flex.flex-column.justify-content-center
+                                                        .sc-row-vid
+                                                            video(src="assets/videos/about-us.mp4" controls autoplay)
+                                                .row.align-items-stretch.pedal-club
+                                                    .col-md-6.d-flex.flex-column.justify-content-center.rounded-4
+                                                        .sc-row-img
+                                                            img.img-fluid(src="assets/images/student_club_pedal_img.png", alt="student club")
+                                                    .col-md-6.d-flex.flex-column.justify-content-center.rounded-4.p-custom
+                                                        .sc-row-content
+                                                            h3.h3 Padel Club
+                                                            p.p This club offers a range of opportunities, support, and resources to allow for an inclusive and sociable sporting community. The club will make sure to make it a fun, competitive and enjoyable experience for those sharing the passion for padel.
+                                                            .d-flex
+                                                                a.dark-btn.d-inline(href="#") View More
+                                                                a.dark-btn(href="#") Register
+                                                .row.align-items-stretch.pedal-club
+                                                    .col-md-6.d-flex.flex-column.justify-content-center.rounded-4
+                                                        .sc-row-img
+                                                            img.img-fluid(src="assets/images/student_club_pedal_img.png", alt="student club")
+                                                    .col-md-6.d-flex.flex-column.justify-content-center.rounded-4.p-custom
+                                                        .sc-row-content
+                                                            h3.h3 Padel Club
+                                                            p.p This club offers a range of opportunities, support, and resources to allow for an inclusive and sociable sporting community. The club will make sure to make it a fun, competitive and enjoyable experience for those sharing the passion for padel.
+                                                            .d-flex
+                                                                a.dark-btn.d-inline(href="#") View More
+                                                                a.dark-btn(href="#") Register
+                                                .row.align-items-stretch.pedal-club
+                                                    .col-md-6.d-flex.flex-column.justify-content-center.rounded-4
+                                                        .sc-row-img
+                                                            img.img-fluid(src="assets/images/student_club_pedal_img.png", alt="student club")
+                                                    .col-md-6.d-flex.flex-column.justify-content-center.rounded-4.p-custom
+                                                        .sc-row-content
+                                                            h3.h3 Padel Club
+                                                            p.p This club offers a range of opportunities, support, and resources to allow for an inclusive and sociable sporting community. The club will make sure to make it a fun, competitive and enjoyable experience for those sharing the passion for padel.
+                                                            .d-flex
+                                                                a.dark-btn.d-inline(href="#") View More
+                                                                a.dark-btn(href="#") Register
+                                                .row.align-items-stretch.pedal-club
+                                                    .col-md-6.d-flex.flex-column.justify-content-center.rounded-4
+                                                        .sc-row-img
+                                                            img.img-fluid(src="assets/images/student_club_pedal_img.png", alt="student club")
+                                                    .col-md-6.d-flex.flex-column.justify-content-center.rounded-4.p-custom
+                                                        .sc-row-content
+                                                            h3.h3 Padel Club
+                                                            p.p This club offers a range of opportunities, support, and resources to allow for an inclusive and sociable sporting community. The club will make sure to make it a fun, competitive and enjoyable experience for those sharing the passion for padel.
+                                                            .d-flex
+                                                                a.dark-btn.d-inline(href="#") View More
+                                                                a.dark-btn(href="#") Register
+                                    .tab-pane.fade(id="sl-tab6-content" role="tabpanel" aria-labelledby="sl-tab6")
+                                        .student-activity
+                                            .sa-rows
+                                                .row.align-items-stretch
+                                                    .col-md-6.d-flex.flex-column.rounded-4.sa-custom-rp
+                                                        .sa-row-content
+                                                            h2.h2 Student Activities
+                                                            p.p At QFBA-NU, we understand that choosing the right career and landing a job after graduation is a major concern for graduates everywhere. We live to the promise of helping you, our alumni and students alike, in resourceful ways to support you in achieving this goal. Thanks to our team’s expertise and strong local linkswith the financial industry that we have built over a decade!
+                                                    .col-md-6.d-flex.flex-column.justify-content-top
+                                                        .sa-row-vid
+                                                            video(src="assets/videos/about-us.mp4" controls autoplay)
+                                                .row.align-items-stretch.sa-shuffle
+                                                    .col-md-7.d-flex.flex-column.justify-content-center.rounded-4.p-custom
+                                                        .sa-row-content
+                                                            h3.h3 Academic Support
+                                                            p.p You will also have access to the Study Skills Website, which has a wide range of online learning resources designed to support your study and assist you in becoming a successful and independent scholar. The website contains guidelines, pre-recorded seminars, and interactive tutorials on a variety of themes, such as study skills, research skills, academic integrity, critical thinking, numeracy, etc.
+                                                            p.p We feel overjoyed supporting our students achieve more than they think they are capable of. As a student at QFBA-NU, you can benefit from thediverseAcademic Support we offer throughout your academic journey, including one-on-one academic counselling, peer tutoring sessions, faculty office hours and academic workshops. The workshops cover different key topics to meet students’ needs such as study skills, academic writing skills, navigating blackboard, navigating the e-library and avoiding plagiarism.
+                                                    .col-md-5.d-flex.flex-column.justify-content-center.rounded-4
+                                                        .sa-row-img.img-cs-right
+                                                            .position-relative.image-hover-wrapper.w-100
+                                                                img.img-fluid.default-img(src="assets/images/student_activities_shuffle_img.png", alt="student life")
+                                                                img.img-fluid.hover-img.position-absolute(src="assets/images/student_activities_shuffle_img.png", alt="student life")
+                                                .row.align-items-stretch.sa-shuffle
+                                                    h3.h3 Financial Support
+                                                    .col-md-5.d-flex.flex-column.justify-content-start.rounded-4
+                                                        .sa-row-img.img-cs-left
+                                                            .position-relative.image-hover-wrapper.w-100
+                                                                img.img-fluid.default-img(src="assets/images/student_activities_shuffle_img.png", alt="student life")
+                                                                img.img-fluid.hover-img.position-absolute(src="assets/images/student_activities_shuffle_img.png", alt="student life")                                                                
+                                                    .col-md-7.d-flex.flex-column.justify-content-center.rounded-4.p-custom
+                                                        .sa-row-content
+                                                            p.p You will also have access to the Study Skills Website, which has a wide range of online learning resources designed to support your study and assist you in becoming a successful and independent scholar. The website contains guidelines, pre-recorded seminars, and interactive tutorials on a variety of themes, such as study skills, research skills, academic integrity, critical thinking, numeracy, etc.
+                                                            p.p We feel overjoyed supporting our students achieve more than they think they are capable of. As a student at QFBA-NU, you can benefit from thediverseAcademic Support we offer throughout your academic journey, including one-on-one academic counselling, peer tutoring sessions, faculty office hours and academic workshops. The workshops cover different key topics to meet students’ needs such as study skills, academic writing skills, navigating blackboard, navigating the e-library and avoiding plagiarism.
+                                                .row.align-items-stretch.sa-shuffle
+                                                    .col-md-7.d-flex.flex-column.justify-content-center.rounded-4
+                                                        .sa-row-content
+                                                            h3.h3 Career Support
+                                                            p.p You will also have access to the Study Skills Website, which has a wide range of online learning resources designed to support your study and assist you in becoming a successful and independent scholar. The website contains guidelines, pre-recorded seminars, and interactive tutorials on a variety of themes, such as study skills, research skills, academic integrity, critical thinking, numeracy, etc.
+                                                            p.p We feel overjoyed supporting our students achieve more than they think they are capable of. As a student at QFBA-NU, you can benefit from thediverseAcademic Support we offer throughout your academic journey, including one-on-one academic counselling, peer tutoring sessions, faculty office hours and academic workshops. The workshops cover different key topics to meet students’ needs such as study skills, academic writing skills, navigating blackboard, navigating the e-library and avoiding plagiarism.
+                                                    .col-md-5.d-flex.flex-column.justify-content-center.rounded-4
+                                                        .sa-row-img.img-cs-right
+                                                            .position-relative.image-hover-wrapper.w-100
+                                                                img.img-fluid.default-img(src="assets/images/student_activities_shuffle_img.png", alt="student life")
+                                                                img.img-fluid.hover-img.position-absolute(src="assets/images/student_activities_shuffle_img.png", alt="student life")                                                                
+                                                .row.align-items-stretch.sa-shuffle
+                                                    h3.h3 Academic Support
+                                                    .col-md-5.d-flex.flex-column.justify-content-center.rounded-4
+                                                        .sa-row-img.img-cs-left.last
+                                                            .position-relative.image-hover-wrapper.w-100
+                                                                img.img-fluid.default-img(src="assets/images/student_activities_shuffle_img.png", alt="student life")
+                                                                img.img-fluid.hover-img.position-absolute(src="assets/images/student_activities_shuffle_img.png", alt="student life")                                                                
+                                                    .col-md-7.d-flex.flex-column.justify-content-center.rounded-4.p-custom
+                                                        .sa-row-content
+                                                            p.p You will also have access to the Study Skills Website, which has a wide range of online learning resources designed to support your study and assist you in becoming a successful and independent scholar. The website contains guidelines, pre-recorded seminars, and interactive tutorials on a variety of themes, such as study skills, research skills, academic integrity, critical thinking, numeracy, etc.
+                                                            p.p We feel overjoyed supporting our students achieve more than they think they are capable of. As a student at QFBA-NU, you can benefit from thediverseAcademic Support we offer throughout your academic journey, including one-on-one academic counselling, peer tutoring sessions, faculty office hours and academic workshops. The workshops cover different key topics to meet students’ needs such as study skills, academic writing skills, navigating blackboard, navigating the e-library and avoiding plagiarism.
+                                        .sa-upcoming-events
+                                            h2.h2 Upcoming Events
+                                            .sa-upcoming-events-items
+                                                .sa-events-item 
+                                                    img.events(src="assets/images/sa-upcoming-events.png", alt="events")
+                                                    .events-time 
+                                                        img.img-fluid(src="assets/images/news-time.svg", alt="events-time")
+                                                        h6.mb-0 
+                                                            | 07 Oct 2024,
+                                                    .events-detail 
+                                                        h5 Northern Accelerator recognised as Place-based Knowledge Exchange Initiative 
+                                                        p Having transformed research commercialisation across the North East and now grown to a collaboration of six universities,
+                                                        .d-flex.align-items-center
+                                                            a.dark-btn.d-inline(href="#")
+                                                                img.img-fluid(src="assets/images/hand-icon-sa.png", alt="attend-now")
+                                                                |Attend now
+                                                            a.dark-btn(href="#") 
+                                                                img.img-fluid(src="assets/images/book-icon-sa.png", alt="read-more")
+                                                                |Read more
+                                                .sa-events-item 
+                                                    img.events(src="assets/images/sa-upcoming-events.png", alt="events")
+                                                    .events-time 
+                                                        img.img-fluid(src="assets/images/news-time.svg", alt="events-time")
+                                                        h6.mb-0 
+                                                            | 07 Oct 2024,
+                                                    .events-detail 
+                                                        h5 Northern Accelerator recognised as Place-based Knowledge Exchange Initiative 
+                                                        p Having transformed research commercialisation across the North East and now grown to a collaboration of six universities,
+                                                        .d-flex.align-items-center
+                                                            a.dark-btn.d-inline(href="#")
+                                                                img.img-fluid(src="assets/images/hand-icon-sa.png", alt="attend-now")
+                                                                |Attend now
+                                                            a.dark-btn(href="#") 
+                                                                img.img-fluid(src="assets/images/book-icon-sa.png", alt="read-more")
+                                                                |Read more
+                                                .sa-events-item 
+                                                    img.events(src="assets/images/sa-upcoming-events.png", alt="events")
+                                                    .events-time 
+                                                        img.img-fluid(src="assets/images/news-time.svg", alt="events-time")
+                                                        h6.mb-0 
+                                                            | 07 Oct 2024,
+                                                    .events-detail 
+                                                        h5 Northern Accelerator recognised as Place-based Knowledge Exchange Initiative 
+                                                        p Having transformed research commercialisation across the North East and now grown to a collaboration of six universities,
+                                                        .d-flex.align-items-center
+                                                            a.dark-btn.d-inline(href="#")
+                                                                img.img-fluid(src="assets/images/hand-icon-sa.png", alt="attend-now")
+                                                                |Attend now
+                                                            a.dark-btn(href="#") 
+                                                                img.img-fluid(src="assets/images/book-icon-sa.png", alt="read-more")
+                                                                |Read more
+
+                                                
+        
+        
+        
+        
+        
+        include ../partials/_footer
+        script(src='assets/js/vendor/jquery-3.6.3.min.js')
+
+        script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')
+        script(src='https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js')
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
+        script(src='assets/js/header.js')
+        script(src='assets/js/stickyHeader.js')
+        script(src='assets/js/nuStudentLife.js')
+        script(type="importmap" defer).
+            {
+                "imports": {
+                    "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+                    "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+                }
+            }
+        script(type="module" defer).
+            import * as bootstrap from 'bootstrap'
+            new bootstrap.Popover(document.getElementById('popoverButton'))
+
+        script.
+            $(function(){
+                $('[data-bs-toggle="tooltip"]').tooltip();
+            })

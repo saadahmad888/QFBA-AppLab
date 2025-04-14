@@ -36,24 +36,62 @@ html(lang="en")
                             li.existing-page  
                                 | | BSc (Hons) Finance and Investment Management 
                 section
-                    .academic-details 
-                        .container
-                            .academic-content-wrapper 
-                                .academic-content
-                                    h3.h3.fs-dark Bachelor Of Finance
-                                    h4.h4 Head of Academic Programmes
-                                    p.p The core focus of our teaching is about preparing you for employment. Key modules include Careers in Accounting, Economics and Finance, and Professional Practice in Accounting, Economics and Finance – both designed to build practical knowledge of working in the industry.
-                                    p.p And you won’t just be learning about investing in the classroom.You’ll also be putting your skills into practice in our on-site trading room, complete with industry-standard professional Bloomberg terminals that reflect live, real-life market developments.
-                                    
-                                .academic-img 
-                                    img(src='assets/images/faculty1.png' alt='faculty')
-                            .position-relative 
-                                include ../partials/_stickyHeader
+                    .academic-details
+                        .ac-top-sec
+                            .container
+                                .academic-content-wrapper 
+                                    .academic-content
+                                        h2.h2 Bachelor Of Finance
+                                        p.p The core focus of our teaching is about preparing you for employment. Key modules include Careers in Accounting, Economics and Finance, and Professional Practice in Accounting, Economics and Finance – both designed to build practical knowledge of working in the industry.
+                                        p.p And you won’t just be learning about investing in the classroom.You’ll also be putting your skills into practice in our on-site trading room, complete with industry-standard professional Bloomberg terminals that reflect live, real-life market developments.
+                                        
+                                    .academic-img 
+                                        img(src='assets/images/nu-academic-detail-header-img.png' alt='Bachelor Of Finance')
+                                .position-relative 
+                                    include ../partials/_stickyHeader
+                            img.right-bg.img-fluid(src='assets/images/counting-bg.png' alt='Lines-BG')
+                        .bof-bar
+                            .container
+                                .bof-bar-wrapper
+                                    .bof-bar-leftside
+                                        .bof-text-icon
+                                            .icon-wrapper
+                                                img(src='assets/images/bof-early-cicon.png' alt='bof-icon')
+                                            .icon-text
+                                                h3.h3 Early Registrations January 2025
+                                                .vert-slide 11 days left
+                                        .bof-text-icon
+                                            .icon-wrapper
+                                                img(src='assets/images/bof-enroll-icon.png' alt='bof-icon')
+                                            .icon-text
+                                                h3.h3 Enrollment Start 2nd January 2025
+                                    .bof-bar-rightside
+                                        .bof-text-icon
+                                            .icon-wrapper
+                                                img(src='assets/images/bof-enroll-icon.png' alt='bof-icon')
+                                            .icon-text
+                                                h3.h3 Enrollment End 2nd January 2025
+                                        a.secondary-btn(href="#") Start Application
+                                            img(src="assets/images/subscribe-arrow.svg")
+                        .bof-modules
+                            .bof-modules-wrapper
+                                .bof-modules-imgbox
+                                    .position-relative.image-hover-wrapper.w-100
+                                        img.img-fluid.default-img(src="assets/images/student_activities_shuffle_img.png", alt="student life")
+                                        img.img-fluid.hover-img.position-absolute(src="assets/images/student_activities_shuffle_img.png", alt="student life")                                    
+                                .bof-modules-tabs
+                                    .bof-tabs-wrapper 
+                                        nav 
+                                            .nav.nav-tabs#bof-tabs(role="tablist")
+                                                a.nav-link.active(id="sl-tab1" data-bs-toggle="tab" href="#bof-tab1-content" role="tab" aria-controls="bof-tab1-content" aria-selected="true") Year 1
+                                                a.nav-link(id="sl-tab2" data-bs-toggle="tab" href="#bof-tab2-content" role="tab" aria-controls="bof-tab2-content" aria-selected="false") Year 2
+                                                a.nav-link(id="sl-tab3" data-bs-toggle="tab" href="#bof-tab3-content" role="tab" aria-controls="bof-tab3-content" aria-selected="false") Year 3
 
-                                            
-        include ../partials/_footer
-        script(src='assets/js/vendor/jquery-3.6.3.min.js')
-
+        
+        
+        
+        
+        
         script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
         script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')
         script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')

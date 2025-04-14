@@ -23297,7 +23297,7 @@ footer .footer-content .map-content .map {
   border-radius: 33px;
   max-width: 790px;
   height: 221px;
-  background: linear-gradient(90deg, rgba(187, 204, 249, 0) 0%, rgba(187, 204, 249, 0.5) 100%), url(<path-to-image>) lightgray -17.902px -206.126px/104.835% 272.249% no-repeat;
+  background: linear-gradient(90deg, rgba(187, 204, 249, 0) 0%, rgba(187, 204, 249, 0.5) 100%);
 }
 footer .footer-content .map-content .map iframe {
   border-radius: 20px;

@@ -19856,6 +19856,7 @@ table tbody td.not-available::after {
 }
 .oc-buy-now .register .registration-form .form-container .input-wrapper label {
   margin-bottom: 6px;
+  font-size: 16px;
 }
 .oc-buy-now .register .registration-form .form-container .input-wrapper.pay-by-card span {
   color: #2C2C2E;
@@ -19994,9 +19995,15 @@ table tbody td.not-available::after {
   }
 }
 .oc-buy-now .register .registration-form .form-container #step1 .declaration .heading {
+  font-size: 18px;
   margin-bottom: 4px;
   font-weight: 500;
   color: #091126;
+}
+@media (max-width: 991.98px) {
+  .oc-buy-now .register .registration-form .form-container #step1 .declaration .heading {
+    font-size: 16px;
+  }
 }
 .oc-buy-now .register .registration-form .form-container #step1 .declaration .p {
   font-size: 16px;
@@ -20013,6 +20020,9 @@ table tbody td.not-available::after {
   .oc-buy-now .register .registration-form .form-container #step1 .declaration .p {
     margin-bottom: 14px;
   }
+}
+.oc-buy-now .register .registration-form .form-container #step1 .policy-check {
+  margin: 32px 0;
 }
 .oc-buy-now .register .registration-form .form-container .sponsored-students {
   margin-bottom: 32px;
@@ -20100,6 +20110,7 @@ table tbody td.not-available::after {
   height: 24px;
   border-radius: 4px;
   position: relative;
+  border: 2px solid #F26522;
 }
 .custom-checkbox .checkmark::after {
   content: "";
@@ -20108,8 +20119,8 @@ table tbody td.not-available::after {
   border: solid #fff;
   border-width: 0 2px 2px 0;
   position: absolute;
-  top: 4px;
-  inset-inline-start: 9px;
+  top: 2px;
+  inset-inline-start: 8px;
   transform: rotate(45deg);
   display: none;
 }

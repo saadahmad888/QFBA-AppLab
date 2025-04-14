@@ -1,25 +1,25 @@
 document.addEventListener("DOMContentLoaded", function () {
-    const select = document.getElementById("sponsored");
-    const sponsorSelect = document.getElementById("sponsor-select");
-    const otherSponsor = document.getElementById("other-sponsor");
-    const noInput = document.getElementById("no-input");
+  const select = document.getElementById("sponsored");
+  const sponsorSelect = document.getElementById("sponsor-select");
+  const otherSponsor = document.getElementById("other-sponsor");
+  const noInput = document.getElementById("no-input");
 
-    select.addEventListener("change", function () {
-      if (this.value === "yes") {
-        sponsorSelect.classList.remove("d-none");
-        otherSponsor.classList.remove("d-none");
-        noInput.classList.add("d-none");
-      } else if (this.value === "no") {
-        sponsorSelect.classList.add("d-none");
-        otherSponsor.classList.add("d-none");
-        noInput.classList.remove("d-none");
-      } else {
-        sponsorSelect.classList.add("d-none");
-        otherSponsor.classList.add("d-none");
-        noInput.classList.add("d-none");
-      }
-    });
+  select.addEventListener("change", function () {
+    if (this.value === "yes") {
+      sponsorSelect.classList.remove("d-none");
+      otherSponsor.classList.remove("d-none");
+      noInput.classList.add("d-none");
+    } else if (this.value === "no") {
+      sponsorSelect.classList.add("d-none");
+      otherSponsor.classList.add("d-none");
+      noInput.classList.remove("d-none");
+    }
   });
+
+  // Auto trigger to reflect "No" as default
+  select.dispatchEvent(new Event('change'));
+});
+
 
 //select 2
 $(document).ready(function () {

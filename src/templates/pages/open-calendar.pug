@@ -54,8 +54,9 @@ html(lang="en")
                                             .content-wrapper
                                                 h5 
                                                     |Professional Banker Certificate by Chartered Banker Institute
-                                                p 
-                                                    |Earning the CMA not only signifies your dedication to professional development but also enhances your value within your current organization. Additionally, it serves as a pivotal factor in expanding your career potential. 
+                                                .discription
+                                                    p 
+                                                        |Earning the CMA not only signifies your dedication to professional development but also enhances your value within your current organization. Additionally, it serves as a pivotal factor in expanding your career potential. 
                                                 .date-and-time
                                                     .date-time-content
                                                         .date.d-flex.align-items-center.mb-2  
@@ -111,7 +112,7 @@ html(lang="en")
                                                     a(href="#").secondary-btn.secondary-btn-large
                                                         |Purchase 
                                     
-            section
+            section.training-section
                 .container 
                     .training-programs 
                         .training-heading 
@@ -135,16 +136,34 @@ html(lang="en")
                                             img(src="assets/images/blue-calendar.svg", alt="calendar")
                                         input.name-input.mb-0(type="text" placeholder="13 Nov 2024 to 16 Nov 2024" readonly)
                                         .dropdown-menu(data-bs-auto-close="false")
-                                            .calendar-container
-                                                .calendar-header
-                                                    span#current-year-month Select a Year 
-                                                        i.fa-solid.fa-calendar-days
-                                                    button#submit-button Submit
-                                                .calendar-body
-                                                    #year-section.year-section
-                                                    .year(data-year='2024') 2024
-                                                    .year(data-year='2025') 2025
-                                                    .year(data-year='2026') 2026
+                                            .calendar-wrapper
+                                                .calendar-container
+                                                    .calendar-header
+                                                        span#current-year-month Select a Year 
+                                                        svg(xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewbox='0 0 16 16' fill='none')
+                                                            path(d='M5.33594 1.33594V4.0026' stroke='black' stroke-linecap='round' stroke-linejoin='round')
+                                                            path(d='M10.6641 1.33594V4.0026' stroke='black' stroke-linecap='round' stroke-linejoin='round')
+                                                            path(d='M12.6667 2.66406H3.33333C2.59695 2.66406 2 3.26102 2 3.9974V13.3307C2 14.0671 2.59695 14.6641 3.33333 14.6641H12.6667C13.403 14.6641 14 14.0671 14 13.3307V3.9974C14 3.26102 13.403 2.66406 12.6667 2.66406Z' stroke='black' stroke-linecap='round' stroke-linejoin='round')
+                                                            path(d='M2 6.66406H14' stroke='black' stroke-linecap='round' stroke-linejoin='round')
+                                                            path(d='M5.33594 9.33594H5.34594' stroke='black' stroke-linecap='round' stroke-linejoin='round')
+                                                            path(d='M8 9.33594H8.01' stroke='black' stroke-linecap='round' stroke-linejoin='round')
+                                                            path(d='M10.6641 9.33594H10.6741' stroke='black' stroke-linecap='round' stroke-linejoin='round')
+                                                            path(d='M5.33594 12H5.34594' stroke='black' stroke-linecap='round' stroke-linejoin='round')
+                                                            path(d='M8 12H8.01' stroke='black' stroke-linecap='round' stroke-linejoin='round')
+                                                            path(d='M10.6641 12H10.6741' stroke='black' stroke-linecap='round' stroke-linejoin='round')
+                                                        button#submit-button Submit
+                                                    .calendar-body
+                                                        #year-section.year-section
+                                                        .year(data-year='2024') 
+                                                            span 2024
+                                                        .year(data-year='2025') 
+                                                            span 2025
+                                                        .year(data-year='2026') 
+                                                            span 2026
+                                                        .year(data-year='2027') 
+                                                            span 2027
+                                                        .year(data-year='2028') 
+                                                            span 2028
                             .calendar-overlay
 
                             .name-input
@@ -203,13 +222,13 @@ html(lang="en")
                                 +card("assets/images/management.jpg", "Certified Management Accountant (CMA) Preparation", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
                                 +card("assets/images/banker1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
                         include ../partials/_pagination
-            section
+            section.transforming-section
                 .container 
                     .transforming-futures 
                         .transforming-heading 
                             h2.h2.fs-secondary 
                                 |Transforming Futures with Unmatched Training Impact
-                            p.mb-0 
+                            p.p.mb-0 
                                 |This emphasizes the broad reach, exceptional performance, and life-changing potential of the programs, reflecting the impressive metrics showcased.
                         .transforming-lists
                             .transforming-item-wrapper 

@@ -19,20 +19,23 @@
         width: 100%;
         max-width: 870px;
         // padding: 64px 0 64px 64px;
-        padding-top: 64px;
+        padding-top: 52px;
         padding-inline-start: 64px;
-        padding-bottom: 64px;
+        padding-bottom: 62px;
         @include media-breakpoint-down(md) {
             padding: 32px 32px 32px 32px;
         }
         .h2{
             font-weight: 500 !important;
+            line-height: 150%;
+            margin-bottom: 0;
         }
         .p{
             color: $offWhite;
             line-height: 32px;
-            margin-bottom: 32px;
+            margin-bottom: 22px;
             opacity: 90%;
+            letter-spacing: 0;
         }
     }
     .inquire-card__image{
@@ -41,7 +44,10 @@
         display: flex;
         justify-content: center;
         align-items: center;
-        margin: -38px 20px 54.08px 0;
+        margin-top: -38px;
+        margin-inline-end: 75px;
+        margin-bottom: 54.08px;
+        margin-inline-start: 0;
         @include media-breakpoint-down(md) {
             max-width: 100%;
             margin: 20px 0 0 0;

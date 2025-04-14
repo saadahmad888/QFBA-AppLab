@@ -21,7 +21,7 @@ html(lang="en")
         title QFBA | OC - Buy Now
     body
         include ../partials/_header
-        .main 
+        .main.buy-now 
             .container
                 .bread-crumb
                     ul 
@@ -49,8 +49,9 @@ html(lang="en")
                                 .banker-details 
                                     h2.h2.fs-white 
                                         |Professional Banker Certificate by Chartered Banker Institute
-                                    p.p.fs--light-white 
-                                        | The Diploma in International Financial Reporting Standards (DipIFR) enhances your understanding of IFRS, focusing on core concepts and principles for effective global application. It builds on your existing technical expertise and practical experience from country-specific accounting qualifications. By combining theory with practice, DipIFR provides a comprehensive grasp of IFRS, making it essential for professionals navigating international financial reporting.             
+                                    .para-content
+                                        p.p.fs--light-white 
+                                            | The Diploma in International Financial Reporting Standards (DipIFR) enhances your understanding of IFRS, focusing on core concepts and principles for effective global application. It builds on your existing technical expertise and practical experience from country-specific accounting qualifications. By combining theory with practice, DipIFR provides a comprehensive grasp of IFRS, making it essential for professionals navigating international financial reporting.             
                                     .content-details 
                                         span.blue-muted-badge
                                             img.img-fluid(src="assets/images/certified-icon.svg", alt="certified")
@@ -70,44 +71,67 @@ html(lang="en")
                             .form-container
                                 // Step 1: User Details
                                 #step1
-                                    .schedule-wrapper 
-                                        .date-time
-                                            .schedule-details.mb-2 
-                                                span.gray-label Schedule 3:
-                                            .d-flex.align-items-center.time.mb-2 
-                                                img(src="assets/images/blue-clock.svg", alt="clock")
-                                                h6.gray-label.mb-0 Monday, 
-                                                    span 10: 00 am - 01: 00 pm
-                                            .d-flex.align-items-center.date 
-                                                img(src="assets/images/blue-calendar.svg", alt="calendar")
-                                                h6.gray-label.mb-0 Date: 20 Nov 2024 - 22 Nov 2024
-                                        .total-cost
-                                            .cost-details
-                                                span.gray-label Total Cost:
-                                                .cost-wrapper 
-                                                    .cost-icon 
-                                                        svg(xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewbox='0 0 24 24' fill='none')
-                                                            path(d='M20 6H4C2.89543 6 2 6.89543 2 8V16C2 17.1046 2.89543 18 4 18H20C21.1046 18 22 17.1046 22 16V8C22 6.89543 21.1046 6 20 6Z' stroke='#011B70' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                            path(d='M12 14C13.1046 14 14 13.1046 14 12C14 10.8954 13.1046 10 12 10C10.8954 10 10 10.8954 10 12C10 13.1046 10.8954 14 12 14Z' stroke='#011B70' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                            path(d='M6 12H6.01M18 12H18.01' stroke='#011B70' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                    .pricing 
-                                                        h3.h3.fs-primary.mb-0 6,950 QAR 
-                                            .language-input
-                                                label.label-language.text-white.mb-1 Language
-                                                .name-input.language
-                                                    .name-input-wrapper.position-relative
-                                                        .name-content.input-select2.language-wrapper.d-flex.justify-content-between
-                                                            .logo-switcher.d-flex.align-items-center.select2-arrow.w-100
-                                                                //- img(src="assets/images/language.svg", alt="language")
-                                                                select#country-select(style="width: 144px;")
-                                                                    //- option
-                                                                    option(value="en" data-image="assets/images/us.svg")
-                                                                        | English
-                                                                    option(value="ar" data-image="assets/images/ar.svg")
-                                                                        | عربي
-                                                            .arrow-icon
-                                                                img(src="assets/images/arrow-down.svg", alt="down-arrow")
-
+                                    .schedule
+                                        .schedule-wrapper 
+                                            .date-time
+                                                .schedule-details.mb-2 
+                                                    span.gray-label Schedule 3:
+                                                .d-flex.align-items-center.time.mb-2 
+                                                    img(src="assets/images/blue-clock.svg", alt="clock")
+                                                    h6.gray-label.mb-0 Monday, 
+                                                        span 10: 00 am - 01: 00 pm
+                                                .d-flex.align-items-center.date 
+                                                    img(src="assets/images/blue-calendar.svg", alt="calendar")
+                                                    h6.gray-label.mb-0 Date: 20 Nov 2024 - 22 Nov 2024
+                                            .total-cost
+                                                .cost-details
+                                                    span.gray-label Total Cost:
+                                                    .cost-wrapper 
+                                                        .cost-icon 
+                                                            svg(xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewbox='0 0 24 24' fill='none')
+                                                                path(d='M20 6H4C2.89543 6 2 6.89543 2 8V16C2 17.1046 2.89543 18 4 18H20C21.1046 18 22 17.1046 22 16V8C22 6.89543 21.1046 6 20 6Z' stroke='#011B70' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                                                path(d='M12 14C13.1046 14 14 13.1046 14 12C14 10.8954 13.1046 10 12 10C10.8954 10 10 10.8954 10 12C10 13.1046 10.8954 14 12 14Z' stroke='#011B70' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                                                path(d='M6 12H6.01M18 12H18.01' stroke='#011B70' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                                        .pricing 
+                                                            h3.h3.fs-primary.mb-0 6,950 QAR 
+                                                .language-input
+                                                    label.label-language.text-white.mb-1 Language
+                                                    .name-input.language
+                                                        .name-input-wrapper.position-relative
+                                                            .name-content.input-select2.language-wrapper.d-flex.justify-content-between
+                                                                .logo-switcher.d-flex.align-items-center.select2-arrow.w-100
+                                                                    //- img(src="assets/images/language.svg", alt="language")
+                                                                    select#country-select(style="width: 144px;" disabled)
+                                                                        //- option
+                                                                        option(value="en" data-image="assets/images/us.svg")
+                                                                            | English
+                                                                        option(value="ar" data-image="assets/images/ar.svg")
+                                                                            | عربي
+                                                                //- .arrow-icon
+                                                            //-     img(src="assets/images/arrow-down.svg", alt="down-arrow")
+                                    .sponsored-students
+                                        .inputs-wrapper 
+                                            .input-wrapper
+                                                label(for="professional") Are you a sponsored student ? 
+                                                    span *
+                                                select.form-select#sponsored(aria-label='Default select example')
+                                                    //- option(value='') Select option
+                                                    option(value='yes') Yes
+                                                    option(value='no' selected) No
+                                            .input-wrapper.d-none#sponsor-select
+                                                label(for="professional") Select a sponsor ? 
+                                                    span *
+                                                select.form-select(aria-label='Default select example')
+                                                    option(value='') Select option
+                                                    option(value='sponsor') Sponsor
+                                            .input-wrapper.d-none#other-sponsor
+                                                label(for="other") Other 
+                                                input.form-control(type="text" id="other" placeholder="Sponsor")
+                                            .input-wrapper.pay-by-card.d-flex.align-items-center.mb-0.d-none#no-input 
+                                                label.custom-checkbox.mb-0
+                                                    input#accent-orange.accent-orange.accent-color(type='checkbox' checked='' switch='' name='accent-group')
+                                                    span.checkmark
+                                                span Pay By Card
                                             
                                     .declaration 
                                         p.heading Declaration
@@ -118,43 +142,43 @@ html(lang="en")
                                             span.checkmark 
                                         p.p.mb-0 By selecting "I agree" to the terms and conditions.
                                     .d-flex.align-items-center.justify-content-between
-                                        button.secondary-outline-btn(type="button" disabled="") Back
-                                        button.secondary-btn.next-btn#nextBtn(type="button") 
+                                        a(href="#").secondary-outline-btn Back
+                                        a(href="#").secondary-btn.next-btn#nextBtn
                                             |Next 
                                             img(src="assets/images/arrow-right.svg", alt="right-arrow")
                                 // Step 2: OTP Verification (Initially Hidden)
-                                #step2.d-none
-                                    .card-holder-details
-                                        .checkboxes
-                                            .pay-by-card.d-flex.align-items-center 
-                                                input#accent-orange.accent-orange.accent-color(type='checkbox' checked='' switch='' name='accent-group')
-                                                span Pay By Card
-                                            .sponsored.d-flex.align-items-center 
-                                                input#accent-orange.accent-orange.accent-color(type='checkbox'  switch='' name='accent-group')
-                                                span Pay By Card
-                                        form
-                                            .input-wrapper
-                                                label(for="card-holder-name") Card Holder Name 
-                                                    span *
-                                                input.form-control(type="text" id="card-holder-name" placeholder="Enter card holder name")
-                                            .card-input-wrapper 
-                                                .input-wrapper
-                                                    label(for="card-holder-name") Card Number 
-                                                        span *
-                                                    input.form-control(type="password" id="card-holder-name" placeholder="Enter card holder name")
-                                                .input-wrapper
-                                                    label(for="card-holder-name") Expire Date  
-                                                        span *
-                                                    input.form-control(type="text" id="card-holder-name" placeholder="02 - 2027")
-                                            .input-wrapper
-                                                    label(for="card-holder-name") Card Number 
-                                                        span *
-                                                    input.form-control(type="password" id="card-holder-name" placeholder="Enter card holder name")
-                                    .d-flex.align-items-center.justify-content-between
-                                        button.secondary-outline-btn#backBtn(type="button") Back
-                                        button.secondary-btn.next-btn(type="button") 
-                                            |Next 
-                                            img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                                //- #step2.d-none
+                                //-     .card-holder-details
+                                //-         .checkboxes
+                                //-             .pay-by-card.d-flex.align-items-center 
+                                //-                 input#accent-orange.accent-orange.accent-color(type='checkbox' checked='' switch='' name='accent-group')
+                                //-                 span Pay By Card
+                                //-             .sponsored.d-flex.align-items-center 
+                                //-                 input#accent-orange.accent-orange.accent-color(type='checkbox'  switch='' name='accent-group')
+                                //-                 span Pay By Card
+                                //-         form
+                                //-             .input-wrapper
+                                //-                 label(for="card-holder-name") Card Holder Name 
+                                //-                     span *
+                                //-                 input.form-control(type="text" id="card-holder-name" placeholder="Enter card holder name")
+                                //-             .card-input-wrapper 
+                                //-                 .input-wrapper
+                                //-                     label(for="card-holder-name") Card Number 
+                                //-                         span *
+                                //-                     input.form-control(type="password" id="card-holder-name" placeholder="Enter card holder name")
+                                //-                 .input-wrapper
+                                //-                     label(for="card-holder-name") Expire Date  
+                                //-                         span *
+                                //-                     input.form-control(type="text" id="card-holder-name" placeholder="02 - 2027")
+                                //-             .input-wrapper
+                                //-                     label(for="card-holder-name") Card Number 
+                                //-                         span *
+                                //-                     input.form-control(type="password" id="card-holder-name" placeholder="Enter card holder name")
+                                //-     .d-flex.align-items-center.justify-content-between
+                                //-         button.secondary-outline-btn#backBtn(type="button") Back
+                                //-         button.secondary-btn.next-btn(type="button") 
+                                //-             |Next 
+                                //-             img(src="assets/images/arrow-right.svg", alt="right-arrow")
         
         include ../partials/_footer
         script(src='assets/js/vendor/jquery-3.6.3.min.js')

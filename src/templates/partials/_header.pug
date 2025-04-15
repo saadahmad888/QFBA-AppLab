@@ -111,20 +111,20 @@ header.container-header
 
                       div.registration-btns
                         .login-btns
-                          a(href="#").primary-btn.w-100.mb-2 Login as Student
-                          a(href="#").primary-btn.w-100.mb-2 Login as Trainer
+                          a(href="login.html").primary-btn.w-100.mb-2 Login as Student
+                          a(href="login.html").primary-btn.w-100.mb-2 Login as Trainer
                         .divider 
                           span.seprater 
                           span.or or
                           span.seprater
                         .register-btn 
-                          a(href="#").secondary-btn.w-100.my-2 Register as Student
-                          a(href="#").secondary-btn.w-100.mb-2 Apply as a Trainer
+                          a(href="register.html").secondary-btn.w-100.my-2 Register as Student
+                          a(href="become-trainer.html").secondary-btn.w-100.mb-2 Apply as a Trainer
 
         #accordionExample.accordion.w-100.d-lg-none
           .accordion-item
             h2.accordion-header
-              a.accordion-button(href="#")
+              a.accordion-button(href="about.html")
                 | About Us
             
           .accordion-item
@@ -137,9 +137,9 @@ header.container-header
                   li  
                     a(href="open-calendar.html")
                       |  Open calendar programmes
-                    a(href="#")
+                    a(href="ndp-listing.html")
                       |  National development programmes
-                    a(href="#")
+                    a(href="custom-programs.html")
                       |  Custom programmes
           .accordion-item
             h2.accordion-header
@@ -151,9 +151,9 @@ header.container-header
                   li  
                     a(href="open-calendar.html")
                       |  Open calendar programmes
-                    a(href="#")
+                    a(href="ndp-listing.html")
                       |  National development programmes
-                    a(href="#")
+                    a(href="custom-programs.html")
                       |  Custom programmes
           .accordion-item
             h2.accordion-header
@@ -182,7 +182,7 @@ header.container-header
 .sub-header
   ul 
     li.outerLi 
-      a(href="#") About us
+      a(href="about.html") About us
     li.outerLi 
       a(href="#", id="dropdownLink") Training 
         i.fa.fa-angle-down.light-arrow 
@@ -192,16 +192,24 @@ header.container-header
             a(href="open-calendar.html") Open Calendar programmes
               i.fa-solid.fa-arrow-right-long
           li 
-            a(href="#") National Development programmes
+            a(href="ndp-listing.html") National Development programmes
               i.fa-solid.fa-arrow-right-long
           li 
-            a(href="#") Custom programmes
+            a(href="custom-programs.html") Custom programmes
               i.fa-solid.fa-arrow-right-long
     li.outerLi 
-      a(href="#") Northumbria University
-        i.fa.fa-angle-down.light-arrow
+      a(href="nu-listing.html") Northumbria University
+        //- i.fa.fa-angle-down.light-arrow
     li.outerLi 
       a(href="#") Media center 
         i.fa.fa-angle-down.light-arrow
+      .dropdown-menu.dropdown-menu-end
+        ul(style="")
+          li 
+            a(href="news-listing.html") News
+              i.fa-solid.fa-arrow-right-long
+          li 
+            a(href="events-listing.html") Events
+              i.fa-solid.fa-arrow-right-long
     li.outerLi 
-      a(href="#") Contact us
+      a(href="contact.html") Contact us

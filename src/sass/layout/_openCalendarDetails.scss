@@ -51,7 +51,6 @@
         position: unset;
         height: auto;
     }
-    
     .buy-now-form{
         position: sticky;
         background-color: #FAFAFC;
@@ -71,6 +70,13 @@
         min-height: 732px;
         &.small-form{
             min-height: 540px;
+            .form-img{
+                max-height: 326.61px;
+                overflow: hidden;
+                img{
+                    min-height: 326.61px;
+                }
+            }
         }
         border-radius: 12px;
         padding: 32px;
@@ -91,7 +97,7 @@
                 font-size: 18px;
                 color: $dark;
                 font-weight: 500;
-                margin-bottom: 16px;
+                margin-bottom: 12px;
                 @include media-breakpoint-down(md){
                     font-size: 16px;
                     margin-bottom: 8px;
@@ -101,6 +107,8 @@
             .date-time{
                 img{
                     margin-inline-end: 8px;
+                    width: 22px;
+                    height: 22px;
                 }
             }
             .appointment-btns{
@@ -340,8 +348,16 @@
         .p{
             font-weight: 500;
         }
+        .heading-icon{
+            width: 26px;
+            height: 26px;
+            img{
+                width: 16px;
+                height: 16px;
+            }
+        }
         ul li{
-            margin-bottom: 26px;
+            margin-bottom: 20px;
             &:last-child{
                 margin-bottom: 0;
             }
@@ -551,7 +567,7 @@
 //other timings section
 .other-timings{
     &.form-schedule{
-        margin: 32px 0;
+        margin: 28px 0;
         @include media-breakpoint-down(lg){
             margin: 16px 0; 
         }
@@ -568,25 +584,33 @@
         background-color: #FAFAFC;
         &.bg-light-dark{
             background-color: #CCD4F11A;
-            padding: 24px;
+            padding: 22px;
             @include media-breakpoint-down(lg){
                 padding: 12px;
             }
         }
+        .divider{
+            display: block;
+            height: 1px;
+            background-color: #BBBEC433;
+            margin: 10px 0;
+        }
         .schedule{
-            border-bottom: 1px solid #BBBEC44D;
-            &:last-child{
-                border-bottom: none;
-            }
-            padding: 16px 0;
+            // border-bottom: 1px solid #BBBEC44D;
+            // &:last-child{
+            //     border-bottom: none;
+            // }
+            // padding: 16px 0;
             .date-time{
                 img{
                     margin-inline-end: 12px;
+                    width: 22px;
+                    height: 22px;
                 }
             }
             .pricing{
                 h5{
-                    font-size: 23px;
+                    font-size: 20px;
                     font-weight: 600;
                     color: $primary;
                     @include media-breakpoint-down(lg){

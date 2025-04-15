@@ -15637,6 +15637,13 @@ ul {
 .right-content .buy-now-form.small-form {
   min-height: 540px;
 }
+.right-content .buy-now-form.small-form .form-img {
+  max-height: 326.61px;
+  overflow: hidden;
+}
+.right-content .buy-now-form.small-form .form-img img {
+  min-height: 326.61px;
+}
 .right-content .buy-now-form .form-img {
   max-height: 200px;
   overflow: hidden;
@@ -15652,7 +15659,7 @@ ul {
   font-size: 18px;
   color: #091126;
   font-weight: 500;
-  margin-bottom: 16px;
+  margin-bottom: 12px;
 }
 @media (max-width: 767.98px) {
   .right-content .buy-now-form .form-content h5, .right-content .buy-now-form .form-content .h5 {
@@ -15662,6 +15669,8 @@ ul {
 }
 .right-content .buy-now-form .form-content .date-time img {
   margin-inline-end: 8px;
+  width: 22px;
+  height: 22px;
 }
 .right-content .buy-now-form .form-content .appointment-btns .outline-btns {
   column-gap: 8px;
@@ -15928,8 +15937,16 @@ ul {
 .objective-gain .objective-content .p {
   font-weight: 500;
 }
+.objective-gain .objective-content .heading-icon {
+  width: 26px;
+  height: 26px;
+}
+.objective-gain .objective-content .heading-icon img {
+  width: 16px;
+  height: 16px;
+}
 .objective-gain .objective-content ul li {
-  margin-bottom: 26px;
+  margin-bottom: 20px;
 }
 .objective-gain .objective-content ul li:last-child {
   margin-bottom: 0;
@@ -16143,7 +16160,7 @@ ul {
 }
 
 .other-timings.form-schedule {
-  margin: 32px 0;
+  margin: 28px 0;
 }
 @media (max-width: 991.98px) {
   .other-timings.form-schedule {
@@ -16165,25 +16182,26 @@ ul {
 }
 .other-timings .other-timings-content.bg-light-dark {
   background-color: rgba(204, 212, 241, 0.1019607843);
-  padding: 24px;
+  padding: 22px;
 }
 @media (max-width: 991.98px) {
   .other-timings .other-timings-content.bg-light-dark {
     padding: 12px;
   }
 }
-.other-timings .other-timings-content .schedule {
-  border-bottom: 1px solid rgba(187, 190, 196, 0.3019607843);
-  padding: 16px 0;
-}
-.other-timings .other-timings-content .schedule:last-child {
-  border-bottom: none;
+.other-timings .other-timings-content .divider {
+  display: block;
+  height: 1px;
+  background-color: rgba(187, 190, 196, 0.2);
+  margin: 10px 0;
 }
 .other-timings .other-timings-content .schedule .date-time img {
   margin-inline-end: 12px;
+  width: 22px;
+  height: 22px;
 }
 .other-timings .other-timings-content .schedule .pricing h5, .other-timings .other-timings-content .schedule .pricing .h5 {
-  font-size: 23px;
+  font-size: 20px;
   font-weight: 600;
   color: #011B70;
 }

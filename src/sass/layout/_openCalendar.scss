@@ -114,7 +114,7 @@ ul{
                     }
                     .slide-content{
                         background-color: $secondary;
-                        padding: 32px;
+                        padding: 22px;
                         border-radius: 0 0 16px 16px;
                         min-height: 218px;
                         display: flex;
@@ -158,8 +158,8 @@ ul{
                                 font-size: 16px;
                                 font-weight: 300;
                                 color: $offWhite;
-                                padding: 20px 0 24px 0;
-                                line-height: 100%;
+                                padding: 14px 0 20px 0;
+                                line-height: 23px;
                                 margin-bottom: 0;
                                 @include media-breakpoint-down(lg){
                                     padding: 12px 0;
@@ -172,6 +172,9 @@ ul{
                                 display: flex;
                                 align-items: center;
                                 justify-content: space-between;
+                                .secondary-btn{
+                                    font-weight: 400;
+                                }
                                 @include media-breakpoint-down(xxl){
                                     margin-top: 12px;
                                     .secondary-btn-large{
@@ -207,7 +210,7 @@ ul{
                                     width: auto;
                                 }
                                 h6{
-                                    font-size: 15px;
+                                    font-size: 14px;
                                     font-weight: 400;
                                     color: $white;
                                     line-height: 18px;
@@ -351,7 +354,7 @@ ul{
                     font-size: 16px;
                     font-weight: 500;
                     color: $gray;
-                    opacity: 90%;
+                    opacity: 50%;
                 }
             }
         }
@@ -671,9 +674,9 @@ ul{
 
 .select2-container--default .select2-selection--single .select2-selection__placeholder {
     font-family: 'Paralucent';
-    font-size: 16px;
+    font-size: 17px;
     font-weight: 500;
-    color: $gray;
+    color: #666666;
 }
 
 // multi select style
@@ -684,8 +687,9 @@ ul{
     .select2-search--inline{
         font-family: 'Paralucent';
         display: flex;
-        font-size: 16px;
+        font-size: 17px;
         font-weight: 600;
+        color: #666666;
         .select2-search__field{
             margin-top: 0;
             height: 20px;
@@ -712,7 +716,7 @@ ul{
     inset-inline-start: 0;
     width: 100%;
     height: 100%;
-    background: rgba(0, 0, 0, 0.4); 
+    background: rgba(0, 0, 0, 0.3); 
     backdrop-filter: blur(5px); 
     z-index: 1040;
     display: none; 

@@ -74,22 +74,62 @@ html(lang="en")
                                         a.secondary-btn(href="#") Start Application
                                             img(src="assets/images/subscribe-arrow.svg")
                         .bof-modules
-                            .bof-modules-wrapper
-                                .bof-modules-imgbox
-                                    .position-relative.image-hover-wrapper.w-100
-                                        img.img-fluid.default-img(src="assets/images/student_activities_shuffle_img.png", alt="student life")
-                                        img.img-fluid.hover-img.position-absolute(src="assets/images/student_activities_shuffle_img.png", alt="student life")                                    
-                                .bof-modules-tabs
-                                    .bof-tabs-wrapper 
-                                        nav 
-                                            .nav.nav-tabs#bof-tabs(role="tablist")
-                                                a.nav-link.active(id="sl-tab1" data-bs-toggle="tab" href="#bof-tab1-content" role="tab" aria-controls="bof-tab1-content" aria-selected="true") Year 1
-                                                a.nav-link(id="sl-tab2" data-bs-toggle="tab" href="#bof-tab2-content" role="tab" aria-controls="bof-tab2-content" aria-selected="false") Year 2
-                                                a.nav-link(id="sl-tab3" data-bs-toggle="tab" href="#bof-tab3-content" role="tab" aria-controls="bof-tab3-content" aria-selected="false") Year 3
-
-        
-        
-        
+                            .container
+                                .bof-modules-wrapper
+                                    .bof-modules-imgbox
+                                        .position-relative.image-hover-wrapper.w-100
+                                            img.img-fluid.default-img(src="assets/images/bof-module-img1.png", alt="student life")
+                                            img.img-fluid.hover-img.position-absolute(src="assets/images/bof-module-img2.png", alt="student life")                                    
+                                    .bof-modules-tabs
+                                        .bof-tabs-wrapper
+                                            .bof-heading-tabs
+                                                h3.h3
+                                                    img(src='assets/images/bof-module-icon.png')
+                                                    | Modules
+                                                ul.nav.nav-tabs#bof-tabs(role="tablist")
+                                                    li.nav-item(role="presentation")
+                                                        button.nav-link.active(id="bof-tab1" data-bs-toggle="tab" href="#bof-tab1-content" role="tab" aria-controls="bof-tab1-content" aria-selected="true") Year 1 
+                                                    li.nav-item(role="presentation")
+                                                        button.nav-link(id="bof-tab2" data-bs-toggle="tab" href="#bof-tab2-content" role="tab" aria-controls="bof-tab2-content" aria-selected="false") Year 2
+                                                    li.nav-item(role="presentation")
+                                                        button.nav-link(id="bof-tab3" data-bs-toggle="tab" href="#bof-tab3-content" role="tab" aria-controls="bof-tab3-content" aria-selected="false") Year 3
+                                            .tab-content#bof-tab-content
+                                                .tab-pane.fade.show.active(id="bof-tab1-content" role="tabpanel" aria-labelledby="bof-tab1")
+                                                    .bof-modules-content
+                                                        .bof-modules-content-wrapper
+                                                            h3.h3 AF5030 - CORE, 20 Credits
+                                                                strong Listening and Seminar Skills for Academic purposes
+                                                            p.p You will learn the key aspects of the regulations, ethics and professional body requirements that define the ‘rules’ for the financial sector. You will draw from a range of historical case studies to see how regulation
+                                                            a.bof-see-more(href="#") See More
+                                                        .bof-modules-content-wrapper
+                                                            h3.h3 AF5030 - CORE, 20 Credits
+                                                                strong Listening and Seminar Skills for Academic purposes
+                                                            p.p You will learn the key aspects of the regulations, ethics and professional body requirements that define the ‘rules’ for the financial sector. You will draw from a range of historical case studies to see how regulation
+                                                            a.bof-see-more(href="#") See More
+                                                        .bof-modules-content-wrapper
+                                                            h3.h3 AF5030 - CORE, 20 Credits
+                                                                strong Listening and Seminar Skills for Academic purposes
+                                                            p.p You will learn the key aspects of the regulations, ethics and professional body requirements that define the ‘rules’ for the financial sector. You will draw from a range of historical case studies to see how regulation
+                                                            a.bof-see-more(href="#") See More
+                                                .tab-pane.fade(id="bof-tab2-content" role="tabpanel" aria-labelledby="bof-tab2")
+                                                    .bof-modules-content
+                                                        .bof-modules-content-wrapper
+                                                            h3.h3 AF5030 - CORE, 20 Credits
+                                                                strong Listening and Seminar Skills for Academic purposes
+                                                            p.p You will learn the key aspects of the regulations, ethics and professional body requirements that define the ‘rules’ for the financial sector. You will draw from a range of historical case studies to see how regulation
+                                                            a.bof-see-more(href="#") See More
+                                                        .bof-modules-content-wrapper
+                                                            h3.h3 AF5030 - CORE, 20 Credits
+                                                                strong Listening and Seminar Skills for Academic purposes
+                                                            p.p You will learn the key aspects of the regulations, ethics and professional body requirements that define the ‘rules’ for the financial sector. You will draw from a range of historical case studies to see how regulation
+                                                            a.bof-see-more(href="#") See More
+                                                        .bof-modules-content-wrapper
+                                                            h3.h3 AF5030 - CORE, 20 Credits
+                                                                strong Listening and Seminar Skills for Academic purposes
+                                                            p.p You will learn the key aspects of the regulations, ethics and professional body requirements that define the ‘rules’ for the financial sector. You will draw from a range of historical case studies to see how regulation
+                                                            a.bof-see-more(href="#") See More
+                                                .tab-pane.fade(id="bof-tab3-content" role="tabpanel" aria-labelledby="bof-tab3")
+                                                    .bof-modules-content        
         
         
         script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")

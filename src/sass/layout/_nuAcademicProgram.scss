@@ -116,4 +116,83 @@
             }
         }
     }
+    .bof-modules{
+        padding: 50px 0;
+        .bof-modules-wrapper{
+            padding: 50px;
+            border:1px solid #00000012;
+            border-radius: 25px;
+            display: flex;
+            column-gap: 60px;
+            .bof-modules-imgbox{
+                width: 30%;
+                .image-hover-wrapper{
+                    img{
+                        width: 100%;
+                    }
+                    overflow: hidden;
+                    .hover-img{
+                        opacity: 0;
+                        transition: opacity 0.4s ease-in-out;
+                        object-fit: cover;
+                        inset-inline-start: 0;
+                        inset-inline-end: 0;
+                        top: 0;
+                    }
+                    &:hover .hover-img{
+                        opacity: 1;
+                    }
+                }
+            }
+            .bof-modules-tabs{
+                width: 70%;
+                .bof-heading-tabs {
+                    display: flex;
+                    column-gap: 30px;
+                    align-items: center;
+                    h3 {
+                        margin: 0;
+                        font-size: 36px;
+                    }
+                    ul{
+                        border: none;
+                        background-color: #BBBEC433;
+                        border-radius: 50px;
+                        align-items: center;
+                        li{
+                            button{
+                                border: none;
+                                background-color: transparent;
+                                border-radius: 50px;
+                                color: #000;
+                                font-size: 18px;
+                                font-weight: 500;
+                                padding: 13px 85px;                             
+                            }
+                            .active{
+                                background-color: #000;
+                                color: #fff;                                    
+                            }
+                        }
+                    }
+                    img {
+                        margin-right: 20px;
+                    }
+                }
+                .tab-content{
+                    padding: 50px 0 0;
+                    .bof-modules-content-wrapper{
+                        h3{
+                            font-size: 18px;
+                            color: #76787C;
+                            strong{
+                                display: block;
+                                font-size: 14px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
 }

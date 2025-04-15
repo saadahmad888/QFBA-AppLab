@@ -415,6 +415,7 @@ ul{
                 flex: 1 1 calc(33.33% - 26px); 
                 max-width: calc(34.33% - 26px);
                 margin: 0;
+                height: 522.36px;
                 .h3{
                     font-weight: 600;
                 }
@@ -432,7 +433,9 @@ ul{
                     max-width: 100%;
                 }
                 .card-image {
+                    max-height: 290px;
                     img {
+                        min-height: 290px;
                         @media (max-width:530px) {
                             width: 100%;
                             min-height: 246px;

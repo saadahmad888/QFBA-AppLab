@@ -208,6 +208,12 @@
     background-repeat: no-repeat;
     background-size: inherit;   
     background-position: right top;
+    position: relative;
+    .left-bg{
+        position: absolute;
+        left: 0;
+        z-index: -1;
+    }
 }
 .professional-banker{
     background-color: $primary;
@@ -278,7 +284,7 @@
     .target-content{
         display: flex;
         gap: 8px;
-        margin-top: 32px;
+        margin-top: 28px;
         @include media-breakpoint-down(lg){
             margin-top: 16px;
         }
@@ -291,7 +297,7 @@
             @include media-breakpoint-down(sm){
                 width: 100%;
             }
-            padding: 16px 0;
+            padding: 7px 0;
             border-radius: 6px;
             ul li{
                 font-size: 16px;
@@ -303,16 +309,17 @@
                 list-style: disc;
                 list-style-position: inside; 
                 padding-inline-start: 16px;
+                opacity: 90%;
             }
         }
     }
     .member{
         background-color: $secondary;
         width: 100%;
-        padding: 16px 0;
+        padding: 7px 0;
         border-radius: 6px;
         &.custom-member{
-            padding: 16px 12px;
+            padding: 10px 12px;
             margin-top: 24px;
             p{
                 font-size: 16px;
@@ -347,6 +354,8 @@
     .objective-content{
         .p{
             font-weight: 500;
+            line-height: 28px;
+            opacity: 83%;
         }
         .heading-icon{
             width: 26px;
@@ -370,6 +379,10 @@
 
 //examination section
 .examination{
+    background-image: url("../../assets/images/counting-bg.png");
+    background-repeat: no-repeat;
+    background-size: cover;   
+    background-position: left;
     padding-top: 64px;
     @include media-breakpoint-down(lg){
         padding-top: 32px;
@@ -385,13 +398,14 @@
         background-color: $primary;
         padding: 25px 40px;
         border-radius: 12px;
-        margin-top: 32px;
+        margin-top: 28px;
         @include media-breakpoint-down(lg){
             margin-top: 16px;
         }
         .p{
             font-size: 16px;
             line-height: 23px;
+            color: $offWhite;
         }
         h6{
             color: $white;
@@ -422,6 +436,7 @@
             p{
                 font-size: 16px;
                 font-weight: 300;
+                opacity: 90%;
                 @include media-breakpoint-down(md){
                     font-size: 14px;
                 }
@@ -431,6 +446,7 @@
                 span{
                     font-weight: 500;
                     padding-inline-start: 8px;
+                    opacity: 90%;
                 }
             }
         }
@@ -473,6 +489,17 @@
     ul li{
         margin-inline-end: 40px;
     }
+    .check-items{
+        .heading-icon{
+            width: 26px;
+            height: 26px;
+            margin-inline-end: 12px;
+            img{
+                width: 16px;
+                height: 16px;
+            }
+        }
+    }
     @include media-breakpoint-down(xl){
         .check-items{
             display: flex;
@@ -497,7 +524,7 @@
                 font-size: 18px;
                 font-weight: 500;
                 color: $secondary;
-                padding: 16px;
+                padding: 13px 16px;
                 @include media-breakpoint-down(lg){
                     font-size: 16px;
                 }
@@ -506,9 +533,9 @@
         .accordion-content {
             list-style: none;
             padding: 0;
-            margin: 32px 0;
+            margin: 28px 0;
             li {
-              margin: 5px 0;
+            //   margin: 5px 0;
               font-size: 17px;
               font-weight: 500;
               line-height: 30px;

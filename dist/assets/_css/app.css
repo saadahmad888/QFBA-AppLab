@@ -15773,6 +15773,12 @@ ul {
   background-repeat: no-repeat;
   background-size: inherit;
   background-position: right top;
+  position: relative;
+}
+.oc-details .left-bg {
+  position: absolute;
+  left: 0;
+  z-index: -1;
 }
 
 .professional-banker {
@@ -15855,7 +15861,7 @@ ul {
 .target-audience .target-content {
   display: flex;
   gap: 8px;
-  margin-top: 32px;
+  margin-top: 28px;
 }
 @media (max-width: 991.98px) {
   .target-audience .target-content {
@@ -15870,7 +15876,7 @@ ul {
 .target-audience .target-content .accounts, .target-audience .target-content .finance {
   background-color: #23408E;
   width: 50%;
-  padding: 16px 0;
+  padding: 7px 0;
   border-radius: 6px;
 }
 @media (max-width: 575.98px) {
@@ -15885,6 +15891,7 @@ ul {
   list-style: disc;
   list-style-position: inside;
   padding-inline-start: 16px;
+  opacity: 90%;
 }
 @media (max-width: 767.98px) {
   .target-audience .target-content .accounts ul li, .target-audience .target-content .finance ul li {
@@ -15894,11 +15901,11 @@ ul {
 .target-audience .member {
   background-color: #23408E;
   width: 100%;
-  padding: 16px 0;
+  padding: 7px 0;
   border-radius: 6px;
 }
 .target-audience .member.custom-member {
-  padding: 16px 12px;
+  padding: 10px 12px;
   margin-top: 24px;
 }
 .target-audience .member.custom-member p {
@@ -15936,6 +15943,8 @@ ul {
 }
 .objective-gain .objective-content .p {
   font-weight: 500;
+  line-height: 28px;
+  opacity: 83%;
 }
 .objective-gain .objective-content .heading-icon {
   width: 26px;
@@ -15958,6 +15967,10 @@ ul {
 }
 
 .examination {
+  background-image: url("../../assets/images/counting-bg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: left;
   padding-top: 64px;
 }
 @media (max-width: 991.98px) {
@@ -15972,7 +15985,7 @@ ul {
   background-color: #011B70;
   padding: 25px 40px;
   border-radius: 12px;
-  margin-top: 32px;
+  margin-top: 28px;
 }
 @media (max-width: 991.98px) {
   .examination .examintaion-content {
@@ -15982,6 +15995,7 @@ ul {
 .examination .examintaion-content .p {
   font-size: 16px;
   line-height: 23px;
+  color: #F5F5EF;
 }
 .examination .examintaion-content h6, .examination .examintaion-content .h6 {
   color: #fff;
@@ -16017,6 +16031,7 @@ ul {
 .examination .examintaion-content .language-badge p {
   font-size: 16px;
   font-weight: 300;
+  opacity: 90%;
 }
 @media (max-width: 767.98px) {
   .examination .examintaion-content .language-badge p {
@@ -16031,6 +16046,7 @@ ul {
 .examination .examintaion-content .language-badge p span {
   font-weight: 500;
   padding-inline-start: 8px;
+  opacity: 90%;
 }
 .examination .examintaion-content .duration p {
   color: #fff;
@@ -16071,6 +16087,15 @@ ul {
 .course-pre-requisite ul li {
   margin-inline-end: 40px;
 }
+.course-pre-requisite .check-items .heading-icon {
+  width: 26px;
+  height: 26px;
+  margin-inline-end: 12px;
+}
+.course-pre-requisite .check-items .heading-icon img {
+  width: 16px;
+  height: 16px;
+}
 @media (max-width: 1199.98px) {
   .course-pre-requisite .check-items {
     display: flex;
@@ -16099,7 +16124,7 @@ ul {
   font-size: 18px;
   font-weight: 500;
   color: #23408E;
-  padding: 16px;
+  padding: 13px 16px;
 }
 @media (max-width: 991.98px) {
   .course-pre-requisite .accordion .accordion-header h6, .course-pre-requisite .accordion .accordion-header .h6 {
@@ -16109,10 +16134,9 @@ ul {
 .course-pre-requisite .accordion .accordion-content {
   list-style: none;
   padding: 0;
-  margin: 32px 0;
+  margin: 28px 0;
 }
 .course-pre-requisite .accordion .accordion-content li {
-  margin: 5px 0;
   font-size: 17px;
   font-weight: 500;
   line-height: 30px;

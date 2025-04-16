@@ -562,11 +562,8 @@
             }
           
             &.open {
-               
-
-              transform: rotate(-180deg);
-              transition: transform 0.5s;
-              
+                    transform: rotate(-180deg);
+                    transition: transform 0.5s;
             }
             .toggle-icon{
                 &::before{

@@ -29,14 +29,20 @@ document.addEventListener("DOMContentLoaded", function () {
   let isExpanded = false;
 
   function toggleItems() {
-    extraItems.forEach(item => {
-      item.classList.toggle("hidden");
-    });
-    toggleButton.classList.toggle("open");
-    isExpanded = !isExpanded;
-    viewAllButton.textContent = isExpanded ? "View less" : "View all";
+      extraItems.forEach(item => {
+          item.classList.toggle("show");
+      });
+
+      toggleButton.classList.toggle("open");
+      isExpanded = !isExpanded;
+      viewAllButton.textContent = isExpanded ? "View less" : "View all";
   }
 
-  toggleButton.addEventListener("click", toggleItems);
-  viewAllButton.addEventListener("click", toggleItems);
+  if (toggleButton) {
+      toggleButton.addEventListener("click", toggleItems);
+  }
+
+  if (viewAllButton) {
+      viewAllButton.addEventListener("click", toggleItems);
+  }
 });

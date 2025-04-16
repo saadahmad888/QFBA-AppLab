@@ -8,23 +8,29 @@ function scrollToSection(sectionId) {
 
 //accordian 
 document.addEventListener("DOMContentLoaded", function () {
+    const toggleButton = document.getElementById("toggle-button");
     const viewAllButton = document.getElementById("view-all");
     const extraItems = document.querySelectorAll(".extra-item");
-  
+
     let isExpanded = false;
-  
+
     function toggleItems() {
         extraItems.forEach(item => {
-            item.classList.toggle("hidden");
+            item.classList.toggle("show");
         });
-        
-        viewAllButton.classList.toggle("open");
+
+        toggleButton.classList.toggle("open");
         isExpanded = !isExpanded;
-        
         viewAllButton.textContent = isExpanded ? "View less" : "View all";
     }
-  
-    viewAllButton.addEventListener("click", toggleItems);
+
+    if (toggleButton) {
+        toggleButton.addEventListener("click", toggleItems);
+    }
+
+    if (viewAllButton) {
+        viewAllButton.addEventListener("click", toggleItems);
+    }
 });
 
 //accordian for appliction requirements

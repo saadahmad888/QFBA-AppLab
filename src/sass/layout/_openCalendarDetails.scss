@@ -554,16 +554,20 @@
             cursor: pointer;
             background: none;
             border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             transform: rotate(0deg);
-            transition: transform 0.5s;
+            transform-origin: center;
+            transition: transform 0.5s ease;
+            margin-inline-end: 16px;
             .toggle-icon{
-                margin-inline-start:0;
-                margin-inline-end: 16px;
+                margin: 0;
             }
           
             &.open {
                     transform: rotate(-180deg);
-                    transition: transform 0.5s;
+                    // transition: transform 0.5s;
             }
             .toggle-icon{
                 &::before{
@@ -584,6 +588,21 @@
                 font-size: 14px;
             }
           }
+          .extra-item {
+            transform-origin: top;
+            transform: scaleY(0);
+            opacity: 0;
+            height: 0;
+            overflow: hidden;
+            transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+        }
+        
+        .extra-item.show {
+            transform: scaleY(1);
+            opacity: 1;
+            height: auto; /* Let it take its height naturally after transform */
+        }
+        
     }
       
 }
@@ -597,6 +616,7 @@
             margin: 16px 0; 
         }
         .other-timings-content{
+            padding: 32px 40px;
             .schedule{
                 .date-time{
                     img{
@@ -628,7 +648,10 @@
         margin-bottom: 32px;
     }
     .other-timings-content{
-        padding: 32px 40px;
+        padding: 40px 40px 32px 40px ;
+        @include media-breakpoint-down(lg){
+            padding: 32px;
+        }
         @include media-breakpoint-down(md){
             padding: 16px;
         }

@@ -15035,7 +15035,7 @@ ul {
   padding-inline-start: 54px;
   padding-inline-end: 15px;
   background: rgba(239, 242, 255, 0.5);
-  border: 1px solid rgba(239, 242, 255, 0.5019607843) !important;
+  border: 0.5px solid rgba(1, 27, 112, 0.1019607843) !important;
 }
 .training-programs .filters .search .name-input::placeholder {
   font-size: 16px;
@@ -15104,6 +15104,15 @@ ul {
 }
 .training-programs .all-trainings .cards-wrapper .card .h3 {
   font-weight: 600;
+}
+.training-programs .all-trainings .cards-wrapper .card .card-content .date {
+  margin-bottom: 14px !important;
+}
+.training-programs .all-trainings .cards-wrapper .card .card-content .date h6, .training-programs .all-trainings .cards-wrapper .card .card-content .date .h6 {
+  font-size: 17px;
+}
+.training-programs .all-trainings .cards-wrapper .card .card-content .time h6, .training-programs .all-trainings .cards-wrapper .card .card-content .time .h6 {
+  font-size: 17px;
 }
 .training-programs .all-trainings .cards-wrapper .card .card-description {
   line-height: 28.35px;
@@ -16191,6 +16200,29 @@ ul {
     margin: 16px 0;
   }
 }
+.other-timings.form-schedule .other-timings-content .schedule .date-time img {
+  margin-inline-end: 12px;
+  width: 22px;
+  height: 22px;
+}
+.other-timings.form-schedule .other-timings-content .schedule .pricing h5, .other-timings.form-schedule .other-timings-content .schedule .pricing .h5 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #011B70;
+}
+@media (max-width: 991.98px) {
+  .other-timings.form-schedule .other-timings-content .schedule .pricing h5, .other-timings.form-schedule .other-timings-content .schedule .pricing .h5 {
+    font-size: 18px;
+  }
+}
+@media (max-width: 767.98px) {
+  .other-timings.form-schedule .other-timings-content .schedule .pricing h5, .other-timings.form-schedule .other-timings-content .schedule .pricing .h5 {
+    font-size: 16px;
+  }
+}
+.other-timings.form-schedule .other-timings-content .schedule .pricing h5 span, .other-timings.form-schedule .other-timings-content .schedule .pricing .h5 span {
+  font-weight: 400;
+}
 .other-timings .other-timings-heading {
   margin-bottom: 32px;
 }
@@ -16221,22 +16253,20 @@ ul {
 }
 .other-timings .other-timings-content .schedule .date-time img {
   margin-inline-end: 12px;
-  width: 22px;
-  height: 22px;
 }
 .other-timings .other-timings-content .schedule .pricing h5, .other-timings .other-timings-content .schedule .pricing .h5 {
-  font-size: 20px;
+  font-size: 23px;
   font-weight: 600;
   color: #011B70;
 }
 @media (max-width: 991.98px) {
   .other-timings .other-timings-content .schedule .pricing h5, .other-timings .other-timings-content .schedule .pricing .h5 {
-    font-size: 18px;
+    font-size: 20px;
   }
 }
 @media (max-width: 767.98px) {
   .other-timings .other-timings-content .schedule .pricing h5, .other-timings .other-timings-content .schedule .pricing .h5 {
-    font-size: 16px;
+    font-size: 18px;
   }
 }
 .other-timings .other-timings-content .schedule .pricing h5 span, .other-timings .other-timings-content .schedule .pricing .h5 span {

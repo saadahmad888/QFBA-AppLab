@@ -349,7 +349,7 @@ ul{
                 padding-inline-start: 54px;
                 padding-inline-end: 15px;
                 background: rgba(239, 242, 255, 0.5);
-                border: 1px solid #EFF2FF80 !important;
+                border: 0.5px solid #011B701A !important;
                 &::placeholder{
                     font-size: 16px;
                     font-weight: 500;
@@ -421,6 +421,17 @@ ul{
                 height: 522.36px;
                 .h3{
                     font-weight: 600;
+                }
+                .card-content{
+                    .date{
+                        margin-bottom: 14px !important;
+                        h6{
+                            font-size: 17px;
+                        }
+                    }
+                    .time h6{
+                        font-size: 17px;
+                    }
                 }
                 .card-description{
                     line-height: 28.35px;

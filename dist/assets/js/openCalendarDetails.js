@@ -4,26 +4,28 @@ document.addEventListener("DOMContentLoaded", function () {
     const toggleButton = document.getElementById("toggle-button");
     const viewAllButton = document.getElementById("view-all");
     const extraItems = document.querySelectorAll(".extra-item");
-  
+
     let isExpanded = false;
-  
+
     function toggleItems() {
-      extraItems.forEach(item => {
-        item.classList.toggle("hidden");
-      });
-      toggleButton.classList.toggle("open");
-      isExpanded = !isExpanded;
-      viewAllButton.textContent = isExpanded ? __("View less") : __("View all");
+        extraItems.forEach(item => {
+            item.classList.toggle("show");
+        });
+
+        toggleButton.classList.toggle("open");
+        isExpanded = !isExpanded;
+        viewAllButton.textContent = isExpanded ? "View less" : "View all";
     }
-  
-    if (typeof toggleButton != 'undefined' && toggleButton) {
-      toggleButton.addEventListener("click", toggleItems);
+
+    if (toggleButton) {
+        toggleButton.addEventListener("click", toggleItems);
     }
-    
-    if (typeof viewAllButton != 'undefined' && viewAllButton) {
-      viewAllButton.addEventListener("click", toggleItems);
+
+    if (viewAllButton) {
+        viewAllButton.addEventListener("click", toggleItems);
     }
-  });
+});
+
   
   //video slider
   $(document).ready(function () {

@@ -24,7 +24,7 @@ html(lang="en")
     body
         include ../partials/_header
         .main
-            section 
+            section.oc-details 
                 .container
                     .bread-crumb
                         ul 
@@ -81,7 +81,7 @@ html(lang="en")
                                     .heading-icon.bg-blue
                                         img.img-fluid(src="assets/images/target.svg", alt="target")
                                     h2.h2.fs-white
-                                            |Target Audience
+                                            |Target audience
                                 .target-content.mb-2 
                                     .accounts 
                                         ul 
@@ -101,7 +101,7 @@ html(lang="en")
                                     h2.h2.fs-secondary.mb-0
                                             |What is the objective i gain ?
                                 .objective-content
-                                    p.p.fs--gray.mt-3.mb-0 
+                                    p.p.fs--gray.mt-2.mb-0 
                                         |After completing this course 
                                     ul.mt-4 
                                         li.d-flex.align-items-center 
@@ -124,6 +124,7 @@ html(lang="en")
                                                 img(src="assets/images/check-icon.svg", alt="check")
                                             p.p.fs--gray.mb-0 
                                                 |Prepare group financial statements (excluding group cash flows) that include subsidiaries, associates, and joint arrangements.
+                                img.left-bg.img-fluid(src='assets/images/counting-bg.png' alt='bg')
                                 .examination
                                     .examination-heading.d-flex.align-items-center 
                                         .heading-icon
@@ -198,16 +199,16 @@ html(lang="en")
                                             li.default-item 8. IAS 19-24: Employee benefits - related parties
                                             li.default-item 9. IFRS 9: Financial Instruments P1
                                             // Additional items (hidden by default)
-                                            li.extra-item.hidden 10. IFRS 2: Share-based Payment
-                                            li.extra-item.hidden 11. IFRS 3: Business Combinations
-                                            li.extra-item.hidden 12. IFRS 4: Insurance Contracts
-                                            li.extra-item.hidden 13. IFRS 7: Financial Instruments: Disclosures
-                                            li.extra-item.hidden 14. IAS 1: Presentation of Financial Statements
-                                            li.extra-item.hidden 15. IAS 2: Inventories
-                                            li.extra-item.hidden 16. IAS 7: Cash Flow Statements
-                                            li.extra-item.hidden 17. IAS 12: Income Taxes
-                                            li.extra-item.hidden 18. IAS 23: Borrowing Costs
-                                            li.extra-item.hidden 19. IAS 28: Investments in Associates
+                                            li.extra-item 10. IFRS 2: Share-based Payment
+                                            li.extra-item 11. IFRS 3: Business Combinations
+                                            li.extra-item 12. IFRS 4: Insurance Contracts
+                                            li.extra-item 13. IFRS 7: Financial Instruments: Disclosures
+                                            li.extra-item 14. IAS 1: Presentation of Financial Statements
+                                            li.extra-item 15. IAS 2: Inventories
+                                            li.extra-item 16. IAS 7: Cash Flow Statements
+                                            li.extra-item 17. IAS 12: Income Taxes
+                                            li.extra-item 18. IAS 23: Borrowing Costs
+                                            li.extra-item 19. IAS 28: Investments in Associates
                                         button#view-all.view-all View all
                                 .other-timings
                                     .other-timings-heading.d-flex.align-items-center 
@@ -226,7 +227,8 @@ html(lang="en")
                                                 .pricing 
                                                     h5 6,950 
                                                         span QAR
-                                        .schedule
+                                        span.divider
+                                        .schedule.pt-2
                                             .schedule-time 
                                                 span.gray-label.sm Schedule 2: Thursday, 11:00am - 03:00pm
                                             .d-flex.justify-content-between.align-items-center
@@ -236,6 +238,7 @@ html(lang="en")
                                                 .pricing 
                                                     h5 7,950 
                                                         span QAR
+                                        span.divider
                                         .schedule
                                             .schedule-time 
                                                 span.gray-label.sm Schedule 3: Saturday, 9:00am - 12:00pm
@@ -246,6 +249,7 @@ html(lang="en")
                                                 .pricing 
                                                     h5 7,950 
                                                         span QAR
+                                img.left-bg.img-fluid(src='assets/images/counting-bg.png' alt='bg')
                                 .client-testimonials
                                     .client-testimonials-heading.d-flex.align-items-center 
                                         .heading-icon
@@ -287,7 +291,7 @@ html(lang="en")
                                 .related-courses
                                     .related-courses-heading.d-flex.align-items-center 
                                         .heading-icon
-                                            img.img-fluid(src="assets/images/objective.svg", alt="objective")
+                                            img.img-fluid(src="assets/images/related-course.svg", alt="related-course")
                                         h2.h2.fs-secondary.mb-0
                                             |Related courses
                                     include ../mixins/_card
@@ -321,7 +325,7 @@ html(lang="en")
                                         .other-timings-content.bg-light-dark
                                             .schedule
                                                 .schedule-time 
-                                                    span.gray-label.sm Schedule 1: Monday, 10:00am - 01:00pm
+                                                    span.gray-label.sm Early Registration:
                                                 .d-flex.justify-content-between.align-items-center
                                                     .date-time 
                                                         img(src="assets/images/blue-calendar.svg", alt="calendar")
@@ -329,9 +333,10 @@ html(lang="en")
                                                     .pricing 
                                                         h5 6,950 
                                                             span QAR
+                                            span.divider
                                             .schedule
                                                 .schedule-time 
-                                                    span.gray-label.sm Schedule 1: Monday, 10:00am - 01:00pm
+                                                    span.gray-label.sm Regular Registration:
                                                 .d-flex.justify-content-between.align-items-center
                                                     .date-time 
                                                         img(src="assets/images/blue-calendar.svg", alt="calendar")

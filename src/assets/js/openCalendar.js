@@ -9,6 +9,8 @@ $(document).ready(function () {
         arrows: false,
         autoplay: true,
         autoplaySpeed: 3000,
+        fade: true,
+        cssEase: 'linear'
     });
 });
 
@@ -89,13 +91,13 @@ $(document).ready(function () {
     }
 
     function showCalendar() {
-        $('.dropdown-menu').addClass('show');
+        $('.calendar .dropdown-menu').addClass('show');
         $('.calendar-overlay').fadeIn(); // Show overlay with blur effect
         updateHeader();
     }
 
     function hideCalendar() {
-        $('.dropdown-menu').removeClass('show');
+        $('.calendar .dropdown-menu').removeClass('show');
         $('.calendar-overlay').fadeOut(); // Hide overlay with fade effect
     }
 
@@ -110,7 +112,7 @@ $(document).ready(function () {
 
             $month.on('click', function (event) {
                 event.stopPropagation(); // Keep dropdown open
-                $('.dropdown-menu').addClass('show'); // Ensure dropdown stays open
+                $('.calendar .dropdown-menu').addClass('show'); // Ensure dropdown stays open
                 $('.month').removeClass('selected');
                 $(this).addClass('selected');
 
@@ -125,7 +127,7 @@ $(document).ready(function () {
     }
 
     // Prevent dropdown from closing when clicking inside
-    $('.dropdown-menu').on('click', function (event) {
+    $('.calendar .dropdown-menu').on('click', function (event) {
         event.stopPropagation();
         $(this).addClass('show'); // Keep it open
     });
@@ -147,7 +149,7 @@ $(document).ready(function () {
 
     $('.year').on('click', function (event) {
         event.stopPropagation();
-        $('.dropdown-menu').addClass('show'); // Keep dropdown open
+        $('.calendar .dropdown-menu').addClass('show'); // Keep dropdown open
         const $yearEl = $(this);
 
         $('.year.active').not($yearEl).removeClass('active').find('.month-section').remove();
@@ -182,7 +184,7 @@ $(document).ready(function () {
     });
 
     $(document).on('click', function (event) {
-        if (!$(event.target).closest('.dropdown-menu, .calendar-content').length) {
+        if (!$(event.target).closest('.calendar .dropdown-menu, .calendar-content').length) {
             hideCalendar();
         }
     });

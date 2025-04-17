@@ -517,6 +517,9 @@
     .courses-wrapper {
        
         padding: 64px 0;
+        @include media-breakpoint-down(lg){
+            padding: 32px 0;
+        }
         @include media-breakpoint-down(sm){
             padding:15px 5px;
         }
@@ -555,6 +558,7 @@
 
         @include media-breakpoint-down(xl) {
             grid-template-columns: repeat(2, 1fr);
+            padding-top: 42px;
         }
 
         @include media-breakpoint-down(md) {
@@ -581,6 +585,9 @@
 
         .counting-content {
             border-bottom: 1px solid $orange;
+            @include media-breakpoint-down(xl){
+                margin-bottom: 20px;
+            }
             @include media-breakpoint-down(sm){
                 &:first-child{
                     margin-top: 0;
@@ -886,6 +893,7 @@
 }
 .custom-program-wrapper{
     background:url("../../assets/images/featured-training-bg.png");
+    padding-top: 20px;
 }
 .custom-programs {
     
@@ -894,8 +902,8 @@
     background-repeat: no-repeat;
     background-position: right center;
     max-width: 1920px;
+    height: 584px;
     margin: 0 auto;
-    padding: 0 15px;
 
     @media (max-width:767px) and (min-width:576px){
         .container{
@@ -936,7 +944,13 @@
 
     }
 
-    padding: 53px 0 20px 0;
+    padding: 127px 0 20px 0;
+    @include media-breakpoint-down(lg){
+        padding: 60px 0 20px 0;
+    }
+    @include media-breakpoint-down(md){
+        padding: 40px 0 20px 0;
+    }
 
     p {
         font-size: 20px;
@@ -1427,8 +1441,8 @@
                 letter-spacing: 0.3em;
                 transition: 0.3s;
                 user-select: none;
-                background-color: #c5c5c5;
-                border: 1px solid $white;
+                background: linear-gradient(90deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0) 100%);
+                border: 0.7px solid #FFFFFF80;
                 border-radius: 50%;
                 width: 30px;
                 height: 30px;
@@ -1716,12 +1730,14 @@
         align-items: center;
 
         .latest-news-heading {
+            margin-bottom: 44px;
+            @include media-breakpoint-down(lg){
+                margin-bottom: 22px;
+            }
             p {
                 font-size: 18px;
                 color: $gray;
                 font-weight: 300;
-                margin-bottom: 43px;
-
                 @include media-breakpoint-down(lg) {
                     font-size: 16px;
                 }
@@ -1736,9 +1752,14 @@
         column-gap: 12px;
 
         @media (max-width: 1420px) {
+            flex-wrap: wrap;
+            justify-content: center;
+            row-gap: 10px;
             .news-list {
                 display: flex;
+
                 column-gap: 20px !important;
+                row-gap: 10px;
 
                 .news-item {
                     margin-top: 0 !important;
@@ -1751,7 +1772,7 @@
             justify-content: center;
 
             .news-list {
-                @include media-breakpoint-down(sm) {
+                @include media-breakpoint-down(md) {
                     flex-wrap: wrap;
                     justify-content: center;
                 }
@@ -1777,6 +1798,17 @@
             .large-news {
                 min-width: 724px;
                 min-height: 620px;
+            }
+            .news-shared-by{
+                .share-news{
+                    width: 69px !important;
+                    height: 47px !important;
+                    background: #FFFEFEA8;
+                    img{
+                        width: 24px;
+                        height: 24px;
+                    }
+                }
             }
         }
 
@@ -1806,13 +1838,13 @@
                 align-items: center;
 
                 .share-news {
-                    width: 69px;
-                    height: 40px;
+                    width: 54px;
+                    height: 37px;
                     display: flex;
                     justify-content: center;
                     align-items: center;
                     border-radius: 22px;
-                    background: rgba(255, 254, 254, 0.66);
+                    background: #FFFEFEA8;
                 }
             }
 
@@ -1871,7 +1903,8 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    border: 1px solid $white;
+    border: 1px solid #FFFFFF99;
+    backdrop-filter: blur(10px);
     font-size: 20px;
     font-weight: 500;
     padding: 16px 8px 17px 9px;
@@ -1925,7 +1958,8 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    border: 1px solid $white;
+    border: 1px solid #FFFFFF99;
+    backdrop-filter: blur(10px);
     font-size: 20px;
     font-weight: 500;
     padding: 16px 8px 17px 9px;
@@ -2013,12 +2047,12 @@
                 inset-inline-end: 24px;
             }
             .event-img-wrapper{
-                max-width: 453px;
+                max-width: 466px;
                 max-height: 317px;
                 overflow: hidden;
             }
             .event-img{
-                min-width: 453px;
+                min-width: 466px;
                 min-height: 317px;
             }
             .event-content {
@@ -2068,6 +2102,7 @@
                     a {
                         font-size: 16px;
                         font-weight: 300;
+                        height: 39px;
                     }
                 }
             }
@@ -2145,10 +2180,10 @@
     }
 
     p {
-        color: #000;
-        opacity: 60%;
+        color: $black;
+        opacity: 45%;
         font-size: 18px;
-        font-weight: 200;
+        font-weight: 300;
         line-height: 32px;
         margin-bottom: 24px;
         max-width: 834px;
@@ -2243,6 +2278,7 @@
         min-height: 312px;
     }
     .large-img-wrapper{
+        overflow: hidden;
         max-width: 443px;
         max-height: 504px;
     }
@@ -2325,6 +2361,8 @@
     justify-content: center;
     align-items: center;
     height: 180px !important;
+    border-radius: 20px;
+    margin-bottom: 16px;
     @include media-breakpoint-down(md){
         height:60px !important;
     }

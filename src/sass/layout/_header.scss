@@ -584,11 +584,10 @@ header {
 		}
 		  i {
 			margin-inline-start: 8px;
+			margin-inline-end: 16px;
 			color: #fff;
 			font-size: 14px;
 			transition:transform 500ms ease;
-
-
 		  }
 		}
 
@@ -609,11 +608,12 @@ header {
 		position: absolute;
 		top: calc(100% + 0px); 
 		inset-inline-end: 0; 
-		background: #fff;
+		background: #fafafa;
 		width: 349px;
 		padding: 8px 16px 16px 16px;
 		border-radius: 0px 0px 12px 12px;
-		box-shadow: 0px 11px 109px 122px rgba(117, 117, 117, 0.24);
+		// box-shadow: 0px 11px 109px 122px rgba(117, 117, 117, 0.24);
+		box-shadow: 0px 10px 22px 2px #7A7B7E1A;
 		z-index: 10;
 		border-top: 6px solid $orange;
 		@include media-breakpoint-down(xl) {
@@ -630,6 +630,13 @@ header {
 			display: flex;
 			justify-content: space-between;
 			align-items: center;
+			background-color: $white;
+			border-radius: 6px;
+			margin-bottom: 8px;
+			width: 317px;
+			&:last-child{
+				margin-bottom: 0;
+			}
 			&:hover{
 				a{
 					color: $orange;

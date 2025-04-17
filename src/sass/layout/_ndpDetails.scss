@@ -27,6 +27,7 @@
             }
             .banker-details{
                     max-width: 864px;
+                    width: 62%;
                     @include media-breakpoint-down(lg){
                         margin-top: 12px;
                     }
@@ -448,6 +449,9 @@
         }
     }
     .calendar-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
         .title__content{
             display: flex;
             justify-content: space-between;

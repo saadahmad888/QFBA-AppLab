@@ -9,35 +9,35 @@
         font-size: 14px;
         font-weight: 400;
     }
-    .back-btn{
+    .back-btn, .next-btn{
         color: #313131;
-        padding: 8px 12px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
         border-radius: 12px;
+        background: $white;
         border: 1px solid #E9E9E9;
+        min-width: 77px;
+        height: 36px;
         i{
             margin-inline-end: 8px;
-            font-size: 12px;
+            font-size: 10px;
+            html[dir="rtl"] & {
+                rotate: 180deg;
+            }
         }
         &:hover{
             background-color: #E9E9E9;
         }
     }
     .next-btn{
-        color: #313131;
-        padding: 8px 12px;
-        border-radius: 12px;
-        border: 1px solid #E9E9E9;
         i{
             margin-inline-start: 8px;
-            font-size: 12px;
-        }
-        &:hover{
-            background-color: #E9E9E9;
         }
     }
-    .active-number{
+    .active-number, .in-active-number{
         display: flex;
-        width: 34px;
+        min-width: 34px;
         height: 34px;
         border-radius: 50%;
         padding: 6px 12px;
@@ -49,15 +49,9 @@
         font-weight: 700;
     }
     .in-active-number{
-        display: flex;
-        width: 34px;
-        height: 34px;
-        padding: 6px 12px;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
         border: 1px solid #E9E9E9;
-        border-radius: 50%;
+        background-color: $white;
+        font-weight: 400;
         color: #313131;
         &:hover{
             background-color: #E9E9E9;

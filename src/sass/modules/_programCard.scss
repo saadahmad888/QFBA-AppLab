@@ -17,8 +17,10 @@
         max-width: 342px;
         max-height: 348.8px;
         img{
-            min-width: 310px;
-            min-height: 233px;
+            width: 310px;
+            height: 233px;
+            border-radius: 12px;
+            object-fit: cover;
         }
         padding: 16px;
         @media (max-width: 992px) {
@@ -61,20 +63,14 @@
         column-gap: 7.65px;
         margin: 24px 0;
         .pg-item{
-            max-width: 142px;
-            max-height: 103px;
-            border-radius: 6px;
-            overflow: hidden;
-            @include media-breakpoint-down(md){
-                max-width: 100px;
-                max-height: 74px;
-            }
             img{
-                min-width: 142px;
-                min-height: 103px;
+                width: 142px;
+                height: 103px;
+                border-radius: 6px;
+                object-fit: cover;
                 @include media-breakpoint-down(md){
-                    min-width: 100px;
-                    min-height: 74px;
+                    width: 100px;
+                    height: 74px;
                 }
             }
         }

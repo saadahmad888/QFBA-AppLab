@@ -329,6 +329,12 @@
                         flex: 1 1 calc(50% - 16px);
                     }
                     &.np{
+                        img{
+                            border-radius: 16px;
+                            width: 407px;
+                            height: 144px;
+                            object-fit: cover;
+                        }
                         max-width: calc(100% / 3 - 16px);
                         flex: 1 1 calc(33.33% - 16px);
                         @include media-breakpoint-down(xl){

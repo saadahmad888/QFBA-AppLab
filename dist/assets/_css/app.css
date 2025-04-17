@@ -12976,6 +12976,11 @@ header .header-content .nav-toggler i {
 .explore-courses .courses-wrapper {
   padding: 64px 0;
 }
+@media (max-width: 991.98px) {
+  .explore-courses .courses-wrapper {
+    padding: 32px 0;
+  }
+}
 @media (max-width: 575.98px) {
   .explore-courses .courses-wrapper {
     padding: 15px 5px;
@@ -13017,6 +13022,7 @@ header .header-content .nav-toggler i {
 @media (max-width: 1199.98px) {
   .explore-courses .counting-wrapper {
     grid-template-columns: repeat(2, 1fr);
+    padding-top: 42px;
   }
 }
 @media (max-width: 767.98px) {
@@ -13042,6 +13048,11 @@ header .header-content .nav-toggler i {
 }
 .explore-courses .counting-wrapper .counting-content {
   border-bottom: 1px solid #F26522;
+}
+@media (max-width: 1199.98px) {
+  .explore-courses .counting-wrapper .counting-content {
+    margin-bottom: 20px;
+  }
 }
 @media (max-width: 575.98px) {
   .explore-courses .counting-wrapper .counting-content {
@@ -13276,6 +13287,7 @@ header .header-content .nav-toggler i {
 
 .custom-program-wrapper {
   background: url("../../assets/images/featured-training-bg.png");
+  padding-top: 20px;
 }
 
 .custom-programs {
@@ -13284,9 +13296,9 @@ header .header-content .nav-toggler i {
   background-repeat: no-repeat;
   background-position: right center;
   max-width: 1920px;
+  height: 584px;
   margin: 0 auto;
-  padding: 0 15px;
-  padding: 53px 0 20px 0;
+  padding: 127px 0 20px 0;
   /* Animation Keyframes */
 }
 @media (max-width: 767px) and (min-width: 576px) {
@@ -13317,6 +13329,16 @@ header .header-content .nav-toggler i {
     background-size: contain;
     background-position: bottom center;
     padding: 6px 0px 16px;
+  }
+}
+@media (max-width: 991.98px) {
+  .custom-programs {
+    padding: 60px 0 20px 0;
+  }
+}
+@media (max-width: 767.98px) {
+  .custom-programs {
+    padding: 40px 0 20px 0;
   }
 }
 .custom-programs p {
@@ -13756,8 +13778,8 @@ header .header-content .nav-toggler i {
   letter-spacing: 0.3em;
   transition: 0.3s;
   user-select: none;
-  background-color: #c5c5c5;
-  border: 1px solid #fff;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0) 100%);
+  border: 0.7px solid rgba(255, 255, 255, 0.5019607843);
   border-radius: 50%;
   width: 30px;
   height: 30px;
@@ -14020,11 +14042,18 @@ header .header-content .nav-toggler i {
   justify-content: space-between;
   align-items: center;
 }
+.latest-news .latest-news-content .latest-news-heading {
+  margin-bottom: 44px;
+}
+@media (max-width: 991.98px) {
+  .latest-news .latest-news-content .latest-news-heading {
+    margin-bottom: 22px;
+  }
+}
 .latest-news .latest-news-content .latest-news-heading p {
   font-size: 18px;
   color: #76787C;
   font-weight: 300;
-  margin-bottom: 43px;
 }
 @media (max-width: 991.98px) {
   .latest-news .latest-news-content .latest-news-heading p {
@@ -14040,9 +14069,15 @@ header .header-content .nav-toggler i {
   column-gap: 12px;
 }
 @media (max-width: 1420px) {
+  .latest-news .news-items {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 10px;
+  }
   .latest-news .news-items .news-list {
     display: flex;
     column-gap: 20px !important;
+    row-gap: 10px;
   }
   .latest-news .news-items .news-list .news-item {
     margin-top: 0 !important;
@@ -14054,7 +14089,7 @@ header .header-content .nav-toggler i {
     justify-content: center;
   }
 }
-@media (max-width: 1199.98px) and (max-width: 575.98px) {
+@media (max-width: 1199.98px) and (max-width: 767.98px) {
   .latest-news .news-items .news-list {
     flex-wrap: wrap;
     justify-content: center;
@@ -14082,6 +14117,15 @@ header .header-content .nav-toggler i {
   min-width: 724px;
   min-height: 620px;
 }
+.latest-news .news-items .large .news-shared-by .share-news {
+  width: 69px !important;
+  height: 47px !important;
+  background: rgba(255, 254, 254, 0.6588235294);
+}
+.latest-news .news-items .large .news-shared-by .share-news img {
+  width: 24px;
+  height: 24px;
+}
 .latest-news .news-items .news-item {
   position: relative;
   border-radius: 24px;
@@ -14108,13 +14152,13 @@ header .header-content .nav-toggler i {
   align-items: center;
 }
 .latest-news .news-items .news-item .news-shared-by .share-news {
-  width: 69px;
-  height: 40px;
+  width: 54px;
+  height: 37px;
   display: flex;
   justify-content: center;
   align-items: center;
   border-radius: 22px;
-  background: rgba(255, 254, 254, 0.66);
+  background: rgba(255, 254, 254, 0.6588235294);
 }
 .latest-news .news-items .news-item .news-detail {
   position: absolute;
@@ -14162,7 +14206,8 @@ header .header-content .nav-toggler i {
   display: flex;
   justify-content: center;
   align-items: center;
-  border: 1px solid #fff;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
   font-size: 20px;
   font-weight: 500;
   padding: 16px 8px 17px 9px;
@@ -14206,7 +14251,8 @@ header .header-content .nav-toggler i {
   display: flex;
   justify-content: center;
   align-items: center;
-  border: 1px solid #fff;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
   font-size: 20px;
   font-weight: 500;
   padding: 16px 8px 17px 9px;
@@ -14299,12 +14345,12 @@ header .header-content .nav-toggler i {
   inset-inline-end: 24px;
 }
 .upcoming-events .events-list .event-item .event-img-wrapper {
-  max-width: 453px;
+  max-width: 466px;
   max-height: 317px;
   overflow: hidden;
 }
 .upcoming-events .events-list .event-item .event-img {
-  min-width: 453px;
+  min-width: 466px;
   min-height: 317px;
 }
 .upcoming-events .events-list .event-item .event-content {
@@ -14349,6 +14395,7 @@ header .header-content .nav-toggler i {
 .upcoming-events .events-list .event-item .event-content .event-btns a {
   font-size: 16px;
   font-weight: 300;
+  height: 39px;
 }
 
 .about-qfba {
@@ -14415,9 +14462,9 @@ header .header-content .nav-toggler i {
 }
 .about-qfba p {
   color: #000;
-  opacity: 60%;
+  opacity: 45%;
   font-size: 18px;
-  font-weight: 200;
+  font-weight: 300;
   line-height: 32px;
   margin-bottom: 24px;
   max-width: 834px;
@@ -14499,6 +14546,7 @@ header .header-content .nav-toggler i {
   min-height: 312px;
 }
 .about-img .large-img-wrapper {
+  overflow: hidden;
   max-width: 443px;
   max-height: 504px;
 }
@@ -14576,6 +14624,8 @@ header .header-content .nav-toggler i {
   justify-content: center;
   align-items: center;
   height: 180px !important;
+  border-radius: 20px;
+  margin-bottom: 16px;
 }
 @media (max-width: 767.98px) {
   .sponser-logo-wrapper .myPartnerabout .partner-slide, .sponser-logo-wrapper .academicabout .academic-slide {
@@ -15009,7 +15059,7 @@ ul {
 }
 .training-programs .filters .name-input select option {
   border-bottom: 1px solid white !important;
-  text-align: left !important;
+  text-align: start !important;
   direction: ltr;
 }
 @media (max-width: 1399.98px) {
@@ -15167,6 +15217,137 @@ ul {
 }
 .training-programs .all-trainings .cards-wrapper .card .share-btn, .training-programs .all-trainings .cards-wrapper .card .secondary-btn {
   display: none;
+}
+.training-programs .calendar-overlay {
+  position: fixed;
+  top: 0;
+  inset-inline-start: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(5px);
+  z-index: 1040;
+  display: none;
+}
+.training-programs .calendar-wrapper {
+  background: white;
+  border-radius: 8px;
+  width: 340px;
+  height: 350px;
+}
+.training-programs .calendar-container {
+  margin-top: 23px;
+  width: 326px;
+  height: 325px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+.training-programs .calendar-container::-webkit-scrollbar {
+  width: 6px;
+}
+.training-programs .calendar-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+.training-programs .calendar-container::-webkit-scrollbar-thumb {
+  background-color: #011B70;
+  border-radius: 18px;
+  margin-inline-end: 10px;
+  min-height: 56px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.training-programs .calendar-container::-webkit-scrollbar-button {
+  display: none;
+}
+.training-programs .calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px;
+}
+.training-programs .calendar-body {
+  padding: 0 8px 16px 8px;
+}
+.training-programs #current-year-month {
+  font-weight: bold;
+  font-size: 15px;
+  font-weight: 500;
+  color: #011B70;
+}
+.training-programs #submit-button {
+  width: 142px;
+  height: 32px;
+  padding: 6px 28px;
+  font-size: 15px;
+  font-weight: 500;
+  background-color: rgba(1, 27, 112, 0.1019607843);
+  border: 1px solid #BBBEC4;
+  color: #011B70;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.training-programs .year-section {
+  margin: 10px 0;
+}
+.training-programs .year {
+  display: flex;
+  align-items: center;
+  height: 42px;
+  padding: 5px 8px;
+  cursor: pointer;
+  position: relative;
+  background-color: rgba(187, 190, 196, 0.1019607843);
+  border-bottom: 1px solid rgba(187, 190, 196, 0.2);
+}
+.training-programs .year:last-child {
+  border-bottom: none;
+}
+.training-programs .year.active {
+  display: block;
+  height: auto;
+  padding: 0;
+}
+.training-programs .year.active span {
+  padding: 0 8px;
+  display: flex;
+  align-items: center;
+  height: 42px;
+  width: 100%;
+  border-bottom: 1px solid rgba(187, 190, 196, 0.2);
+}
+.training-programs .year span {
+  font-size: 15px;
+  font-weight: 500;
+  color: #091126;
+}
+.training-programs .month-section {
+  display: none;
+  padding: 12px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+}
+.training-programs .month {
+  padding: 10px;
+  text-align: center;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #76787C;
+  font-size: 15px;
+  font-weight: 500;
+}
+.training-programs .month.selected {
+  background-color: #23408E;
+  color: #fff;
+}
+.training-programs .year.active .month-section {
+  display: grid;
+  background: #fff;
+  padding: 8px;
+  color: #76787C;
+  border-radius: 4px;
 }
 
 .transforming-section {
@@ -15429,150 +15610,6 @@ ul {
   padding: 0;
   position: absolute;
   z-index: 1050;
-}
-
-.calendar-overlay {
-  position: fixed;
-  top: 0;
-  inset-inline-start: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.3);
-  backdrop-filter: blur(5px);
-  z-index: 1040;
-  display: none;
-}
-
-.calendar-wrapper {
-  background: white;
-  border-radius: 8px;
-  width: 340px;
-  height: 350px;
-}
-
-.calendar-container {
-  margin-top: 23px;
-  width: 326px;
-  height: 325px;
-  overflow-y: auto;
-  font-size: 14px;
-}
-.calendar-container::-webkit-scrollbar {
-  width: 6px;
-}
-.calendar-container::-webkit-scrollbar-track {
-  background: transparent;
-}
-.calendar-container::-webkit-scrollbar-thumb {
-  background-color: #011B70;
-  border-radius: 18px;
-  margin-inline-end: 10px;
-  min-height: 56px;
-  margin-top: 20px;
-  margin-bottom: 20px;
-}
-.calendar-container::-webkit-scrollbar-button {
-  display: none;
-}
-
-.calendar-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 0 16px;
-}
-
-.calendar-body {
-  padding: 0 8px 16px 8px;
-}
-
-#current-year-month {
-  font-weight: bold;
-  font-size: 15px;
-  font-weight: 500;
-  color: #011B70;
-}
-
-#submit-button {
-  width: 142px;
-  height: 32px;
-  padding: 6px 28px;
-  font-size: 15px;
-  font-weight: 500;
-  background-color: rgba(1, 27, 112, 0.1019607843);
-  border: 1px solid #BBBEC4;
-  color: #011B70;
-  border-radius: 8px;
-  cursor: pointer;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.year-section {
-  margin: 10px 0;
-}
-
-.year {
-  display: flex;
-  align-items: center;
-  height: 42px;
-  padding: 5px 8px;
-  cursor: pointer;
-  position: relative;
-  background-color: rgba(187, 190, 196, 0.1019607843);
-  border-bottom: 1px solid rgba(187, 190, 196, 0.2);
-}
-.year:last-child {
-  border-bottom: none;
-}
-.year.active {
-  display: block;
-  height: auto;
-  padding: 0;
-}
-.year.active span {
-  padding: 0 8px;
-  display: flex;
-  align-items: center;
-  height: 42px;
-  width: 100%;
-  border-bottom: 1px solid rgba(187, 190, 196, 0.2);
-}
-.year span {
-  font-size: 15px;
-  font-weight: 500;
-  color: #091126;
-}
-
-.month-section {
-  display: none;
-  padding: 12px;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 5px;
-}
-
-.month {
-  padding: 10px;
-  text-align: center;
-  border-radius: 4px;
-  cursor: pointer;
-  color: #76787C;
-  font-size: 15px;
-  font-weight: 500;
-}
-
-.month.selected {
-  background-color: #23408E;
-  color: #fff;
-}
-
-.year.active .month-section {
-  display: grid;
-  background: #fff;
-  padding: 8px;
-  color: #76787C;
-  border-radius: 4px;
 }
 
 .gray-label {
@@ -16829,8 +16866,10 @@ ul {
   width: 48%;
 }
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-slider .slide .slide-img img {
-  max-width: 100%;
-  height: auto;
+  width: 267px;
+  height: 344px;
+  object-fit: cover;
+  border-radius: 24px;
 }
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper:hover .gallery-img {
   opacity: 0;
@@ -17037,6 +17076,7 @@ ul {
 }
 .ndp-details .open-calendar-details .professional-banker .banker-details {
   max-width: 864px;
+  width: 62%;
 }
 @media (max-width: 991.98px) {
   .ndp-details .open-calendar-details .professional-banker .banker-details {
@@ -17520,6 +17560,9 @@ ul {
   }
 }
 .extendable__calendar .calendar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   padding: 0;
 }
 .extendable__calendar .calendar-header .title__content {
@@ -23777,35 +23820,33 @@ table tbody td.not-available::after {
   font-size: 14px;
   font-weight: 400;
 }
-.pagination .back-btn {
+.pagination .back-btn, .pagination .next-btn {
   color: #313131;
-  padding: 8px 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   border-radius: 12px;
+  background: #fff;
   border: 1px solid #E9E9E9;
+  min-width: 77px;
+  height: 36px;
 }
-.pagination .back-btn i {
+.pagination .back-btn i, .pagination .next-btn i {
   margin-inline-end: 8px;
-  font-size: 12px;
+  font-size: 10px;
 }
-.pagination .back-btn:hover {
+html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
+  rotate: 180deg;
+}
+.pagination .back-btn:hover, .pagination .next-btn:hover {
   background-color: #E9E9E9;
-}
-.pagination .next-btn {
-  color: #313131;
-  padding: 8px 12px;
-  border-radius: 12px;
-  border: 1px solid #E9E9E9;
 }
 .pagination .next-btn i {
   margin-inline-start: 8px;
-  font-size: 12px;
 }
-.pagination .next-btn:hover {
-  background-color: #E9E9E9;
-}
-.pagination .active-number {
+.pagination .active-number, .pagination .in-active-number {
   display: flex;
-  width: 34px;
+  min-width: 34px;
   height: 34px;
   border-radius: 50%;
   padding: 6px 12px;
@@ -23817,15 +23858,9 @@ table tbody td.not-available::after {
   font-weight: 700;
 }
 .pagination .in-active-number {
-  display: flex;
-  width: 34px;
-  height: 34px;
-  padding: 6px 12px;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
   border: 1px solid #E9E9E9;
-  border-radius: 50%;
+  background-color: #fff;
+  font-weight: 400;
   color: #313131;
 }
 .pagination .in-active-number:hover {
@@ -23928,7 +23963,7 @@ table tbody td.not-available::after {
 }
 .card .card-content {
   padding: 24px 40px;
-  text-align: left;
+  text-align: start;
   height: 221px;
 }
 .card .card-content .card-title {
@@ -24040,8 +24075,10 @@ table tbody td.not-available::after {
   padding: 16px;
 }
 .programCard .program-logo img {
-  min-width: 310px;
-  min-height: 233px;
+  width: 310px;
+  height: 233px;
+  border-radius: 12px;
+  object-fit: cover;
 }
 @media (max-width: 992px) {
   .programCard .program-logo img {
@@ -24090,26 +24127,16 @@ table tbody td.not-available::after {
   column-gap: 7.65px;
   margin: 24px 0;
 }
-.programCard .pg-gallery .pg-item {
-  max-width: 142px;
-  max-height: 103px;
-  border-radius: 6px;
-  overflow: hidden;
-}
-@media (max-width: 767.98px) {
-  .programCard .pg-gallery .pg-item {
-    max-width: 100px;
-    max-height: 74px;
-  }
-}
 .programCard .pg-gallery .pg-item img {
-  min-width: 142px;
-  min-height: 103px;
+  width: 142px;
+  height: 103px;
+  border-radius: 6px;
+  object-fit: cover;
 }
 @media (max-width: 767.98px) {
   .programCard .pg-gallery .pg-item img {
-    min-width: 100px;
-    min-height: 74px;
+    width: 100px;
+    height: 74px;
   }
 }
 @media (max-width: 992px) {
@@ -24680,6 +24707,10 @@ footer .footer-content .map-content .map .direction img {
 .iti {
   position: relative;
   width: 100%;
+}
+
+.iti__flag {
+  box-shadow: none;
 }
 
 .iti--separate-dial-code .iti__selected-flag {

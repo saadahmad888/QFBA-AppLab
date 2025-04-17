@@ -69,8 +69,10 @@
             .slide-img{
               width: 48%;
               img {
-                max-width: 100%;
-                height: auto;
+                width: 267px;
+                height: 344px;
+                object-fit: cover;
+                border-radius: 24px;
               }
             }
           }

@@ -427,10 +427,22 @@ ul{
                         margin-bottom: 14px !important;
                         h6{
                             font-size: 17px;
+                            @include media-breakpoint-down(lg){
+                                font-size: 16px;
+                            }
+                            @include media-breakpoint-down(sm){
+                                font-size: 14px;
+                            }
                         }
                     }
                     .time h6{
                         font-size: 17px;
+                        @include media-breakpoint-down(lg){
+                            font-size: 16px;
+                        }
+                        @include media-breakpoint-down(sm){
+                            font-size: 14px;
+                        }
                     }
                 }
                 .card-description{

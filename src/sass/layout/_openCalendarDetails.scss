@@ -41,7 +41,7 @@
 .right-content{
     width: 40%;
     max-width: 586px;
-    margin-top: -26rem;
+    margin-top: -23rem;
     position: sticky;
     top: 4rem;
     height: 891px;
@@ -54,6 +54,8 @@
     .buy-now-form{
         position: sticky;
         background-color: #FAFAFC;
+        border: 1px solid #BBBEC41A;
+        box-shadow: 0px 4px 16px 0px #0000000A;
         width: 100%;
         max-width: 542px;
         @include media-breakpoint-down(xxl){
@@ -200,7 +202,7 @@
 }
 .open-calendar-details{
     position: relative;
-    margin-bottom: 40px;
+    // margin-bottom: 40px;
     overflow: hidden;
 }
 .oc-details{
@@ -617,12 +619,18 @@
         }
         .other-timings-content{
             padding: 32px 40px;
+            background: #CCD4F11A;
+            border: 1px solid #BBBEC414;
+            box-shadow: 0px -13px 54px 0px #B4B4B40F;
             .schedule{
                 .date-time{
                     img{
                         margin-inline-end: 12px;
                         width: 22px;
                         height: 22px;
+                    }
+                    .gray-label{
+                        color: $dark;
                     }
                 }
                 .pricing{
@@ -896,6 +904,32 @@
         }
         .card-content{
             padding: 17px 9px 20px !important;
+            .date{
+                margin-bottom: 12px !important;
+                h6{
+                    font-size: 17px;
+                    @include media-breakpoint-down(lg){
+                        font-size: 16px;
+                    }
+                    @include media-breakpoint-down(sm){
+                        font-size: 14px;
+                    }
+                }
+            }
+            .time h6{
+                font-size: 17px;
+                @include media-breakpoint-down(lg){
+                    font-size: 16px;
+                }
+                @include media-breakpoint-down(sm){
+                    font-size: 14px;
+                }
+            }
+            .sci{
+                .secondary-btn, .share-btn{
+                    display: none;
+                }
+            }
         }
     }
 }

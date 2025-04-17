@@ -15111,8 +15111,28 @@ ul {
 .training-programs .all-trainings .cards-wrapper .card .card-content .date h6, .training-programs .all-trainings .cards-wrapper .card .card-content .date .h6 {
   font-size: 17px;
 }
+@media (max-width: 991.98px) {
+  .training-programs .all-trainings .cards-wrapper .card .card-content .date h6, .training-programs .all-trainings .cards-wrapper .card .card-content .date .h6 {
+    font-size: 16px;
+  }
+}
+@media (max-width: 575.98px) {
+  .training-programs .all-trainings .cards-wrapper .card .card-content .date h6, .training-programs .all-trainings .cards-wrapper .card .card-content .date .h6 {
+    font-size: 14px;
+  }
+}
 .training-programs .all-trainings .cards-wrapper .card .card-content .time h6, .training-programs .all-trainings .cards-wrapper .card .card-content .time .h6 {
   font-size: 17px;
+}
+@media (max-width: 991.98px) {
+  .training-programs .all-trainings .cards-wrapper .card .card-content .time h6, .training-programs .all-trainings .cards-wrapper .card .card-content .time .h6 {
+    font-size: 16px;
+  }
+}
+@media (max-width: 575.98px) {
+  .training-programs .all-trainings .cards-wrapper .card .card-content .time h6, .training-programs .all-trainings .cards-wrapper .card .card-content .time .h6 {
+    font-size: 14px;
+  }
 }
 .training-programs .all-trainings .cards-wrapper .card .card-description {
   line-height: 28.35px;
@@ -15605,7 +15625,7 @@ ul {
 .right-content {
   width: 40%;
   max-width: 586px;
-  margin-top: -26rem;
+  margin-top: -23rem;
   position: sticky;
   top: 4rem;
   height: 891px;
@@ -15621,6 +15641,8 @@ ul {
 .right-content .buy-now-form {
   position: sticky;
   background-color: #FAFAFC;
+  border: 1px solid rgba(187, 190, 196, 0.1019607843);
+  box-shadow: 0px 4px 16px 0px rgba(0, 0, 0, 0.0392156863);
   width: 100%;
   max-width: 542px;
   min-height: 732px;
@@ -15773,7 +15795,6 @@ ul {
 
 .open-calendar-details {
   position: relative;
-  margin-bottom: 40px;
   overflow: hidden;
 }
 
@@ -16218,11 +16239,17 @@ ul {
 }
 .other-timings.form-schedule .other-timings-content {
   padding: 32px 40px;
+  background: rgba(204, 212, 241, 0.1019607843);
+  border: 1px solid rgba(187, 190, 196, 0.0784313725);
+  box-shadow: 0px -13px 54px 0px rgba(180, 180, 180, 0.0588235294);
 }
 .other-timings.form-schedule .other-timings-content .schedule .date-time img {
   margin-inline-end: 12px;
   width: 22px;
   height: 22px;
+}
+.other-timings.form-schedule .other-timings-content .schedule .date-time .gray-label {
+  color: #091126;
 }
 .other-timings.form-schedule .other-timings-content .schedule .pricing h5, .other-timings.form-schedule .other-timings-content .schedule .pricing .h5 {
   font-size: 20px;
@@ -16460,6 +16487,38 @@ ul {
 }
 .related-courses .card .card-content {
   padding: 17px 9px 20px !important;
+}
+.related-courses .card .card-content .date {
+  margin-bottom: 12px !important;
+}
+.related-courses .card .card-content .date h6, .related-courses .card .card-content .date .h6 {
+  font-size: 17px;
+}
+@media (max-width: 991.98px) {
+  .related-courses .card .card-content .date h6, .related-courses .card .card-content .date .h6 {
+    font-size: 16px;
+  }
+}
+@media (max-width: 575.98px) {
+  .related-courses .card .card-content .date h6, .related-courses .card .card-content .date .h6 {
+    font-size: 14px;
+  }
+}
+.related-courses .card .card-content .time h6, .related-courses .card .card-content .time .h6 {
+  font-size: 17px;
+}
+@media (max-width: 991.98px) {
+  .related-courses .card .card-content .time h6, .related-courses .card .card-content .time .h6 {
+    font-size: 16px;
+  }
+}
+@media (max-width: 575.98px) {
+  .related-courses .card .card-content .time h6, .related-courses .card .card-content .time .h6 {
+    font-size: 14px;
+  }
+}
+.related-courses .card .card-content .sci .secondary-btn, .related-courses .card .card-content .sci .share-btn {
+  display: none;
 }
 
 .blue-muted-badge {

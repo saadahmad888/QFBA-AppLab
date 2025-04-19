@@ -268,10 +268,16 @@
         padding-top: 20px;
     }
     .course-heading{
-        margin-bottom: 30px;
+        margin-bottom: 28px;
+        @include media-breakpoint-down(lg){
+            margin-bottom: 16px;
+        }
     }
     p{
         margin-bottom: 30px;
+        @include media-breakpoint-down(lg){
+            margin-bottom: 20px;
+        }
     }
 }
 //target audience
@@ -1147,5 +1153,12 @@
                 }
             }
         }
+    }
+}
+
+//video modal
+#videoModal{
+    .modal-title{
+        border: none; 
     }
 }

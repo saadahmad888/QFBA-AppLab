@@ -288,6 +288,12 @@
                 border-radius: 12px;
                 .qcb-logo{
                     &.sponsor{
+                        img{
+                            border-radius: 12.96px;
+                            width: 192px;
+                            height: 99px;
+                            object-fit: cover;
+                        }
                         max-width: calc(100% / 6 - 16px); 
                         flex: 1 1 calc(16.66% - 16px);
                         @include media-breakpoint-down(lg){
@@ -328,6 +334,22 @@
                         max-width: calc(100% / 2 - 16px);
                         flex: 1 1 calc(50% - 16px);
                     }
+                    &.mp{
+                        img{
+                            border-radius: 16px;
+                            width: 249.6px;
+                            height: 115px;
+                            object-fit: cover;
+                        }
+                    }
+                    &.sp{
+                        img{
+                            border-radius: 6px;
+                            width: 249.6px;
+                            height: 92px;
+                            object-fit: cover;
+                        }
+                    }
                     &.np{
                         img{
                             border-radius: 16px;
@@ -347,8 +369,15 @@
                         }
                     }
                     &.gallery-img{
+                        padding-top: 32px;
+                        @include media-breakpoint-down(lg){
+                            padding-top: 16px;
+                        }
                         img{
-                            min-height: 207px;
+                            border-radius: 8px;
+                            width: 332px;
+                            height: 206px;
+                            object-fit: cover;
                         }
                         max-width: calc(100% / 4 - 16px); 
                         flex: 1 1 calc(25% - 16px);

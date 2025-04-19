@@ -320,7 +320,7 @@
                         align-items: center;
                         svg{
                             path{
-                                fill: #E8EAED;
+                                fill: #f7a67f;
                             }
                         }
                     }
@@ -532,8 +532,10 @@
 .cp-details{
     .related-courses{
         .card{
-            .date, .time{
-                display: none !important;
+            .card-content{
+                .date, .time{
+                    display: none !important;
+                }
             }
         }
     }

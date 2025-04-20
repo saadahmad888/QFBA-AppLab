@@ -51,6 +51,9 @@
         position: unset;
         height: auto;
     }
+    &.cp-right{
+        margin-top: -25rem;
+    }
     .buy-now-form{
         position: sticky;
         background-color: #FAFAFC;
@@ -328,7 +331,7 @@
         border-radius: 6px;
         &.custom-member{
             padding: 10px 12px;
-            margin-top: 24px;
+            margin-top: 26px;
             p{
                 font-size: 16px;
                 font-weight: 300;
@@ -944,6 +947,23 @@
             .sci{
                 .secondary-btn, .share-btn{
                     display: none;
+                }
+            }
+        }
+    }
+    &.cp-cards{
+        .card{
+            height: 479px;
+            .card-image{
+                max-height: 327px;
+                img{
+                    min-height: 327px;
+                }
+            }
+            .card-content{
+                padding: 24px 20px !important;
+                .date, .time{
+                    display: none !important;
                 }
             }
         }

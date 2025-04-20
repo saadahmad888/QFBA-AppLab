@@ -15708,6 +15708,9 @@ ul {
     height: auto;
   }
 }
+.right-content.cp-right {
+  margin-top: -25rem;
+}
 .right-content .buy-now-form {
   position: sticky;
   background-color: #FAFAFC;
@@ -16016,7 +16019,7 @@ ul {
 }
 .target-audience .member.custom-member {
   padding: 10px 12px;
-  margin-top: 24px;
+  margin-top: 26px;
 }
 .target-audience .member.custom-member p {
   font-size: 16px;
@@ -16611,6 +16614,21 @@ ul {
 }
 .related-courses .card .card-content .sci .secondary-btn, .related-courses .card .card-content .sci .share-btn {
   display: none;
+}
+.related-courses.cp-cards .card {
+  height: 479px;
+}
+.related-courses.cp-cards .card .card-image {
+  max-height: 327px;
+}
+.related-courses.cp-cards .card .card-image img {
+  min-height: 327px;
+}
+.related-courses.cp-cards .card .card-content {
+  padding: 24px 20px !important;
+}
+.related-courses.cp-cards .card .card-content .date, .related-courses.cp-cards .card .card-content .time {
+  display: none !important;
 }
 
 .blue-muted-badge {
@@ -18766,8 +18784,16 @@ table tbody td.not-available::after {
   transform: scale(1);
 }
 
-.cp-details .related-courses .card .card-content .date, .cp-details .related-courses .card .card-content .time {
-  display: none !important;
+.cp-details .professional-banker {
+  padding: 64px 62px;
+}
+@media (max-width: 991.98px) {
+  .cp-details .professional-banker {
+    padding: 32px 30px;
+  }
+}
+.cp-details .professional-banker .p {
+  margin-bottom: 3px;
 }
 
 .all-news .search {
@@ -19172,13 +19198,14 @@ table tbody td.not-available::after {
 .all-events .all-events-content .tab-content .upcoming-events .events-list {
   flex-wrap: wrap;
   margin-top: 0;
-  column-gap: 15px;
+  column-gap: 20px;
   row-gap: 52px;
 }
 .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item {
-  max-width: 460px;
+  max-width: 466px;
   box-shadow: 0px 12px 44px 2px rgba(180, 174, 174, 0.18);
   transition: transform 0.3s ease-in-out;
+  overflow: unset;
 }
 .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item .nu-label, .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item .qfba-label {
   font-weight: 300;
@@ -19188,17 +19215,23 @@ table tbody td.not-available::after {
   border-radius: 24px;
 }
 .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item .event-detail .card-img {
-  max-height: 312px;
-  max-width: 460px;
+  max-height: 292px;
+  max-width: 466px;
   overflow: hidden;
 }
 .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item .event-detail .card-img img {
-  min-height: 312px;
-  min-width: 460px;
+  min-height: 292px;
+  min-width: 466px;
   width: 100%;
   object-fit: cover;
   transition: transform 500ms ease;
   transform: translateZ(0);
+}
+.all-events .all-events-content .tab-content .upcoming-events .events-list .event-item .event-detail .event-content .date-and-time {
+  margin: 12px 0;
+}
+.all-events .all-events-content .tab-content .upcoming-events .events-list .event-item .event-detail .event-content .buttons-wrapper {
+  margin-top: 20px;
 }
 .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item .share-news {
   opacity: 60%;
@@ -19488,6 +19521,9 @@ table tbody td.not-available::after {
   }
 }
 .register .register-content .heading-wrapper .login-btn .secondary-btn {
+  font-size: 14px;
+  font-weight: 400;
+  color: #F5F5EF;
   margin-inline-start: 12px;
 }
 .register .register-content .heading-wrapper .login-btn .secondary-btn svg {
@@ -19509,6 +19545,27 @@ table tbody td.not-available::after {
   .register .registration-form #step1 .p {
     margin-bottom: 32px;
   }
+}
+.register .registration-form #step2 .resent-otp {
+  margin-bottom: 64px;
+}
+@media (max-width: 991.98px) {
+  .register .registration-form #step2 .resent-otp {
+    margin-bottom: 32px;
+  }
+}
+.register .registration-form #step3 .p {
+  font-weight: 500;
+  color: #76787C;
+  margin-bottom: 64px;
+}
+@media (max-width: 991.98px) {
+  .register .registration-form #step3 .p {
+    margin-bottom: 32px;
+  }
+}
+.register .registration-form #step3 .form-checks {
+  margin-bottom: 32px;
 }
 .register .registration-form .form-container {
   background-color: #FBFBFB;
@@ -19610,15 +19667,15 @@ table tbody td.not-available::after {
 .register .registration-form .form-container .input-wrapper .eye-icon {
   cursor: pointer;
 }
-.register .registration-form .form-container button {
+.register .registration-form .form-container a {
   width: 290px;
   height: 56px;
 }
-.register .registration-form .form-container button.secondary-outline-btn {
+.register .registration-form .form-container a.secondary-outline-btn {
   background-color: #fff;
   margin-inline-end: 8px;
 }
-.register .registration-form .form-container button.secondary-btn img {
+.register .registration-form .form-container a.secondary-btn img {
   margin-inline-start: 16px;
 }
 .register .registration-form .form-container .eye-icon {
@@ -22376,12 +22433,6 @@ table tbody td.not-available::after {
   .northumbria-university .latest-news {
     padding: 32px 0 64px 0;
   }
-}
-.northumbria-university .latest-news .news-item.large {
-  max-height: 608px;
-}
-.northumbria-university .latest-news .news-item.large .large-news {
-  min-height: 608px;
 }
 .northumbria-university .latest-news .news-item .news-time {
   justify-content: space-between;

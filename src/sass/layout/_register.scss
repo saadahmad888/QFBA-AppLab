@@ -37,6 +37,9 @@
                     margin: 10px;
                 }
                 .secondary-btn{
+                    font-size: 14px;
+                    font-weight: 400;
+                    color: $offWhite;
                     margin-inline-start: 12px;
                     svg{
                         margin-inline-end: 8px;
@@ -61,6 +64,27 @@
                 @include media-breakpoint-down(lg){
                     margin-bottom: 32px;
                 }
+            }
+        }
+        #step2{
+            .resent-otp{
+                margin-bottom: 64px;
+                @include media-breakpoint-down(lg){
+                    margin-bottom: 32px;
+                }
+            }
+        }
+        #step3{
+            .p{
+                font-weight: 500;
+                color: $gray;
+                margin-bottom: 64px;
+                @include media-breakpoint-down(lg){
+                    margin-bottom: 32px;
+                }
+            }
+            .form-checks{
+                margin-bottom: 32px;
             }
         }
         .form-container{
@@ -150,7 +174,7 @@
                     cursor: pointer;
                 }
             }
-            button{
+            a{
                 width: 290px;
                 height: 56px;
                 &.secondary-outline-btn{

@@ -530,13 +530,13 @@
 
 //detail page style
 .cp-details{
-    .related-courses{
-        .card{
-            .card-content{
-                .date, .time{
-                    display: none !important;
-                }
-            }
+    .professional-banker{
+        padding: 64px 62px;
+        @include media-breakpoint-down(lg){
+            padding: 32px 30px;
+        }
+        .p{
+            margin-bottom: 3px;
         }
     }
 }

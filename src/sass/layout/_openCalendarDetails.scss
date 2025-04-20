@@ -539,11 +539,12 @@
             }
         }
         .accordion-content {
-            list-style: none;
+            list-style: auto;
             padding: 0;
             margin: 28px 0;
             li {
             //   margin: 5px 0;
+              list-style: auto;
               font-size: 17px;
               font-weight: 500;
               line-height: 30px;

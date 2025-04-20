@@ -46,12 +46,12 @@ html(lang="en")
                                     #step1
                                         p.p Please log in with your credentials. This step ensures your account is secure and allows you to access personalised features. Enter your username and password to proceed. 
                                         form
+                                            //- .input-wrapper
+                                            //-     label(for="first-name") User name 
+                                            //-         span *
+                                            //-     input.form-control(type="text" id="user-name" placeholder="Enter your first name")
                                             .input-wrapper
-                                                label(for="first-name") User name 
-                                                    span *
-                                                input.form-control(type="text" id="user-name" placeholder="Enter your first name")
-                                            .input-wrapper
-                                                label(for="mobile") Mobile 
+                                                label(for="mobile") User name 
                                                     span *
                                                 input#phoneNum-input.form-control(type="tel" placeholder="Mobile  number")
                                             .input-wrapper

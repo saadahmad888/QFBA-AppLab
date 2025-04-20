@@ -807,8 +807,6 @@
         margin: 0 10px;
         width: auto;
 
-
-
         .bulb-icon {
             transition: opacity 800ms linear;
             backdrop-filter: invert(60%);
@@ -827,6 +825,11 @@
                 padding: 17px 26px 20px;
                 transition: transform 500ms linear;
                 background-color: white;
+                .sci{
+                    .secondary-btn{
+                        display: none !important;
+                    }
+                }
 
                 @media (max-width:1800px) {
                     padding: 10px 24px;

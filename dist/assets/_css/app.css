@@ -13193,6 +13193,9 @@ header .header-content .nav-toggler i {
   transition: transform 500ms linear;
   background-color: white;
 }
+.freature-training .card .card-details .card-content .sci .secondary-btn {
+  display: none !important;
+}
 @media (max-width: 1800px) {
   .freature-training .card .card-details .card-content {
     padding: 10px 24px;
@@ -16238,20 +16241,31 @@ ul {
     font-size: 16px;
   }
 }
-.course-pre-requisite .accordion .accordion-content {
-  list-style: auto;
-  padding: 0;
-  margin: 28px 0;
+.course-pre-requisite .accordion ul, .course-pre-requisite .accordion ol {
+  list-style: revert !important;
+  padding-inline-start: 20px;
 }
-.course-pre-requisite .accordion .accordion-content li {
-  list-style: auto;
+.course-pre-requisite .accordion ul li, .course-pre-requisite .accordion ol li {
+  list-style: revert;
   font-size: 17px;
   font-weight: 500;
   line-height: 30px;
   color: #76787C;
 }
 @media (max-width: 991.98px) {
-  .course-pre-requisite .accordion .accordion-content li {
+  .course-pre-requisite .accordion ul li, .course-pre-requisite .accordion ol li {
+    font-size: 14px;
+  }
+}
+.course-pre-requisite .accordion .accordion-content {
+  margin: 28px 0;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 30px;
+  color: #76787C;
+}
+@media (max-width: 991.98px) {
+  .course-pre-requisite .accordion .accordion-content {
     font-size: 14px;
   }
 }

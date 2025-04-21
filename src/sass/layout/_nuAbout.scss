@@ -10,8 +10,14 @@
             .about-img{
                 position: relative;
                 width: calc(38% - 12px);
-                overflow: hidden;
+                // overflow: hidden;
                 border-radius: 16px;
+                img{
+                    width: 535px;
+                    height: 268px;
+                    border-radius: 16px;
+                    object-fit: cover;
+                }
             }
             .apply-btn{
                 position: absolute;
@@ -22,6 +28,10 @@
                 @include media-breakpoint-down(md){
                     width: 75px;
                     height: 75px;
+                }
+                img{
+                    width: auto;
+                    height: auto;
                 }
             }
         }

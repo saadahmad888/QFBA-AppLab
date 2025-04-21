@@ -16,6 +16,8 @@
     .p{
         color: #919396;
         line-height: 30px;
+        font-weight: 500;
+        opacity: 85%;
     }
     .virtual-event{
         background-color: $primary;
@@ -93,6 +95,7 @@
             width: 40%;
             max-width: 586px;
             margin-top: -165px;
+            height: auto;
             @include media-breakpoint-down(lg){
                 width: 100%;
                 margin-top: 20px;
@@ -104,11 +107,18 @@
             }
             .buy-now-form{
                 height: auto;
+                max-width: 576px;
                 @include media-breakpoint-down(lg){
                     width: 100%;
                 }
                 @media (max-width: 480px){
                     height: auto;
+                }
+                .form-img{
+                    max-height: 380px;
+                    img{
+                        min-height: 380px;
+                    }
                 }
                 .form-content{
                     .other-timings.form-schedule{
@@ -167,6 +177,48 @@
     }
     .event-location{
         padding: 50px 0 40px 0;
+        .map{
+            width: 100%;
+            .iframe-map{
+                position: relative;
+                iframe{
+                    border: 1px solid #00000040 !important;
+                    border-radius: 12.8px;
+                }
+                .location-box{
+                    width: 317px;
+                    height: 141px;
+                    padding: 24px 32px;
+                    border-radius: 16px;
+                    position: absolute;
+                    bottom: 24px;
+                    inset-inline-start: 24px;
+                    @include media-breakpoint-down(sm){
+                        bottom: 12px;
+                        inset-inline-start: 12px;
+                    }
+                    background: #FFFFFFE5;
+                    backdrop-filter: blur(24px);
+                    box-shadow: 0px 2px 8px 0px #00000040;
+                    span{
+                        font-size: 15px;
+                        font-weight: 600;
+                        color: $primary;
+                    }
+                    .secondary-btn{
+                        margin-top: 16px;
+                        width: 253px;
+                        height: 51px;
+                        font-size: 16px;
+                        font-weight: 400;
+                        border-radius: 40px;
+                        i{
+                            margin-inline-start: 16px;
+                        }
+                    }
+                }
+            }
+        }
     }
 
     .more-events{
@@ -176,6 +228,12 @@
         }
         @include media-breakpoint-down(md){
             margin-bottom: 50px;
+        }
+        .tab-content{
+            padding: 0 0 40px 0;
+            @include media-breakpoint-down(lg){
+                margin-bottom: 20px;
+            }
         }
         .upcoming-events{
             background: none;

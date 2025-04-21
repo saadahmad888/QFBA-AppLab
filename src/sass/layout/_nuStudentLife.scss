@@ -304,7 +304,7 @@
 
         .donate-to-qatar-bar{
             border-radius: 25px;
-            padding: 15px 25px;
+            padding: 21px 25px;
             margin-top: 40px;
 
             .dtq-images{
@@ -325,17 +325,20 @@
             }
 
             .dtq-cta{
+                padding: 17px 15px;
                 text-align: end;
 
                 .fs-white{
-                    color: #fff;
+                    color: $white;
                     margin-bottom: 12px;
                 }
 
                 a{
-                    background-color: #fff;
-                    color: #000;
-                    font-weight: 400;
+                    width: 203px;
+                    height: 42.51px;
+                    background-color: $white;
+                    color: $dark;
+                    font-weight: 500;
                     display: inline-block;
 
                     img{

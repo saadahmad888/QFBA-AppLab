@@ -8,7 +8,7 @@ $(document).ready(function () {
         rtl: isRTL,
         slidesToShow: 3,
         slidesToScroll: 3,
-        speed: 2000,
+        speed: 1700,
         autoplay: true,
         arrows: false,
 

@@ -1,10 +1,15 @@
 // for slick slider in hero section
+var isRTL = false;
+
 $(document).ready(function () {
+  isRTL = document.documentElement.getAttribute('dir') === 'rtl';
+
   const sliderFor = $(".slider-for");
   const sliderNav = $(".slider-nav");
 
   // Initialize the main slider
   sliderFor.slick({
+    rtl: isRTL,  
     slidesToShow: 1,
     slidesToScroll: 1,
     arrows: false,
@@ -18,6 +23,7 @@ $(document).ready(function () {
 
   // Initialize the navigation slider (without asNavFor)
   sliderNav.slick({
+    rtl: isRTL,  
     slidesToShow: 4,
     slidesToScroll: 1,
     arrows: true,
@@ -233,6 +239,7 @@ $(document).ready(function () {
   });
 
   $slider.slick({
+    rtl: isRTL,
     slidesToShow: 4.5,
     slidesToScroll: 1,
     arrows: false,
@@ -654,6 +661,7 @@ $(document).ready(function () {
   let uniSlider = $(".uni-slider");
 
   uniSlider.slick({
+    rtl: isRTL,
     slidesToShow: 3,
     slidesToScroll: 3,
     speed: 2000,

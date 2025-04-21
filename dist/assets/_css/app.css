@@ -21429,6 +21429,7 @@ table tbody td.not-available::after {
   position: relative;
   background-color: #011B70;
   z-index: 1;
+  overflow: hidden;
   padding: 64px 0 86px;
 }
 .about-us .committee .left-bg {
@@ -21507,7 +21508,8 @@ table tbody td.not-available::after {
   background-image: url("../../assets/images/counting-bg.png");
   background-repeat: no-repeat;
   background-size: contain;
-  padding: 64px 0 194px 0;
+  background-position: bottom right;
+  padding: 64px 0 230px 0;
 }
 @media (max-width: 991.98px) {
   .about-us .explore-qfba {
@@ -21530,6 +21532,7 @@ table tbody td.not-available::after {
 }
 .about-us .explore-qfba .explore-qfba-content .secondary-btn {
   width: 260px;
+  height: 47px;
   font-size: 18px;
   font-weight: 500;
 }
@@ -23363,7 +23366,7 @@ table tbody td.not-available::after {
 }
 .student-life .educate-student .donate-to-qatar-bar {
   border-radius: 25px;
-  padding: 15px 25px;
+  padding: 21px 25px;
   margin-top: 40px;
 }
 .student-life .educate-student .donate-to-qatar-bar .dtq-images {
@@ -23383,6 +23386,7 @@ table tbody td.not-available::after {
   }
 }
 .student-life .educate-student .donate-to-qatar-bar .dtq-cta {
+  padding: 17px 15px;
   text-align: end;
 }
 .student-life .educate-student .donate-to-qatar-bar .dtq-cta .fs-white {
@@ -23390,9 +23394,11 @@ table tbody td.not-available::after {
   margin-bottom: 12px;
 }
 .student-life .educate-student .donate-to-qatar-bar .dtq-cta a {
+  width: 203px;
+  height: 42.51px;
   background-color: #fff;
-  color: #000;
-  font-weight: 400;
+  color: #091126;
+  font-weight: 500;
   display: inline-block;
 }
 .student-life .educate-student .donate-to-qatar-bar .dtq-cta a img {

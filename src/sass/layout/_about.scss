@@ -597,6 +597,7 @@
         position: relative;
         background-color: $primary;
         z-index: 1;
+        overflow: hidden;
         .left-bg{
             position: absolute;
             top: 0;
@@ -673,7 +674,8 @@
         background-image: url("../../assets/images/counting-bg.png");
         background-repeat: no-repeat;
         background-size: contain;
-        padding: 64px 0 194px 0;
+        background-position: bottom right;
+        padding: 64px 0 230px 0;
         @include media-breakpoint-down(lg){
             padding: 32px 0 64px 0;
         }
@@ -694,6 +696,7 @@
             }
             .secondary-btn{
                 width: 260px;
+                height: 47px;
                 font-size: 18px;
                 font-weight: 500;
                 img{

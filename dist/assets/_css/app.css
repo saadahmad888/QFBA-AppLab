@@ -12004,6 +12004,11 @@ header .header-content .logo img {
     width: 310px;
   }
 }
+@media (max-width: 991.98px) {
+  header .header-content .logo img {
+    height: auto;
+  }
+}
 @media (max-width: 767.98px) {
   header .header-content .logo img {
     width: 200px;
@@ -19549,11 +19554,13 @@ table tbody td.not-available::after {
   position: absolute;
   z-index: 2;
   inset-inline-start: 0;
+  width: 500px;
 }
 .register .register-content .right-bg {
   position: absolute;
   z-index: 2;
   inset-inline-end: 0;
+  width: 500px;
 }
 .register .register-content .heading-wrapper {
   padding: 64px 0 0 0;
@@ -19592,6 +19599,8 @@ table tbody td.not-available::after {
   margin-inline-end: 8px;
 }
 .register .register-content .heading-wrapper .login-btn .already-account {
+  font-size: 14px;
+  font-weight: 500;
   color: #BBBEC4;
 }
 .register .registration-form {
@@ -19632,9 +19641,9 @@ table tbody td.not-available::after {
 .register .registration-form .form-container {
   background-color: #FBFBFB;
   padding: 32px;
-  margin-top: -150px;
+  margin-top: -142px;
   margin-bottom: 194px;
-  border-radius: 20px;
+  border-radius: 12px;
 }
 @media (max-width: 991.98px) {
   .register .registration-form .form-container {
@@ -19701,10 +19710,13 @@ table tbody td.not-available::after {
   font-size: 14px;
   font-weight: 500;
   color: #76787C;
-  opacity: 65%;
+  opacity: 90%;
 }
 .register .registration-form .form-container .input-wrapper input.text-area, .register .registration-form .form-container .input-wrapper select.text-area, .register .registration-form .form-container .input-wrapper textarea.text-area {
   height: 78px;
+}
+.register .registration-form .form-container .input-wrapper input:hover, .register .registration-form .form-container .input-wrapper select:hover, .register .registration-form .form-container .input-wrapper textarea:hover {
+  background-color: #fff;
 }
 .register .registration-form .form-container .input-wrapper select {
   font-size: 14px;
@@ -19726,6 +19738,22 @@ table tbody td.not-available::after {
 }
 .register .registration-form .form-container .input-wrapper .iti__flag-container .iti__selected-flag {
   border-radius: 32px;
+}
+.register .registration-form .form-container .input-wrapper .iti--separate-dial-code .iti__selected-dial-code {
+  color: #76787C !important;
+  font-size: 14px;
+  font-weight: 500;
+  opacity: 90%;
+  margin-inline-start: 8px;
+}
+.register .registration-form .form-container .input-wrapper .iti__selected-flag .iti__flag.iti__qa {
+  border-radius: 4px;
+}
+.register .registration-form .form-container .input-wrapper .iti__selected-dial-code::after {
+  color: #76787C;
+  font-size: 20px;
+  bottom: 20px;
+  opacity: 80%;
 }
 .register .registration-form .form-container .input-wrapper .eye-icon {
   cursor: pointer;
@@ -19818,43 +19846,32 @@ table tbody td.not-available::after {
 }
 .register .registration-form .circle-img .circle-border {
   position: absolute;
-  top: 11%;
+  top: 14%;
   inset-inline-start: 7%;
-  width: 85%;
-  height: 85%;
-  border: 1px dashed #4C5D87;
-  opacity: 24%;
-  border-radius: 50%;
-  animation: rotate-clockwise 15s linear infinite alternate;
-  pointer-events: none;
-  border-style: dashed;
-  border-width: 2px;
+  width: 84%;
+  height: 78%;
+  animation: rotate-clockwise 70s linear infinite alternate;
 }
 .register .registration-form .circle-img .inner-circle-border {
   position: absolute;
   top: 19%;
-  inset-inline-start: 14%;
-  width: 70%;
-  height: 70%;
-  border: 1px dashed #4C5D87;
-  opacity: 24%;
-  border-radius: 50%;
-  animation: rotate-clockwise 15s linear infinite alternate;
-  pointer-events: none;
-  border-style: dashed;
-  border-width: 2px;
+  inset-inline-start: 15%;
+  width: 68%;
+  height: 68%;
+  animation: rotate-clockwise 70s linear infinite alternate;
 }
 @keyframes rotate-clockwise {
   0% {
     transform: rotate(0deg);
   }
-  100% {
+  25% {
     transform: rotate(360deg);
   }
-}
-@keyframes rotate-anticlockwise {
-  0% {
+  50% {
     transform: rotate(360deg);
+  }
+  75% {
+    transform: rotate(0deg);
   }
   100% {
     transform: rotate(0deg);
@@ -19893,6 +19910,7 @@ table tbody td.not-available::after {
   display: flex;
   align-items: center;
   gap: 10px;
+  margin-inline-end: 2px;
   cursor: pointer;
 }
 .policy-check .custom-checkbox input {
@@ -20741,6 +20759,17 @@ table tbody td.not-available::after {
   border-radius: 32px;
 }
 
+.about-us {
+  padding-top: 50px;
+  background-image: url("../../assets/images/counting-bg.png");
+  background-repeat: no-repeat;
+  background-size: inherit;
+}
+@media (max-width: 991.98px) {
+  .about-us {
+    padding-top: 5px;
+  }
+}
 .about-us .about-details {
   display: flex;
   align-items: center;
@@ -20760,10 +20789,12 @@ table tbody td.not-available::after {
   }
 }
 .about-us .about-details .about-content .p {
-  opacity: 90%;
+  opacity: 85%;
+  color: #76787C;
+  font-weight: 500;
 }
 .about-us .about-details .about-video {
-  width: calc(38% - 12px);
+  width: calc(44% - 12px);
   overflow: hidden;
 }
 @media (max-width: 991.98px) {
@@ -20780,7 +20811,7 @@ table tbody td.not-available::after {
   border-radius: 30px;
   position: relative;
   height: 604px;
-  margin-top: 28px;
+  margin-top: 64px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -20789,12 +20820,27 @@ table tbody td.not-available::after {
 @media (max-width: 991.98px) {
   .about-us .our-mission {
     height: 450px;
+    margin-top: 32px;
+  }
+}
+.about-us .our-mission .mv-wrapper {
+  background-image: url("../../assets/images/counting-bg.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 620px;
+  height: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@media (max-width: 991.98px) {
+  .about-us .our-mission .mv-wrapper {
+    width: 100%;
+    height: 450px;
+    margin: 0 20px;
   }
 }
 .about-us .our-mission .mission-vision {
-  background-image: url("../../assets/images/counting-bg.png");
-  background-repeat: no-repeat;
-  background-size: inherit;
   width: 595px;
   height: 370px;
   margin: 0 auto;
@@ -20814,8 +20860,7 @@ table tbody td.not-available::after {
   }
 }
 .about-us .our-mission .mission-vision .mission-heading {
-  width: 213px;
-  margin-bottom: 19.16px;
+  width: 36%;
 }
 @media (max-width: 1199.98px) {
   .about-us .our-mission .mission-vision .mission-heading {
@@ -20841,28 +20886,67 @@ table tbody td.not-available::after {
   width: 181px;
   margin-inline-start: auto;
 }
+.about-us .our-mission .mission-vision .mission-heading.vision img {
+  width: 105px;
+}
 @media (max-width: 1199.98px) {
   .about-us .our-mission .mission-vision .mission-heading.vision {
     width: 145px;
+  }
+  .about-us .our-mission .mission-vision .mission-heading.vision img {
+    width: 83px;
   }
 }
 @media (max-width: 991.98px) {
   .about-us .our-mission .mission-vision .mission-heading.vision {
     width: 127px;
   }
+  .about-us .our-mission .mission-vision .mission-heading.vision img {
+    width: 70px;
+  }
 }
 @media (max-width: 767.98px) {
   .about-us .our-mission .mission-vision .mission-heading.vision {
     width: 109px;
+  }
+  .about-us .our-mission .mission-vision .mission-heading.vision img {
+    height: 7px;
+    width: 60px;
   }
 }
 @media (max-width: 575.98px) {
   .about-us .our-mission .mission-vision .mission-heading.vision {
     width: 91px;
   }
+  .about-us .our-mission .mission-vision .mission-heading.vision img {
+    width: 50px;
+  }
 }
 .about-us .our-mission .mission-vision .mission-heading img {
   float: right;
+  width: 145px;
+  height: 9.84px;
+}
+@media (max-width: 1199.98px) {
+  .about-us .our-mission .mission-vision .mission-heading img {
+    width: 112px;
+  }
+}
+@media (max-width: 991.98px) {
+  .about-us .our-mission .mission-vision .mission-heading img {
+    width: 100px;
+  }
+}
+@media (max-width: 767.98px) {
+  .about-us .our-mission .mission-vision .mission-heading img {
+    height: 7px;
+    width: 85px;
+  }
+}
+@media (max-width: 575.98px) {
+  .about-us .our-mission .mission-vision .mission-heading img {
+    width: 74px;
+  }
 }
 .about-us .our-mission .mission-vision .mission-heading .h2 {
   font-size: 40px;
@@ -20892,6 +20976,7 @@ table tbody td.not-available::after {
   }
 }
 .about-us .our-mission .mission-vision .p {
+  margin-top: 27.16px;
   font-size: 18px;
   color: #fff;
   font-weight: 300;
@@ -20904,8 +20989,12 @@ table tbody td.not-available::after {
 }
 @media (max-width: 767.98px) {
   .about-us .our-mission .mission-vision .p {
+    margin-top: 20.16px;
     font-size: 14px;
   }
+}
+.about-us .our-mission .mission-vision .vision-content .p {
+  text-align: end;
 }
 .about-us .our-mission .eye-icon, .about-us .our-mission .aim-icon {
   height: 512px;
@@ -20941,6 +21030,8 @@ table tbody td.not-available::after {
   }
 }
 .about-us .our-mission .mission-top {
+  opacity: 30%;
+  transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
   position: absolute;
   top: 0;
   inset-inline-start: 64px;
@@ -20953,6 +21044,8 @@ table tbody td.not-available::after {
   }
 }
 .about-us .our-mission .mission-bottom {
+  opacity: 30%;
+  transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
   position: absolute;
   bottom: 0;
   inset-inline-end: 64px;
@@ -20963,6 +21056,9 @@ table tbody td.not-available::after {
     width: 126px;
     inset-inline-end: 24px;
   }
+}
+.about-us .our-mission:hover .mission-top, .about-us .our-mission:hover .mission-bottom {
+  opacity: 90%;
 }
 .about-us .ceo-msg {
   padding: 64px 0;
@@ -21427,7 +21523,7 @@ table tbody td.not-available::after {
 }
 .about-us .committee {
   position: relative;
-  background-color: #011B70;
+  background-color: #23408E;
   z-index: 1;
   overflow: hidden;
   padding: 64px 0 86px;
@@ -22932,6 +23028,9 @@ table tbody td.not-available::after {
   .nu-about .slider-container {
     margin-top: 32px;
   }
+}
+.nu-about .about-us {
+  padding-top: 10px;
 }
 .nu-about .about-us .about-details .about-img {
   position: relative;
@@ -25372,14 +25471,12 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
     font-size: 14px;
   }
 }
-.sticky-menu .menu-item.home {
+.sticky-menu .menu-item.active {
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 150px;
+  min-width: 150px;
   height: 60px;
-}
-.sticky-menu .menu-item.active {
   border-radius: 12px;
   background: rgba(187, 190, 196, 0.3);
   padding: 10px 16px;

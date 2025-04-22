@@ -34,14 +34,19 @@
                 font-size: 14px;
             }
         }
-        &.home{
+        // &.home{
+        //     display: flex;
+        //     justify-content: center;
+        //     align-items: center;
+        //     width: 150px;
+        // }
+        &.active {
             display: flex;
             justify-content: center;
             align-items: center;
-            width: 150px;
+            min-width: 150px;
             height: 60px;
-        }
-        &.active {
+
             border-radius: 12px; // Rounded corners
             background: rgba(187, 190, 196, 0.30); // Background color if needed
             padding: 10px 16px;

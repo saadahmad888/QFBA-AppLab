@@ -114,3 +114,30 @@ $(document).ready(function () {
     });
   
   });
+
+  //Padel Club -- view more -- view less
+  document.addEventListener("DOMContentLoaded", function () {
+    const viewAllButton = document.getElementById("view-more");
+    const extraItems = document.querySelectorAll(".extra-content");
+    const largeImages = document.querySelectorAll(".sc-row-img.lg");
+    const smallImages = document.querySelectorAll(".sc-row-img.sm");
+
+    let isExpanded = false;
+
+    function toggleItems(e) {
+        e.preventDefault();
+
+        extraItems.forEach(item => item.classList.toggle("show"));
+        largeImages.forEach(img => img.classList.toggle("show"));
+        smallImages.forEach(img => img.classList.toggle("hide"));
+
+        isExpanded = !isExpanded;
+        viewAllButton.textContent = isExpanded ? "View Less" : "View More";
+    }
+
+    if (viewAllButton) {
+        viewAllButton.addEventListener("click", toggleItems);
+    }
+});
+
+

@@ -322,9 +322,6 @@
                             min-width: 455px;
                         }
                     }
-                    .bulb-icon{
-                        display: none;
-                    }
                     .card-content{
                         .h3{
                             color: $dark;
@@ -341,8 +338,11 @@
                         .primary-btn{
                             background-color: $dark;
                         }
-                        .date, .time, .secondary-btn , .share-btn{
-                            display: none !important;
+                        .card-description{
+                            display: -webkit-box;
+                            -webkit-line-clamp: 3;
+                            -webkit-box-orient: vertical;  
+                            overflow: hidden;
                         }
                     }
                 }

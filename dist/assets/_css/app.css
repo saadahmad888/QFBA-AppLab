@@ -16326,7 +16326,7 @@ ul {
 .course-pre-requisite .accordion .extra-item.show {
   transform: scaleY(1);
   opacity: 1;
-  height: auto; /* Let it take its height naturally after transform */
+  height: auto;
 }
 
 .other-timings.form-schedule {
@@ -18175,7 +18175,7 @@ table tbody td.not-available::after {
   font-weight: 500;
   color: #76787C;
 }
-.form-step .input-wrapper #phoneNum-input {
+.form-step .input-wrapper #phoneNum-input, .form-step .input-wrapper .phone_number {
   padding-inline-start: 150px !important;
 }
 .form-step .input-wrapper .error {
@@ -19758,15 +19758,15 @@ table tbody td.not-available::after {
 .register .registration-form .form-container .input-wrapper .eye-icon {
   cursor: pointer;
 }
-.register .registration-form .form-container a {
+.register .registration-form .form-container a, .register .registration-form .form-container button {
   width: 290px;
   height: 56px;
 }
-.register .registration-form .form-container a.secondary-outline-btn {
+.register .registration-form .form-container a.secondary-outline-btn, .register .registration-form .form-container button.secondary-outline-btn {
   background-color: #fff;
   margin-inline-end: 8px;
 }
-.register .registration-form .form-container a.secondary-btn img {
+.register .registration-form .form-container a.secondary-btn img, .register .registration-form .form-container button.secondary-btn img {
   margin-inline-start: 16px;
 }
 .register .registration-form .form-container .eye-icon {
@@ -22033,9 +22033,6 @@ table tbody td.not-available::after {
   min-height: 288px;
   min-width: 455px;
 }
-.northumbria-university .academic-program .tab-content .card-wrapper .card .bulb-icon {
-  display: none;
-}
 .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content .h3 {
   color: #091126;
 }
@@ -22055,8 +22052,11 @@ table tbody td.not-available::after {
 .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content .primary-btn {
   background-color: #091126;
 }
-.northumbria-university .academic-program .tab-content .card-wrapper .card .card-content .date, .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content .time, .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content .secondary-btn, .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content .share-btn {
-  display: none !important;
+.northumbria-university .academic-program .tab-content .card-wrapper .card .card-content .card-description {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 .northumbria-university .ranking {
   background-color: #000;
@@ -23768,8 +23768,26 @@ table tbody td.not-available::after {
 .student-life .student-club .pedal-club {
   margin-top: 50px;
 }
+.student-life .student-club .pedal-club .sc-row-img.lg {
+  opacity: 0;
+  height: 0;
+  transition: opacity 0.5s ease, height 0.8s ease;
+}
+.student-life .student-club .pedal-club .sc-row-img.lg.show {
+  opacity: 1;
+  height: auto;
+}
+.student-life .student-club .pedal-club .sc-row-img.sm {
+  opacity: 1;
+  height: auto;
+  transition: opacity 0.5s ease, height 0.8s ease;
+}
+.student-life .student-club .pedal-club .sc-row-img.sm.hide {
+  opacity: 0;
+  height: 0;
+}
 .student-life .student-club .pedal-club .col-md-6.p-custom {
-  border: 1px solid rgba(239, 242, 255, 0.5019607843);
+  border: 1px solid rgba(0, 0, 0, 0.0705882353);
   padding: 0px 50px;
   padding-inline-end: 12%;
 }
@@ -23788,6 +23806,16 @@ table tbody td.not-available::after {
 }
 .student-life .student-club .pedal-club .col-md-6.p-custom .d-inline {
   margin-inline-end: 15px;
+}
+.student-life .student-club .pedal-club .col-md-6.p-custom .extra-content {
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.8s ease, opacity 0.6s ease;
+}
+.student-life .student-club .pedal-club .col-md-6.p-custom .extra-content.show {
+  max-height: 500px;
+  opacity: 1;
 }
 .student-life .student-activity p {
   opacity: 0.8;
@@ -26125,6 +26153,7 @@ footer .footer-content .map-content .map .direction img {
   padding: 8px 20px;
   border-radius: 32px;
   color: #fff;
+  cursor: pointer;
 }
 .primary-btn:hover {
   background-color: #23408E;
@@ -26143,6 +26172,7 @@ footer .footer-content .map-content .map .direction img {
   padding: 8px 20px;
   border-radius: 32px;
   color: #fff;
+  cursor: pointer;
 }
 @media (max-width: 991.98px) {
   .secondary-btn {
@@ -26170,6 +26200,7 @@ footer .footer-content .map-content .map .direction img {
   display: flex;
   justify-content: center;
   align-items: center;
+  cursor: pointer;
 }
 @media (max-width: 991.98px) {
   .secondary-outline-btn {
@@ -26192,6 +26223,7 @@ footer .footer-content .map-content .map .direction img {
   display: flex;
   justify-content: center;
   align-items: center;
+  cursor: pointer;
 }
 @media (max-width: 991.98px) {
   .dark-btn {

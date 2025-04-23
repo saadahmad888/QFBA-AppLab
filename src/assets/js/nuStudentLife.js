@@ -117,27 +117,49 @@ $(document).ready(function () {
 
   //Padel Club -- view more -- view less
   document.addEventListener("DOMContentLoaded", function () {
-    const viewAllButton = document.getElementById("view-more");
-    const extraItems = document.querySelectorAll(".extra-content");
-    const largeImages = document.querySelectorAll(".sc-row-img.lg");
-    const smallImages = document.querySelectorAll(".sc-row-img.sm");
+    const viewAllButtons = document.querySelectorAll("#view-more");
 
-    let isExpanded = false;
+    viewAllButtons.forEach(button => {
+        let isExpanded = false;
 
-    function toggleItems(e) {
-        e.preventDefault();
+        button.addEventListener("click", function (e) {
+            e.preventDefault();
 
-        extraItems.forEach(item => item.classList.toggle("show"));
-        largeImages.forEach(img => img.classList.toggle("show"));
-        smallImages.forEach(img => img.classList.toggle("hide"));
+            const pedalClub = e.target.closest(".pedal-club");
+            const extraItems = pedalClub.querySelectorAll(".extra-content");
+            const largeImages = pedalClub.querySelectorAll(".sc-row-img.lg");
+            const smallImages = pedalClub.querySelectorAll(".sc-row-img.sm");
+            const largeText = pedalClub.querySelector(".sc-row-content");
 
-        isExpanded = !isExpanded;
-        viewAllButton.textContent = isExpanded ? "View Less" : "View More";
-    }
+            extraItems.forEach(item => item.classList.toggle("show"));
+            largeImages.forEach(img => img.classList.toggle("show"));
+            smallImages.forEach(img => img.classList.toggle("hide"));
 
-    if (viewAllButton) {
-        viewAllButton.addEventListener("click", toggleItems);
-    }
+            if (largeText) {
+                largeText.classList.toggle("large");
+            }
+
+            isExpanded = !isExpanded;
+            e.target.textContent = isExpanded ? "View Less" : "View More";
+
+            if (isExpanded && extraItems.length > 0) {
+                const rect = extraItems[0].getBoundingClientRect();
+                const inView = rect.top >= 0 && rect.bottom <= window.innerHeight;
+
+                if (!inView) {
+                    setTimeout(() => {
+                        extraItems[0].scrollIntoView({
+                            behavior: "smooth",
+                            block: "start"
+                        });
+                    }, 300);
+                }
+            }
+        });
+    });
 });
+
+
+
 
 

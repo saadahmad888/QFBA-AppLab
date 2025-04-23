@@ -256,7 +256,22 @@
 
     //ceo message section
     .ceo-msg {
+        position: relative;
+        z-index: 1;
+        overflow: hidden;
         padding: 64px 0;
+        .left-bg{
+            position: absolute;
+            top: 0;
+            inset-inline-start: 0;
+            z-index: -6;
+        }
+        .right-bg{
+            position: absolute;
+            bottom: -150px;
+            inset-inline-end: 0;
+            z-index:-6;
+        }
         @include media-breakpoint-down(lg){
             padding: 32px 0;
         }
@@ -278,7 +293,7 @@
                 }
             }
             .ceo-text-wrapper{
-                width: 60%;
+                width: 59%;
                 @include media-breakpoint-down(lg){
                     width: 88%;
                 }
@@ -344,7 +359,7 @@
                     top: 30%;
                 }
                 inset-inline-start: 0;
-                top: 30%;
+                top: 24%;
                 z-index: -5;
                 border-radius: 19.29px;
             }
@@ -458,14 +473,14 @@
                 }
             }
     
-            .qfba-numbers{
+            .qfba-numbers-wrapper{
                 width: calc(50% - 12px);
                 @include media-breakpoint-down(lg){
                     width: 100%;
                 }
                 .numbers-items{
                     display: flex;
-                    gap: 20px;
+                    gap: 24px;
                     flex-wrap: wrap;
                     justify-content: center;
                     .number-item{   
@@ -598,17 +613,19 @@
                 }
                 .member-img{
                     max-height: 223px;
+                    max-width: 223px;
                     border-radius: 8px;
                     overflow: hidden;
                     img{
                         min-height: 223px;
+                        min-width: 223px;
                         transition: transform 500ms ease;
                         transform: translateZ(0);
                     }
                 }
                 &:hover{
                     img{
-                        transform: scale3d(1.2, 1.2, 1.2);
+                        transform: scale3d(1.1, 1.1, 1.1);
                     }
                     h5{
                         color: $secondary;
@@ -646,7 +663,7 @@
                 }
                 &:hover{
                     img{
-                        transform: scale3d(1.2, 1.2, 1.2);
+                        transform: scale3d(1.1, 1.1, 1.1);
                     }
                     h5{
                         color: $secondary;
@@ -694,15 +711,17 @@
                 .member-img{
                     overflow: hidden;
                     max-height: 250px;
+                    max-width: 344px;
                     border-radius: 8px;
                     img{
                         min-height: 250px;
+                        min-width: 344px;
                         transition: transform 500ms ease;
                         transform: translateZ(0);
                     }
                     &:hover{
                         img{
-                            transform: scale3d(1.2, 1.2, 1.2);
+                            transform: scale3d(1.1, 1.1, 1.1);
                         }
                     }
                 }
@@ -726,15 +745,16 @@
                 }
                 h5{
                     font-size: 18px;
-                    font-weight: 400;
+                    font-weight: 500;
                     color: $white;
                     opacity: 90%;
                     margin-top: 10px;
                 }
                 p{
                     font-size: 16px;
-                    font-weight: 300;
+                    font-weight: 500;
                     color: $grayLight;
+                    opacity: 90%;
                 }
             }
         }
@@ -782,3 +802,58 @@
         }
     }
 }
+
+//apply now button
+.apply-now-wrapper {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    margin: 50px auto;
+  }
+  
+  .rotating-ring {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 4px solid transparent;
+    border-top: 4px solid #fff; /* rotating line color */
+    border-radius: 50%;
+    animation: spin 2s linear infinite;
+    z-index: 1;
+  }
+  
+  .apply-now-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 140px;
+    height: 140px;
+    background-color: #f26522; /* orange */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    box-shadow: 0 0 0 12px black, 0 0 0 24px white;
+  }
+  
+  .apply-now-button span {
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 1.2;
+  }
+  
+  @keyframes spin {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  

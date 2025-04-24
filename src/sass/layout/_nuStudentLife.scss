@@ -24,43 +24,48 @@
     }
 
     .sl-top-btn{
-        border-radius: 90px;
-        background-color: #f16d32;
-        height: 140px;
-        width: 140px;
+        // border-radius: 90px;
+        // background-color: #f16d32;
+        // height: 140px;
+        // width: 140px;
         position: absolute;
-        inset-inline-start: 0;
-        inset-inline-end: 0;
+        inset-inline-start: 45%;
         bottom: 40px;
         margin: 0 auto;
-        border: 20px solid #ffffff;
-        @include media-breakpoint-down(xxl){
-            height: 120px;
-            width: 120px;
-            border: 15px solid #ffffff;
-        }
-        @include media-breakpoint-down(xl){
-            height: 100px;
-            width: 100x;
-            border: 15px solid #ffffff;
-        }
-        @include media-breakpoint-down(lg){
-            height: 70px;
-            width: 70px;
-            border: 15px solid #ffffff;
-        }
         @include media-breakpoint-down(md){
-            height: 70px;
-            width: 70px;
-            border: 15px solid #ffffff;
-            bottom: 60px;
+            inset-inline-start: 40%;
         }
-        @include media-breakpoint-down(sm){
-            height: 70px;
-            width: 70px;
-            border: 15px solid #ffffff;
-            bottom: 60px;
+        @media (max-width: 440px){
+            inset-inline-start: 35%;
         }
+        // border: 20px solid #ffffff;
+        // @include media-breakpoint-down(xxl){
+        //     height: 120px;
+        //     width: 120px;
+        //     border: 15px solid #ffffff;
+        // }
+        // @include media-breakpoint-down(xl){
+        //     height: 100px;
+        //     width: 100x;
+        //     border: 15px solid #ffffff;
+        // }
+        // @include media-breakpoint-down(lg){
+        //     height: 70px;
+        //     width: 70px;
+        //     border: 15px solid #ffffff;
+        // }
+        // @include media-breakpoint-down(md){
+        //     height: 70px;
+        //     width: 70px;
+        //     border: 15px solid #ffffff;
+        //     bottom: 60px;
+        // }
+        // @include media-breakpoint-down(sm){
+        //     height: 70px;
+        //     width: 70px;
+        //     border: 15px solid #ffffff;
+        //     bottom: 60px;
+        // }
     }
 
     .sl-slider{

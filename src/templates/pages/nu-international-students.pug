@@ -48,8 +48,18 @@ html(lang="en")
                                         p.p Qatar stands as a beacon of stability and prosperity, positioned at the crossroads of East and West, offering unparalleled accessibility and opportunities for global business expansion. Bolstered by visionary leadership and a commitment to economic diversification, Qatar beckons entrepreneurs and investors alike to its shores. Renowned for its advanced entrepreneurship ecosystem and high human development index, Qatar provides an ideal environment for growth and innovation. As a key player in the Middle East’s commercial landscape, Qatar’s hosting of the FIFA World Cup in 2022 solidifies its status as a global powerhouse, setting the stage for unparalleled business prospects and cultural exchange on a monumental scale.
                                     .about-img 
                                         img.img-fluid(src='assets/images/university-banner.png' alt='nu-hero')
-                                        a(href="#").apply-btn
-                                            img.img-fluid(src='assets/images/apply-now-btn.svg' alt='apply-btn')
+                                        .apply-btn
+                                            a(href="#").nu-apply-now 
+                                                svg(xmlns='http://www.w3.org/2000/svg' width='101' height='102' viewbox='0 0 101 102' fill='none').inner-circle
+                                                    circle(cx='50.7537' cy='50.9998' r='49.2397' stroke='url(#paint0_linear_17780_87412)' stroke-width='1.70773')
+                                                    defs
+                                                        lineargradient#paint0_linear_17780_87412(x1='-22.3943' y1='-5.07082' x2='65.2694' y2='79.462' gradientunits='userSpaceOnUse')
+                                                            stop(stop-color='white')
+                                                            stop(offset='1' stop-color='white' stop-opacity='0')
+                                                    .orange-circle
+                                                        |APPLY  
+                                                        br
+                                                        |NOW
                     .container
                         .position-relative 
                             include ../partials/_stickyHeader

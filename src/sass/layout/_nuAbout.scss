@@ -11,6 +11,14 @@
             .about-img{
                 position: relative;
                 width: calc(38% - 12px);
+                @include media-breakpoint-down(lg){
+                    width: 90%;
+                    margin-bottom: 30px;
+                }
+                @include media-breakpoint-down(sm){
+                    width: 98%;
+                    margin-bottom: 20px;
+                }
                 // overflow: hidden;
                 border-radius: 16px;
                 img{
@@ -18,22 +26,28 @@
                     height: 268px;
                     border-radius: 16px;
                     object-fit: cover;
+                    @include media-breakpoint-down(lg){
+                        width: 100%;
+                    }
                 }
             }
             .apply-btn{
                 position: absolute;
                 bottom: -12%;
                 inset-inline-end: 37%;
-                width: 115px;
-                height: 115px;
-                @include media-breakpoint-down(md){
-                    width: 75px;
-                    height: 75px;
+                @media (max-width: 440px){
+                    inset-inline-end: 35%;
                 }
-                img{
-                    width: auto;
-                    height: auto;
-                }
+                // width: 115px;
+                // height: 115px;
+                // @include media-breakpoint-down(md){
+                //     width: 75px;
+                //     height: 75px;
+                // }
+                // img{
+                //     width: auto;
+                //     height: auto;
+                // }
             }
         }
         .ceo-msg{
@@ -122,5 +136,85 @@
             }
             inset-inline-start: 45%;
         }
+    }
+}
+
+.nu-apply-now{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 128px;
+    height: 128px;
+    border-radius: 64px;
+    padding: 13.662px;
+    border: 3px solid $white;
+    background-color: $black;
+    .inner-circle{
+        position: absolute;
+        width: 100.187px;
+        height: 100.187px;
+        animation: rotateClockwise 4s linear infinite;
+        transform-origin: center center;
+    }
+    .orange-circle{
+        width: 70.59px;
+        height: 70.59px;
+        background-color: $orange;
+        border-radius: 217.86px;
+        padding: 14.8px;
+        color: $white;
+        font-size: 12px;
+        font-weight: 500;
+        text-align: center;
+    }
+    &.white-btn{
+        width: 176px;
+        height: 176px;
+        background-color: $white;
+        border-radius: 100px;
+        @include media-breakpoint-down(md){
+            width: 128px;
+            height: 128px;
+            padding: 13.662px;
+        }
+        .inner-circle{
+            width: 176px;
+            height: 176px;
+            @include media-breakpoint-down(md){
+                width: 128px;
+                height: 128px;
+            }
+        }
+        .orange-circle{
+            width: 124px;
+            height: 124px;
+            background-color: $orange;
+            border-radius: 382.72px;
+            padding: 26px;
+            color: $white;
+            font-size: 15px;
+            font-weight: 600;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            @include media-breakpoint-down(md){
+                width: 84.59px;
+                height: 84.59px;
+                padding: 14.8px;
+                font-size: 12px;
+                font-weight: 500;
+            }
+        }
+    }
+}
+
+@keyframes rotateClockwise {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
     }
 }

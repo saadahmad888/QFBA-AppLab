@@ -47,8 +47,18 @@ html(lang="en")
 
                         .programs-details
                             .container
-                                a(href="#").apply-now
-                                    img.img-fluid.apply-btn(src='assets/images/apply-now-btn.svg' alt='apply-btn')
+                                .apply-now
+                                    a(href="#").nu-apply-now.white-btn 
+                                        svg(xmlns='http://www.w3.org/2000/svg' width='176' height='176' viewbox='0 0 176 176' fill='none').inner-circle
+                                            circle(cx='88' cy='88' r='86.5' stroke='url(#paint0_linear_17831_87384)' stroke-width='3')
+                                            defs
+                                                lineargradient#paint0_linear_17831_87384(x1='-40.5' y1='-10.5' x2='113.5' y2='138' gradientunits='userSpaceOnUse')
+                                                    stop
+                                                    stop(offset='1' stop-opacity='0')
+                                            .orange-circle
+                                                |APPLY  
+                                                br
+                                                |NOW
                                 .programs-heading
                                     h2.h2.fs-dark Bachelor programs 
                                     p.p Explore Northumbria University’s Academic Programs at QFBA

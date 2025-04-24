@@ -54,7 +54,19 @@ html(lang="en")
                                         img.img-fluid(src="assets/images/student-life-slider4.png", alt="student life")
                                     .sl-slide
                                         img.img-fluid(src="assets/images/student-life-slider2.png", alt="student life")
-                            a.sl-top-btn(href="javascript:")
+                            //- a.sl-top-btn(href="javascript:")
+                            .sl-top-btn
+                                a(href="#").nu-apply-now.white-btn 
+                                    svg(xmlns='http://www.w3.org/2000/svg' width='176' height='176' viewbox='0 0 176 176' fill='none').inner-circle
+                                        circle(cx='88' cy='88' r='86.5' stroke='url(#paint0_linear_17831_87384)' stroke-width='3')
+                                        defs
+                                            lineargradient#paint0_linear_17831_87384(x1='-40.5' y1='-10.5' x2='113.5' y2='138' gradientunits='userSpaceOnUse')
+                                                stop
+                                                stop(offset='1' stop-opacity='0')
+                                        .orange-circle
+                                            |APPLY  
+                                            br
+                                            |NOW
                     include ../partials/_stickyHeader
                 .student-life-tabs
                     .container

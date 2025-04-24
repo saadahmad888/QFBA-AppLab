@@ -1068,7 +1068,7 @@
     .progress-circle-bar {
         fill: none;
         stroke: rgba(242, 101, 34, 1);
-        stroke-width: 13px;
+        stroke-width: 10px;
         // stroke-dasharray: 1948px;
         // stroke-dashoffset: 2016px;
         // transform:rotate(-88deg);
@@ -1103,7 +1103,7 @@
             margin: 0;
 
             background-image: url("../../assets/images/ndp-rectangle-03.png");
-            background-size: 256px;
+            background-size: 275px;
             background-repeat: no-repeat;
             background-position: 80% center;
 
@@ -1114,7 +1114,7 @@
 
         .circle-carousel-N {
             position: relative;
-            height: 520px;
+            height: 525px;
             @include media-breakpoint-down(xl){
                 height: 500px;
             }
@@ -1391,6 +1391,7 @@
                     background-size: contain;
                     transform: translate(-50%, -50%);
                     z-index: -1;
+                    opacity: 60%;
                     @include media-breakpoint-down(xl){
                         width: 830px;
                         height: 825px;

@@ -35,6 +35,7 @@ html(lang="en")
                                 | | Northumbria university               
                             li.existing-page  
                                 | | NU About us 
+                     
                 .about-us
                     section                  
                         .container
@@ -46,8 +47,18 @@ html(lang="en")
                                     p.p QFBA’s educational approach is further enriched by its focus on tailor-made programs designed to meet the specific needs of individual organizations or professionals. These customized courses are carefully crafted to address unique challenges and skill gaps within the financial sector, ensuring that participants receive targeted training that is directly relevant to their roles.
                                 .about-img 
                                     img.img-fluid(src='assets/images/university-banner.png' alt='nu-hero')
-                                    a(href="#").apply-btn
-                                        img.img-fluid(src='assets/images/apply-now-btn.svg' alt='apply-btn')
+                                    .apply-btn
+                                        a(href="#").nu-apply-now 
+                                            svg(xmlns='http://www.w3.org/2000/svg' width='101' height='102' viewbox='0 0 101 102' fill='none').inner-circle
+                                                circle(cx='50.7537' cy='50.9998' r='49.2397' stroke='url(#paint0_linear_17780_87412)' stroke-width='1.70773')
+                                                defs
+                                                    lineargradient#paint0_linear_17780_87412(x1='-22.3943' y1='-5.07082' x2='65.2694' y2='79.462' gradientunits='userSpaceOnUse')
+                                                        stop(stop-color='white')
+                                                        stop(offset='1' stop-color='white' stop-opacity='0')
+                                                .orange-circle
+                                                    |APPLY  
+                                                    br
+                                                    |NOW
                             .position-relative 
                                 include ../partials/_stickyHeader
                         .slider-container 

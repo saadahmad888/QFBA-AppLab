@@ -12445,7 +12445,7 @@ header .header-content .nav-toggler i {
 .sub-header ul li.outerLi ul li a {
   width: 100%;
   font-size: 18px;
-  font-weight: 300;
+  font-weight: 400;
   font-style: normal;
 }
 .sub-header ul li.outerLi a {
@@ -12724,6 +12724,7 @@ header .header-content .nav-toggler i {
 .hero .slider-content .slider-for .slide p {
   font-size: 24px;
   margin-bottom: 32px;
+  opacity: 80%;
 }
 @media (max-width: 991.98px) {
   .hero .slider-content .slider-for .slide p {
@@ -17355,6 +17356,24 @@ ul {
 @media (max-width: 575.98px) {
   .ndp-details .ndp-content .ndp-content__details .tab-content .structure .structure-heading {
     margin-bottom: 12px;
+  }
+}
+.ndp-details .ndp-content .ndp-content__details .tab-content .structure .accordion .accordion-header h6, .ndp-details .ndp-content .ndp-content__details .tab-content .structure .accordion .accordion-header .h6 {
+  font-size: 24px;
+}
+@media (max-width: 1199.98px) {
+  .ndp-details .ndp-content .ndp-content__details .tab-content .structure .accordion .accordion-header h6, .ndp-details .ndp-content .ndp-content__details .tab-content .structure .accordion .accordion-header .h6 {
+    font-size: 20px;
+  }
+}
+@media (max-width: 991.98px) {
+  .ndp-details .ndp-content .ndp-content__details .tab-content .structure .accordion .accordion-header h6, .ndp-details .ndp-content .ndp-content__details .tab-content .structure .accordion .accordion-header .h6 {
+    font-size: 18px;
+  }
+}
+@media (max-width: 767.98px) {
+  .ndp-details .ndp-content .ndp-content__details .tab-content .structure .accordion .accordion-header h6, .ndp-details .ndp-content .ndp-content__details .tab-content .structure .accordion .accordion-header .h6 {
+    font-size: 16px;
   }
 }
 .ndp-details .ndp-content .target-audience .target-content {

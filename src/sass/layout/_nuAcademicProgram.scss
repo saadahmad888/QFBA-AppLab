@@ -421,6 +421,8 @@
                             opacity: 10%;
                         }
                         &.highlight{
+                            color: $black;
+                            font-weight: 500;
                             strong{
                                 color: #F26522;
                             }

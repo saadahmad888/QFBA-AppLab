@@ -20000,6 +20000,10 @@ table tbody td.not-available::after {
 }
 
 .contact {
+  background-image: url("../../assets/images/counting-bg.png");
+  background-repeat: no-repeat;
+  background-size: inherit;
+  background-position: center top;
   padding: 64px 0 194px 0;
 }
 @media (max-width: 991.98px) {
@@ -20323,6 +20327,9 @@ table tbody td.not-available::after {
   width: 100%;
   max-width: 466px;
 }
+.contact .contact-details .visit-us .visit-us-content .address .h3 {
+  margin-bottom: 16px;
+}
 .contact .contact-details .visit-us .visit-us-content .address .location, .contact .contact-details .visit-us .visit-us-content .address .working-hours {
   display: flex;
   align-items: center;
@@ -20345,7 +20352,7 @@ table tbody td.not-available::after {
   margin-inline-end: 8px;
 }
 .contact .contact-details .visit-us .visit-us-content .address .p {
-  margin-top: 16px;
+  margin-top: 12px;
   line-height: 26px;
   font-weight: 300;
   color: #091126;
@@ -20778,6 +20785,11 @@ table tbody td.not-available::after {
   list-style: decimal;
 }
 .become-trainer .responsibilities-requirements .rr-wrapper ol li .p {
+  font-weight: 500;
+  color: #76787C;
+  margin-inline-start: 3px;
+}
+.become-trainer .responsibilities-requirements .rr-wrapper ol li::marker {
   font-weight: 500;
   color: #76787C;
 }
@@ -23472,7 +23484,7 @@ table tbody td.not-available::after {
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  transition: flex 0.5s ease, background-color 0.3s ease;
+  transition: flex 0.9s ease, background-color 0.6s ease;
   height: 460px;
 }
 @media (max-width: 991.98px) {
@@ -24728,6 +24740,10 @@ table tbody td.not-available::after {
   height: 1px;
   background-color: #000000;
   opacity: 10%;
+}
+.academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper li.highlight {
+  color: #000;
+  font-weight: 500;
 }
 .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper li.highlight strong {
   color: #F26522;

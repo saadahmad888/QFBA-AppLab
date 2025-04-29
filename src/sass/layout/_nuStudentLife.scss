@@ -130,7 +130,7 @@
             align-items: center;
             justify-content: center;
             cursor: pointer;
-            transition: flex 0.5s ease, background-color 0.3s ease;
+            transition: flex 0.9s ease, background-color 0.6s ease;
             height: 460px;
             @include media-breakpoint-down(lg){
                 height: 200px;

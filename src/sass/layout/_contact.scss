@@ -1,4 +1,8 @@
 .contact{
+    background-image: url("../../assets/images/counting-bg.png");
+    background-repeat: no-repeat;
+    background-size: inherit;   
+    background-position: center top;
     padding: 64px 0 194px 0;
     @include media-breakpoint-down(lg){
         padding: 64px 0;
@@ -304,6 +308,9 @@
                     border-radius: 32px;
                     width: 100%;
                     max-width: 466px;
+                    .h3{
+                        margin-bottom: 16px;
+                    }
                     .location, .working-hours{
                         display: flex;
                         align-items: center;
@@ -322,7 +329,7 @@
                         }
                     }
                     .p{
-                        margin-top: 16px;
+                        margin-top: 12px;
                         line-height: 26px;
                         font-weight: 300;
                         color: $dark;

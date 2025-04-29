@@ -66,6 +66,11 @@
                     .p{
                         font-weight: 500;
                         color: $gray;
+                        margin-inline-start: 3px;
+                    }
+                    &::marker{
+                        font-weight: 500;
+                        color: $gray;
                     }
                 }
             }

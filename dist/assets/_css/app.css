@@ -15036,7 +15036,7 @@ ul {
   color: #23408E;
   font-size: 16px;
   font-weight: 500;
-  text-decoration: underline;
+  text-decoration: underline !important;
 }
 .reset-btn a img {
   margin-inline-end: 8px;
@@ -18860,6 +18860,30 @@ table tbody td.not-available::after {
   .all-news .search {
     width: 100% !important;
   }
+}
+.all-news .date-range {
+  width: 288px;
+}
+.all-news .date-range .nav-link {
+  padding: 0 !important;
+}
+.all-news .date-range .nav-link .name-icon {
+  top: 49%;
+  padding-inline-start: 30px;
+}
+.all-news .date-range .nav-link .name-input {
+  padding-inline-start: 66px;
+}
+.all-news .date-range .nav-link input[name=date_range] {
+  font-size: 16px;
+  font-weight: 500;
+  color: #76787C;
+}
+.all-news .date-range .nav-link input::placeholder {
+  font-size: 16px;
+  font-weight: 500;
+  color: #76787C;
+  opacity: 90%;
 }
 .all-news .latest-news .news-items {
   display: flex;

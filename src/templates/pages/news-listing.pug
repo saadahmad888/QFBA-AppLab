@@ -8,6 +8,7 @@ html(lang="en")
         link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-daterangepicker/2.1.24/daterangepicker.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         
         noscript
             link(rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap")
@@ -67,20 +68,36 @@ html(lang="en")
                                                 path(d='M11.75 7V17' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
                                                 path(d='M15.75 7L17.75 17' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
                                             |Featured
-                                    li.nav-item(role='presentation')
-                                        button#pills-past-tab.nav-link(data-bs-toggle='pill' data-bs-target='#pills-past' type='button' role='tab' aria-controls='pills-past' aria-selected='false') 
-                                            svg(xmlns='http://www.w3.org/2000/svg' width='23' height='23' viewbox='0 0 23 23' fill='none')
-                                                path(d='M8.08594 2.33594V6.0026' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                path(d='M15.4141 2.33594V6.0026' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                path(d='M18.1667 4.16406H5.33333C4.32081 4.16406 3.5 4.98487 3.5 5.9974V18.8307C3.5 19.8433 4.32081 20.6641 5.33333 20.6641H18.1667C19.1792 20.6641 20 19.8433 20 18.8307V5.9974C20 4.98487 19.1792 4.16406 18.1667 4.16406Z' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                path(d='M3.5 9.66406H20' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                path(d='M8.08594 13.3359H8.09594' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                path(d='M11.75 13.3359H11.76' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                path(d='M15.4141 13.3359H15.4241' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                path(d='M8.08594 17H8.09594' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                path(d='M11.75 17H11.76' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                path(d='M15.4141 17H15.4241' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                            |13 Nov 2024 to 16 Nov 2024
+                                    //- li.nav-item(role='presentation')
+                                    //-     button#date_range.nav-link(aria-selected='false') 
+                                    //-         svg(xmlns='http://www.w3.org/2000/svg' width='23' height='23' viewbox='0 0 23 23' fill='none')
+                                    //-             path(d='M8.08594 2.33594V6.0026' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                    //-             path(d='M15.4141 2.33594V6.0026' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                    //-             path(d='M18.1667 4.16406H5.33333C4.32081 4.16406 3.5 4.98487 3.5 5.9974V18.8307C3.5 19.8433 4.32081 20.6641 5.33333 20.6641H18.1667C19.1792 20.6641 20 19.8433 20 18.8307V5.9974C20 4.98487 19.1792 4.16406 18.1667 4.16406Z' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                    //-             path(d='M3.5 9.66406H20' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                    //-             path(d='M8.08594 13.3359H8.09594' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                    //-             path(d='M11.75 13.3359H11.76' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                    //-             path(d='M15.4141 13.3359H15.4241' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                    //-             path(d='M8.08594 17H8.09594' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                    //-             path(d='M11.75 17H11.76' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                    //-             path(d='M15.4141 17H15.4241' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                    //-         |13 Nov 2024 to 16 Nov 2024
+                                    li.nav-item.name-input.date-range
+                                        .nav-link.name-input-wrapper.position-relative
+                                            .name-content
+                                                .name-icon
+                                                    svg(xmlns='http://www.w3.org/2000/svg' width='23' height='23' viewbox='0 0 23 23' fill='none')
+                                                        path(d='M8.08594 2.33594V6.0026' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                                        path(d='M15.4141 2.33594V6.0026' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                                        path(d='M18.1667 4.16406H5.33333C4.32081 4.16406 3.5 4.98487 3.5 5.9974V18.8307C3.5 19.8433 4.32081 20.6641 5.33333 20.6641H18.1667C19.1792 20.6641 20 19.8433 20 18.8307V5.9974C20 4.98487 19.1792 4.16406 18.1667 4.16406Z' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                                        path(d='M3.5 9.66406H20' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                                        path(d='M8.08594 13.3359H8.09594' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                                        path(d='M11.75 13.3359H11.76' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                                        path(d='M15.4141 13.3359H15.4241' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                                        path(d='M8.08594 17H8.09594' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                                        path(d='M11.75 17H11.76' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                                        path(d='M15.4141 17H15.4241' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                                input.name-input.form-control#date_range(type="text" name="date_range" placeholder="13 Nov 2024 to 16 Nov 2024") 
 
                             #pills-tabContent.tab-content
                                     #pills-all.tab-pane.fade.show.active.upcoming-events.latest-news(role='tabpanel' aria-labelledby='pills-all-tab')
@@ -374,6 +391,8 @@ html(lang="en")
 
         script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
         script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/bootstrap-daterangepicker/2.1.24/moment.min.js')
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/bootstrap-daterangepicker/2.1.24/daterangepicker.min.js')
         script(src='assets/js/header.js')
         script(src='assets/js/newsListing.js')
         script(type="importmap" defer).

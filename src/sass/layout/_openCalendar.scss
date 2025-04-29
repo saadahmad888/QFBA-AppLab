@@ -261,7 +261,7 @@ ul{
         color: $secondary;
         font-size: 16px;
         font-weight: 500;
-        text-decoration: underline;
+        text-decoration: underline !important;
         img{
             margin-inline-end: 8px;
         }

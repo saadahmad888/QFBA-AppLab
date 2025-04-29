@@ -11,6 +11,32 @@
             width: 100% !important;
         }
     }
+    .date-range{
+        width: 288px;
+        .nav-link{
+            padding: 0 !important;
+            .name-icon{
+                top: 49%;
+                padding-inline-start: 30px;
+            }
+            .name-input{
+                padding-inline-start: 66px;
+            }
+            input[name="date_range"] {
+                font-size: 16px;
+                font-weight: 500;
+                color: $gray;
+            }              
+            input{
+                &::placeholder{
+                    font-size: 16px;
+                    font-weight: 500;
+                    color: $gray;
+                    opacity: 90%;
+                }
+            }
+        }
+    }
     .latest-news{
         .news-items{
             display: flex;

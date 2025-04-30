@@ -108,6 +108,8 @@
                 display: flex;
                 align-items: center;
                 gap: 32px;
+                position: relative;
+                min-height: 130px;
                 .salutation{
                     width: 110px;
                     @include media-breakpoint-down(xl){
@@ -125,10 +127,11 @@
                 }
             }
             .input-wrapper{
-                margin-bottom: 32px;
-                @include media-breakpoint-down(md){
-                    margin-bottom: 16px;
-                }
+                // margin-bottom: 32px;
+                min-height: 130px;
+                // @include media-breakpoint-down(md){
+                //     margin-bottom: 16px;
+                // }
                 label{
                     font-size: 14px;
                     font-weight: 500;
@@ -166,6 +169,7 @@
                     padding-inline-start: 150px !important;
                 }
                 .error{
+                    position: absolute;
                     font-size: 12px;
                     margin-top: 12px;
                     font-weight: 500;

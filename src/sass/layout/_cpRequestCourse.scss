@@ -9,8 +9,11 @@
             align-items: center;
             justify-content: space-between;
             flex-wrap: wrap;
+            position: relative;
             .input-wrapper{
+                min-height: 130px;
                 width: 49%;
+                margin-bottom: 0;
                 @include media-breakpoint-down(sm){
                     width: 100%;
                 }
@@ -33,5 +36,12 @@
                 }
             }
         }
+    }
+    .error{
+        position: absolute;
+        font-size: 12px;
+        margin-top: 12px;
+        font-weight: 500;
+        color: #F44336;
     }
 }

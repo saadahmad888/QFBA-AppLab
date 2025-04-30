@@ -18958,7 +18958,46 @@ table tbody td.not-available::after {
 .flatpickr-calendar {
   z-index: 9999;
   top: 430px !important;
-  left: 1340px !important;
+  inset-inline-start: 1340px !important;
+}
+@media (max-width: 1866px) {
+  .flatpickr-calendar {
+    inset-inline-start: 1200px !important;
+  }
+}
+@media (max-width: 1578px) {
+  .flatpickr-calendar {
+    inset-inline-start: 1100px !important;
+  }
+}
+@media (max-width: 1399.98px) {
+  .flatpickr-calendar {
+    inset-inline-start: 900px !important;
+  }
+}
+@media (max-width: 1199.98px) {
+  .flatpickr-calendar {
+    top: 490px !important;
+    inset-inline-start: 460px !important;
+  }
+}
+@media (max-width: 991.98px) {
+  .flatpickr-calendar {
+    top: 380px !important;
+    inset-inline-start: 440px !important;
+  }
+}
+@media (max-width: 767.98px) {
+  .flatpickr-calendar {
+    top: 380px !important;
+    inset-inline-start: 320px !important;
+  }
+}
+@media (max-width: 630px) {
+  .flatpickr-calendar {
+    top: 440px !important;
+    inset-inline-start: 30px !important;
+  }
 }
 
 /* Style buttons */
@@ -19763,6 +19802,8 @@ table tbody td.not-available::after {
   display: flex;
   align-items: center;
   gap: 32px;
+  position: relative;
+  min-height: 130px;
 }
 .register .registration-form .form-container .input-name-wrapper .salutation {
   width: 110px;
@@ -19786,12 +19827,7 @@ table tbody td.not-available::after {
   }
 }
 .register .registration-form .form-container .input-wrapper {
-  margin-bottom: 32px;
-}
-@media (max-width: 767.98px) {
-  .register .registration-form .form-container .input-wrapper {
-    margin-bottom: 16px;
-  }
+  min-height: 130px;
 }
 .register .registration-form .form-container .input-wrapper label {
   font-size: 14px;
@@ -19830,6 +19866,7 @@ table tbody td.not-available::after {
   padding-inline-start: 150px !important;
 }
 .register .registration-form .form-container .input-wrapper .error {
+  position: absolute;
   font-size: 12px;
   margin-top: 12px;
   font-weight: 500;
@@ -20745,9 +20782,12 @@ table tbody td.not-available::after {
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
+  position: relative;
 }
 .cp-request-course .cp-form .inputs-wrapper .input-wrapper {
+  min-height: 130px;
   width: 49%;
+  margin-bottom: 0;
 }
 @media (max-width: 575.98px) {
   .cp-request-course .cp-form .inputs-wrapper .input-wrapper {
@@ -20768,6 +20808,13 @@ table tbody td.not-available::after {
   .cp-request-course .cp-form .stepper .steps {
     width: 90%;
   }
+}
+.cp-request-course .error {
+  position: absolute;
+  font-size: 12px;
+  margin-top: 12px;
+  font-weight: 500;
+  color: #F44336;
 }
 
 .become-trainer .become-trainer-details {

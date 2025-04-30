@@ -115,3 +115,13 @@
         }
     }
 }
+
+.daterangepicker{
+    right: 258px !important;
+    top: 430px !important;
+    .applyBtn {
+        background-color: $secondary !important;
+        border-color: $secondary !important;
+        color: #fff !important;
+      }
+}

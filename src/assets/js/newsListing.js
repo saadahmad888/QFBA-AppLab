@@ -20,6 +20,8 @@ document.addEventListener("DOMContentLoaded", function () {
 $(function () {
     $('#date_range').daterangepicker({
       autoUpdateInput: false,
+      opens: 'left',
+      drops: 'down',
       locale: {
         format: 'DD-MM-YYYY',
         separator: ' - ',

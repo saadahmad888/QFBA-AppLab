@@ -18955,6 +18955,16 @@ table tbody td.not-available::after {
   opacity: 1;
 }
 
+.daterangepicker {
+  right: 258px !important;
+  top: 430px !important;
+}
+.daterangepicker .applyBtn {
+  background-color: #23408E !important;
+  border-color: #23408E !important;
+  color: #fff !important;
+}
+
 .news-detail-page .news-banner {
   position: relative;
   border-radius: 20px;

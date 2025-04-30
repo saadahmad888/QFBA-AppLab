@@ -8,7 +8,7 @@ html(lang="en")
         link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
-        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-daterangepicker/2.1.24/daterangepicker.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         
         noscript
             link(rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap")
@@ -97,7 +97,7 @@ html(lang="en")
                                                         path(d='M8.08594 17H8.09594' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
                                                         path(d='M11.75 17H11.76' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
                                                         path(d='M15.4141 17H15.4241' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                input.name-input.form-control#date_range(type="text" name="date_range" placeholder="13 Nov 2024 to 16 Nov 2024") 
+                                                input.name-input.form-control#course_dates(type="text" name="course_dates" placeholder="13 Nov 2024 to 16 Nov 2024") 
 
                             #pills-tabContent.tab-content
                                     #pills-all.tab-pane.fade.show.active.upcoming-events.latest-news(role='tabpanel' aria-labelledby='pills-all-tab')
@@ -391,8 +391,7 @@ html(lang="en")
 
         script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
         script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
-        script(src='https://cdnjs.cloudflare.com/ajax/libs/bootstrap-daterangepicker/2.1.24/moment.min.js')
-        script(src='https://cdnjs.cloudflare.com/ajax/libs/bootstrap-daterangepicker/2.1.24/daterangepicker.min.js')
+        script(src='https://cdn.jsdelivr.net/npm/flatpickr')
         script(src='assets/js/header.js')
         script(src='assets/js/newsListing.js')
         script(type="importmap" defer).

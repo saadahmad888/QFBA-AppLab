@@ -116,12 +116,37 @@
     }
 }
 
-.daterangepicker{
-    right: 258px !important;
+// date range picker style
+.flatpickr-calendar {
+    z-index: 9999;
     top: 430px !important;
-    .applyBtn {
-        background-color: $secondary !important;
-        border-color: $secondary !important;
-        color: #fff !important;
-      }
+    left: 1340px !important;
 }
+/* Style buttons */
+.flatpickr-confirm {
+    background-color: $secondary;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.flatpickr-cancel {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+/* Ensure single-month view */
+.flatpickr-calendar.multiMonth {
+    display: none;
+}
+#course_dates {
+    font-size: 16px !important; 
+    color: $gray;
+  }
+  

@@ -18955,14 +18955,41 @@ table tbody td.not-available::after {
   opacity: 1;
 }
 
-.daterangepicker {
-  right: 258px !important;
+.flatpickr-calendar {
+  z-index: 9999;
   top: 430px !important;
+  left: 1340px !important;
 }
-.daterangepicker .applyBtn {
-  background-color: #23408E !important;
-  border-color: #23408E !important;
-  color: #fff !important;
+
+/* Style buttons */
+.flatpickr-confirm {
+  background-color: #23408E;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.flatpickr-cancel {
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Ensure single-month view */
+.flatpickr-calendar.multiMonth {
+  display: none;
+}
+
+#course_dates {
+  font-size: 16px !important;
+  color: #76787C;
 }
 
 .news-detail-page .news-banner {

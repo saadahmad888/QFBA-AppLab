@@ -945,6 +945,12 @@
         }
         .card-content{
             padding: 17px 9px 20px !important;
+            .card-title{
+                min-height: 60px;
+                @include media-breakpoint-down(lg){
+                    min-height: auto;
+                }
+            }
             .date{
                 margin-bottom: 12px !important;
                 h6{

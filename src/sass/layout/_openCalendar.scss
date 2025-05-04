@@ -423,6 +423,12 @@ ul{
                     font-weight: 600;
                 }
                 .card-content{
+                    .card-title{
+                        min-height: 60px;
+                        @include media-breakpoint-down(lg){
+                            min-height: auto;
+                        }
+                    }
                     .date{
                         margin-bottom: 14px !important;
                         h6{

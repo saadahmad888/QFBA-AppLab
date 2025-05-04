@@ -823,6 +823,12 @@
             }
 
             .card-content {
+                .card-title{
+                    min-height: 60px;
+                    @include media-breakpoint-down(lg){
+                        min-height: auto;
+                    }
+                }
                 padding: 17px 26px 20px;
                 transition: transform 500ms linear;
                 background-color: white;

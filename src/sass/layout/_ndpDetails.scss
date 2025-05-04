@@ -868,9 +868,11 @@ table{
     align-items: center;
     position: relative;
     margin-bottom: 32px;
+    gap: 32px;
     @include media-breakpoint-down(md){
         flex-direction: column;
         margin-bottom: 16px;
+        gap: 16px;
     }
     .progress-line {
       flex-grow: 1;
@@ -879,7 +881,9 @@ table{
     }
   
     .steps{
-        width: 32%;
+        // width: 32%;
+        flex: 1;
+        text-align: center;
         @include media-breakpoint-down(md){
             width: 90%;
         }

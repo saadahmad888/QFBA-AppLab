@@ -18873,7 +18873,7 @@ table tbody td.not-available::after {
 .all-news .search {
   width: 798px !important;
 }
-@media (max-width: 1399.98px) {
+@media (max-width: 1440px) {
   .all-news .search {
     width: 580px !important;
   }
@@ -18886,6 +18886,11 @@ table tbody td.not-available::after {
 @media (max-width: 991.98px) {
   .all-news .search {
     width: 100% !important;
+  }
+}
+@media (max-width: 767.98px) {
+  .all-news .nav-pills {
+    justify-content: center;
   }
 }
 .all-news .date-range {
@@ -18981,54 +18986,52 @@ table tbody td.not-available::after {
   transform: translateY(5px);
   opacity: 1;
 }
-
-.news-page .flatpickr-calendar {
+.all-news .flatpickr-calendar {
   position: absolute;
   z-index: 9999;
   top: 430px !important;
   inset-inline-start: 1340px !important;
 }
 @media (max-width: 1866px) {
-  .news-page .flatpickr-calendar {
+  .all-news .flatpickr-calendar {
     inset-inline-start: 1200px !important;
   }
 }
 @media (max-width: 1578px) {
-  .news-page .flatpickr-calendar {
+  .all-news .flatpickr-calendar {
     inset-inline-start: 1100px !important;
   }
 }
 @media (max-width: 1399.98px) {
-  .news-page .flatpickr-calendar {
+  .all-news .flatpickr-calendar {
     inset-inline-start: 900px !important;
   }
 }
 @media (max-width: 1199.98px) {
-  .news-page .flatpickr-calendar {
+  .all-news .flatpickr-calendar {
     top: 490px !important;
     inset-inline-start: 460px !important;
   }
 }
 @media (max-width: 991.98px) {
-  .news-page .flatpickr-calendar {
+  .all-news .flatpickr-calendar {
     top: 380px !important;
     inset-inline-start: 440px !important;
   }
 }
 @media (max-width: 767.98px) {
-  .news-page .flatpickr-calendar {
+  .all-news .flatpickr-calendar {
     top: 380px !important;
     inset-inline-start: 320px !important;
   }
 }
 @media (max-width: 630px) {
-  .news-page .flatpickr-calendar {
+  .all-news .flatpickr-calendar {
     top: 440px !important;
     inset-inline-start: 30px !important;
   }
 }
 
-/* Style buttons */
 .flatpickr-confirm {
   background-color: #23408E;
   color: white;

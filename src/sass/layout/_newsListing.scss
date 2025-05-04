@@ -1,7 +1,7 @@
 .all-news{
     .search{
         width: 798px !important;
-        @include media-breakpoint-down(xxl){
+        @media (max-width: 1440px){
             width: 580px !important;
         }
         @include media-breakpoint-down(xl){
@@ -9,6 +9,11 @@
         }
         @include media-breakpoint-down(lg){
             width: 100% !important;
+        }
+    }
+    .nav-pills{
+        @include media-breakpoint-down(md){
+            justify-content: center;
         }
     }
     .date-range{
@@ -114,10 +119,8 @@
             }
         }
     }
-}
 
-// date range picker style
-.news-page{
+    //date range 
     .flatpickr-calendar {
         position: absolute;
         z-index: 9999;
@@ -150,7 +153,9 @@
         }
     }
 }
-    /* Style buttons */
+
+// date range picker style
+
     .flatpickr-confirm {
         background-color: $secondary;
         color: white;

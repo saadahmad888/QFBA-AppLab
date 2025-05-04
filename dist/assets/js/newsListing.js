@@ -21,6 +21,7 @@ document.addEventListener('DOMContentLoaded', function() {
   // Initialize Flatpickr
   const fp = flatpickr('#course_dates', {
       mode: 'range', // Allow range selection
+      appendTo: document.querySelector(".all-news"),
       dateFormat: 'Y-m-d', // Format as YYYY-MM-DD
       minDate: 'today', // No past dates
       showMonths: 1, // Single-month view

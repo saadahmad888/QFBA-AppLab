@@ -117,61 +117,63 @@
 }
 
 // date range picker style
-.flatpickr-calendar {
-    z-index: 9999;
-    top: 430px !important;
-    inset-inline-start: 1340px !important;
-    @media (max-width: 1866px){
-        inset-inline-start: 1200px !important;
-    }
-    @media (max-width: 1578px){
-        inset-inline-start: 1100px !important;
-    }
-    @include media-breakpoint-down(xxl){
-        inset-inline-start: 900px !important;
-    }
-    @include media-breakpoint-down(xl){
-        top: 490px !important;
-        inset-inline-start: 460px !important;
-    }
-    @include media-breakpoint-down(lg){
-        top: 380px !important;
-        inset-inline-start: 440px !important;
-    }
-    @include media-breakpoint-down(md){
-        top: 380px !important;
-        inset-inline-start: 320px !important;
-    }
-    @media (max-width: 630px){
-        top: 440px !important;
-        inset-inline-start: 30px !important;
+.news-page{
+    .flatpickr-calendar {
+        position: absolute;
+        z-index: 9999;
+        top: 430px !important;
+        inset-inline-start: 1340px !important;
+        @media (max-width: 1866px){
+            inset-inline-start: 1200px !important;
+        }
+        @media (max-width: 1578px){
+            inset-inline-start: 1100px !important;
+        }
+        @include media-breakpoint-down(xxl){
+            inset-inline-start: 900px !important;
+        }
+        @include media-breakpoint-down(xl){
+            top: 490px !important;
+            inset-inline-start: 460px !important;
+        }
+        @include media-breakpoint-down(lg){
+            top: 380px !important;
+            inset-inline-start: 440px !important;
+        }
+        @include media-breakpoint-down(md){
+            top: 380px !important;
+            inset-inline-start: 320px !important;
+        }
+        @media (max-width: 630px){
+            top: 440px !important;
+            inset-inline-start: 30px !important;
+        }
     }
 }
-/* Style buttons */
-.flatpickr-confirm {
-    background-color: $secondary;
-    color: white;
-    border: none;
-    padding: 5px 10px;
-    margin: 5px;
-    cursor: pointer;
-    border-radius: 4px;
-}
-.flatpickr-cancel {
-    background-color: #6c757d;
-    color: white;
-    border: none;
-    padding: 5px 10px;
-    margin: 5px;
-    cursor: pointer;
-    border-radius: 4px;
-}
-/* Ensure single-month view */
-.flatpickr-calendar.multiMonth {
-    display: none;
-}
-#course_dates {
-    font-size: 16px !important; 
-    color: $gray;
-  }
-  
+    /* Style buttons */
+    .flatpickr-confirm {
+        background-color: $secondary;
+        color: white;
+        border: none;
+        padding: 5px 10px;
+        margin: 5px;
+        cursor: pointer;
+        border-radius: 4px;
+    }
+    .flatpickr-cancel {
+        background-color: #6c757d;
+        color: white;
+        border: none;
+        padding: 5px 10px;
+        margin: 5px;
+        cursor: pointer;
+        border-radius: 4px;
+    }
+    /* Ensure single-month view */
+    .flatpickr-calendar.multiMonth {
+        display: none;
+    }
+    #course_dates {
+        font-size: 16px !important; 
+        color: $gray;
+      }

@@ -18982,46 +18982,47 @@ table tbody td.not-available::after {
   opacity: 1;
 }
 
-.flatpickr-calendar {
+.news-page .flatpickr-calendar {
+  position: absolute;
   z-index: 9999;
   top: 430px !important;
   inset-inline-start: 1340px !important;
 }
 @media (max-width: 1866px) {
-  .flatpickr-calendar {
+  .news-page .flatpickr-calendar {
     inset-inline-start: 1200px !important;
   }
 }
 @media (max-width: 1578px) {
-  .flatpickr-calendar {
+  .news-page .flatpickr-calendar {
     inset-inline-start: 1100px !important;
   }
 }
 @media (max-width: 1399.98px) {
-  .flatpickr-calendar {
+  .news-page .flatpickr-calendar {
     inset-inline-start: 900px !important;
   }
 }
 @media (max-width: 1199.98px) {
-  .flatpickr-calendar {
+  .news-page .flatpickr-calendar {
     top: 490px !important;
     inset-inline-start: 460px !important;
   }
 }
 @media (max-width: 991.98px) {
-  .flatpickr-calendar {
+  .news-page .flatpickr-calendar {
     top: 380px !important;
     inset-inline-start: 440px !important;
   }
 }
 @media (max-width: 767.98px) {
-  .flatpickr-calendar {
+  .news-page .flatpickr-calendar {
     top: 380px !important;
     inset-inline-start: 320px !important;
   }
 }
 @media (max-width: 630px) {
-  .flatpickr-calendar {
+  .news-page .flatpickr-calendar {
     top: 440px !important;
     inset-inline-start: 30px !important;
   }

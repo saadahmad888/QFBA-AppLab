@@ -7,6 +7,7 @@ html(lang="en")
         link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin)
         link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         
         noscript
@@ -463,14 +464,18 @@ html(lang="en")
                                                     input.form-control(type="email" id="email" placeholder="zulfi@user02.gmail.com")
                                                     .error 
                                                         |Please provide a proper email address 
-                                                .input-wrapper
-                                                    label(for="name") Nationality 
-                                                        span *
-                                                    select.form-select(aria-label='Default select example')
-                                                        option(selected='') Select option
-                                                        option(value='qatar') Qatar
-                                                        option(value='dubai') Dubai
-                                                        option(value='saudi') Saudi Arabia
+                                                .name-input.custom-select2
+                                                    .name-input-wrapper.position-relative.input-wrapper
+                                                        label(for="nationality") Nationality
+                                                            span *
+                                                        .name-content.input-select2
+                                                            .d-flex.align-items-center.select2-arrow
+                                                                select.select2-multiple.form-select(name="nationality[]" multiple)
+                                                                    option(value='qatar') Qatar
+                                                                    option(value='dubai') Dubai
+                                                                    option(value='saudi') Saudi Arabia
+                                                                .arrow-icon
+                                                                    img(src="assets/images/arrow-down.svg", alt="down-arrow")
                                                 .input-wrapper
                                                     label(for="name") Year of birth 
                                                         span *
@@ -714,6 +719,7 @@ html(lang="en")
 
         script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
         script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
+        script(src='https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js')
         script(src='assets/js/header.js')
         script(src='assets/js/ndpDetails.js')
         script(type="importmap" defer).

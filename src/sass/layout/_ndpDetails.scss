@@ -1078,3 +1078,50 @@ table{
         }
     }
   }
+
+  //custom select 2
+  .custom-select2{
+    .select2-container--default {
+        .select2-selection--multiple {
+          cursor: pointer;
+          position: relative;
+          padding-right: 32px; 
+          background-color: transparent;
+          border: none !important;
+      
+          .light-arrow {
+            position: absolute;
+            top: 50%;
+            right: 10px;
+            transform: translateY(-50%);
+            pointer-events: none;
+            font-size: 16px;
+            color: #999;
+          }
+        }
+      }
+      .select2-container--default .select2-selection--multiple .select2-selection__choice__remove{
+        height: auto;
+        width: auto;
+      }
+      .input-select2{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100% ;
+        height: 56px;
+        background-color: #f6f6f7;
+        border-radius: 10px;
+        border: 1px solid rgba(118, 120, 124, 0.08);
+        padding: 16px;
+        &::placeholder{
+            font-size: 14px;
+            font-weight: 500;
+            color: $gray;
+            opacity: 65%;
+        }
+        .select2-arrow{
+            width: 100%;
+        }
+      }
+  }

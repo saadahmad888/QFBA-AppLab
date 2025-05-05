@@ -296,6 +296,7 @@
         display: flex;
         gap: 8px;
         margin-top: 28px;
+        color: $offWhite;
         @include media-breakpoint-down(lg){
             margin-top: 16px;
         }
@@ -329,6 +330,7 @@
         width: 100%;
         padding: 7px 0;
         border-radius: 6px;
+        color: $offWhite;
         &.custom-member{
             padding: 10px 12px;
             margin-top: 26px;
@@ -349,6 +351,7 @@
             list-style: disc;
             list-style-position: inside; 
             padding-inline-start: 16px;
+            opacity: 90%;
             @include media-breakpoint-down(md){
                 font-size: 14px;
             }
@@ -410,6 +413,7 @@
         padding: 25px 40px;
         border-radius: 12px;
         margin-top: 28px;
+        color: $offWhite;
         @include media-breakpoint-down(lg){
             margin-top: 16px;
         }

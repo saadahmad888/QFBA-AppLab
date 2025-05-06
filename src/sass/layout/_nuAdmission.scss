@@ -1,0 +1,19 @@
+.available-courses{
+    padding: 64px 0 194px 0;
+    @include media-breakpoint-down(lg){
+        padding: 64px 0;
+    }
+    .arf-heading{
+        .h2{
+            font-weight: 500 !important;
+            img{
+                margin-inline-end: 24px;
+            }
+        }
+    }
+    .northumbria-university{
+        .card{
+            box-shadow: none;
+        }
+    }
+}

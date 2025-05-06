@@ -1,0 +1,220 @@
+doctype html
+html(lang="en")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        link(rel="preconnect", href="https://fonts.googleapis.com")
+        link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin)
+        link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        //- link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        
+        noscript
+            link(rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap")
+
+        link(rel="stylesheet", href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        //- link(rel="stylesheet", href="assets/css/app.min.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        noscript
+            link(rel="stylesheet", href="assets/_css/app.css")
+            //- link(rel="stylesheet", href="assets/css/app.min.css")
+        title QFBA | NU Academic Program
+    body
+        include ../partials/_header
+        .main 
+           .academic-program
+                .container
+                    .bread-crumb
+                        ul               
+                            li.enable 
+                                a(href="/") 
+                                    img.img-fluid(src="assets/images/home-icon.svg", alt="home")
+                                    |Home               
+                            li.disable  
+                                | | Northumbria university               
+                            li.existing-page  
+                                | | BSc (Hons) Finance and Investment Management 
+                section
+                    .academic-details
+                        .ac-top-sec.dark-bg
+                            .container
+                                .academic-content-wrapper 
+                                    .academic-content
+                                        h2.h2.fs-white Application Process & Timelines
+                                        p.p The application process and timelines in the education domain typically involve a series of steps designed to evaluate prospective students for admission into academic programs. These steps ensure that candidates meet the criteria required for the program and can thrive in the academic environment. Below is a description tailored to the education domain.
+                                        
+                                    .academic-img 
+                                        img(src='assets/images/uni-banner.jpg' alt='uni-banner')
+                                .position-relative 
+                                    include ../partials/_stickyHeader
+                            img.right-bg.img-fluid(src='assets/images/counting-bg.png' alt='Lines-BG')
+                        .bof-bar.mb-5
+                            .container
+                                .bof-bar-wrapper
+                                    .bof-bar-leftside
+                                        .bof-text-icon
+                                            .icon-wrapper
+                                                img(src='assets/images/bof-early-cicon.png' alt='bof-icon')
+                                            .icon-text
+                                                h3.h3 Early Registrations January 2025
+                                                .vert-slide
+                                                    .marquee-wrapper
+                                                        .marquee
+                                                            .item 09 days left 
+                                                            .item 10 days left
+                                                            .item 11 days left
+                                        .bof-text-icon
+                                            .icon-wrapper
+                                                img(src='assets/images/bof-enroll-icon.png' alt='bof-icon')
+                                            .icon-text
+                                                h3.h3 Enrollment Start 2nd January 2025
+                                    .bof-bar-rightside
+                                        .bof-text-icon
+                                            .icon-wrapper
+                                                img(src='assets/images/bof-enroll-icon.png' alt='bof-icon')
+                                            .icon-text
+                                                h3.h3 Enrollment End 2nd January 2025
+                                        a.secondary-btn(href="#") Start Application
+                                            img(src="assets/images/subscribe-arrow.svg")
+                              
+                        
+                        section
+                            .container
+                                .arf-main
+                                    //- .arf-heading 
+                                    //-     h3.h3 
+                                    //-         img(src='assets/images/arf-heading-icon.png')
+                                    //-         | Admission Requirements & Fees
+                                    .arf-cols
+                                        .arf-col 
+                                            h4.h4 Admission Requirements
+                                            .arf-col-req-wrapper 
+                                                .arf-req-item
+                                                    img.img-fluid(src='assets/images/arf-req-icon1.png')
+                                                    h5.h5 Application Form
+                                                .arf-req-item
+                                                    img.img-fluid(src='assets/images/arf-req-icon2.png')
+                                                    h5.h5 QID & Passport
+                                                .arf-req-item
+                                                    img.img-fluid(src='assets/images/arf-req-icon1.png')
+                                                    h5.h5 College Transcript <br> (If applicable)
+                                                .arf-req-item
+                                                    img.img-fluid(src='assets/images/arf-req-icon3.png')
+                                                    h5.h5 Passport size photo
+                                                .arf-req-item
+                                                    img.img-fluid(src='assets/images/arf-req-icon1.png')
+                                                    h5.h5 High School Transcript
+                                                .arf-req-item
+                                                    img.img-fluid(src='assets/images/arf-req-icon4.png')
+                                                    h5.h5 IELTS <br> (If applicable)
+                                        .arf-col
+                                            h4.h4 Fee
+                                            .arf-col-fees-wrapper 
+                                                .arf-fees-item
+                                                    ul 
+                                                        li
+                                                            img.img-fluid(src='assets/images/arf-fees-icon1.png')
+                                                            |Registration Fee
+                                                            strong 300 QAR
+                                                        li 
+                                                            img.img-fluid(src='assets/images/arf-fees-icon1.png')
+                                                            |Early Registration Discount
+                                                            strong 10%
+                                                        li.highlight
+                                                            img.img-fluid(src='assets/images/arf-fees-icon1.png')
+                                                            |Yearly Fees
+                                                            strong 70,400 QAR
+                                                        li.divider
+                                                        li 
+                                                            img.img-fluid(src='assets/images/arf-fees-icon2.png')
+                                                            |The yearly fee will stay the same every year.
+                                                        li
+                                                            img.img-fluid(src='assets/images/arf-fees-icon3.png')
+                                                            |Early registration fee period is till 1st January 2025.    
+
+                section
+                    .available-courses
+                        .container 
+                            .arf-heading 
+                                h2.h2 
+                                    img(src='assets/images/arf-heading-icon.png')
+                                    | Admission Requirements & Fees
+                            .northumbria-university.pt-2
+                                .academic-program.p-0
+                                    .tab-content.p-0 
+                                        .card-wrapper
+                                            .card
+                                                .card-details
+                                                    .card-image
+                                                        img(src="assets/images/BA-1.png", alt="bs")
+                                                    .card-content
+                                                        h3.h3.fs-primary.card-title BA (Hons) International Banking & Finance.
+                                                        p.card-description This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer."
+                                                        .sci
+                                                            ul.d-flex.justify-content-between.align-items-center 
+                                                                .read-attend.d-flex                        
+                                                                    li
+                                                                        a(href="#").primary-btn View More  
+                                            .card
+                                                .card-details
+                                                    .card-image
+                                                        img(src="assets/images/BA-2.png", alt="bs")
+                                                    .card-content
+                                                        h3.h3.fs-primary.card-title BA (Hons) Entrepreneurship.
+                                                        p.card-description This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer."
+                                                        .sci
+                                                            ul.d-flex.justify-content-between.align-items-center 
+                                                                .read-attend.d-flex                        
+                                                                    li
+                                                                        a(href="#").primary-btn View More  
+                                            .card
+                                                .card-details
+                                                    .card-image
+                                                        img(src="assets/images/BSc.png", alt="bs")
+                                                    .card-content
+                                                        h3.h3.fs-primary.card-title BSc (Hons) Finance & Investment Management
+                                                        p.card-description This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer."
+                                                        .sci
+                                                            ul.d-flex.justify-content-between.align-items-center 
+                                                                .read-attend.d-flex                        
+                                                                    li
+                                                                        a(href="#").primary-btn View More
+                                            .card
+                                                .card-details
+                                                    .card-image
+                                                        img(src="assets/images/BSc.png", alt="bs")
+                                                    .card-content
+                                                        h3.h3.fs-primary.card-title BSc (Hons) Finance & Investment Management
+                                                        p.card-description This programme will allow you to top up your existing qualifications to an honours degree in one year, while benefiting from all that Northumbria University has to offer."
+                                                        .sci
+                                                            ul.d-flex.justify-content-between.align-items-center 
+                                                                .read-attend.d-flex                        
+                                                                    li
+                                                                        a(href="#").primary-btn View More
+                                                                
+        
+        include ../partials/_footer
+        script(src='assets/js/vendor/jquery-3.6.3.min.js')
+
+        script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')
+        //- script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
+        script(src='assets/js/header.js')
+        script(src='assets/js/stickyHeader.js')
+        script(src='assets/js/nuAcademicProgram.js')
+        script(type="importmap" defer).
+            {
+                "imports": {
+                    "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+                    "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+                }
+            }
+        script(type="module" defer).
+            import * as bootstrap from 'bootstrap'
+            new bootstrap.Popover(document.getElementById('popoverButton'))
+
+        script.
+            $(function(){
+                $('[data-bs-toggle="tooltip"]').tooltip();
+            })

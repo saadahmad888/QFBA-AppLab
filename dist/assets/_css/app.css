@@ -24452,6 +24452,53 @@ table tbody td.not-available::after {
   padding: 50px 0 50px;
   overflow: hidden;
 }
+.academic-details .ac-top-sec.dark-bg {
+  padding: 64px 0;
+  background-color: #000;
+  color: #F5F5EF;
+}
+@media (max-width: 767.98px) {
+  .academic-details .ac-top-sec.dark-bg {
+    padding: 32px 0;
+  }
+}
+.academic-details .ac-top-sec.dark-bg h2, .academic-details .ac-top-sec.dark-bg .h2 {
+  position: unset;
+  margin-bottom: 12px;
+}
+.academic-details .ac-top-sec.dark-bg p {
+  opacity: 0.9;
+}
+@media (max-width: 767.98px) {
+  .academic-details .ac-top-sec.dark-bg .academic-content-wrapper {
+    flex-direction: column;
+  }
+}
+.academic-details .ac-top-sec.dark-bg .academic-content-wrapper .academic-content {
+  padding-inline-end: 60px;
+}
+@media (max-width: 767.98px) {
+  .academic-details .ac-top-sec.dark-bg .academic-content-wrapper .academic-content {
+    padding-inline-end: 0;
+    width: 100%;
+  }
+}
+.academic-details .ac-top-sec.dark-bg .academic-content-wrapper .academic-img {
+  position: unset;
+  border-radius: 18px;
+  overflow: hidden;
+  max-width: 579px;
+  max-height: 219px;
+}
+@media (max-width: 767.98px) {
+  .academic-details .ac-top-sec.dark-bg .academic-content-wrapper .academic-img {
+    width: 100%;
+  }
+}
+.academic-details .ac-top-sec.dark-bg .academic-content-wrapper .academic-img img {
+  min-width: 579px;
+  min-height: 219px;
+}
 @media (max-width: 575.98px) {
   .academic-details .ac-top-sec {
     padding: 0 0;
@@ -24544,7 +24591,7 @@ table tbody td.not-available::after {
 .academic-details .bof-bar .bof-bar-wrapper {
   display: flex;
 }
-@media (max-width: 575.98px) {
+@media (max-width: 767.98px) {
   .academic-details .bof-bar .bof-bar-wrapper {
     flex-direction: column;
   }
@@ -24553,7 +24600,7 @@ table tbody td.not-available::after {
   display: flex;
   column-gap: 20px;
 }
-@media (max-width: 575.98px) {
+@media (max-width: 767.98px) {
   .academic-details .bof-bar .bof-bar-wrapper .bof-bar-leftside {
     flex-direction: column;
   }
@@ -24563,7 +24610,7 @@ table tbody td.not-available::after {
   column-gap: 10px;
   align-items: center;
 }
-@media (max-width: 575.98px) {
+@media (max-width: 767.98px) {
   .academic-details .bof-bar .bof-bar-wrapper .bof-bar-leftside .bof-text-icon {
     align-items: normal;
   }
@@ -24573,7 +24620,7 @@ table tbody td.not-available::after {
   column-gap: 10px;
   align-items: flex-end;
 }
-@media (max-width: 575.98px) {
+@media (max-width: 767.98px) {
   .academic-details .bof-bar .bof-bar-wrapper .bof-bar-leftside .bof-text-icon .icon-text {
     margin-bottom: 15px;
     align-items: center;
@@ -24847,7 +24894,7 @@ table tbody td.not-available::after {
   display: flex;
   column-gap: 10px;
 }
-@media (max-width: 575.98px) {
+@media (max-width: 767.98px) {
   .academic-details .arf-main .arf-cols {
     flex-direction: column;
     row-gap: 15px;
@@ -24863,6 +24910,7 @@ table tbody td.not-available::after {
   flex: 1;
 }
 .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper {
+  min-height: 433px;
   border: 0.89px solid rgba(0, 0, 0, 0.0784313725);
   border-radius: 10px;
   display: flex;
@@ -24870,8 +24918,9 @@ table tbody td.not-available::after {
   row-gap: 100px;
   padding: 70px 0;
 }
-@media (max-width: 575.98px) {
+@media (max-width: 767.98px) {
   .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper {
+    min-height: auto;
     padding: 30px 0;
     row-gap: 30px;
   }
@@ -24886,16 +24935,23 @@ table tbody td.not-available::after {
   margin-bottom: 0;
   margin-top: 10px;
 }
-@media (max-width: 575.98px) {
+@media (max-width: 767.98px) {
   .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper .arf-req-item h5, .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper .arf-req-item .h5 {
     font-size: 16px;
   }
 }
 .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper {
+  min-height: 433px;
   background-color: #FAFAFC;
   border: 1px solid rgba(187, 190, 196, 0.1019607843);
   border-radius: 10px;
   padding: 5px 35px;
+}
+@media (max-width: 767.98px) {
+  .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper {
+    min-height: auto;
+    padding: 5px 25px;
+  }
 }
 @media (max-width: 575.98px) {
   .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper {
@@ -24913,7 +24969,7 @@ table tbody td.not-available::after {
 }
 @media (max-width: 575.98px) {
   .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper li {
-    font-size: 12x;
+    font-size: 12px;
     margin: 15px 0;
   }
 }
@@ -25454,6 +25510,24 @@ table tbody td.not-available::after {
 }
 .academic-details .why-northumbria.dark-bg .p {
   color: #BBBEC4;
+}
+
+.available-courses {
+  padding: 64px 0 194px 0;
+}
+@media (max-width: 991.98px) {
+  .available-courses {
+    padding: 64px 0;
+  }
+}
+.available-courses .arf-heading .h2 {
+  font-weight: 500 !important;
+}
+.available-courses .arf-heading .h2 img {
+  margin-inline-end: 24px;
+}
+.available-courses .northumbria-university .card {
+  box-shadow: none;
 }
 
 .pagination {

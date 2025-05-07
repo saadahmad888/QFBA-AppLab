@@ -18357,6 +18357,7 @@ table tbody td.not-available::after {
   padding-right: 32px;
   background-color: transparent;
   border: none !important;
+  justify-content: start;
 }
 .custom-select2 .select2-container--default .select2-selection--multiple .light-arrow {
   position: absolute;
@@ -25528,6 +25529,209 @@ table tbody td.not-available::after {
 }
 .available-courses .northumbria-university .card {
   box-shadow: none;
+}
+
+.start-application-page {
+  background-image: url("../../assets/images/counting-bg.png");
+  background-repeat: no-repeat;
+  background-size: inherit;
+  background-position: top right;
+}
+.start-application-page .start-application {
+  padding: 64px 0 194px 0;
+}
+@media (max-width: 991.98px) {
+  .start-application-page .start-application {
+    padding: 64px 0;
+  }
+}
+@media (max-width: 767.98px) {
+  .start-application-page .start-application {
+    padding: 32px 0;
+  }
+}
+.start-application-page .start-application .application-details {
+  padding: 43px 0;
+}
+.start-application-page .start-application .application-details .bages-content {
+  min-height: 230px;
+  border-inline-end: 1px solid rgba(187, 190, 196, 0.3019607843);
+}
+@media (max-width: 767.98px) {
+  .start-application-page .start-application .application-details .bages-content {
+    border-inline-end: none;
+    border-bottom: 1px solid rgba(187, 190, 196, 0.3019607843);
+    margin-bottom: 32px;
+  }
+}
+.start-application-page .start-application .application-details .application-content {
+  padding-inline-start: 32px;
+}
+@media (max-width: 767.98px) {
+  .start-application-page .start-application .application-details .application-content {
+    padding-inline-start: 0;
+  }
+}
+.start-application-page .start-application .application-details .application-content .h3 {
+  color: #000;
+}
+.start-application-page .start-application .application-details .application-content .h3 span {
+  color: #F26522;
+}
+.start-application-page .start-application .application-details .application-content .icon-card-wrapper {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+.start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card {
+  flex: 1 1 calc(33.33% - 26px);
+  max-width: calc(34.33% - 32px);
+  display: flex;
+  align-items: center;
+  gap: 12.15px;
+  border-radius: 16px;
+  border: 1px solid rgba(242, 101, 34, 0.2);
+  height: 114.77px;
+  width: 291.15px;
+  padding: 23.98px 26.61px 24.16px 26.61px;
+  background-color: #fff;
+  box-shadow: 0px 4px 10px 0px rgba(31, 37, 89, 0.0705882353);
+  box-shadow: 0px 2px 11px 0px rgba(69, 65, 164, 0.0588235294);
+}
+@media (max-width: 1199.98px) {
+  .start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card {
+    flex: 1 1 calc(50% - 26px);
+    max-width: calc(50% - 26px);
+  }
+}
+@media (max-width: 575.98px) {
+  .start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}
+.start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card .icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 68.32px;
+  height: 68.64px;
+  background-color: rgba(1, 27, 112, 0.3490196078);
+  border-radius: 50%;
+}
+.start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card .title p {
+  margin-bottom: 0;
+  color: #170F49;
+  font-weight: 500;
+}
+.start-application-page .start-application .progress-bar .heading {
+  display: flex;
+  justify-content: end;
+  width: 20%;
+}
+.start-application-page .start-application .progress-bar .progress2 {
+  border-radius: 30px;
+  background: #F5F5EF;
+}
+.start-application-page .start-application .progress-bar .progress-bar2 {
+  height: 12px;
+  border-radius: 30px;
+  background-color: #F5F5EF;
+  transition: 0.4s linear;
+  transition-property: width, background-color;
+}
+.start-application-page .start-application .progress-bar .progress-moved .progress-bar2 {
+  width: 20%;
+  background-color: #F26522;
+  animation: progressAnimation 6s;
+}
+.start-application-page .start-application .progress-bar.percent-40 .heading {
+  width: 40%;
+}
+.start-application-page .start-application .progress-bar.percent-40 .progress-moved .progress-bar2 {
+  width: 40%;
+}
+
+.badge-container {
+  background-image: url("../../assets/images/dark-icon-bg.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 100%;
+  height: 71.5px;
+  padding: 16px 20px;
+}
+.badge-container.completed {
+  background-image: url("../../assets/images/light-icon-bg.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  margin-bottom: 25px;
+}
+.badge-container.completed .custom-badge {
+  color: #000;
+}
+.badge-container.completed .custom-badge .badge-number {
+  border: 2px solid #000;
+  position: relative;
+}
+.badge-container.completed .custom-badge .badge-number .tick {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  width: 19px;
+  height: 19px;
+  position: absolute;
+  bottom: -4px;
+  inset-inline-end: -7px;
+  background-color: #fff;
+}
+.badge-container.completed .custom-badge .badge-label.orange {
+  color: #F26522;
+}
+@media (max-width: 1199.98px) {
+  .badge-container {
+    padding: 12px 20px;
+    height: auto;
+  }
+}
+@media (max-width: 991.98px) {
+  .badge-container {
+    padding: 9px 20px;
+  }
+}
+@media (max-width: 767.98px) {
+  .badge-container {
+    padding: 16px 20px;
+  }
+}
+.badge-container .custom-badge {
+  display: flex;
+  align-items: center;
+  color: #fff;
+  font-weight: 500;
+  gap: 16px;
+}
+.badge-container .custom-badge .badge-number {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+@media (max-width: 1199.98px) {
+  .badge-container .custom-badge .badge-number {
+    width: 32px;
+    height: 32px;
+  }
+}
+.badge-container .custom-badge .badge-label {
+  font-size: 14px;
+  white-space: nowrap;
 }
 
 .pagination {

@@ -365,7 +365,7 @@ document.addEventListener('DOMContentLoaded', () => {
 //select 2
 document.addEventListener("DOMContentLoaded", function () {
     $('.select2-multiple').select2({
-      placeholder: "",
+      placeholder: "Select Options",
       allowClear: false,
       width: '100%'
     });

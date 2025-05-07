@@ -1,0 +1,196 @@
+.start-application-page{
+    background-image: url("../../assets/images/counting-bg.png");
+    background-repeat: no-repeat;
+    background-size: inherit;
+    background-position: top right;
+    .start-application{
+        padding: 64px 0 194px 0;
+        @include media-breakpoint-down(lg){
+            padding: 64px 0;
+        }
+        @include media-breakpoint-down(md){
+            padding: 32px 0;
+        }
+        .application-details{
+            padding: 43px 0;
+            .bages-content{
+                min-height: 230px;
+                border-inline-end: 1px solid #BBBEC44D;
+                @include media-breakpoint-down(md){
+                    border-inline-end: none;
+                    border-bottom: 1px solid #BBBEC44D;
+                    margin-bottom: 32px;
+                }
+            }
+            .application-content{
+                padding-inline-start: 32px;
+                @include media-breakpoint-down(md){
+                    padding-inline-start: 0;
+                }
+                .h3{
+                    color: $black;
+                    span{
+                        color: $orange;
+                    }
+                }
+                .icon-card-wrapper{
+                    display: flex;
+                    align-items: center;
+                    flex-wrap: wrap;
+                    gap: 32px;
+                    .icon-card{
+                        flex: 1 1 calc(33.33% - 26px); 
+                        max-width: calc(34.33% - 32px);
+                        @include media-breakpoint-down(xl) {
+                            flex: 1 1 calc(50% - 26px); 
+                            max-width: calc(50% - 26px);
+                        }
+            
+                        @include media-breakpoint-down(sm) { 
+                            flex: 1 1 100%; 
+                            max-width: 100%;
+                        }
+                        display: flex;
+                        align-items: center;
+                        gap: 12.15px;
+                        border-radius: 16px;
+                        border: 1px solid #F2652233;
+                        height: 114.77px;
+                        width: 291.15px;
+                        padding: 23.98px 26.61px 24.16px 26.61px;
+                        background-color: $white;
+                        box-shadow: 0px 4px 10px 0px #1F255912;
+                        box-shadow: 0px 2px 11px 0px #4541A40F;
+                        .icon{
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            width: 68.32px;
+                            height: 68.64px;
+                            background-color: #011B7059;
+                            border-radius: 50%;
+                        }
+                        .title{
+                            p{
+                                margin-bottom: 0;
+                                color: #170F49;
+                                font-weight: 500;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        .progress-bar{
+            .heading{
+                display: flex;
+                justify-content: end;
+                width: 20%;
+            }
+            .progress2 {
+                border-radius: 30px;
+                background: $offWhite;  
+              }
+              
+              .progress-bar2 {
+                height: 12px;
+                border-radius: 30px;
+                background-color: $offWhite;
+                transition: 0.4s linear;  
+                transition-property: width, background-color;    
+              }
+              .progress-moved .progress-bar2 {
+                width: 20%; 
+                background-color: $orange;  
+                animation: progressAnimation 6s;
+              }
+              //40%
+              &.percent-40{
+                    .heading{
+                        width: 40%;
+                    }
+                .progress-moved .progress-bar2 {
+                    width: 40%; 
+                }
+            }
+        }
+    }
+}
+
+//bage for application
+.badge-container {
+    background-image: url("../../assets/images/dark-icon-bg.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    &.completed{
+        background-image: url("../../assets/images/light-icon-bg.png");
+        background-repeat: no-repeat;
+        background-size: contain;
+        margin-bottom: 25px;
+        .custom-badge {
+            color: $black;
+            .badge-number{
+                border: 2px solid $black;
+                position: relative;
+                .tick{
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        border-radius: 50%;
+                        width: 19px;
+                        height: 19px;
+                        position: absolute;
+                        bottom: -4px;
+                        inset-inline-end: -7px;
+                        background-color: $white;
+                }
+            }
+            .badge-label {
+                &.orange{
+                    color: $orange;
+                }
+              }
+        }
+    }
+    width: 100%;
+    height: 71.5px;
+    padding: 16px 20px;
+    @include media-breakpoint-down(xl){
+        padding: 12px 20px;
+        height: auto;
+    }
+    @include media-breakpoint-down(lg){
+        padding: 9px 20px;
+    }
+    @include media-breakpoint-down(md){
+        padding: 16px 20px;
+    }
+    .custom-badge {
+      display: flex;
+      align-items: center;
+      color: $white;
+      font-weight: 500;
+      gap: 16px;
+      .badge-number {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 40px;
+        height: 40px;
+        border: 2px solid $white;
+        border-radius: 50%;
+        font-size: 16px;
+        flex-shrink: 0;
+        @include media-breakpoint-down(xl){
+            width: 32px;
+            height: 32px;
+        }
+      }
+      .badge-label {
+        font-size: 14px;
+        white-space: nowrap;
+      }
+    }
+  }
+  
+  

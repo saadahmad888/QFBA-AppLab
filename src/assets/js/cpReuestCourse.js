@@ -99,6 +99,94 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 });
 
+//multiple uploads
+//multiple uploads
+Dropzone.autoDiscover = false;
+
+const dz = new Dropzone("#my-great-dropzone", {
+  url: "/", // Dummy URL — replace if needed
+  previewsContainer: ".upload-content", // 👉 Inject inside .upload-content
+  clickable: ".upload-btn",
+  addRemoveLinks: false, // We use custom remove instead
+
+  init: function () {
+    this.on("addedfile", function (file) {
+      const content = document.querySelector(".upload-content");
+      if (content) {
+        // Hide instructional elements
+        const icon = content.querySelector(".upload-icon");
+        const attach = content.querySelector(".attach-file");
+        if (icon) icon.style.display = "none";
+        if (attach) attach.style.display = "none";
+      }
+
+      // Add custom remove button
+      setTimeout(() => {
+        const preview = file.previewElement;
+        if (preview) {
+          // Top-right ❌ icon
+          const removeX = document.createElement("span");
+          removeX.innerHTML = "&times;";
+          removeX.className = "custom-remove";
+          removeX.style.cursor = "pointer";
+          removeX.style.position = "absolute";
+          removeX.style.top = "5px";
+          removeX.style.right = "10px";
+          removeX.style.fontSize = "24px";
+          removeX.style.zIndex = "10";
+
+          // Bottom "Remove file" button
+          const removeBtn = document.createElement("span");
+          removeBtn.textContent = "Remove file";
+          removeBtn.className = "remove-file mt-2"; // Customize styling
+          removeBtn.type = "button";
+
+          // Append both to preview element
+          preview.appendChild(removeX);
+          preview.appendChild(removeBtn);
+
+          // Unified remove handler
+          const remove = () => dz.removeFile(file);
+
+          removeX.addEventListener("click", (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            remove();
+          });
+
+          removeBtn.addEventListener("click", (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            remove();
+          });
+        }
+      }, 0);
+    });
+
+    this.on("removedfile", function () {
+      // Restore original instructional HTML
+      const content = document.querySelector(".upload-content");
+      if (content) {
+        content.innerHTML = `
+          <div class="upload-icon"><img src="assets/images/upload-icon.svg" alt="upload-icon"></div>
+          <div class="attach-file mt-1">
+            <div class="upload-text" id="uploadText">
+              <h6 class="h6 mb-0" id="uploadMessage1">
+                Please upload your recent updated CV here <span>*</span>
+              </h6>
+              <p class="p">PDF, <span class="file-size">File size no more than 3 MB !</span></p>
+            </div>
+          </div>
+        `;
+      }
+    });
+  }
+});
+
+  
+
+
+
 //date range picker
 var separator = ' - ', dateFormat = 'YYYY/MM/DD';
 var options = {

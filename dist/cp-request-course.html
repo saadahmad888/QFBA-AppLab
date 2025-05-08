@@ -8,6 +8,7 @@
     <link rel="preload" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <link rel="preload" href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/dropzone/5.9.3/dropzone.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-daterangepicker/2.1.24/daterangepicker.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript>
@@ -210,7 +211,7 @@
                   </div>
                 </div>
               </div>
-              <form id="multiStepForm">
+              <div id="multiStepForm">
                 <div class="form-step active">
                   <div class="input-wrapper">
                     <label for="company-name">Company Name   <span>*</span></label>
@@ -385,23 +386,27 @@
                   </div>
                 </div>
                 <div class="form-step">
-                  <div class="input-wrapper"> 
-                    <label for="fileInput1">Upload Document  <span>*</span></label>
-                    <div class="upload-input" id="uploadInput1">
-                      <div class="upload-content"> 
-                        <div class="upload-icon" id="uploadIcon"> <img src="assets/images/upload-icon.svg" alt="upload-icon"></div>
-                        <div class="file-icon" id="fileIcon1"><i class="fa-regular fa-file"></i></div>
-                        <div class="upload-text" id="uploadText">
-                          <h6 class="h6 mb-0" id="uploadMessage1">Please upload your recent updated CV here <span>*</span></h6>
-                          <p class="p">PDF, <span class="file-size">File size no more than 3 MB !</span></p>
+                  <form class="dropzone" id="my-great-dropzone" action="/">
+                    <div class="input-wrapper"> 
+                      <label for="fileUpload">Attach File <span>*</span></label>
+                      <div class="upload-input">
+                        <div class="upload-content"> 
+                          <div class="dropzone-previews"></div>
+                          <div class="upload-icon"><img src="assets/images/upload-icon.svg" alt="upload-icon"></div>
+                          <div class="attach-file mt-1">
+                            <div class="upload-text" id="uploadText">
+                              <h6 class="h6 mb-0" id="uploadMessage1">Please upload your recent updated CV here <span>*</span></h6>
+                              <p class="p">PDF, <span class="file-size">File size no more than 3 MB !</span></p>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="upload-container">
+                          <input id="fileInput1" type="file" style="display: none;">
+                          <button class="upload-btn dz-button" type="button">Select File</button>
                         </div>
                       </div>
-                      <div class="upload-container">
-                        <input id="fileInput1" type="file" style="display: none;">
-                        <button class="upload-btn" id="uploadBtn1" type="button">Select File</button>
-                      </div>
                     </div>
-                  </div>
+                  </form>
                   <div class="input-wrapper">
                     <label for="name">Remarks</label>
                     <input class="form-control" type="text" id="profile" placeholder="Enter here">
@@ -412,7 +417,7 @@
                        Submit <img src="assets/images/arrow-right.svg" alt="right-arrow"></button>
                   </div>
                 </div>
-              </form>
+              </div>
             </div>
           </div>
         </section>
@@ -514,6 +519,7 @@
     </div>
     <script src="assets/js/vendor/jquery-3.6.3.min.js"></script>
     <script async src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/dropzone/5.9.3/dropzone.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-daterangepicker/2.1.24/moment.min.js"></script>

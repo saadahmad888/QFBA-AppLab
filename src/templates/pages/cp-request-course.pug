@@ -8,6 +8,7 @@ html(lang="en")
         link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/dropzone/5.9.3/dropzone.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-daterangepicker/2.1.24/daterangepicker.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         
@@ -89,7 +90,7 @@ html(lang="en")
                                         span.num 4
                                         .progress-text Documents
 
-                            form#multiStepForm
+                            #multiStepForm
                                 .form-step.active
                                     .input-wrapper
                                         label(for="company-name") Company Name   
@@ -246,23 +247,43 @@ html(lang="en")
                                             img(src="assets/images/arrow-right.svg", alt="right-arrow")
 
                                 .form-step
-                                    .input-wrapper 
-                                        label(for="fileInput1") Upload Document  
-                                            span *
-                                        .upload-input#uploadInput1
-                                            .upload-content 
-                                                .upload-icon#uploadIcon 
-                                                    img(src="assets/images/upload-icon.svg", alt="upload-icon")
-                                                .file-icon#fileIcon1
-                                                    i.fa-regular.fa-file
-                                                .upload-text#uploadText
-                                                    h6.h6.mb-0#uploadMessage1 Please upload your recent updated CV here 
-                                                        span *
-                                                    p.p PDF, 
-                                                        span.file-size File size no more than 3 MB !
-                                            .upload-container
-                                                input#fileInput1(type='file' style='display: none;')
-                                                button#uploadBtn1.upload-btn(type='button') Select File
+                                    //- .input-wrapper 
+                                    //-     label(for="fileInput1") Upload Document  
+                                    //-         span *
+                                    //-     .upload-input#uploadInput1
+                                    //-         .upload-content 
+                                    //-             .upload-icon#uploadIcon 
+                                    //-                 img(src="assets/images/upload-icon.svg", alt="upload-icon")
+                                    //-             .file-icon#fileIcon1
+                                    //-                 i.fa-regular.fa-file
+                                    //-             .upload-text#uploadText
+                                    //-                 h6.h6.mb-0#uploadMessage1 Please upload your recent updated CV here 
+                                    //-                     span *
+                                    //-                 p.p PDF, 
+                                    //-                     span.file-size File size no more than 3 MB !
+                                    //-         .upload-container
+                                    //-             input#fileInput1(type='file' style='display: none;')
+                                    //-             button#uploadBtn1.upload-btn(type='button') Select File
+                                    form#my-great-dropzone.dropzone(action='/')
+                                        .input-wrapper 
+                                            label(for='fileUpload') Attach File 
+                                                span *
+                                            .upload-input
+                                                .upload-content 
+                                                    .dropzone-previews
+                                                    .upload-icon
+                                                        img(src="assets/images/upload-icon.svg", alt="upload-icon")
+                                                    .attach-file.mt-1
+                                                        .upload-text#uploadText
+                                                            h6.h6.mb-0#uploadMessage1 Please upload your recent updated CV here 
+                                                                span *
+                                                            p.p PDF, 
+                                                                span.file-size File size no more than 3 MB !
+                                                .upload-container
+                                                    input#fileInput1(type='file' style='display: none;')
+                                                    button.upload-btn.dz-button(type='button') Select File
+                                            //- .dropzone-inner
+                                            //-     .text-center.dropzone-previews
                                     .input-wrapper
                                         label(for="name") Remarks
                                         input.form-control(type="text" id="profile" placeholder="Enter here")
@@ -277,6 +298,7 @@ html(lang="en")
         script(src='assets/js/vendor/jquery-3.6.3.min.js')
 
         script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/dropzone/5.9.3/dropzone.min.js')
         script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
         script(src='https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js')
         script(src='https://cdnjs.cloudflare.com/ajax/libs/bootstrap-daterangepicker/2.1.24/moment.min.js')

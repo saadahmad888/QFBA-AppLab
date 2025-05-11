@@ -16950,12 +16950,14 @@ ul {
 }
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-slider .slide .slide-img {
   width: 48%;
+  max-width: 267px;
+  max-height: 344px;
+  overflow: hidden;
+  border-radius: 24px;
 }
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-slider .slide .slide-img img {
-  width: 267px;
-  height: 344px;
-  object-fit: cover;
-  border-radius: 24px;
+  min-width: 267px;
+  min-height: 344px;
 }
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper:hover .gallery-img {
   opacity: 0;
@@ -17120,6 +17122,13 @@ ul {
 
 [dir=rtl] .register-badge {
   direction: ltr;
+  inset-inline-start: -31px;
+  inset-inline-end: unset;
+}
+@media (max-width: 1440px) {
+  [dir=rtl] .register-badge {
+    inset-inline-start: -15px;
+  }
 }
 [dir=rtl] .register-badge .badge-content {
   direction: rtl;
@@ -17161,6 +17170,7 @@ ul {
   }
 }
 .ndp-details .open-calendar-details .professional-banker .banker-details {
+  color: #F5F5EF;
   max-width: 864px;
   width: 62%;
 }

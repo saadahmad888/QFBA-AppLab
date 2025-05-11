@@ -26,6 +26,7 @@
                 }
             }
             .banker-details{
+                    color: $offWhite;
                     max-width: 864px;
                     width: 62%;
                     @include media-breakpoint-down(lg){

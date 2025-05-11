@@ -1,0 +1,260 @@
+doctype html
+html(lang="en")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        link(rel="preconnect", href="https://fonts.googleapis.com")
+        link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin)
+        link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        //- link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        
+        noscript
+            link(rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap")
+
+        link(rel="stylesheet", href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        //- link(rel="stylesheet", href="assets/css/app.min.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        noscript
+            link(rel="stylesheet", href="assets/_css/app.css")
+            //- link(rel="stylesheet", href="assets/css/app.min.css")
+        title QFBA | Start Application | Additional Info + Work experience  
+    body
+        include ../partials/_header
+        .main 
+           .start-application-page
+                .container
+                    .bread-crumb
+                        ul               
+                            li.enable 
+                                a(href="/") 
+                                    img.img-fluid(src="assets/images/home-icon.svg", alt="home")
+                                    | Home               
+                            li.disable  
+                                | | Northumbria university               
+                            li.existing-page  
+                                | | BSc (Hons) Finance and Investment Management 
+                section
+                    .start-application 
+                        .container 
+                            .progress-bar.percent-100
+                                .heading 
+                                    h3.h3 100%
+                                .progress2.progress-moved
+                                    .progress-bar2
+                            .position-relative 
+                                    include ../partials/_stickyHeader
+                            
+                            .application-details 
+                                .row 
+                                    .col-12.col-md-4.col-lg-3.bages-content 
+                                        .badge-container.completed
+                                            .custom-badge
+                                                .badge-number 01
+                                                    .tick 
+                                                        svg(xmlns='http://www.w3.org/2000/svg' width='14' height='11' viewbox='0 0 14 11' fill='none')
+                                                            path(fill-rule='evenodd' clip-rule='evenodd' d='M4.03287 9.13441L0.558412 5.41572C0.0827383 4.90661 0.110041 4.10113 0.619151 3.62545C1.12826 3.14978 1.93374 3.17716 2.40942 3.68619L5.08946 6.55459L9.33162 2.591C9.36977 2.55532 9.40964 2.52263 9.45086 2.49256L11.4458 0.628689C11.9549 0.153016 12.7605 0.180394 13.236 0.689504C13.7117 1.19854 13.6843 2.00409 13.1753 2.47977L7.08229 8.17266L7.07579 8.1657L4.96813 10.135L4.03287 9.13441Z' fill='#1CCC50')
+                                                .badge-wrapper
+                                                    .badge-label Program 
+                                                    .badge-label.orange Bachelors  
+                                        .badge-container.completed
+                                            .custom-badge
+                                                .badge-number 02
+                                                    .tick 
+                                                        svg(xmlns='http://www.w3.org/2000/svg' width='14' height='11' viewbox='0 0 14 11' fill='none')
+                                                            path(fill-rule='evenodd' clip-rule='evenodd' d='M4.03287 9.13441L0.558412 5.41572C0.0827383 4.90661 0.110041 4.10113 0.619151 3.62545C1.12826 3.14978 1.93374 3.17716 2.40942 3.68619L5.08946 6.55459L9.33162 2.591C9.36977 2.55532 9.40964 2.52263 9.45086 2.49256L11.4458 0.628689C11.9549 0.153016 12.7605 0.180394 13.236 0.689504C13.7117 1.19854 13.6843 2.00409 13.1753 2.47977L7.08229 8.17266L7.07579 8.1657L4.96813 10.135L4.03287 9.13441Z' fill='#1CCC50')
+                                                .badge-wrapper
+                                                    .badge-label Course 
+                                                    .badge-label.orange Bsc Science  
+                                        .badge-container.completed
+                                            .custom-badge
+                                                .badge-number 03
+                                                    .tick 
+                                                        svg(xmlns='http://www.w3.org/2000/svg' width='14' height='11' viewbox='0 0 14 11' fill='none')
+                                                            path(fill-rule='evenodd' clip-rule='evenodd' d='M4.03287 9.13441L0.558412 5.41572C0.0827383 4.90661 0.110041 4.10113 0.619151 3.62545C1.12826 3.14978 1.93374 3.17716 2.40942 3.68619L5.08946 6.55459L9.33162 2.591C9.36977 2.55532 9.40964 2.52263 9.45086 2.49256L11.4458 0.628689C11.9549 0.153016 12.7605 0.180394 13.236 0.689504C13.7117 1.19854 13.6843 2.00409 13.1753 2.47977L7.08229 8.17266L7.07579 8.1657L4.96813 10.135L4.03287 9.13441Z' fill='#1CCC50')
+                                                .badge-wrapper
+                                                    .badge-label Preferred Year 
+                                                    .badge-label.orange Year 1  
+                                        .badge-container.completed
+                                            .custom-badge
+                                                .badge-number 03
+                                                    .tick 
+                                                        svg(xmlns='http://www.w3.org/2000/svg' width='14' height='11' viewbox='0 0 14 11' fill='none')
+                                                            path(fill-rule='evenodd' clip-rule='evenodd' d='M4.03287 9.13441L0.558412 5.41572C0.0827383 4.90661 0.110041 4.10113 0.619151 3.62545C1.12826 3.14978 1.93374 3.17716 2.40942 3.68619L5.08946 6.55459L9.33162 2.591C9.36977 2.55532 9.40964 2.52263 9.45086 2.49256L11.4458 0.628689C11.9549 0.153016 12.7605 0.180394 13.236 0.689504C13.7117 1.19854 13.6843 2.00409 13.1753 2.47977L7.08229 8.17266L7.07579 8.1657L4.96813 10.135L4.03287 9.13441Z' fill='#1CCC50')
+                                                .badge-wrapper
+                                                    .badge-label Preferred Shift 
+                                                    .badge-label.orange Morning 
+                                        .badge-container.completed
+                                            .custom-badge
+                                                .badge-number 04
+                                                    .tick 
+                                                        svg(xmlns='http://www.w3.org/2000/svg' width='14' height='11' viewbox='0 0 14 11' fill='none')
+                                                            path(fill-rule='evenodd' clip-rule='evenodd' d='M4.03287 9.13441L0.558412 5.41572C0.0827383 4.90661 0.110041 4.10113 0.619151 3.62545C1.12826 3.14978 1.93374 3.17716 2.40942 3.68619L5.08946 6.55459L9.33162 2.591C9.36977 2.55532 9.40964 2.52263 9.45086 2.49256L11.4458 0.628689C11.9549 0.153016 12.7605 0.180394 13.236 0.689504C13.7117 1.19854 13.6843 2.00409 13.1753 2.47977L7.08229 8.17266L7.07579 8.1657L4.96813 10.135L4.03287 9.13441Z' fill='#1CCC50')
+                                                .badge-wrapper
+                                                    .badge-label Preferred Shift 
+                                                    .badge-label.orange Morning 
+                                        .badge-container.completed
+                                            .custom-badge
+                                                .badge-number 05
+                                                    .tick 
+                                                        svg(xmlns='http://www.w3.org/2000/svg' width='14' height='11' viewbox='0 0 14 11' fill='none')
+                                                            path(fill-rule='evenodd' clip-rule='evenodd' d='M4.03287 9.13441L0.558412 5.41572C0.0827383 4.90661 0.110041 4.10113 0.619151 3.62545C1.12826 3.14978 1.93374 3.17716 2.40942 3.68619L5.08946 6.55459L9.33162 2.591C9.36977 2.55532 9.40964 2.52263 9.45086 2.49256L11.4458 0.628689C11.9549 0.153016 12.7605 0.180394 13.236 0.689504C13.7117 1.19854 13.6843 2.00409 13.1753 2.47977L7.08229 8.17266L7.07579 8.1657L4.96813 10.135L4.03287 9.13441Z' fill='#1CCC50')
+                                                .badge-wrapper
+                                                    .badge-label English Proficiency
+                                                    .badge-label.orange IELTS 
+                                        .badge-container.completed
+                                            .custom-badge
+                                                .badge-number 06
+                                                    .tick 
+                                                        svg(xmlns='http://www.w3.org/2000/svg' width='14' height='11' viewbox='0 0 14 11' fill='none')
+                                                            path(fill-rule='evenodd' clip-rule='evenodd' d='M4.03287 9.13441L0.558412 5.41572C0.0827383 4.90661 0.110041 4.10113 0.619151 3.62545C1.12826 3.14978 1.93374 3.17716 2.40942 3.68619L5.08946 6.55459L9.33162 2.591C9.36977 2.55532 9.40964 2.52263 9.45086 2.49256L11.4458 0.628689C11.9549 0.153016 12.7605 0.180394 13.236 0.689504C13.7117 1.19854 13.6843 2.00409 13.1753 2.47977L7.08229 8.17266L7.07579 8.1657L4.96813 10.135L4.03287 9.13441Z' fill='#1CCC50')
+                                                .badge-wrapper
+                                                    .badge-label High School & Grad
+                                                    .badge-label.orange IELTS 
+                                        .badge-container.completed
+                                            .custom-badge
+                                                .badge-number 07
+                                                    .tick 
+                                                        svg(xmlns='http://www.w3.org/2000/svg' width='14' height='11' viewbox='0 0 14 11' fill='none')
+                                                            path(fill-rule='evenodd' clip-rule='evenodd' d='M4.03287 9.13441L0.558412 5.41572C0.0827383 4.90661 0.110041 4.10113 0.619151 3.62545C1.12826 3.14978 1.93374 3.17716 2.40942 3.68619L5.08946 6.55459L9.33162 2.591C9.36977 2.55532 9.40964 2.52263 9.45086 2.49256L11.4458 0.628689C11.9549 0.153016 12.7605 0.180394 13.236 0.689504C13.7117 1.19854 13.6843 2.00409 13.1753 2.47977L7.08229 8.17266L7.07579 8.1657L4.96813 10.135L4.03287 9.13441Z' fill='#1CCC50')
+                                                .badge-wrapper
+                                                    .badge-label Personal Details
+                                                    .badge-label.orange Personal info 
+                                        .badge-container
+                                            .custom-badge
+                                                .badge-number 07
+                                                .badge-label Additional info   
+                                    .col-12.col-md-8.col-lg-9 
+                                        .content-box-wrapper
+                                            .application-content.addition-info.content-box.mb-4
+                                                .application-heading
+                                                    .heading 
+                                                        h3.h3 Upload Your  
+                                                            span Documents  
+                                                    p.p Please Uploads your documents here.
+                                                    .heading.subheading 
+                                                        h3.h3 Academic 
+                                                            span Documents  
+                                                .inputs-wrapper.graduate  
+                                                    .input
+                                                        label.academic-documents-label 
+                                                            p High School Transcript 
+                                                                span *
+                                                            .upload-file
+                                                                img.attachIcon(src="assets/images/attach-icon.png", alt="")
+                                                                span.placeholder-text#fileName Upload File
+                                                                img.addIcon(src="assets/images/add-icon.png", alt="")
+                                                                input#fileUpload(type="file")
+                                                    .input
+                                                        label.academic-documents-label 
+                                                            p College Transcript
+                                                                span *
+                                                            .upload-file
+                                                                img.attachIcon(src="assets/images/attach-icon.png", alt="")
+                                                                span.placeholder-text#fileName-02 Upload File
+                                                                img.addIcon(src="assets/images/add-icon.png", alt="")
+                                                                input#fileUpload-02(type="file")
+                                                    .input
+                                                        label.academic-documents-label 
+                                                            p College Certificate
+                                                                span *
+                                                            .upload-file
+                                                                img.attachIcon(src="assets/images/attach-icon.png", alt="")
+                                                                span.placeholder-text#fileName-03 Upload File
+                                                                img.addIcon(src="assets/images/add-icon.png", alt="")
+                                                                input#fileUpload-03(type="file")
+                                                    .input
+                                                        label.academic-documents-label 
+                                                            p National services letter 
+                                                                span *
+                                                            .upload-file
+                                                                img.attachIcon(src="assets/images/attach-icon.png", alt="")
+                                                                span.placeholder-text#fileName-04 Upload File
+                                                                img.addIcon(src="assets/images/add-icon.png", alt="")
+                                                                input#fileUpload-04(type="file")
+                                                    .input
+                                                        label.academic-documents-label 
+                                                            p High School Transcript 
+                                                                span *
+                                                            .upload-file
+                                                                img.attachIcon(src="assets/images/attach-icon.png", alt="")
+                                                                span.placeholder-text#fileName-05 Upload File
+                                                                img.addIcon(src="assets/images/add-icon.png", alt="")
+                                                                input#fileUpload-05(type="file")
+                                                .heading.subheading 
+                                                    h3.h3 Official 
+                                                        span Documents 
+                                                    .inputs-wrapper.graduate 
+                                                        .input
+                                                            label.academic-documents-label 
+                                                                p QID
+                                                                    span *
+                                                                .upload-file
+                                                                    img.attachIcon(src="assets/images/attach-icon.png", alt="")
+                                                                    span.placeholder-text#fileName-06 Upload File
+                                                                    img.addIcon(src="assets/images/add-icon.png", alt="")
+                                                                    input#fileUpload-06(type="file")
+                                                        .input
+                                                            label.academic-documents-label 
+                                                                p Passport
+                                                                    span *
+                                                                .upload-file
+                                                                    img.attachIcon(src="assets/images/attach-icon.png", alt="")
+                                                                    span.placeholder-text#fileName-07 Upload File
+                                                                    img.addIcon(src="assets/images/add-icon.png", alt="")
+                                                                    input#fileUpload-07(type="file") 
+                                                .heading.subheading 
+                                                    h3.h3 Any Additional 
+                                                        span Documents 
+                                                    .inputs-wrapper.graduate 
+                                                        .input
+                                                            label.academic-documents-label 
+                                                                p Additional documents
+                                                                    span *
+                                                                .upload-file
+                                                                    img.attachIcon(src="assets/images/attach-icon.png", alt="")
+                                                                    span.placeholder-text#fileName-08 Upload File
+                                                                    img.addIcon(src="assets/images/add-icon.png", alt="")
+                                                                    input#fileUpload-08(type="file")
+                                                        .input
+                                                            label Do you have any previous work experience ?   
+                                                                span *
+                                                            select.form-select.disable-input.light(aria-label='Default select example')
+                                                                option(selected='') Select option
+                                                                option(value='yes') Yes
+                                                                option(value='no') No         
+                                            .btns-wrapper     
+                                                a(href="start-application-pi.html").prev-btn Previous
+                                                a(href="#").next-btn Next (4/8)
+
+                                            
+                                                
+                                                                
+        
+        include ../partials/_footer
+        script(src='assets/js/vendor/jquery-3.6.3.min.js')
+
+        script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')
+        //- script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
+        script(src='assets/js/header.js')
+        script(src='assets/js/stickyHeader.js')
+        script(src="assets/js/upload-document.js") 
+        script(type="importmap" defer).
+            {
+                "imports": {
+                    "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+                    "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+                }
+            }
+        script(type="module" defer).
+            import * as bootstrap from 'bootstrap'
+            new bootstrap.Popover(document.getElementById('popoverButton'))
+
+        script.
+            $(function(){
+                $('[data-bs-toggle="tooltip"]').tooltip();
+               
+
+            })

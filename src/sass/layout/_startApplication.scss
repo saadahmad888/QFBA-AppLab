@@ -38,6 +38,11 @@
                         color: $orange;
                     }
                 }
+                .subheading{
+                    .h3{
+                        font-size: 20px;
+                    }
+                }
                 .icon-card-wrapper{
                     display: flex;
                     align-items: center;
@@ -138,6 +143,39 @@
                                 span{
                                     color: $orange;
                                 }
+                               
+                            }
+                            .academic-documents-label{
+                                margin-bottom: 0;
+                                p{
+                                    margin-bottom: 8px;
+                                }
+                                input[type="file"]{
+                                    display: none;
+                                }
+                                .upload-file{
+                                    cursor: pointer;
+                                    padding: 22px;
+                                    padding-inline-start: 50px;
+                                    position:relative;
+                                    border: 1px solid #ddd;
+                                    background-color: #09112605;
+                                    margin-bottom: 0;
+                                    border-radius: 10px;
+                                    .attachIcon{
+                                        position: absolute;
+                                        top: 25px;
+                                        inset-inline-start: 26px;
+                                    }
+                                    .addIcon{
+                                        position: absolute;
+                                        inset-inline-end: 26px;
+                                    }
+                                    .placeholder-text{
+                                        color: #76787C;
+                                    }
+
+                                }
                             }
                         }
                         &.graduate{
@@ -172,6 +210,20 @@
                                 background-color: $white;
                             }
                         }
+                    }
+                }
+            }
+            .addition-info{
+                h3{
+                    margin-bottom:0;
+                }
+                p{
+                    margin-bottom: 0;
+                }
+                .subheading{
+                    h3{
+                        margin-top: 32px;
+                        margin-bottom: 40px;
                     }
                 }
             }
@@ -283,6 +335,14 @@
                     }
                 .progress-moved .progress-bar2 {
                     width: 80%; 
+                }
+            }
+              &.percent-100{
+                    .heading{
+                        width: 100%;
+                    }
+                .progress-moved .progress-bar2 {
+                    width: 100%; 
                 }
             }
         }

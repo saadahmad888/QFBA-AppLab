@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;display=swap">
+    </noscript>
+    <link rel="stylesheet" href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');">
+    <noscript>
+      <link rel="stylesheet" href="assets/_css/app.css">
+    </noscript>
+    <title>QFBA | Start Application</title>
+  </head>
+  <body>
+    <header class="container-header">
+      <div class="header-content d-flex justify-content-start align-items-start align-items-lg-center d-flex flex-column flex-lg-row">
+        <div class="logo"><a href="index.html"> <img class="img-fulid" src="assets/images/QFBA-logo.svg" alt="logo"></a></div>
+        <div class="search-user d-flex flex-column flex-lg-row">    
+          <div class="search-bar">
+            <div class="search-input-wrapper position-relative">
+              <div class="search-content">
+                <div class="search-icon round-blue-btn"><img src="assets/images/searchIcon.png" alt="" srcset=""></div>
+                <input class="search-input" type="text" placeholder="What are you searching for?">
+              </div>
+            </div>
+          </div>
+          <div class="users">
+            <ul class="list-unstyled d-flex justify-content-between align-items-center"> 
+              <li class="lang-switcher"><a class="lang-ar round-blue-btn visible" href="#"> <img class="img-fulid" src="assets/images/Ain.svg" alt="Ain"></a><a class="lang-en round-blue-btn d-none" href="#">En </a></li>
+              <li class="flex-shrink-0 dropdown font-sizing"> <a class="font-close accessibility round-blue-btn dropdown-toggle" href="#" data-bs-toggle="dropdown"><img src="assets/images/font-select-closed.svg" alt="font-close"></a><a class="font-open d-none accessibility round-blue-btn dropdown-toggle" href="#" data-bs-toggle="dropdown"><img src="assets/images/font-select-open.svg" alt="font-open"></a>
+                <div class="dropdown-menu text-small font-sizes">
+                  <div class="d-flex justify-content-center align-items-center"> <a class="font-minus" href="#"><img src="assets/images/font-minus.svg" alt="font-minus"></a><a href="#"><img src="assets/images/font-plus.svg" alt="font-plus"></a></div>
+                  <div class="d-flex justify-content-center align-items-center"><a href="#"><img src="assets/images/font-refresh.svg" alt="font-refresh"></a></div>
+                </div>
+              </li>
+              <!-- The old design of the login user dropdown -->
+              <!-- The new design of the login user dropdown -->
+              <!-- New design of unregister user -->
+              <li class="flex-shrink-0 dropdown">
+                <div class="d-flex align-items-center dropdown-toggle" id="dropdownUser2" data-bs-toggle="dropdown"><a class="round-blue-btn link-dark text-decoration-none" href="#">
+                    <svg width="25" height="25" viewbox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M19.5 21.5V19.5C19.5 18.4391 19.0786 17.4217 18.3284 16.6716C17.5783 15.9214 16.5609 15.5 15.5 15.5H9.5C8.43913 15.5 7.42172 15.9214 6.67157 16.6716C5.92143 17.4217 5.5 18.4391 5.5 19.5V21.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      <path d="M12.5 11.5C14.7091 11.5 16.5 9.70914 16.5 7.5C16.5 5.29086 14.7091 3.5 12.5 3.5C10.2909 3.5 8.5 5.29086 8.5 7.5C8.5 9.70914 10.2909 11.5 12.5 11.5Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></a><i class="fa fa-angle-down toggle-icon"></i></div>
+                <div class="dropdown-menu text-small shadow unregister-user p-0" area-labelledby="dropdownUser2">
+                  <div class="position-relative">
+                    <div class="blue-bg"></div>
+                    <div class="outer-circle">
+                      <div class="inner-circle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="23" height="23" viewbox="0 0 23 23" fill="none">
+                          <path d="M2.23438 19.6545C2.23424 18.4685 2.52176 17.3001 3.07228 16.2497C3.6228 15.1992 4.41988 14.2979 5.39518 13.6231C6.37048 12.9483 7.4949 12.5201 8.67202 12.3752C9.84913 12.2304 11.0438 12.3732 12.1536 12.7914" stroke="#23408E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                          <path d="M19.9992 15.6443C20.3644 15.2791 20.5695 14.7839 20.5695 14.2674C20.5695 13.751 20.3644 13.2558 19.9992 12.8906C19.6341 12.5255 19.1388 12.3203 18.6224 12.3203C18.106 12.3203 17.6107 12.5255 17.2456 12.8906L13.5697 16.5683C13.3518 16.7861 13.1923 17.0553 13.1059 17.3511L12.3386 19.9819C12.3156 20.0608 12.3143 20.1444 12.3347 20.224C12.355 20.3036 12.3965 20.3763 12.4546 20.4344C12.5127 20.4925 12.5853 20.5339 12.6649 20.5543C12.7445 20.5747 12.8281 20.5733 12.907 20.5503L15.5378 19.783C15.8336 19.6967 16.1028 19.5371 16.3206 19.3192L19.9992 15.6443Z" stroke="#23408E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                          <path d="M9.56771 12.3151C12.099 12.3151 14.151 10.2631 14.151 7.73177C14.151 5.20047 12.099 3.14844 9.56771 3.14844C7.0364 3.14844 4.98438 5.20047 4.98438 7.73177C4.98438 10.2631 7.0364 12.3151 9.56771 12.3151Z" stroke="#23408E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                      </div>
+                    </div>
+                    <div class="registration-btns">
+                      <div class="login-btns"><a class="primary-btn w-100 mb-2" href="login.html">Login as Student</a><a class="primary-btn w-100 mb-2" href="login.html">Login as Trainer</a></div>
+                      <div class="divider"> <span class="seprater"> </span><span class="or">or</span><span class="seprater"></span></div>
+                      <div class="register-btn"> <a class="secondary-btn w-100 my-2" href="register.html">Register as Student</a><a class="secondary-btn w-100 mb-2" href="become-trainer.html">Apply as a Trainer</a></div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="accordion w-100 d-lg-none" id="accordionExample">
+          <div class="accordion-item">
+            <h2 class="accordion-header"><a class="accordion-button" href="about.html">About Us</a></h2>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">Training</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseTwo" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open Calendar Programmes</a><a href="ndp-listing.html"> National Development Programmes</a><a href="custom-programs.html"> Custom Programs</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">Northumbria University</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseThree" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open Calendar Programmes</a><a href="ndp-listing.html"> National Development Programmes</a><a href="custom-programs.html"> Custom Programs</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">Media center</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseFour" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open Calendar Programmes</a><a href="#"> National Development Programmes</a><a href="#"> Custom Programs</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><a class="accordion-button collapsed" href="#">Contact us</a></h2>
+          </div>
+        </div>
+      </div>
+      <button class="nav-toggler round-blue-btn d-lg-none position-absolute"><i class="fa-solid fa-bars text-white"></i></button>
+    </header>
+    <div class="sub-header">
+      <ul> 
+        <li class="outerLi"> <a href="about.html">About us</a></li>
+        <li class="outerLi"> <a href="#" id="dropdownLink">Training <i class="fa fa-angle-down light-arrow"> </i></a>
+          <div class="dropdown-menu dropdown-menu-end">
+            <ul>
+              <li> <a href="open-calendar.html">Open Calendar Programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
+              <li> <a href="ndp-listing.html">National Development Programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
+              <li> <a href="custom-programs.html">Custom Programs<i class="fa-solid fa-arrow-right-long"></i></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="outerLi"> <a href="nu-listing.html">Northumbria University</a></li>
+        <li class="outerLi"> <a href="#">Media center <i class="fa fa-angle-down light-arrow"></i></a>
+          <div class="dropdown-menu dropdown-menu-end">
+            <ul>
+              <li> <a href="news-listing.html">News<i class="fa-solid fa-arrow-right-long"></i></a></li>
+              <li> <a href="events-listing.html">Events<i class="fa-solid fa-arrow-right-long"></i></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="outerLi"> <a href="contact.html">Contact us</a></li>
+      </ul>
+    </div>
+    <div class="main"> 
+      <div class="start-application-page">
+        <div class="container">
+          <div class="bread-crumb">
+            <ul>              
+              <li class="enable"> <a href="/"> <img class="img-fluid" src="assets/images/home-icon.svg" alt="home">Home               </a></li>
+              <li class="disable">
+                 | Northumbria university               </li>
+              <li class="existing-page">
+                 | BSc (Hons) Finance and Investment Management </li>
+            </ul>
+          </div>
+        </div>
+        <section>
+          <div class="start-application"> 
+            <div class="container"> 
+              <div class="progress-bar">
+                <div class="heading"> 
+                  <h3 class="h3">20%</h3>
+                </div>
+                <div class="progress2 progress-moved">
+                  <div class="progress-bar2"></div>
+                </div>
+              </div>
+              <div class="position-relative"> 
+                <div class="d-flex justify-content-center align-items-center menu">
+                  <div class="sticky-menu collapsed"> 
+                    <ul class="menu-wrapper">
+                      <li class="menu-item close"> <a href="#">X </a></li>
+                      <li class="menu-item home active"> <a href="nu-listing.html">Home</a></li>
+                      <li class="menu-item"> <a href="nu-about.html">About us</a></li>
+                      <li class="menu-item"> <a href="nu-academic-program.html">Academic programs</a></li>
+                      <li class="menu-item"><a href="nu-student-life.html">Student life</a></li>
+                      <li class="menu-item"> <a href="nu-international-students.html">International students</a></li>
+                      <li class="menu-item"><a href="#">NU Calendar</a></li>
+                      <li class="menu-item"> <a href="nu-faculty.html">Faculty and Staff</a></li>
+                      <li class="menu-item"> <a href="#">Admission</a></li>
+                    </ul>
+                    <ul class="small-menu"> 
+                      <li class="menu-item hamburger"> <a href="#">&#9776;</a></li>
+                      <li class="menu-item home active"> <a href="nu-listing.html">Home</a></li>
+                      <li class="menu-item"> 
+                        <div class="d-flex align-items-center msg-wrapper">
+                          <div class="msg-icon"> 
+                            <svg xmlns="http://www.w3.org/2000/svg" width="29" height="30" viewbox="0 0 29 30" fill="none">
+                              <path d="M10.1929 23.3936H9.59332C4.79665 23.3936 2.39832 22.1945 2.39832 16.1986V10.2028C2.39832 5.40615 4.79665 3.00781 9.59332 3.00781H19.1867C23.9833 3.00781 26.3817 5.40615 26.3817 10.2028V16.1986C26.3817 20.9953 23.9833 23.3936 19.1867 23.3936H18.5871C18.2153 23.3936 17.8556 23.5735 17.6277 23.8733L15.829 26.2716C15.0375 27.3269 13.7424 27.3269 12.951 26.2716L11.1522 23.8733C10.9604 23.6095 10.5167 23.3936 10.1929 23.3936Z" stroke="white" stroke-opacity="0.68" stroke-width="1.79875" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                              <path d="M8.39417 10.2031H20.3858" stroke="white" stroke-opacity="0.68" stroke-width="1.79875" stroke-linecap="round" stroke-linejoin="round"></path>
+                              <path d="M8.39417 16.1953H15.5892" stroke="white" stroke-opacity="0.68" stroke-width="1.79875" stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                          </div>
+                          <div class="msg-input">
+                            <input type="text" placeholder="Ask your questions...">
+                          </div>
+                        </div>
+                      </li>
+                      <li class="menu-item"> <a class="dark-btn" href="contact.html">Contact us </a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="application-details"> 
+                <div class="row"> 
+                  <div class="col-12 col-md-4 col-lg-3 bages-content"> 
+                    <div class="badge-container">
+                      <div class="custom-badge">
+                        <div class="badge-number">01</div>
+                        <div class="badge-label">Program   </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-8 col-lg-9"> 
+                    <div class="application-content">
+                      <div class="application-heading">
+                        <div class="heading"> 
+                          <h3 class="h3">Step into Your Future: <span>Bachelor's or Master's</span></h3>
+                        </div>
+                        <p class="p">Please select which service you are interested in.</p>
+                      </div>
+                      <div class="icon-card-wrapper"> <a class="icon-card" href="start-application-cs.html"> 
+                          <div class="icon"> 
+                            <svg xmlns="http://www.w3.org/2000/svg" width="33" height="33" viewbox="0 0 33 33" fill="none">
+                              <g clip-path="url(#clip0_18586_45269)">
+                                <path d="M22.7134 13.4501L23.255 11.7988C23.255 11.7988 24.208 11.5466 24.7106 12.5236C25.2132 13.5005 23.898 15.5079 22.7634 15.6766C22.4489 14.9124 22.7134 13.4501 22.7134 13.4501Z" fill="#FFDBBD"></path>
+                                <path d="M10.7832 13.4501L10.2416 11.7988C10.2416 11.7988 9.28859 11.5466 8.78599 12.5236C8.28339 13.5006 9.59863 15.5079 10.7332 15.6766C11.0478 14.9124 10.7832 13.4501 10.7832 13.4501Z" fill="#FFDBBD"></path>
+                                <path d="M29.2996 29.3108C29.2996 29.3108 29.042 28.3233 28.7844 27.3787C28.0545 24.4162 27.1313 24.2015 25.9721 23.8795C24.8128 23.5575 21.0131 22.3338 20.047 22.1406H13.6548C12.6888 22.3338 8.88903 23.5575 7.72978 23.8795C6.57053 24.2015 5.64744 24.4162 4.91757 27.3787C4.65996 28.3233 4.40234 29.3108 4.40234 29.3108C4.40234 29.3108 7.04782 32.3563 16.5128 32.443C16.5993 32.4442 17.1027 32.4442 17.1891 32.443C26.6541 32.3563 29.2996 29.3108 29.2996 29.3108Z" fill="#F4F4F4"></path>
+                                <path d="M20.2226 21.3196C19.8426 20.3516 19.7552 19.3086 19.7552 19.3086H13.9049C13.9049 19.3086 13.8175 20.3516 13.4375 21.3196C13.76 21.919 16.5384 23.4702 16.8042 23.7143H16.8308C17.0966 23.4702 19.9001 21.919 20.2226 21.3196Z" fill="#FFDBBD"></path>
+                                <path d="M19.8721 20.0752C19.7842 19.6271 19.7574 19.3086 19.7574 19.3086H13.9072C13.9072 19.3086 13.8743 19.6997 13.7617 20.225C14.2946 20.6634 15.6294 21.6432 16.9174 21.6432C18.227 21.6432 19.4253 20.54 19.8721 20.0752Z" fill="#EABEA0"></path>
+                                <path d="M16.7811 5.3636L16.7809 5.36328C16.7764 5.36328 16.7578 5.36328 16.7533 5.36328L16.7531 5.3636C14.4238 5.37745 9.55459 7.14692 10.138 13.0487C10.4526 16.4323 12.8706 20.9692 16.7527 20.9911C16.7529 20.9913 16.753 20.9915 16.7532 20.9917H16.7809C16.781 20.9915 16.7812 20.9913 16.7814 20.9911C20.6635 20.9692 23.0816 16.4323 23.3961 13.0487C23.9796 7.14692 19.1104 5.37745 16.7811 5.3636Z" fill="#FFDBBD"></path>
+                                <path d="M10.4608 14.7909C10.6016 12.8953 10.8131 10.2595 13.4381 9.90527C16.0631 9.55106 19.0304 8.02696 19.412 7.07155C19.5086 8.03759 20.217 9.58326 21.3441 10.6137C22.4711 11.6441 23.1236 12.4633 23.0711 14.7909C23.3173 13.6592 24.3601 10.7425 22.6106 7.97319C20.8611 5.20386 16.1597 3.33618 12.0701 6.58852C10.8142 7.77998 9.10922 10.9498 10.4608 14.7909Z" fill="#513E36"></path>
+                                <path d="M18.0856 24.6381C18.0856 24.6381 17.0107 23.6992 16.8383 23.6992L16.838 23.6996L16.8378 23.6992C16.6654 23.6992 15.5905 24.6381 15.5905 24.6381L15.3789 25.6495C15.3789 25.6495 16.1348 26.8695 16.8378 26.8695C16.8379 26.8695 16.838 26.8693 16.838 26.8693C16.838 26.8693 16.8381 26.8695 16.8383 26.8695C17.5413 26.8695 18.2972 25.6495 18.2972 25.6495L18.0856 24.6381Z" fill="#2B3841"></path>
+                                <path d="M16.8362 26.1953H16.8359H16.8357C16.3744 26.1954 16.1045 26.2992 16.0461 26.584C15.999 26.8136 14.8989 30.81 14.4727 32.3561C15.1144 32.3942 15.793 32.418 16.5116 32.4245C16.5981 32.4258 17.1014 32.4258 17.1878 32.4245C17.8599 32.4184 18.4964 32.3969 19.1012 32.363C18.7375 30.9512 17.6746 26.8207 17.6261 26.5846C17.5677 26.2998 17.2974 26.1955 16.8362 26.1953Z" fill="#2B3841"></path>
+                                <path d="M13.4763 21.207L12.4492 22.4586L14.7644 26.472L16.836 23.7026L13.4763 21.207Z" fill="white"></path>
+                                <path d="M20.2102 21.207L21.2372 22.4586L18.9221 26.472L16.8438 23.7026L20.2102 21.207Z" fill="white"></path>
+                                <path d="M28.7845 27.3798C28.0546 24.4173 27.1315 24.2026 25.9722 23.8806C25.2538 23.681 23.5217 23.1354 22.0781 22.7031C21.3178 24.2828 19.3293 27.929 16.8515 28.7031C16.8514 28.704 16.8512 28.7049 16.851 28.7058C16.8497 28.7054 16.8485 28.705 16.8473 28.7045C16.846 28.7049 16.8448 28.7053 16.8435 28.7058C16.8433 28.7049 16.8432 28.704 16.843 28.7031C14.3662 27.9294 12.3784 24.2858 11.6174 22.7051C10.175 23.137 8.44717 23.6813 7.72985 23.8805C6.57059 24.2026 5.64751 24.4172 4.91757 27.3797C4.65996 28.3243 4.40234 29.3118 4.40234 29.3118C4.40234 29.3118 7.04782 32.3574 16.5128 32.4441C16.5993 32.4453 17.1027 32.4453 17.1891 32.4441C26.6541 32.3574 29.2996 29.3118 29.2996 29.3118C29.2996 29.3118 29.0421 28.3244 28.7845 27.3798Z" fill="#333841"></path>
+                                <path d="M26.2232 27.668C26.2161 28.4398 26.1417 30.4353 25.9727 31.1608C26.2218 31.0716 26.3801 31.0122 26.3801 31.0122C26.4267 30.4239 26.5426 29.0489 26.2232 27.668Z" fill="#3D454E"></path>
+                                <path d="M7.46223 27.668C7.46938 28.4398 7.54376 30.4353 7.71282 31.1608C7.46371 31.0716 7.30534 31.0122 7.30534 31.0122C7.25878 30.4239 7.14279 29.0489 7.46223 27.668Z" fill="#3D454E"></path>
+                                <path d="M6.48828 4.71094H6.94458V10.2916H6.48828V4.71094Z" fill="#FBB342"></path>
+                                <path d="M7.57919 10.5904C7.57919 10.1155 7.19419 9.73047 6.71928 9.73047C6.24438 9.73047 5.85938 10.1155 5.85938 10.5904V16.6001H7.57919V10.5904Z" fill="#FDD148"></path>
+                                <path d="M6.71918 9.33767C7.20914 9.33767 7.60633 8.92629 7.60633 8.41884C7.60633 7.91138 7.20914 7.5 6.71918 7.5C6.22922 7.5 5.83203 7.91138 5.83203 8.41884C5.83203 8.92629 6.22922 9.33767 6.71918 9.33767Z" fill="#FDD148"></path>
+                                <path d="M16.8416 8.21556L29.0464 4.3577L16.8357 0.335938L4.625 4.3577L16.8299 8.21556L16.8322 8.21852L16.8357 8.21743L16.8392 8.21852L16.8416 8.21556Z" fill="#333841"></path>
+                                <path d="M16.8859 3.17591C16.8836 3.17591 16.8813 3.17578 16.879 3.17578C16.8778 3.17578 16.8767 3.17578 16.8756 3.17578C16.8745 3.17578 16.8734 3.17578 16.8723 3.17578C16.87 3.17578 16.8677 3.17585 16.8654 3.17591C13.9965 3.17797 11.7285 3.83256 10.1836 4.81374V9.63391C10.1836 9.63391 13.0768 8.46596 16.8698 9.91129C16.8707 9.91245 16.8714 9.91354 16.8723 9.9147C16.8734 9.91425 16.8745 9.91387 16.8756 9.91348C16.8768 9.91393 16.8779 9.91432 16.879 9.9147C16.8798 9.91354 16.8806 9.91245 16.8814 9.91129C20.6745 8.46596 23.5677 9.63391 23.5677 9.63391V4.81374C22.0228 3.83256 19.7548 3.17804 16.8859 3.17591Z" fill="#3D454E"></path>
+                              </g>
+                              <defs>
+                                <clippath id="clip0_18586_45269">
+                                  <rect width="32.1072" height="32.1072" fill="white" transform="translate(0.796875 0.335938)"></rect>
+                                </clippath>
+                              </defs>
+                            </svg>
+                          </div>
+                          <div class="title"> 
+                            <p class="p">Bachelors</p>
+                          </div></a><a class="icon-card" href="start-application-cs.html"> 
+                          <div class="icon"> 
+                            <svg xmlns="http://www.w3.org/2000/svg" width="41" height="32" viewbox="0 0 41 32" fill="none">
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M20.6367 11.3044C19.9103 11.3044 19.3245 10.7186 19.3245 9.99219V9.94533C19.3245 9.38294 19.676 8.91428 20.1915 8.72682V6.07889V6.05546V6.03203V6.0086V5.98516V5.96173C20.1915 5.9383 20.1915 5.9383 20.2149 5.91486V5.89143V5.868H20.2384V5.84457V5.82113H20.2618V5.7977H20.2852V5.77427L20.3087 5.75083L20.3321 5.7274H20.3555V5.70397H20.379V5.68053H20.4024L20.4258 5.6571H20.4493C20.4727 5.63367 20.4961 5.63367 20.5196 5.63367L29.0023 3.03261C29.096 3.00918 29.1897 3.00918 29.2835 3.03261L37.7896 5.63367C37.9771 5.68053 38.1177 5.868 38.1177 6.07889C38.1177 6.26636 37.9771 6.45382 37.7896 6.50069L34.2044 7.60203V11.3982C34.673 11.5622 35.4229 11.9137 35.7041 12.687C36.0087 13.554 35.6104 14.6553 34.4856 15.9442C34.6496 16.8815 34.1575 18.0297 33.1733 19.0842C32.8687 19.3888 32.5406 19.6934 32.1892 19.9512C32.2829 20.9119 32.6109 21.3337 32.8453 21.5681C32.8921 21.6149 32.939 21.6384 32.9859 21.6852C33.4545 21.7555 33.8998 21.8493 34.3215 21.9899C34.345 21.9899 34.3684 21.9899 34.3918 22.0133C38.0005 23.1381 40.6484 26.5124 40.6484 30.4726V31.5271C40.6484 31.7848 40.4375 31.9957 40.1798 31.9957H31.1112H31.0878H27.5729H18.5043C18.2466 31.9957 18.0357 31.7848 18.0357 31.5271V30.4726C18.0357 29.9805 18.0825 29.465 18.1763 28.9963H1.1171C0.859334 28.9963 0.648438 28.7854 0.648438 28.5276V27.4732C0.648438 23.5364 3.27292 20.1386 6.8816 19.0139H6.90503C6.92846 18.9904 6.95189 18.9904 6.97533 18.9904C7.39712 18.8498 7.84235 18.7561 8.311 18.6858C8.6625 18.428 9.01399 17.9828 9.10772 16.9518C8.75623 16.694 8.42817 16.4128 8.14697 16.1082C7.13936 15.0537 6.6707 13.9055 6.8113 12.9682C5.52249 11.5388 5.05383 10.3906 5.40532 9.5001C5.63965 8.84398 6.27234 8.53935 6.69413 8.39875V4.60262L3.71815 3.71217V5.7274C4.21024 5.91486 4.56174 6.38352 4.56174 6.94591V6.99278C4.56174 7.7192 3.97591 8.30502 3.24949 8.30502C2.52307 8.30502 1.93725 7.7192 1.93725 6.99278V6.94591C1.93725 6.38352 2.28874 5.91486 2.78083 5.7274V3.07948V3.05605V3.03261H2.80427V3.00918V2.98575V2.96232V2.93888L2.8277 2.91545V2.89202V2.86858H2.85113V2.84515V2.82172H2.87457V2.79828H2.898V2.77485L2.94486 2.72799C2.9683 2.72799 2.9683 2.72799 2.9683 2.70455C2.99173 2.70455 2.99173 2.68112 3.01516 2.68112H3.0386V2.65769H3.06203H3.08546L3.10889 2.63425H3.13233L11.615 0.0331997C11.7088 0.00976677 11.8025 0.00976677 11.8962 0.0331997L20.379 2.63425C20.5899 2.70455 20.707 2.86858 20.707 3.07948C20.707 3.29038 20.5899 3.45441 20.379 3.52471L16.8172 4.60262V8.42219C17.2858 8.56278 18.0357 8.91428 18.2934 9.68756C18.6215 10.5546 18.1997 11.6559 17.0984 12.9682C17.2389 13.9055 16.7703 15.0537 15.7627 16.1082C15.4815 16.4128 15.1534 16.694 14.8019 16.9518C14.8957 17.936 15.2237 18.3343 15.458 18.5686C15.5049 18.6155 15.5518 18.6624 15.5986 18.6858C18.2934 19.0607 20.6836 20.6776 22.0661 23.0678C22.7457 22.6225 23.4955 22.2476 24.2688 22.0133H24.2923C24.3157 21.9899 24.3391 21.9899 24.3626 21.9899C24.8078 21.8493 25.253 21.7555 25.6982 21.6852C26.0497 21.404 26.4012 20.9588 26.495 19.9512C26.1435 19.6934 25.8154 19.3888 25.5342 19.0842C24.5266 18.0297 24.0579 16.8815 24.1985 15.9676C22.9097 14.5147 22.4645 13.39 22.7926 12.4995C23.0269 11.82 23.6596 11.5388 24.0814 11.3982V7.60203L21.1054 6.68815V8.72682C21.5975 8.91428 21.949 9.38294 21.949 9.94533V9.99219C21.949 10.7186 21.3631 11.3044 20.6367 11.3044ZM7.18622 9.24234C7.06906 9.24234 6.41294 9.38294 6.24891 9.82816C6.13174 10.1328 6.15517 10.9061 7.65488 12.5229C7.77205 12.6401 7.79548 12.8041 7.74861 12.9682C7.56115 13.6009 7.95951 14.5616 8.80309 15.4755C9.78728 16.5065 11.0995 17.1627 11.8494 16.9986C11.9197 16.9752 11.99 16.9752 12.0603 16.9986C12.8101 17.1627 14.1224 16.5065 15.1066 15.4755C15.9501 14.5616 16.3485 13.6009 16.161 12.9682C16.1142 12.8041 16.1376 12.6401 16.2548 12.5229C17.2155 11.445 17.6373 10.5546 17.4498 9.99219C17.2389 9.45324 16.4657 9.26577 16.3251 9.24234H7.18622ZM7.25652 3.82933H7.30339L11.7556 5.21188L16.2079 3.82933H16.2313L18.6918 3.07948L11.7556 0.947084L4.8195 3.07948L7.25652 3.82933ZM7.60802 4.88382V8.30502H15.9033V4.88382L11.8962 6.12576C11.8494 6.14919 11.8025 6.14919 11.7556 6.14919C11.7088 6.14919 11.6619 6.14919 11.615 6.12576L7.60802 4.88382ZM3.24949 6.57099C3.0386 6.57099 2.85113 6.73502 2.85113 6.94591V6.99278C2.85113 7.22711 3.0386 7.39114 3.24949 7.39114C3.46039 7.39114 3.64785 7.22711 3.64785 6.99278V6.94591C3.64785 6.73502 3.46039 6.57099 3.24949 6.57099ZM9.95131 17.4907C9.88101 17.936 9.74041 18.3109 9.55295 18.6389C9.62325 18.6624 9.69355 18.7092 9.74041 18.7795L11.9431 20.9822L14.1927 18.7561C14.2395 18.7092 14.2864 18.6624 14.3567 18.6389C14.1458 18.3109 14.0286 17.936 13.9349 17.4907C13.2788 17.8422 12.5758 18.0063 11.9431 17.9125C11.8259 17.936 11.7088 17.936 11.5682 17.936C11.0527 17.936 10.4903 17.7719 9.95131 17.4907ZM18.3872 28.0824C18.8793 26.3015 19.9337 24.7549 21.3163 23.6067C20.3555 21.9196 18.8558 20.6542 17.0984 20.0215L15.3877 24.2863C15.3409 24.4269 15.2237 24.544 15.0831 24.5675C15.0363 24.5909 15.0128 24.5909 14.966 24.5909C14.8488 24.5909 14.7551 24.544 14.6613 24.4737L14.4036 24.2628L13.3959 25.247L14.0755 28.0824H18.3872ZM9.20145 19.5294C8.68593 19.5528 8.17041 19.6231 7.67831 19.7403L9.13116 23.3724L11.2636 21.5915L9.20145 19.5294ZM6.8113 20.0215C3.76502 21.1463 1.56232 24.0754 1.56232 27.4732V28.0824H9.83414L10.4903 25.247L9.50608 24.2628L9.22489 24.4737C9.13116 24.544 9.03742 24.5909 8.92026 24.5909C8.89683 24.5909 8.84996 24.5909 8.82653 24.5675C8.6625 24.544 8.56877 24.4269 8.49847 24.2863L6.8113 20.0215ZM10.7715 28.0824H13.1148L12.5289 25.5517H11.3573L10.7715 28.0824ZM16.2079 19.7403C15.9267 19.67 15.6689 19.6231 15.3643 19.5997C15.13 19.5763 14.9191 19.5528 14.6848 19.5294L12.6227 21.5915L14.6613 23.2787L14.7785 23.3724L16.2079 19.7403ZM11.9431 22.2242L10.2091 23.6536L11.1933 24.6378H12.7164L13.6771 23.6536L11.9431 22.2242ZM31.3456 20.4901C30.666 20.8182 29.963 21.0057 29.3538 20.8885C29.2132 20.9119 29.096 20.9354 28.9554 20.9354C28.4399 20.9354 27.8775 20.7713 27.362 20.4901C27.2682 20.9354 27.1276 21.3103 26.9402 21.6384L27.0808 21.7087V21.7321H27.1042V21.7555L29.3303 23.9582L31.5799 21.7321C31.6268 21.6852 31.6736 21.6618 31.7439 21.6384C31.5565 21.3103 31.4159 20.9354 31.3456 20.4901ZM26.5887 22.5288C26.0732 22.5522 25.5576 22.6225 25.0655 22.7397L26.5184 26.3718L28.6508 24.5909L26.5887 22.5288ZM24.1985 22.9975C21.1522 24.1222 18.973 27.0748 18.973 30.4726V31.0584H27.2214L27.8775 28.2464L26.8933 27.2388L26.6121 27.4732C26.5418 27.5435 26.4247 27.5903 26.3309 27.5903C26.2841 27.5903 26.2372 27.5669 26.2138 27.5669C26.0732 27.52 25.956 27.4263 25.8857 27.2857L24.1985 22.9975ZM28.1587 31.0584H30.5254L29.9162 28.5511H28.7445L28.1587 31.0584ZM31.4627 31.0584H39.7111V30.4726C39.7111 27.0748 37.5319 24.1222 34.4856 22.9975L32.775 27.2857C32.7281 27.4263 32.6109 27.52 32.4703 27.5669C32.4235 27.5669 32.4 27.5903 32.3532 27.5903C32.2595 27.5903 32.1423 27.5435 32.072 27.4732L31.7908 27.2388L30.8066 28.2464L31.4627 31.0584ZM33.5951 22.7397C33.103 22.6225 32.6109 22.5522 32.0954 22.5288L30.0333 24.5909L32.0486 26.2781L32.1657 26.3718L33.5951 22.7397ZM29.3303 25.2236L27.5963 26.653L28.5805 27.6372H30.1036L31.0644 26.653L29.3303 25.2236ZM33.7123 12.2183H24.5735C24.4563 12.2418 23.8002 12.3824 23.6596 12.8041C23.5424 13.1322 23.5658 13.9055 25.0421 15.5224C25.1593 15.6395 25.1827 15.8036 25.1358 15.9676C24.9484 16.6003 25.3467 17.561 26.1903 18.4749C27.1745 19.506 28.4867 20.1621 29.2366 19.9746H29.4475C30.1974 20.1621 31.5096 19.506 32.4938 18.4749C33.3374 17.561 33.7357 16.6003 33.5483 15.9676C33.5014 15.8036 33.5483 15.6395 33.642 15.5224C34.6027 14.4444 35.0245 13.554 34.8371 12.9916C34.6496 12.4527 33.8763 12.2652 33.7123 12.2183ZM33.2905 7.88323L29.2835 9.12517C29.2366 9.12517 29.1897 9.14861 29.1429 9.14861C29.096 9.14861 29.0491 9.12517 29.0023 9.12517L24.9952 7.88323V11.3044H33.2905V7.88323ZM22.2067 6.07889L24.6672 6.82875H24.6906L29.1429 8.18786L33.6186 6.82875L36.079 6.07889L29.1429 3.9465L22.2067 6.07889ZM20.6367 9.54697C20.4258 9.54697 20.2384 9.73443 20.2384 9.94533V9.99219C20.2384 10.2031 20.4258 10.3906 20.6367 10.3906C20.871 10.3906 21.0351 10.2031 21.0351 9.99219V9.94533C21.0351 9.73443 20.871 9.54697 20.6367 9.54697Z" fill="black"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M16.2518 12.5228C17.2126 11.4449 17.6344 10.5544 17.4469 9.99204C17.236 9.45308 16.4627 9.26562 16.3221 9.24219H7.18329C7.06612 9.24219 6.41 9.38279 6.24597 9.82801C6.1288 10.1326 6.15224 10.9059 7.65194 12.5228C7.76911 12.64 7.79254 12.804 7.74568 12.968C7.55821 13.6007 7.95657 14.5615 8.80016 15.4753C9.78434 16.5064 11.0966 17.1625 11.8464 16.9985C11.9167 16.9751 11.987 16.9751 12.0573 16.9985C12.8072 17.1625 14.1194 16.5064 15.1036 15.4753C15.9472 14.5615 16.3456 13.6007 16.1581 12.968C16.1112 12.804 16.1347 12.64 16.2518 12.5228Z" fill="#FDD7AD"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M7.60938 8.30402H15.9046V4.88281L11.8976 6.12476C11.8507 6.14819 11.8039 6.14819 11.757 6.14819C11.7101 6.14819 11.6633 6.14819 11.6164 6.12476L7.60938 4.88281V8.30402Z" fill="#545859"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M11.7565 5.2101L16.2087 3.82756H16.2321L18.6926 3.07771L11.7565 0.945312L4.82031 3.07771L7.25734 3.82756H7.3042L11.7565 5.2101Z" fill="#2C3033"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M13.9366 17.4922C13.2805 17.8437 12.5775 18.0077 11.9448 17.914C11.8277 17.9374 11.7105 17.9374 11.5699 17.9374C11.0544 17.9374 10.492 17.7734 9.95305 17.4922C9.88275 17.9374 9.74215 18.3123 9.55469 18.6404C9.62499 18.6638 9.69529 18.7107 9.74215 18.781L11.9448 20.9837L14.1944 18.7576C14.2413 18.7107 14.2881 18.6638 14.3584 18.6404C14.1475 18.3123 14.0304 17.9374 13.9366 17.4922Z" fill="#FDDFBC"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M14.6871 19.5312L12.625 21.5933L14.6637 23.2805L14.7808 23.3742L16.2102 19.7421C15.929 19.6718 15.6713 19.625 15.3667 19.6015C15.1323 19.5781 14.9214 19.5547 14.6871 19.5312Z" fill="#CCCCCC"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M17.1008 20.0234L15.3902 24.2882C15.3434 24.4288 15.2262 24.546 15.0856 24.5694C15.0387 24.5929 15.0153 24.5929 14.9684 24.5929C14.8513 24.5929 14.7575 24.546 14.6638 24.4757L14.4061 24.2648L13.3984 25.249L14.078 28.0844H18.3897C18.8817 26.3035 19.9362 24.7569 21.3188 23.6087C20.358 21.9215 18.8583 20.6561 17.1008 20.0234Z" fill="#65696A"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M13.679 23.656L11.945 22.2266L10.2109 23.656L11.1951 24.6402H12.7183L13.679 23.656Z" fill="#2C3033"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M9.13253 23.3742L11.2649 21.5933L9.20283 19.5312C8.6873 19.5547 8.17178 19.625 7.67969 19.7421L9.13253 23.3742Z" fill="#CCCCCC"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M8.49865 24.2882L6.81147 20.0234C3.76519 21.1482 1.5625 24.0773 1.5625 27.4751V28.0844H9.83432L10.4904 25.249L9.50626 24.2648L9.22507 24.4757C9.13133 24.546 9.0376 24.5929 8.92044 24.5929C8.89701 24.5929 8.85014 24.5929 8.82671 24.5694C8.66268 24.546 8.56894 24.4288 8.49865 24.2882Z" fill="#65696A"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M11.3593 25.5547L10.7734 28.0854H13.1167L12.5309 25.5547H11.3593Z" fill="#2C3033"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M3.24992 7.39046C3.46082 7.39046 3.64828 7.22643 3.64828 6.99211V6.94524C3.64828 6.73434 3.46082 6.57031 3.24992 6.57031C3.03903 6.57031 2.85156 6.73434 2.85156 6.94524V6.99211C2.85156 7.22643 3.03903 7.39046 3.24992 7.39046Z" fill="#FFC738"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M23.6602 12.8046C23.5431 13.1326 23.5665 13.9059 25.0428 15.5228C25.16 15.64 25.1834 15.804 25.1365 15.968C24.9491 16.6007 25.3474 17.5615 26.191 18.4753C27.1752 19.5064 28.4874 20.1625 29.2373 19.975H29.4482C30.198 20.1625 31.5103 19.5064 32.4945 18.4753C33.338 17.5615 33.7364 16.6007 33.5489 15.968C33.5021 15.804 33.5489 15.64 33.6427 15.5228C34.6034 14.4449 35.0252 13.5544 34.8378 12.992C34.6503 12.4531 33.877 12.2656 33.713 12.2188H24.5741C24.457 12.2422 23.8008 12.3828 23.6602 12.8046Z" fill="#FDD7AD"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M24.9922 11.304H33.2874V7.88281L29.2804 9.12476C29.2335 9.12476 29.1867 9.14819 29.1398 9.14819C29.0929 9.14819 29.0461 9.12476 28.9992 9.12476L24.9922 7.88281V11.304Z" fill="#545859"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M24.687 6.82756L29.1393 8.18667L33.615 6.82756L36.0754 6.07771L29.1393 3.94531L22.2031 6.07771L24.6636 6.82756H24.687Z" fill="#2C3033"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M25.8893 27.2882L24.2021 23C21.1558 24.1248 18.9766 27.0773 18.9766 30.4751V31.0609H27.225L27.8811 28.249L26.8969 27.2414L26.6157 27.4757C26.5454 27.546 26.4282 27.5929 26.3345 27.5929C26.2876 27.5929 26.2408 27.5694 26.2173 27.5694C26.0767 27.5226 25.9596 27.4288 25.8893 27.2882Z" fill="#65696A"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M28.7421 28.5547L28.1562 31.062H30.523L29.9137 28.5547H28.7421Z" fill="#2C3033"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M30.8047 28.249L31.4608 31.0609H39.7092V30.4751C39.7092 27.0773 37.5299 24.1248 34.4837 23L32.7731 27.2882C32.7262 27.4288 32.609 27.5226 32.4684 27.5694C32.4216 27.5694 32.3981 27.5929 32.3513 27.5929C32.2575 27.5929 32.1404 27.546 32.0701 27.4757L31.7889 27.2414L30.8047 28.249Z" fill="#65696A"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M28.5779 27.6402H30.1011L31.0618 26.656L29.3278 25.2266L27.5938 26.656L28.5779 27.6402Z" fill="#2C3033"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M27.1015 21.7576L29.3277 23.9603L31.5772 21.7341C31.6241 21.6873 31.671 21.6638 31.7412 21.6404C31.5538 21.3123 31.4132 20.9374 31.3429 20.4922C30.6633 20.8202 29.9603 21.0077 29.3511 20.8905C29.2105 20.914 29.0933 20.9374 28.9527 20.9374C28.4372 20.9374 27.8748 20.7734 27.3593 20.4922C27.2656 20.9374 27.125 21.3123 26.9375 21.6404L27.0781 21.7107V21.7341H27.1015V21.7576Z" fill="#FDDFBC"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M28.6477 24.5933L26.5856 22.5312C26.0701 22.5547 25.5546 22.625 25.0625 22.7421L26.5153 26.3742L28.6477 24.5933Z" fill="#CCCCCC"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M32.0933 22.5312L30.0312 24.5933L32.0465 26.2805L32.1636 26.3742L33.5931 22.7421C33.101 22.625 32.6089 22.5547 32.0933 22.5312Z" fill="#CCCCCC"></path>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M20.6405 10.3905C20.8749 10.3905 21.0389 10.203 21.0389 9.9921V9.94523C21.0389 9.73434 20.8749 9.54688 20.6405 9.54688C20.4297 9.54688 20.2422 9.73434 20.2422 9.94523V9.9921C20.2422 10.203 20.4297 10.3905 20.6405 10.3905Z" fill="#FFC738"></path>
+                            </svg>
+                          </div>
+                          <div class="title"> 
+                            <p class="p">Masters</p>
+                          </div></a></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+    <footer>
+      <div class="footer-content">
+        <div class="container"> 
+          <div class="row"> 
+            <div class="col-lg-5"> <a class="footer-logo" href="index.html"><img class="mw-100 img-fulid" src="assets/images/white-logo.svg" alt="logo"></a>
+              <div class="social-icons d-flex"> <a class="facebook icon-style" href="#"> <i class="fa-brands fa-facebook"></i></a><a class="twitter icon-style" href="#"> <i class="fa-brands fa-x-twitter"></i></a><a class="instagram icon-style" href="#"> <i class="fa-brands fa-instagram"></i></a><a class="send icon-style" href="#"><i class="fa-solid fa-paper-plane"> </i></a><a class="whatsapp icon-style" href="#"> <i class="fa-brands fa-whatsapp"></i></a></div>
+            </div>
+            <div class="col-lg-7 d-flex justify-content-start justify-content-lg-end">
+              <div class="news-form"> 
+                <h5>
+                   Subscribe to our News letter </h5>
+                <div class="name-input">
+                  <div class="name-input-wrapper position-relative">
+                    <div class="name-content">
+                      <div class="name-icon"><img src="assets/images/footer-form-name-icon.png" alt="" srcset=""></div>
+                      <input class="name-input" type="text" placeholder="Type your name">
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex flex-column flex-sm-row email-phone-gap">
+                  <div class="email-field">
+                    <div class="name-input">
+                      <div class="name-input-wrapper position-relative">
+                        <div class="name-content">
+                          <div class="name-icon"><img src="assets/images/footer-email-icon.png" alt="" srcset=""></div>
+                          <input class="name-input" type="text" placeholder="Email">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="phone-field">
+                    <div class="name-input">
+                      <div class="name-input-wrapper position-relative">
+                        <div class="name-content">
+                          <div class="name-content">
+                            <input class="name-input" id="phone-input" type="tel" placeholder="70960409">
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div><a class="secondary-btn footer-secondary-btn" href="#">Subscribe <img src="assets/images/subscribe-arrow.svg" alt="" srcset=""></a>
+              </div>
+            </div>
+          </div>
+          <div class="row">   
+            <div class="col-lg-5"> 
+              <div class="row quick-links mt-5">
+                <div class="col-sm-6">  
+                  <ul> 
+                    <li> <a class="training" href="index.html">Training Programs </a></li>
+                    <li> <a href="open-calendar.html">Certification Programs </a></li>
+                    <li> <a href="custom-programs.html">Custom Programs </a></li>
+                    <li> <a href="ndp-listing.html">National Development Programs </a></li>
+                    <li> <a href="become-trainer.html">Become a Trainer </a></li>
+                  </ul>
+                </div>
+                <div class="col-sm-6">  
+                  <ul> 
+                    <li> <a class="university" href="nu-listing.html">University Programs </a></li>
+                    <li> <a href="#">Application Process & Timelines </a></li>
+                    <li> <a href="nu-academic-program.html">Academic studies </a></li>
+                    <li> <a href="nu-student-life.html">Educate a student </a></li>
+                    <li> <a href="nu-student-life.html">Student facilities </a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-7 map-content d-flex justify-content-start justify-content-lg-end">
+              <div class="location-details">
+                <h6>
+                   Location Details</h6>
+                <div class="map"> 
+                  <figure class="iframe-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14428.618569488202!2d51.473377019582934!3d25.29900793334214!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45dc7bada88783%3A0xd73e7833ae0e2019!2sDoha%20Expy!5e0!3m2!1sen!2sqa!4v1736751551392!5m2!1sen!2sqa" width="100%" height="192" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <div class="location-box">  
+                      <div class="box-left"> 
+                        <div class="qfba">QFBA</div>
+                        <div class="po-box"><img src="assets/images/location.svg" alt="location" srcset="">PO Box 23245 Doha, Qatar </div>
+                      </div>
+                    </div>
+                  </figure>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="sub-footer">    
+      <div class="sub-footer-content container">
+        <p class="mb-0"><span> <img src="assets/images/copyright.png" alt="" srcset=""></span>QFBA - Qatar Finance and Business Academy. All rights reserved</p>
+      </div>
+    </div>
+    <script src="assets/js/vendor/jquery-3.6.3.min.js"></script>
+    <script async src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    <script src="assets/js/header.js"></script>
+    <script src="assets/js/stickyHeader.js"></script>
+    <script type="importmap" defer>
+      {
+          "imports": {
+              "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+              "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+          }
+      }
+    </script>
+    <script type="module" defer>
+      import * as bootstrap from 'bootstrap'
+      new bootstrap.Popover(document.getElementById('popoverButton'))
+      
+    </script>
+    <script>
+      $(function(){
+          $('[data-bs-toggle="tooltip"]').tooltip();
+      })
+    </script>
+  </body>
+</html>

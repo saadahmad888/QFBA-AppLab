@@ -1001,7 +1001,7 @@ table{
             border-radius: 10px;
             border-top: 1px dashed rgba(118, 120, 124, 0.08);
             border-bottom: 1px dashed rgba(118, 120, 124, 0.08);
-            height: 100.59px;
+            min-height: 100.59px;
             padding: 32px;
             @include media-breakpoint-down(md){
                 padding: 16px;
@@ -1057,6 +1057,7 @@ table{
             font-size: 50px;
             display: none;
         }
+          
     }
     button{
         width: 290px;
@@ -1083,7 +1084,24 @@ table{
         }
     }
   }
-
+  .dropzone{
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    .dz-message {
+        display: none !important;
+    }
+    .custom-remove{
+        display: none;
+    }
+    .remove-file{
+        display: flex;
+        justify-content: center;
+        color: $orange;
+        font-size: 16px;
+        font-weight: 500;
+    }
+}
   //custom select 2
   .custom-select2{
     .select2-container--default {
@@ -1093,6 +1111,7 @@ table{
           padding-right: 32px; 
           background-color: transparent;
           border: none !important;
+          justify-content: start;
       
           .light-arrow {
             position: absolute;

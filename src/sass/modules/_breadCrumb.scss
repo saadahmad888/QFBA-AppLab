@@ -1,0 +1,40 @@
+//bread crumb style
+.bread-crumb{
+    ul{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        column-gap: 8px;
+        font-size: 18px;
+        @include media-breakpoint-down(lg){
+            font-size: 16px;
+        }
+        @include media-breakpoint-down(md){
+            font-size: 14px;
+        }
+        .enable{
+            font-weight: 400;
+            img{
+                padding-inline-end: 8px;
+            }
+            a{
+                color: $primary;
+            }
+        }
+        .disable{
+            font-weight: 400;
+            color: $gray;
+        }
+        .existing-page{
+            font-weight: 500;
+            color: #091126;
+        }
+    }
+    padding: 24px 0;
+    @include media-breakpoint-down(lg){
+        padding: 96px 0 34px 0;
+    }
+    @include media-breakpoint-down(md){
+        font-size: 14px;
+    }
+}

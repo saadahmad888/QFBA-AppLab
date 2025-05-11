@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&amp;display=swap">
+    </noscript>
+    <link rel="stylesheet" href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');">
+    <noscript>
+      <link rel="stylesheet" href="assets/_css/app.css">
+    </noscript>
+    <title>QFBA | National Development Program Details </title>
+  </head>
+  <body>
+    <header class="container-header">
+      <div class="header-content d-flex justify-content-start align-items-start align-items-lg-center d-flex flex-column flex-lg-row">
+        <div class="logo"><a href="index.html"> <img class="img-fulid" src="assets/images/QFBA-logo.svg" alt="logo"></a></div>
+        <div class="search-user d-flex flex-column flex-lg-row">    
+          <div class="search-bar">
+            <div class="search-input-wrapper position-relative">
+              <div class="search-content">
+                <div class="search-icon round-blue-btn"><img src="assets/images/searchIcon.png" alt="" srcset=""></div>
+                <input class="search-input" type="text" placeholder="What are you searching for?">
+              </div>
+            </div>
+          </div>
+          <div class="users">
+            <ul class="list-unstyled d-flex justify-content-between align-items-center"> 
+              <li class="lang-switcher"><a class="lang-ar round-blue-btn visible" href="#"> <img class="img-fulid" src="assets/images/Ain.svg" alt="Ain"></a><a class="lang-en round-blue-btn d-none" href="#">En </a></li>
+              <li class="flex-shrink-0 dropdown font-sizing"> <a class="font-close accessibility round-blue-btn dropdown-toggle" href="#" data-bs-toggle="dropdown"><img src="assets/images/font-select-closed.svg" alt="font-close"></a><a class="font-open d-none accessibility round-blue-btn dropdown-toggle" href="#" data-bs-toggle="dropdown"><img src="assets/images/font-select-open.svg" alt="font-open"></a>
+                <div class="dropdown-menu text-small font-sizes">
+                  <div class="d-flex justify-content-center align-items-center"> <a class="font-minus" href="#"><img src="assets/images/font-minus.svg" alt="font-minus"></a><a href="#"><img src="assets/images/font-plus.svg" alt="font-plus"></a></div>
+                  <div class="d-flex justify-content-center align-items-center"><a href="#"><img src="assets/images/font-refresh.svg" alt="font-refresh"></a></div>
+                </div>
+              </li>
+              <!-- The old design of the login user dropdown -->
+              <!-- The new design of the login user dropdown -->
+              <!-- New design of unregister user -->
+              <li class="flex-shrink-0 dropdown">
+                <div class="d-flex align-items-center dropdown-toggle" id="dropdownUser2" data-bs-toggle="dropdown"><a class="round-blue-btn link-dark text-decoration-none" href="#">
+                    <svg width="25" height="25" viewbox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M19.5 21.5V19.5C19.5 18.4391 19.0786 17.4217 18.3284 16.6716C17.5783 15.9214 16.5609 15.5 15.5 15.5H9.5C8.43913 15.5 7.42172 15.9214 6.67157 16.6716C5.92143 17.4217 5.5 18.4391 5.5 19.5V21.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                      <path d="M12.5 11.5C14.7091 11.5 16.5 9.70914 16.5 7.5C16.5 5.29086 14.7091 3.5 12.5 3.5C10.2909 3.5 8.5 5.29086 8.5 7.5C8.5 9.70914 10.2909 11.5 12.5 11.5Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></a><i class="fa fa-angle-down toggle-icon"></i></div>
+                <div class="dropdown-menu text-small shadow unregister-user p-0" area-labelledby="dropdownUser2">
+                  <div class="position-relative">
+                    <div class="blue-bg"></div>
+                    <div class="outer-circle">
+                      <div class="inner-circle">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="23" height="23" viewbox="0 0 23 23" fill="none">
+                          <path d="M2.23438 19.6545C2.23424 18.4685 2.52176 17.3001 3.07228 16.2497C3.6228 15.1992 4.41988 14.2979 5.39518 13.6231C6.37048 12.9483 7.4949 12.5201 8.67202 12.3752C9.84913 12.2304 11.0438 12.3732 12.1536 12.7914" stroke="#23408E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                          <path d="M19.9992 15.6443C20.3644 15.2791 20.5695 14.7839 20.5695 14.2674C20.5695 13.751 20.3644 13.2558 19.9992 12.8906C19.6341 12.5255 19.1388 12.3203 18.6224 12.3203C18.106 12.3203 17.6107 12.5255 17.2456 12.8906L13.5697 16.5683C13.3518 16.7861 13.1923 17.0553 13.1059 17.3511L12.3386 19.9819C12.3156 20.0608 12.3143 20.1444 12.3347 20.224C12.355 20.3036 12.3965 20.3763 12.4546 20.4344C12.5127 20.4925 12.5853 20.5339 12.6649 20.5543C12.7445 20.5747 12.8281 20.5733 12.907 20.5503L15.5378 19.783C15.8336 19.6967 16.1028 19.5371 16.3206 19.3192L19.9992 15.6443Z" stroke="#23408E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                          <path d="M9.56771 12.3151C12.099 12.3151 14.151 10.2631 14.151 7.73177C14.151 5.20047 12.099 3.14844 9.56771 3.14844C7.0364 3.14844 4.98438 5.20047 4.98438 7.73177C4.98438 10.2631 7.0364 12.3151 9.56771 12.3151Z" stroke="#23408E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                      </div>
+                    </div>
+                    <div class="registration-btns">
+                      <div class="login-btns"><a class="primary-btn w-100 mb-2" href="login.html">Login as Student</a><a class="primary-btn w-100 mb-2" href="login.html">Login as Trainer</a></div>
+                      <div class="divider"> <span class="seprater"> </span><span class="or">or</span><span class="seprater"></span></div>
+                      <div class="register-btn"> <a class="secondary-btn w-100 my-2" href="register.html">Register as Student</a><a class="secondary-btn w-100 mb-2" href="become-trainer.html">Apply as a Trainer</a></div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="accordion w-100 d-lg-none" id="accordionExample">
+          <div class="accordion-item">
+            <h2 class="accordion-header"><a class="accordion-button" href="about.html">About Us</a></h2>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">Training</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseTwo" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open Calendar Programmes</a><a href="ndp-listing.html"> National Development Programmes</a><a href="custom-programs.html"> Custom Programs</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">Northumbria University</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseThree" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open Calendar Programmes</a><a href="ndp-listing.html"> National Development Programmes</a><a href="custom-programs.html"> Custom Programs</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">Media center</button>
+            </h2>
+            <div class="accordion-collapse collapse" id="collapseFour" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul> 
+                  <li> <a href="open-calendar.html"> Open Calendar Programmes</a><a href="#"> National Development Programmes</a><a href="#"> Custom Programs</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><a class="accordion-button collapsed" href="#">Contact us</a></h2>
+          </div>
+        </div>
+      </div>
+      <button class="nav-toggler round-blue-btn d-lg-none position-absolute"><i class="fa-solid fa-bars text-white"></i></button>
+    </header>
+    <div class="sub-header">
+      <ul> 
+        <li class="outerLi"> <a href="about.html">About us</a></li>
+        <li class="outerLi"> <a href="#" id="dropdownLink">Training <i class="fa fa-angle-down light-arrow"> </i></a>
+          <div class="dropdown-menu dropdown-menu-end">
+            <ul>
+              <li> <a href="open-calendar.html">Open Calendar Programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
+              <li> <a href="ndp-listing.html">National Development Programmes<i class="fa-solid fa-arrow-right-long"></i></a></li>
+              <li> <a href="custom-programs.html">Custom Programs<i class="fa-solid fa-arrow-right-long"></i></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="outerLi"> <a href="nu-listing.html">Northumbria University</a></li>
+        <li class="outerLi"> <a href="#">Media center <i class="fa fa-angle-down light-arrow"></i></a>
+          <div class="dropdown-menu dropdown-menu-end">
+            <ul>
+              <li> <a href="news-listing.html">News<i class="fa-solid fa-arrow-right-long"></i></a></li>
+              <li> <a href="events-listing.html">Events<i class="fa-solid fa-arrow-right-long"></i></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="outerLi"> <a href="contact.html">Contact us</a></li>
+      </ul>
+    </div>
+    <div class="main nu-calendar">
+      <div class="container">
+        <div class="bread-crumb">
+          <ul> 
+            <li class="enable"> <a href="index.html"> <img class="img-fluid" src="assets/images/home-icon.svg" alt="home">Home              </a></li>
+            <li class="disable">
+               | Northumbria University  </li>
+            <li class="existing-page">| NU About us</li>
+          </ul>
+        </div>
+      </div>
+      <div class="nu-calendar-hero-section"> 
+        <div class="container">
+          <div class="hero-content-wrapper d-flex flex-column justify-content-between flex-xxl-row align-items-center"> 
+            <div class="hero-textual-content">
+              <h1>QFBA- QFBA-Northumbria University Academic Calendar 2025-26</h1>
+              <p>Choose from below options</p>
+              <div class="nu-badge-wrapper">
+                <div class="nu-hero-badge d-flex justify-content-between"> 
+                  <div class="badge-textual-content">
+                    <p>Nu Academic Calendar </p><a href="#">September Intake 2026 - 2027</a>
+                  </div>
+                  <div class="badge-tick">
+                    <div class="badge-tick-wrapper"> <img src="assets/images/nu-hero-tick.png" alt=""></div>
+                  </div>
+                </div>
+                <div class="nu-hero-badge d-flex justify-content-between"> 
+                  <div class="badge-textual-content"> 
+                    <p>Nu Academic Calendar </p><a class="text-black" href="#">September Intake 2026 - 2027</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="hero-graphic-content"> <img src="assets/images/nu-calendar-hero-img.png" alt="" srcset="">
+              <div class="apply-btn"><a class="nu-apply-now" href="#"> 
+                  <svg class="inner-circle" xmlns="http://www.w3.org/2000/svg" width="101" height="102" viewbox="0 0 101 102" fill="none">
+                    <circle cx="50.7537" cy="50.9998" r="49.2397" stroke="url(#paint0_linear_17780_87412)" stroke-width="1.70773"></circle>
+                    <defs>
+                      <lineargradient id="paint0_linear_17780_87412" x1="-22.3943" y1="-5.07082" x2="65.2694" y2="79.462" gradientunits="userSpaceOnUse">
+                        <stop stop-color="white"></stop>
+                        <stop offset="1" stop-color="white" stop-opacity="0"></stop>
+                      </lineargradient>
+                    </defs>
+                    <div class="orange-circle">APPLY  <br>NOW</div>
+                  </svg></a></div>
+            </div>
+          </div>
+          <div class="position-relative"> 
+            <div class="d-flex justify-content-center align-items-center menu">
+              <div class="sticky-menu collapsed"> 
+                <ul class="menu-wrapper">
+                  <li class="menu-item close"> <a href="#">X </a></li>
+                  <li class="menu-item home active"> <a href="nu-listing.html">Home</a></li>
+                  <li class="menu-item"> <a href="nu-about.html">About us</a></li>
+                  <li class="menu-item"> <a href="nu-academic-program.html">Academic programs</a></li>
+                  <li class="menu-item"><a href="nu-student-life.html">Student life</a></li>
+                  <li class="menu-item"> <a href="nu-international-students.html">International students</a></li>
+                  <li class="menu-item"><a href="#">NU Calendar</a></li>
+                  <li class="menu-item"> <a href="nu-faculty.html">Faculty and Staff</a></li>
+                  <li class="menu-item"> <a href="#">Admission</a></li>
+                </ul>
+                <ul class="small-menu"> 
+                  <li class="menu-item hamburger"> <a href="#">&#9776;</a></li>
+                  <li class="menu-item home active"> <a href="nu-listing.html">Home</a></li>
+                  <li class="menu-item"> 
+                    <div class="d-flex align-items-center msg-wrapper">
+                      <div class="msg-icon"> 
+                        <svg xmlns="http://www.w3.org/2000/svg" width="29" height="30" viewbox="0 0 29 30" fill="none">
+                          <path d="M10.1929 23.3936H9.59332C4.79665 23.3936 2.39832 22.1945 2.39832 16.1986V10.2028C2.39832 5.40615 4.79665 3.00781 9.59332 3.00781H19.1867C23.9833 3.00781 26.3817 5.40615 26.3817 10.2028V16.1986C26.3817 20.9953 23.9833 23.3936 19.1867 23.3936H18.5871C18.2153 23.3936 17.8556 23.5735 17.6277 23.8733L15.829 26.2716C15.0375 27.3269 13.7424 27.3269 12.951 26.2716L11.1522 23.8733C10.9604 23.6095 10.5167 23.3936 10.1929 23.3936Z" stroke="white" stroke-opacity="0.68" stroke-width="1.79875" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                          <path d="M8.39417 10.2031H20.3858" stroke="white" stroke-opacity="0.68" stroke-width="1.79875" stroke-linecap="round" stroke-linejoin="round"></path>
+                          <path d="M8.39417 16.1953H15.5892" stroke="white" stroke-opacity="0.68" stroke-width="1.79875" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                      </div>
+                      <div class="msg-input">
+                        <input type="text" placeholder="Ask your questions...">
+                      </div>
+                    </div>
+                  </li>
+                  <li class="menu-item"> <a class="dark-btn" href="contact.html">Contact us </a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <section>
+          <div class="ndp-details">
+            <div class="ndp-content">
+              <div class="ndp-content__details"> 
+                <div class="tab-content" id="pills-tabContent">
+                  <div class="tab-pane fade show active" id="pills-info" role="tabpanel" aria-labelledby="pills-info-tab">
+                    <!--calendar section-->
+                    <div class="extendable__calendar">
+                      <div class="calendar-heading d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center"> 
+                          <div class="heading-icon"><img class="img-fluid" src="assets/images/blue-calendar.svg" alt="calendar"></div>
+                          <h2 class="h2 fs-secondary mb-0">Calendar</h2>
+                        </div>
+                        <button class="expand-btn" id="expand-btn1"> 
+                          <svg width="29" height="31" viewbox="0 0 29 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="29" height="30.4872" rx="4.46154" fill="#BBBEC4" fill-opacity="0.2"></rect>
+                            <path d="M15.6172 10.7812H18.5915V13.7556" stroke="black" stroke-width="1.11538" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <path d="M12.6423 19.7087H9.66797V16.7344" stroke="black" stroke-width="1.11538" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <path d="M18.5912 10.7812L15.1211 14.2513" stroke="black" stroke-width="1.11538" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <path d="M9.66797 19.7045L13.1381 16.2344" stroke="black" stroke-width="1.11538" stroke-linecap="round" stroke-linejoin="round"></path>
+                          </svg>
+                        </button>
+                      </div>
+                      <div class="calendar-wrapper">
+                        <div class="calendar-details">
+                          <div class="calendar-container" id="calendar-container">
+                            <div class="calendar-header">
+                              <div class="title__content"><span class="prev-month"> <i class="fa fa-angle-left"></i></span>
+                                <h6 class="mb-0" id="calendar-title">January 2024</h6><span class="next-month"> <i class="fa fa-angle-right"></i></span>
+                              </div>
+                              <button class="expand-btn" id="expand-btn"> 
+                                <svg width="29" height="31" viewbox="0 0 29 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                  <rect width="29" height="30.4872" rx="4.46154" fill="#BBBEC4" fill-opacity="0.2"></rect>
+                                  <path d="M15.6172 10.7812H18.5915V13.7556" stroke="black" stroke-width="1.11538" stroke-linecap="round" stroke-linejoin="round"></path>
+                                  <path d="M12.6423 19.7087H9.66797V16.7344" stroke="black" stroke-width="1.11538" stroke-linecap="round" stroke-linejoin="round"></path>
+                                  <path d="M18.5912 10.7812L15.1211 14.2513" stroke="black" stroke-width="1.11538" stroke-linecap="round" stroke-linejoin="round"></path>
+                                  <path d="M9.66797 19.7045L13.1381 16.2344" stroke="black" stroke-width="1.11538" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                              </button>
+                            </div>
+                            <div class="calendar-content" id="monthly-view">
+                              <table class="calendar-table">
+                                <thead>
+                                  <tr>
+                                    <th>Mon</th>
+                                    <th>Tue</th>
+                                    <th>Wed</th>
+                                    <th>Thu</th>
+                                    <th>Fri</th>
+                                    <th>Sat</th>
+                                    <th>Sun</th>
+                                  </tr>
+                                </thead>
+                                <tbody id="calendar-body"></tbody>
+                              </table>
+                            </div>
+                          </div>
+                          <div class="calendar__labels"> </div>
+                          <div class="label__icons mt-0">
+                            <div class="label-wrapper"> <span class="circle__icon available"> </span><span class="label__text">Experiential Learning</span></div>
+                            <div class="label-wrapper"> <span class="circle__icon available"> </span><span class="label__text">Experiential Learning</span></div>
+                            <div class="label-wrapper"> <span class="circle__icon available"> </span><span class="label__text">Experiential Learning</span></div>
+                            <div class="label-wrapper"> <span class="circle__icon secondary"> </span><span class="label__text">Career Readiness & Soft Skills</span></div>
+                          </div>
+                        </div>
+                        <div class="yearly-view" id="yearly-view">
+                          <div class="yearly-grid"></div>
+                        </div>
+                        <div id="buttons-labels">
+                          <div class="month-buttons" id="month-buttons">
+                            <button class="month-btn active" data-month="2">March 2025</button>
+                            <button class="month-btn" data-month="3">April 2025</button>
+                            <button class="month-btn" data-month="4">May 2025</button>
+                            <button class="month-btn" data-month="5">June 2025</button>
+                            <button class="month-btn" data-month="10">November 2025</button>
+                            <button class="month-btn" data-month="11">December 2025</button>
+                          </div>
+                          <div id="labels-wrapper">
+                            <div class="calendar__labels" id="calendar-labels"> 
+                              <div class="available__label"> <span class="label-icon"></span><span class="label-text">Available</span></div>
+                              <div class="not-available__label"> <span class="not-label-icon"></span><span class="label-text">Available</span></div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="tab-pane" id="pills-eligibility" role="tabpanel" aria-labelledby="pills-eligibility-tab">
+                      <!--application requirements-->
+                    </div>
+                  </div>
+                  <div class="tab-pane fade" id="pills-apply" role="tabpanel" aria-labelledby="pills-apply-tab">
+                    <div class="form-info"> 
+                      <h6 class="h6">Please complete this form accurately so that we can properly assess your profile. </h6>
+                      <p class="p">Completing the form will take approximately 10 minutes. You must complete the form in one session, as you will not be able to save your data and return to it later.</p>
+                    </div>
+                    <div class="stepper">
+                      <div class="d-flex flex-column steps">
+                        <div class="progress-line active"></div>
+                        <div class="progress-content active"> <span class="num">1</span>
+                          <div class="progress-text">Personal info</div>
+                        </div>
+                      </div>
+                      <div class="d-flex flex-column steps">
+                        <div class="progress-line"></div>
+                        <div class="progress-content"> <span class="num">2</span>
+                          <div class="progress-text">Employment details</div>
+                        </div>
+                      </div>
+                      <div class="d-flex flex-column steps">
+                        <div class="progress-line"></div>
+                        <div class="progress-content"> <span class="num">3</span>
+                          <div class="progress-text">Document info</div>
+                        </div>
+                      </div>
+                    </div>
+                    <form id="multiStepForm">
+                      <div class="form-step active">
+                        <div class="input-wrapper">
+                          <label for="name">Full name <span>*</span></label>
+                          <input class="form-control" type="text" id="name" placeholder="Enter your full name">
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="mobile">Mobile <span>*</span></label>
+                          <input class="form-control" id="phoneNum-input" type="tel" placeholder="Enter your mobile number">
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="email">Email address <span>*</span></label>
+                          <input class="form-control" type="email" id="email" placeholder="zulfi@user02.gmail.com">
+                          <div class="error">
+                             Please provide a proper email address </div>
+                        </div>
+                        <div class="name-input custom-select2">
+                          <div class="name-input-wrapper position-relative input-wrapper">
+                            <label for="nationality">Nationality<span>*</span></label>
+                            <div class="name-content input-select2">
+                              <div class="d-flex align-items-center select2-arrow">
+                                <select class="select2-multiple form-select" name="nationality[]" multiple>
+                                  <option value="qatar">Qatar</option>
+                                  <option value="dubai">Dubai</option>
+                                  <option value="saudi">Saudi Arabia</option>
+                                </select>
+                                <div class="arrow-icon"><img src="assets/images/arrow-down.svg" alt="down-arrow"></div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="name">Year of birth <span>*</span></label>
+                          <input class="form-control" type="number" id="name" placeholder="Number must be between 1960 - 1996">
+                        </div>
+                        <div class="d-flex align-items-center">
+                          <button class="secondary-outline-btn" type="button" disabled="">Back</button>
+                          <button class="secondary-btn next-btn" type="button">
+                             Next <img src="assets/images/arrow-right.svg" alt="right-arrow"></button>
+                        </div>
+                      </div>
+                      <div class="form-step">
+                        <div class="input-wrapper">
+                          <label for="employer">Current employer  <span>*</span></label>
+                          <input class="form-control" type="text" id="employer" placeholder="Enter here">
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="job">Current job title <span>*</span></label>
+                          <input class="form-control" type="text" id="job" placeholder="Enter here">
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="location">Are you currently based in Qatar <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="yes">Yes</option>
+                            <option value="no">No</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="name">What is your area of expertise ? (Select upto 5 areas that you are most experienced in) <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="yes">Yes</option>
+                            <option value="no">No</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="name">How many years of solid professional experience do you have in your area of expertise ? <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="name">What is your highest educational qualification ? (Optional) </label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="name">Do you hold any of the following international professional certifications ? (Optional)</label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="name">Have you ever worked in any of the following international professional organisations ? (Optional)</label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="name">Describe your training experience ? <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="name">How many training programs have you delivered in your area of expertise ? <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="name">What is the seniority level of audience you have previously delivered trainings for ? (Optional)</label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="name">Please list the topics or titles of the training programs you have previously delivered (if any)  <span>*</span></label>
+                          <input class="form-control" type="text" id="training" placeholder="Enter here">
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="name">Have you previously completed "Train the Trainer" course or certification? <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="language">Which language of delivery are you confident in? <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="english">English</option>
+                            <option value="arabic">Arabic</option>
+                            <option value="Urdu">Urdu</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="name">Which mode of delivery are you confident in ? (Interview mode) <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="online">Online</option>
+                            <option value="remote">Remote</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="name">Which level of training are you confident in? (Select all that apply) <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="online">Online</option>
+                            <option value="remote">Remote</option>
+                          </select>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="name">Do you have/Can you obtain non-objection letter from your current employer to work as a part-time trainer? <span>*</span></label>
+                          <select class="form-select" aria-label="Default select example">
+                            <option selected="">Select option</option>
+                            <option value="online">Online</option>
+                            <option value="remote">Remote</option>
+                          </select>
+                        </div>
+                        <div class="d-flex align-items-center">
+                          <button class="secondary-outline-btn prev-btn" type="button">Back</button>
+                          <button class="secondary-btn next-btn" type="button">
+                             Next <img src="assets/images/arrow-right.svg" alt="right-arrow"></button>
+                        </div>
+                      </div>
+                      <div class="form-step">
+                        <div class="input-wrapper">
+                          <label for="name">Link to your LinkedIn profile</label>
+                          <input class="form-control" type="text" id="profile" placeholder="Enter URL">
+                        </div>
+                        <div class="input-wrapper"> 
+                          <label for="fileInput1">Upload CV <span>*</span></label>
+                          <div class="upload-input" id="uploadInput1">
+                            <div class="upload-content"> 
+                              <div class="upload-icon" id="uploadIcon"> <img src="assets/images/upload-icon.svg" alt="upload-icon"></div>
+                              <div class="file-icon" id="fileIcon1"><i class="fa-regular fa-file"></i></div>
+                              <div class="upload-text" id="uploadText">
+                                <h6 class="h6 mb-0" id="uploadMessage1">Please upload your recent updated CV here <span>*</span></h6>
+                                <p class="p">PDF, <span class="file-size">File size no more than 3 MB !</span></p>
+                              </div>
+                            </div>
+                            <div class="upload-container">
+                              <input id="fileInput1" type="file" style="display: none;">
+                              <button class="upload-btn" id="uploadBtn1" type="button">Select File</button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="input-wrapper"> 
+                          <label for="fileInput2">Upload CV <span>*</span></label>
+                          <div class="upload-input" id="uploadInput2">
+                            <div class="upload-content"> 
+                              <div class="upload-icon" id="uploadIcon2"> <img src="assets/images/upload-icon.svg" alt="upload-icon"></div>
+                              <div class="file-icon" id="fileIcon2"><i class="fa-regular fa-file"></i></div>
+                              <div class="upload-text" id="uploadText2">
+                                <h6 class="h6 mb-0" id="uploadMessage2">Please upload your recent updated CV here <span>*</span></h6>
+                                <p class="p">PDF, <span class="file-size">File size no more than 3 MB !</span></p>
+                              </div>
+                            </div>
+                            <div class="upload-container">
+                              <input id="fileInput2" type="file" style="display: none;">
+                              <button class="upload-btn" id="uploadBtn2" type="button">Select File</button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="input-wrapper"> 
+                          <label for="fileInput3">Upload CV <span>*</span></label>
+                          <div class="upload-input" id="uploadInput3">
+                            <div class="upload-content"> 
+                              <div class="upload-icon" id="uploadIcon3"> <img src="assets/images/upload-icon.svg" alt="upload-icon"></div>
+                              <div class="file-icon" id="fileIcon3"><i class="fa-regular fa-file"></i></div>
+                              <div class="upload-text" id="uploadText3">
+                                <h6 class="h6 mb-0" id="uploadMessage3">Please upload your recent updated CV here <span>*</span></h6>
+                                <p class="p">PDF, <span class="file-size">File size no more than 3 MB !</span></p>
+                              </div>
+                            </div>
+                            <div class="upload-container">
+                              <input id="fileInput3" type="file" style="display: none;">
+                              <button class="upload-btn" id="uploadBtn3" type="button">Select File</button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="input-wrapper"> 
+                          <label for="fileInput4">Upload CV <span>*</span></label>
+                          <div class="upload-input" id="uploadInput4">
+                            <div class="upload-content"> 
+                              <div class="upload-icon" id="uploadIcon4"> <img src="assets/images/upload-icon.svg" alt="upload-icon"></div>
+                              <div class="file-icon" id="fileIcon4"><i class="fa-regular fa-file"></i></div>
+                              <div class="upload-text" id="uploadText4">
+                                <h6 class="h6 mb-0" id="uploadMessage4">Please upload your recent updated CV here <span>*</span></h6>
+                                <p class="p">PDF, <span class="file-size">File size no more than 3 MB !</span></p>
+                              </div>
+                            </div>
+                            <div class="upload-container">
+                              <input id="fileInput4" type="file" style="display: none;">
+                              <button class="upload-btn" id="uploadBtn4" type="button">Select File</button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="highlight">Is there anything else you wish to highlight for our consideration? </label>
+                          <div class="lockInput-wrapper position-relative">
+                            <div class="lockInput-icon"><img src="assets/images/lock.svg" alt="lock"></div>
+                            <input class="form-control" type="text" id="highlight" placeholder="(optional)">
+                          </div>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="name">By submitting this form, you agree that in case of getting shortlisted, you will obtain non-objection letter from your current employer and share with us any other related documents/details requested to finalize the selection process <span>*</span></label>
+                          <div class="lockInput-wrapper position-relative">
+                            <div class="lockInput-icon"><img src="assets/images/lock.svg" alt="lock"></div>
+                            <select class="form-select" aria-label="Default select example">
+                              <option selected="">Select option</option>
+                              <option value="online">Online</option>
+                              <option value="remote">Remote</option>
+                            </select>
+                          </div>
+                        </div>
+                        <div class="input-wrapper">
+                          <label for="name">By submitting this form, you agree that in case of getting selected, you will attend the full program and take proactive role in applying your learning  <span>*</span></label>
+                          <div class="lockInput-wrapper position-relative">
+                            <div class="lockInput-icon"><img src="assets/images/lock.svg" alt="lock"></div>
+                            <select class="form-select" aria-label="Default select example">
+                              <option selected="">Select option</option>
+                              <option value="online">Online</option>
+                              <option value="remote">Remote</option>
+                            </select>
+                          </div>
+                        </div>
+                        <div class="d-flex align-items-center">
+                          <button class="secondary-outline-btn prev-btn" type="button">Back</button>
+                          <button class="secondary-btn next-btn" type="button">
+                             Submit <img src="assets/images/arrow-right.svg" alt="right-arrow"></button>
+                        </div>
+                      </div>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="nu-academic-calendar"> 
+            <div class="schedule-title">    
+              <div class="calendar-icon"> <img src="assets/images/calendar-icon.png" alt="" srcset=""></div>
+              <div class="schedule-title-content"> 
+                <h3>NU Academic Calendar </h3>
+                <p>September Intake 2026/2027</p>
+              </div>
+            </div>
+            <div class="academic-schedule"> 
+              <table class="w-100"> 
+                <tbody> 
+                  <tr> 
+                    <td>
+                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                    <td>
+                       16 August 2026 </td>
+                  </tr>
+                  <tr> 
+                    <td>
+                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                    <td>
+                       16 August 2026 </td>
+                  </tr>
+                  <tr> 
+                    <td>
+                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                    <td>
+                       16 August 2026 </td>
+                  </tr>
+                  <tr> 
+                    <td>
+                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                    <td>
+                       16 August 2026 </td>
+                  </tr>
+                  <tr> 
+                    <td>
+                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                    <td>
+                       16 August 2026 </td>
+                  </tr>
+                  <tr> 
+                    <td>
+                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                    <td>
+                       16 August 2026 </td>
+                  </tr>
+                  <tr> 
+                    <td>
+                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                    <td>
+                       16 August 2026 </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+    <footer>
+      <div class="footer-content">
+        <div class="container"> 
+          <div class="row"> 
+            <div class="col-lg-5"> <a class="footer-logo" href="index.html"><img class="mw-100 img-fulid" src="assets/images/white-logo.svg" alt="logo"></a>
+              <div class="social-icons d-flex"> <a class="facebook icon-style" href="#"> <i class="fa-brands fa-facebook"></i></a><a class="twitter icon-style" href="#"> <i class="fa-brands fa-x-twitter"></i></a><a class="instagram icon-style" href="#"> <i class="fa-brands fa-instagram"></i></a><a class="send icon-style" href="#"><i class="fa-solid fa-paper-plane"> </i></a><a class="whatsapp icon-style" href="#"> <i class="fa-brands fa-whatsapp"></i></a></div>
+            </div>
+            <div class="col-lg-7 d-flex justify-content-start justify-content-lg-end">
+              <div class="news-form"> 
+                <h5>
+                   Subscribe to our News letter </h5>
+                <div class="name-input">
+                  <div class="name-input-wrapper position-relative">
+                    <div class="name-content">
+                      <div class="name-icon"><img src="assets/images/footer-form-name-icon.png" alt="" srcset=""></div>
+                      <input class="name-input" type="text" placeholder="Type your name">
+                    </div>
+                  </div>
+                </div>
+                <div class="d-flex flex-column flex-sm-row email-phone-gap">
+                  <div class="email-field">
+                    <div class="name-input">
+                      <div class="name-input-wrapper position-relative">
+                        <div class="name-content">
+                          <div class="name-icon"><img src="assets/images/footer-email-icon.png" alt="" srcset=""></div>
+                          <input class="name-input" type="text" placeholder="Email">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="phone-field">
+                    <div class="name-input">
+                      <div class="name-input-wrapper position-relative">
+                        <div class="name-content">
+                          <div class="name-content">
+                            <input class="name-input" id="phone-input" type="tel" placeholder="70960409">
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div><a class="secondary-btn footer-secondary-btn" href="#">Subscribe <img src="assets/images/subscribe-arrow.svg" alt="" srcset=""></a>
+              </div>
+            </div>
+          </div>
+          <div class="row">   
+            <div class="col-lg-5"> 
+              <div class="row quick-links mt-5">
+                <div class="col-sm-6">  
+                  <ul> 
+                    <li> <a class="training" href="index.html">Training Programs </a></li>
+                    <li> <a href="open-calendar.html">Certification Programs </a></li>
+                    <li> <a href="custom-programs.html">Custom Programs </a></li>
+                    <li> <a href="ndp-listing.html">National Development Programs </a></li>
+                    <li> <a href="become-trainer.html">Become a Trainer </a></li>
+                  </ul>
+                </div>
+                <div class="col-sm-6">  
+                  <ul> 
+                    <li> <a class="university" href="nu-listing.html">University Programs </a></li>
+                    <li> <a href="#">Application Process & Timelines </a></li>
+                    <li> <a href="nu-academic-program.html">Academic studies </a></li>
+                    <li> <a href="nu-student-life.html">Educate a student </a></li>
+                    <li> <a href="nu-student-life.html">Student facilities </a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-7 map-content d-flex justify-content-start justify-content-lg-end">
+              <div class="location-details">
+                <h6>
+                   Location Details</h6>
+                <div class="map"> 
+                  <figure class="iframe-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14428.618569488202!2d51.473377019582934!3d25.29900793334214!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45dc7bada88783%3A0xd73e7833ae0e2019!2sDoha%20Expy!5e0!3m2!1sen!2sqa!4v1736751551392!5m2!1sen!2sqa" width="100%" height="192" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <div class="location-box">  
+                      <div class="box-left"> 
+                        <div class="qfba">QFBA</div>
+                        <div class="po-box"><img src="assets/images/location.svg" alt="location" srcset="">PO Box 23245 Doha, Qatar </div>
+                      </div>
+                    </div>
+                  </figure>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="sub-footer">    
+      <div class="sub-footer-content container">
+        <p class="mb-0"><span> <img src="assets/images/copyright.png" alt="" srcset=""></span>QFBA - Qatar Finance and Business Academy. All rights reserved</p>
+      </div>
+    </div>
+    <script src="assets/js/vendor/jquery-3.6.3.min.js"></script>
+    <script async src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <script src="assets/js/header.js"></script>
+    <script src="assets/js/ndpDetails.js"></script>
+    <script type="importmap" defer>
+      {
+          "imports": {
+              "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+              "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+          }
+      }
+    </script>
+    <script type="module" defer>
+      import * as bootstrap from 'bootstrap'
+      new bootstrap.Popover(document.getElementById('popoverButton'))
+      
+    </script>
+    <script>
+      $(function(){
+          $('[data-bs-toggle="tooltip"]').tooltip();
+      })
+    </script>
+  </body>
+</html>

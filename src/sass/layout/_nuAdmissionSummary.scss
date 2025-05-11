@@ -1,0 +1,213 @@
+.nu-admission-summary-accordion{
+    margin-top:50px;
+    margin-bottom: 120px;
+
+    @include media-breakpoint-down(md){
+        margin-top:0px;
+        margin-bottom:30px;
+    }
+
+    h1{
+        font-size: 36px;
+        font-weight: bold;
+        @include media-breakpoint-down(sm){
+            font-size: 28px;
+        }
+    }
+}
+.nu-admission-summary-accordion{
+.courses-wrapper{
+    background-color: #F4F4F4;
+    padding: 30px;
+    border-radius: 32px;
+
+    @include media-breakpoint-down(sm){
+        padding: 14px;
+    }
+
+    .course{
+        margin-bottom:32px;
+        .course-edit-btn{
+            .edit-btn{
+                display: flex;
+                align-items: center;
+                background-color: #091126;
+                color: #fff;
+                border-radius: 44px;
+                padding: 3px 14px 3px 3px;
+                column-gap: 8px;
+                border: 1px solid #4194B34D;
+                .edit-icon-wrapper{
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    width: 32px;
+                    height: 32px;
+                    border-radius: 50%;
+                    background-color: #F4F4F4;
+                }
+            }
+        }
+        .course-name{
+            .program-title{
+                font-size:18px;
+                font-weight: 400;
+                color: #091126;
+                margin-bottom: 3px;
+            }
+            .program-name{
+                color: #76787C;
+                font-size:16px;
+                margin-bottom: 0;
+            }
+        }
+    }
+    .course:last-child{
+        margin-bottom: 0;
+    }
+}
+}
+
+.nu-admission-summary-accordion{
+
+    .accordion-item{
+        margin-bottom:32px;
+        overflow: hidden;
+        border-radius: 32px;
+        border: none;
+        @include media-breakpoint-down(sm){
+            margin-bottom:20px;
+        }
+        .accordion-header{
+            overflow: hidden;
+            .accordion-button{
+                overflow: hidden;
+                font-weight: 500;
+                font-size: 22px;
+                color: #000;
+                padding: 30px;
+                background-color: #F4F4F4;
+                line-height: 24px;
+
+                @include media-breakpoint-down(sm){
+                    padding: 16px;
+                }
+
+            }
+            .accordion-button:not(.collapsed){
+                background-color: #F4F4F4;
+                box-shadow: none;
+            }
+        }
+        .accordion-body{
+            background-color: #F4F4F4;
+            padding:0 30px 30px;
+            @include media-breakpoint-down(sm){
+                padding:0 16px 16px;
+            }
+            .academic-form-grid{
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                column-gap: 20px;
+                row-gap: 15px;
+
+                @include media-breakpoint-down(md){
+                    grid-template-columns: 1fr;
+                }
+
+                label{
+                    margin-bottom: 4px;
+                }
+                input{
+                    border-radius: 10px;
+                    padding:15px 16px;
+                    background-color: #F4F4F4;
+                    &:focus, &:hover{
+                        background-color:white; 
+                    }
+
+                }
+
+            }
+        }
+
+    }
+    .accordion-item:first-child{
+        margin-top: 32px;
+    }
+    .accordion-item:last-child{
+        margin-bottom: 0;
+    }
+
+}
+
+
+.nu-admission-summary-accordion{
+    .payment-section{
+        margin-top:32px;
+        h2{
+            font-size: 36px;
+            font-weight: bold;
+            @include media-breakpoint-down(sm){
+                font-size: 28px;
+            }
+        }
+        >p{
+            font-size: 22px;
+            color: #76787C;
+
+            @include media-breakpoint-down(sm){
+                font-size: 18px;
+            }
+        }
+        .application-fee{
+            background-color: #BBBEC41A;
+            max-width: 709px;
+            padding:48px 56px;
+            border-radius: 12px;
+            margin-top: 35px;
+            @include media-breakpoint-down(md){
+               padding:25px 20px;
+            }
+            .app-fee-content{
+                > img {
+                    margin-inline-end:10px;
+                }
+            }
+            h3{
+                font-size: 23px;
+                font-weight: 600;
+                margin-bottom: 0;
+            }
+        }
+        .terms-and-condition{
+            max-width: 560px;
+            column-gap: 14px;
+            margin-top: 32px;
+            margin-bottom: 18px;
+            > p{
+                margin-bottom: 0;
+                font-size: 14px;
+                color: #76787C;
+                a{
+                    color: #F26522;
+                    text-decoration: none;
+                }
+            }
+            .terms-condition{
+                border: 2px solid #091126;
+            }
+        }
+
+        .pay-btn{
+            margin-top: 32px;
+            background-color: #000;
+            padding: 20px;
+            width: 100%;
+            max-width: 297px;
+            color: #fff;
+            border-radius: 35px;
+        }
+        
+    } 
+}

@@ -468,8 +468,9 @@
         align-items: flex-start;
         width: 100%;
         transition: all 0.3s ease-in-out;
-        @media (max-width: 832px) {
-            flex-direction: column;
+        @include media-breakpoint-down(lg){
+            flex-direction: column-reverse;
+            align-items: center;
             .calendar-details{
                 margin: 0 auto;
             }
@@ -600,10 +601,12 @@
     .month-buttons { 
         max-width: 678px;
         display: grid;
-        grid-template-columns: auto auto;
+        grid-template-columns: 1fr 1fr;
         gap: 10px;
+        margin: 0 auto;
         @include media-breakpoint-down(xl){
             max-width: 530px;
+            justify-content: center;
         }
         @media (max-width: 832px) {
             max-width: 100%;
@@ -776,8 +779,10 @@ table{
     display: flex;
     flex-wrap: wrap;
     margin-top: 32px;
+
     @include media-breakpoint-down(md){
         margin-top: 16px;
+        
     }
     .label-wrapper{
         display: flex;

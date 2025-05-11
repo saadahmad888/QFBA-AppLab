@@ -1,0 +1,199 @@
+.nu-calendar-hero-section{
+    background-color: black;
+    background-image: url(../../assets/images/net-nu-calendar.png);
+    background-repeat: no-repeat;
+    background-position: top left;
+    padding-top: 64px;
+    padding-bottom: 160px;
+    .hero-content-wrapper{
+        row-gap:64px;
+        .hero-textual-content{
+            max-width: 581px;
+            h1{
+                font-size: 36px;
+                color: white;
+
+                @include media-breakpoint-down(md){
+                    font-size:24px;
+                }
+            }
+            p{
+                color: #BBBEC4;
+            }
+            .nu-badge-wrapper{
+                margin-top: 64px;
+            }
+            .nu-hero-badge{
+                background-color: #fff;
+                padding: 11px 32px;
+                max-width: 579px;
+                border-radius: 16px;
+                align-items: center;
+
+                margin-bottom: 16px;
+                
+                
+                .badge-textual-content{
+                    p{
+                        color: #000;
+                        margin-bottom: 4px;
+                        font-size: 18px;
+                    }
+                    a{
+                        color: #F26522;
+                        text-decoration: none;
+                    }
+                } 
+                .badge-tick-wrapper{
+                    width: 32px;
+                    height: 32px;
+                    border-radius: 50%;
+                    background-color: #F26522;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                }
+
+            }
+            
+        }
+        .hero-graphic-content{
+            display:flex;
+            flex-direction: column;
+            align-items: center;
+            img{
+                width: 100%;
+                max-width: 708px;
+            }
+            .apply-btn{
+                margin-top: -66px;
+            }
+        }
+    }
+   
+}
+
+.nu-calendar{
+    .ndp-details{
+        margin-top: -128px;
+        .ndp-content{
+            .tab-content{
+                padding-top: 25px;
+                padding-bottom: 25px;
+                border-radius: 12px;
+
+                .month-btn{
+                    color: #76787C;
+                    font-weight: 500;
+                    
+                    &.active{
+                        color: #000;
+                        background-color: #fff;
+                        border: 1px solid #0000001A;
+                    }
+                }
+                
+
+                table{
+                    td.primary{
+                        background: #FAEEBF;
+                    }
+                    td.secondary{
+                        background-color: #EED6C2;
+                    }
+                    td.available{
+                        background-color: #C8F6F2;
+                    }
+                }
+                
+            }
+
+            .buttons-labels{
+                .nav{
+                    border-radius: 35px;
+                    background-color: #eee;
+                    .nav-item{
+                       
+                        .nav-link{
+                            width: 336px;
+                            padding: 15px 24px;
+                            border-radius: 35px;
+                            color: black;
+                           
+                        }
+                        .nav-link.active{
+                            background-color: black !important;
+                            color: #fff !important;
+                        }
+                        
+                    }
+
+                }
+            }
+           
+        }
+    }
+
+    .nu-academic-calendar{
+        border-radius: 12px;
+        padding: 24px;
+        background-color: #F9FAFA;
+        margin-bottom: 194px;
+        @include media-breakpoint-down(md){
+            padding:10px;
+        }
+        .academic-schedule{
+            table{
+                border-collapse: separate;
+                border-spacing: 6px;
+                tr{
+                    
+                    td{
+                        padding: 10px 20px;
+                        @include media-breakpoint-down(md){
+                            padding:10px;
+                        }
+                    }
+                    td:nth-of-type(2){
+                        white-space: nowrap;
+                    }
+                }
+                tr:nth-child(even){
+                    td{
+                        background-color: #fff;
+                        border-radius: 12px;
+
+                    }
+                }
+                
+            }
+        } 
+        .schedule-title{
+            display: flex;
+            align-items: center;
+            column-gap: 16px;
+            padding-bottom:12px;
+            border-bottom: 2px solid #BBBEC41A;
+            h3{
+                color: #000000;
+                font-size: 22px;
+                margin-bottom: 3px;
+            }
+            p{
+                color: #F26522;
+                margin-bottom: 3px;
+            }
+            .calendar-icon{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 42px;
+                height: 42px;
+                border-radius:50%;
+                background-color: #23408E0D;
+            }
+        }     
+
+
+    } 
+}

@@ -68,11 +68,15 @@
             }
             .slide-img{
               width: 48%;
+              max-width: 267px;
+              max-height: 344px;
+              overflow: hidden;
+              border-radius: 24px;
               img {
-                width: 267px;
-                height: 344px;
-                object-fit: cover;
-                border-radius: 24px;
+                min-width: 267px;
+                min-height: 344px;
+                // object-fit: cover;
+                // border-radius: 24px;
               }
             }
           }
@@ -256,6 +260,11 @@
 }
 [dir="rtl"] .register-badge{
   direction: ltr;
+  inset-inline-start: -31px;
+  inset-inline-end: unset;
+  @media (max-width: 1440px) {
+    inset-inline-start: -15px;
+  }
   .badge-content{
     direction: rtl;
     width: 139.68px;

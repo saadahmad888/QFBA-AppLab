@@ -19,7 +19,7 @@ html(lang="en")
         noscript
             link(rel="stylesheet", href="assets/_css/app.css")
             //- link(rel="stylesheet", href="assets/css/app.min.css")
-        title QFBA | Start Application | High School Education 
+        title QFBA | Start Application | Additional Info + Work experience  
     body
         include ../partials/_header
         .main 
@@ -38,9 +38,9 @@ html(lang="en")
                 section
                     .start-application 
                         .container 
-                            .progress-bar.percent-60
+                            .progress-bar.percent-80
                                 .heading 
-                                    h3.h3 60%
+                                    h3.h3 80%
                                 .progress2.progress-moved
                                     .progress-bar2
                             .position-relative 
@@ -103,61 +103,108 @@ html(lang="en")
                                                 .badge-wrapper
                                                     .badge-label English Proficiency
                                                     .badge-label.orange IELTS 
-                                        .badge-container
+                                        .badge-container.completed
                                             .custom-badge
                                                 .badge-number 06
-                                                .badge-label High School   
+                                                    .tick 
+                                                        svg(xmlns='http://www.w3.org/2000/svg' width='14' height='11' viewbox='0 0 14 11' fill='none')
+                                                            path(fill-rule='evenodd' clip-rule='evenodd' d='M4.03287 9.13441L0.558412 5.41572C0.0827383 4.90661 0.110041 4.10113 0.619151 3.62545C1.12826 3.14978 1.93374 3.17716 2.40942 3.68619L5.08946 6.55459L9.33162 2.591C9.36977 2.55532 9.40964 2.52263 9.45086 2.49256L11.4458 0.628689C11.9549 0.153016 12.7605 0.180394 13.236 0.689504C13.7117 1.19854 13.6843 2.00409 13.1753 2.47977L7.08229 8.17266L7.07579 8.1657L4.96813 10.135L4.03287 9.13441Z' fill='#1CCC50')
+                                                .badge-wrapper
+                                                    .badge-label High School & Grad
+                                                    .badge-label.orange IELTS 
+                                        .badge-container.completed
+                                            .custom-badge
+                                                .badge-number 07
+                                                    .tick 
+                                                        svg(xmlns='http://www.w3.org/2000/svg' width='14' height='11' viewbox='0 0 14 11' fill='none')
+                                                            path(fill-rule='evenodd' clip-rule='evenodd' d='M4.03287 9.13441L0.558412 5.41572C0.0827383 4.90661 0.110041 4.10113 0.619151 3.62545C1.12826 3.14978 1.93374 3.17716 2.40942 3.68619L5.08946 6.55459L9.33162 2.591C9.36977 2.55532 9.40964 2.52263 9.45086 2.49256L11.4458 0.628689C11.9549 0.153016 12.7605 0.180394 13.236 0.689504C13.7117 1.19854 13.6843 2.00409 13.1753 2.47977L7.08229 8.17266L7.07579 8.1657L4.96813 10.135L4.03287 9.13441Z' fill='#1CCC50')
+                                                .badge-wrapper
+                                                    .badge-label Personal Details
+                                                    .badge-label.orange Personal info 
+                                        .badge-container
+                                            .custom-badge
+                                                .badge-number 07
+                                                .badge-label Additional info   
                                     .col-12.col-md-8.col-lg-9 
                                         .content-box-wrapper
+                                            .application-content.content-box.mb-4
+                                                .application-heading
+                                                    .heading 
+                                                        h3.h3 Some  
+                                                            span Additional Information  
+                                                    p.p Please select which Course you are interested in.
+                                                .inputs-wrapper.graduate  
+                                                    .input
+                                                        label who is paying your fees  
+                                                            span *
+                                                        select.form-select.disable-input.light(aria-label='Default select example')
+                                                            option(selected='') Select option
+                                                            option(value='Mr') Mr
+                                                            option(value='Mrs') Mrs 
+                                                    .input
+                                                        label Payer Name   
+                                                            span *
+                                                        input.disable-input(type='text' placeholder="Ahmed") 
+                                                    .input
+                                                        label Do you have a disability or special need?   
+                                                            span *
+                                                        select.form-select.disable-input.light(aria-label='Default select example')
+                                                            option(selected='') Select option
+                                                            option(value='yes') Yes
+                                                            option(value='no') No 
+                                                    .input
+                                                        label Specify Disability  
+                                                            span *
+                                                        input.disable-input(type='text' placeholder="Ahmed Al waty") 
+                                                    .input
+                                                        label Discount type   
+                                                            span *
+                                                        select.form-select.disable-input.light(aria-label='Default select example')
+                                                            option(selected='') Select option
+                                                            option(value='yes') Yes
+                                                            option(value='no') No 
                                             .application-content.content-box
                                                 .application-heading
                                                     .heading 
-                                                        h3.h3 Let's Talk
-                                                            span High School!  
-                                                            |Where Did you Study?
+                                                        h3.h3 Do you have   
+                                                            span work experience   
                                                     p.p Please select which Course you are interested in.
-                                                .inputs-wrapper  
+                                                .inputs-wrapper.graduate  
                                                     .input
-                                                        label High School education 
+                                                        label Do you have any previous work experience ?   
                                                             span *
-                                                        input.disable-input.light(type='text' placeholder="Qatar School") 
+                                                        select.form-select.disable-input.light(aria-label='Default select example')
+                                                            option(selected='') Select option
+                                                            option(value='yes') Yes
+                                                            option(value='no') No 
                                                     .input
-                                                        label Percentage  
-                                                            span *
-                                                        input.disable-input.light(type='text' placeholder="82%") 
-                                                .content-details 
-                                                    h6.h6 Have you completed your Graduation  
-                                                        span *
-                                                    .radio-btns
-                                                        input#yes(type='radio' name='graduation' value='YES')
-                                                        label.label-text(for='yes') YES
-                                                    .radio-btns
-                                                        input#no(type='radio' name='graduation' value='NO')
-                                                        label.label-text(for='no') NO
-                                            #graduationDetails(style='display: none;')
-                                                .application-content.content-box
-                                                    .application-heading
-                                                        .heading 
-                                                            h3.h3 Where Did You
-                                                                span Graduated   
-                                                                |From 
-                                                        p.p Please select which Course you are interested in.
-                                                    .inputs-wrapper.graduate  
-                                                        .input
-                                                            label College Name  
-                                                                span *
-                                                            input.disable-input.light(type='text' placeholder="Enter college name") 
-                                                        .input
-                                                            label Qualification/Degree   
-                                                                span *
-                                                            input.disable-input.light(type='text' placeholder="Your Degree")
-                                                        .input
-                                                            label GPA/Percentage    
-                                                                span *
-                                                            input.disable-input.light(type='text' placeholder="GPA/Percentage")
+                                                        label Employer/Organization 
+                                                        input.disable-input(type='text' placeholder="Type here") 
+                                                    .input
+                                                        label Position 
+                                                        input.disable-input(type='text' placeholder="Type here") 
+                                                    .input
+                                                        label Employer type 
+                                                        select.form-select.disable-input(aria-label='Default select example')
+                                                            option(selected='') Select option
+                                                            option(value='yes') Yes
+                                                            option(value='no') No 
+                                                    .input
+                                                        label Are you Currently Employed? 
+                                                        select.form-select.disable-input.light(aria-label='Default select example')
+                                                            option(selected='') Select option
+                                                            option(value='yes') Yes
+                                                            option(value='no') No 
+                                                    .input
+                                                        label Wher are you Employed?  
+                                                        select.form-select.disable-input(aria-label='Default select example')
+                                                            option(selected='') Select option
+                                                            option(value='yes') Yes
+                                                            option(value='no') No 
+                                                    
                                             .btns-wrapper     
-                                                a(href="start-application-ep.html").prev-btn Previous
-                                                a(href="start-application-pi.html").next-btn Next (5/8)
+                                                a(href="start-application-step7.html").prev-btn Previous
+                                                a(href="start-application-step9.html").next-btn Next (7/8)
 
                                             
                                                 
@@ -171,25 +218,6 @@ html(lang="en")
         //- script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
         script(src='assets/js/header.js')
         script(src='assets/js/stickyHeader.js')
-        
-        script.
-            document.addEventListener("DOMContentLoaded", function () {
-                const yesRadio = document.getElementById("yes");
-                const noRadio = document.getElementById("no");
-                const gradDiv = document.getElementById("graduationDetails");
-
-                yesRadio.addEventListener("change", function () {
-                if (this.checked) {
-                    gradDiv.style.display = "block";
-                }
-                });
-
-                noRadio.addEventListener("change", function () {
-                if (this.checked) {
-                    gradDiv.style.display = "none";
-                }
-                });
-            });
         script(type="importmap" defer).
             {
                 "imports": {

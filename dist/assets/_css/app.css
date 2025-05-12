@@ -16875,6 +16875,11 @@ ul {
     flex-direction: column-reverse;
   }
 }
+@media (max-width: 499px) {
+  .ndp-listing .ndp-details {
+    gap: 45px;
+  }
+}
 .ndp-listing .ndp-details .ndp-content {
   max-width: 752px;
 }
@@ -16900,16 +16905,15 @@ ul {
   color: #76787C;
 }
 .ndp-listing .ndp-details .ndp-gallery {
+  width: 100%;
   max-width: 560px;
-}
-@media (max-width: 991.98px) {
-  .ndp-listing .ndp-details .ndp-gallery {
-    max-width: 100%;
-  }
+  display: flex;
+  justify-content: center;
 }
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper {
   position: relative;
-  width: fit-content;
+  width: 100%;
+  max-width: 555px;
 }
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-img {
   transition: opacity 0.5s ease-in-out;
@@ -16938,7 +16942,7 @@ ul {
 }
 @media (max-width: 499px) {
   .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-slider {
-    height: 330px;
+    height: 400px;
   }
 }
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-slider .slide {

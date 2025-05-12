@@ -8,6 +8,9 @@
     @include media-breakpoint-down(lg){
       flex-direction: column-reverse;
     }
+    @media (max-width: 499px) {
+      gap: 45px;
+    }
     .ndp-content{
       max-width: 752px;
       @include media-breakpoint-down(xxl){
@@ -27,13 +30,18 @@
       }
     }
     .ndp-gallery {
+      width: 100%;
       max-width: 560px;
-      @include media-breakpoint-down(lg){
-        max-width: 100%;
-      }
+      display: flex;
+      justify-content: center;
+      // @include media-breakpoint-down(lg){
+      //   max-width: 100%;
+      // }
       .gallery-wrapper {
         position: relative;
-        width: fit-content;
+        // width: fit-content;
+        width: 100%;
+        max-width: 555px;
     
         .gallery-img {
           transition: opacity 0.5s ease-in-out;
@@ -57,7 +65,7 @@
             height: 420px;
           }
           @media (max-width: 499px) {
-            height: 330px;
+            height: 400px;
           }
           opacity: 0;
           visibility: hidden;

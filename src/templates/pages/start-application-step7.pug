@@ -19,7 +19,7 @@ html(lang="en")
         noscript
             link(rel="stylesheet", href="assets/_css/app.css")
             //- link(rel="stylesheet", href="assets/css/app.min.css")
-        title QFBA | Start Application | Additional Info + Work experience  
+        title QFBA | Start Application | High School Education 
     body
         include ../partials/_header
         .main 
@@ -30,7 +30,7 @@ html(lang="en")
                             li.enable 
                                 a(href="/") 
                                     img.img-fluid(src="assets/images/home-icon.svg", alt="home")
-                                    | Home               
+                                    |Home               
                             li.disable  
                                 | | Northumbria university               
                             li.existing-page  
@@ -38,9 +38,9 @@ html(lang="en")
                 section
                     .start-application 
                         .container 
-                            .progress-bar.percent-100
+                            .progress-bar.percent-70
                                 .heading 
-                                    h3.h3 100%
+                                    h3.h3 70%
                                 .progress2.progress-moved
                                     .progress-bar2
                             .position-relative 
@@ -112,121 +112,84 @@ html(lang="en")
                                                 .badge-wrapper
                                                     .badge-label High School & Grad
                                                     .badge-label.orange IELTS 
-                                        .badge-container.completed
-                                            .custom-badge
-                                                .badge-number 07
-                                                    .tick 
-                                                        svg(xmlns='http://www.w3.org/2000/svg' width='14' height='11' viewbox='0 0 14 11' fill='none')
-                                                            path(fill-rule='evenodd' clip-rule='evenodd' d='M4.03287 9.13441L0.558412 5.41572C0.0827383 4.90661 0.110041 4.10113 0.619151 3.62545C1.12826 3.14978 1.93374 3.17716 2.40942 3.68619L5.08946 6.55459L9.33162 2.591C9.36977 2.55532 9.40964 2.52263 9.45086 2.49256L11.4458 0.628689C11.9549 0.153016 12.7605 0.180394 13.236 0.689504C13.7117 1.19854 13.6843 2.00409 13.1753 2.47977L7.08229 8.17266L7.07579 8.1657L4.96813 10.135L4.03287 9.13441Z' fill='#1CCC50')
-                                                .badge-wrapper
-                                                    .badge-label Personal Details
-                                                    .badge-label.orange Personal info 
                                         .badge-container
                                             .custom-badge
                                                 .badge-number 07
-                                                .badge-label Additional info   
+                                                .badge-label Personal Details   
                                     .col-12.col-md-8.col-lg-9 
                                         .content-box-wrapper
-                                            .application-content.addition-info.content-box.mb-4
+                                            .application-content.content-box
                                                 .application-heading
                                                     .heading 
-                                                        h3.h3 Upload Your  
-                                                            span Documents  
-                                                    p.p Please Uploads your documents here.
-                                                    .heading.subheading 
-                                                        h3.h3 Academic 
-                                                            span Documents  
-                                                .inputs-wrapper.graduate  
+                                                        h3.h3 Tell us more 
+                                                            span About You  
+                                                    p.p Please select which Course you are interested in.
+                                                .inputs-wrapper  
                                                     .input
-                                                        label.academic-documents-label 
-                                                            p High School Transcript 
-                                                                span *
-                                                            .upload-file
-                                                                img.attachIcon(src="assets/images/attach-icon.png", alt="")
-                                                                span.placeholder-text#fileName Upload File
-                                                                img.addIcon(src="assets/images/add-icon.png", alt="")
-                                                                input#fileUpload(type="file")
+                                                        label Title 
+                                                            span *
+                                                        select.form-select.disable-input.light(aria-label='Default select example')
+                                                            option(selected='') Select option
+                                                            option(value='Mr') Mr
+                                                            option(value='Mrs') Mrs 
                                                     .input
-                                                        label.academic-documents-label 
-                                                            p College Transcript
-                                                                span *
-                                                            .upload-file
-                                                                img.attachIcon(src="assets/images/attach-icon.png", alt="")
-                                                                span.placeholder-text#fileName-02 Upload File
-                                                                img.addIcon(src="assets/images/add-icon.png", alt="")
-                                                                input#fileUpload-02(type="file")
+                                                        label First Name   
+                                                            span *
+                                                        input.disable-input.light(type='text' placeholder="Ahmed") 
                                                     .input
-                                                        label.academic-documents-label 
-                                                            p College Certificate
-                                                                span *
-                                                            .upload-file
-                                                                img.attachIcon(src="assets/images/attach-icon.png", alt="")
-                                                                span.placeholder-text#fileName-03 Upload File
-                                                                img.addIcon(src="assets/images/add-icon.png", alt="")
-                                                                input#fileUpload-03(type="file")
+                                                        label Last Name  
+                                                            span *
+                                                        input.disable-input.light(type='text' placeholder="Zaki") 
                                                     .input
-                                                        label.academic-documents-label 
-                                                            p National services letter 
-                                                                span *
-                                                            .upload-file
-                                                                img.attachIcon(src="assets/images/attach-icon.png", alt="")
-                                                                span.placeholder-text#fileName-04 Upload File
-                                                                img.addIcon(src="assets/images/add-icon.png", alt="")
-                                                                input#fileUpload-04(type="file")
+                                                        label Father Name  
+                                                            span *
+                                                        input.disable-input.light(type='text' placeholder="Ahmed Al waty") 
                                                     .input
-                                                        label.academic-documents-label 
-                                                            p High School Transcript 
-                                                                span *
-                                                            .upload-file
-                                                                img.attachIcon(src="assets/images/attach-icon.png", alt="")
-                                                                span.placeholder-text#fileName-05 Upload File
-                                                                img.addIcon(src="assets/images/add-icon.png", alt="")
-                                                                input#fileUpload-05(type="file")
-                                                .heading.subheading 
-                                                    h3.h3 Official 
-                                                        span Documents 
-                                                    .inputs-wrapper.graduate 
-                                                        .input
-                                                            label.academic-documents-label 
-                                                                p QID
-                                                                    span *
-                                                                .upload-file
-                                                                    img.attachIcon(src="assets/images/attach-icon.png", alt="")
-                                                                    span.placeholder-text#fileName-06 Upload File
-                                                                    img.addIcon(src="assets/images/add-icon.png", alt="")
-                                                                    input#fileUpload-06(type="file")
-                                                        .input
-                                                            label.academic-documents-label 
-                                                                p Passport
-                                                                    span *
-                                                                .upload-file
-                                                                    img.attachIcon(src="assets/images/attach-icon.png", alt="")
-                                                                    span.placeholder-text#fileName-07 Upload File
-                                                                    img.addIcon(src="assets/images/add-icon.png", alt="")
-                                                                    input#fileUpload-07(type="file") 
-                                                .heading.subheading 
-                                                    h3.h3 Any Additional 
-                                                        span Documents 
-                                                    .inputs-wrapper.graduate 
-                                                        .input
-                                                            label.academic-documents-label 
-                                                                p Additional documents
-                                                                    span *
-                                                                .upload-file
-                                                                    img.attachIcon(src="assets/images/attach-icon.png", alt="")
-                                                                    span.placeholder-text#fileName-08 Upload File
-                                                                    img.addIcon(src="assets/images/add-icon.png", alt="")
-                                                                    input#fileUpload-08(type="file")
-                                                        .input
-                                                            label Do you have any previous work experience ?   
-                                                                span *
-                                                            select.form-select.disable-input.light(aria-label='Default select example')
-                                                                option(selected='') Select option
-                                                                option(value='yes') Yes
-                                                                option(value='no') No         
+                                                        label Email   
+                                                            span *
+                                                        input.disable-input.light(type='email' placeholder="ahme@gmail.com") 
+                                                    .input
+                                                        label Gender 
+                                                            span *
+                                                        input.disable-input.light(type='text' placeholder="Male") 
+                                                    .input
+                                                        label DOB   
+                                                            span *
+                                                        input.disable-input.light(type='text' placeholder="04 Jul 1995") 
+                                                    .input
+                                                        label Nationality  
+                                                            span *
+                                                        input.disable-input.light(type='text' placeholder="Qatar") 
+                                                    .input
+                                                        label City of Residence    
+                                                            span *
+                                                        input.disable-input.light(type='text' placeholder="Doha") 
+                                                    .input
+                                                        label Mobile    
+                                                            span *
+                                                        input.disable-input.light(type='text' placeholder="+974 6522 0345") 
+                                                    .input
+                                                        label Qatari mother 
+                                                        select.form-select.disable-input.light(aria-label='Default select example')
+                                                            option(selected='') Select option
+                                                            option(value='Yes') Yes
+                                                            option(value='No') No
+                                                    .input
+                                                        label Do you have any relatives who studied in QFBA - NU ?
+                                                        select.form-select.disable-input.light(aria-label='Default select example')
+                                                            option(selected='') Select option
+                                                            option(value='Yes') Yes
+                                                            option(value='No') No
+                                                    .input
+                                                        label Relationship 
+                                                        select.form-select.disable-input.light(aria-label='Default select example')
+                                                            option(selected='') Select option
+                                                            option(value='brother') Brother 
+                                                            option(value='sister') Sister
+                                                    
                                             .btns-wrapper     
-                                                a(href="start-application-we.html").prev-btn Previous
-                                                a(href="nu-admission-summary-accordion.html").next-btn Next
+                                                a(href="start-application-step6.html").prev-btn Previous
+                                                a(href="start-application-step8.html").next-btn Next (6/8)
 
                                             
                                                 
@@ -240,7 +203,6 @@ html(lang="en")
         //- script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
         script(src='assets/js/header.js')
         script(src='assets/js/stickyHeader.js')
-        script(src="assets/js/upload-document.js") 
         script(type="importmap" defer).
             {
                 "imports": {
@@ -255,6 +217,4 @@ html(lang="en")
         script.
             $(function(){
                 $('[data-bs-toggle="tooltip"]').tooltip();
-               
-
             })

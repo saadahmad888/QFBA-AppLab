@@ -37,6 +37,11 @@
     
         .gallery-img {
           transition: opacity 0.5s ease-in-out;
+          .swiper-slide{
+            img{
+              object-fit: fill !important;
+            }
+          }
         }
     
         .gallery-slider {
@@ -270,3 +275,5 @@
     width: 139.68px;
   }
 }
+
+

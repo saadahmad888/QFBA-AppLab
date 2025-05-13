@@ -3,29 +3,35 @@
     background-repeat: no-repeat;
     background-size: inherit;
     background-position: bottom right;
+    min-height: 575px;
   .ndp-details{
     position: relative;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    overflow: hidden;
+    // overflow: hidden;
+    @include media-breakpoint-down(xxl){
+      gap: 20px;
+    }
     @include media-breakpoint-down(lg){
       flex-direction: column-reverse;
+      gap: 5px;
     }
     @media (max-width: 499px) {
-      gap: 45px;
+      gap: 15px;
     }
     .ndp-content{
+      width: 100%;
       max-width: 752px;
-      @include media-breakpoint-down(xxl){
-        max-width: 680px;
-      }
-      @include media-breakpoint-down(xl){
-        max-width: 500px;
-      }
-      @include media-breakpoint-down(lg){
-        max-width: 100%;
-      }
+      // @include media-breakpoint-down(xxl){
+      //   max-width: 680px;
+      // }
+      // @include media-breakpoint-down(xl){
+      //   max-width: 500px;
+      // }
+      // @include media-breakpoint-down(lg){
+      //   max-width: 100%;
+      // }
       .p{
         line-height: 32px;
         opacity: 90%;
@@ -38,9 +44,12 @@
       max-width: 560px;
       display: flex;
       justify-content: center;
-      // @include media-breakpoint-down(lg){
-      //   max-width: 100%;
-      // }
+      @include media-breakpoint-down(lg){
+        margin: 30px 0;
+      }
+      @media (max-width: 499px) {
+        margin: 30px 0 0 0;
+      }
       .gallery-wrapper {
         position: relative;
         // width: fit-content;
@@ -49,9 +58,80 @@
     
         .gallery-img {
           transition: opacity 0.5s ease-in-out;
+          @include media-breakpoint-down(lg){
+            min-height: 460px;
+          }
+          @media (max-width: 499px) {
+            min-height: auto;
+          }
           .swiper-slide{
             img{
               object-fit: fill !important;
+            }
+          }
+
+          //rotated images
+          .image-container {
+            position: relative;
+            width: 100%;
+            max-width: 300px;
+            min-height: 400px;
+            margin: auto;
+            img {
+              position: absolute;
+              width: 100%;
+              height: 100%;
+              max-width: 352.51px;
+              max-height: 457.49px;
+              inset-inline-start: -65% !important;
+              @include media-breakpoint-down(sm){
+                inset-inline-start: -50% !important;
+              }
+              @media (max-width: 499px) {
+                inset-inline-start: -25% !important;
+                max-width: 220px;
+                max-height: 320px;
+              }
+              transform-origin: center;
+              opacity: 0.9;
+              border-radius: 10px;
+              box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+              &:nth-child(1) {
+                transform: translate(50%, 0) rotate(15deg);
+                top: 0;
+                inset-inline-start: 45%;
+                z-index: 5;
+              }
+              &:nth-child(2) {
+                transform: translate(50%, 0) rotate(2deg);
+                top: 4px;
+                inset-inline-start: 40%;
+                z-index: 4;
+              }
+              &:nth-child(3) {
+                transform: translate(50%, 0) rotate(-10deg);
+                top: 15px;
+                inset-inline-start: 35%;
+                z-index: 3;
+              }
+              &:nth-child(4) {
+                transform: translate(50%, 0) rotate(-20deg);
+                top: 5px;
+                inset-inline-start: 33%;
+                z-index: 2;
+              }
+              &:nth-child(5) {
+                transform: translate(50%, 0) rotate(-28deg);
+                top: 5px;
+                inset-inline-start: 30%;
+                z-index: 1;
+              }
+              &:nth-child(6) {
+                transform: translate(50%, 0) rotate(-37deg);
+                top: 5px;
+                inset-inline-start: 30%;
+                z-index: 0;
+              }
             }
           }
         }
@@ -61,11 +141,12 @@
           display: flex;
           justify-content: center;
           align-items: center;
-          top: 0;
+          top: -20%;
           inset-inline-start: 0;
           width: 100%;
           height: 575px;
           @include media-breakpoint-down(lg){
+            top: 0%;
             height: 420px;
           }
           @media (max-width: 499px) {
@@ -107,7 +188,7 @@
               height: 450px;
             }
             @media (max-width: 499px) {
-              height: 370px;
+              height: 415px;
             }
           }
     

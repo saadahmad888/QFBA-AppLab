@@ -202,8 +202,9 @@
         .target-audience{
             .target-content{
                 display: block;
+                color: $offWhite;
                 .p{
-                    color: $white;
+                    // color: $white;
                     font-size: 15px;
                     font-weight: 300;
                     margin-bottom: 0;

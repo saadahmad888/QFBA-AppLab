@@ -17461,9 +17461,9 @@ ul {
 }
 .ndp-details .ndp-content .target-audience .target-content {
   display: block;
+  color: #F5F5EF;
 }
 .ndp-details .ndp-content .target-audience .target-content .p {
-  color: #fff;
   font-size: 15px;
   font-weight: 300;
   margin-bottom: 0;

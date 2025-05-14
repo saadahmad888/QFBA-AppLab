@@ -92,6 +92,12 @@
                 max-width: 220px;
                 max-height: 320px;
               }
+              html[dir="rtl"] & {
+                  inset-inline-start: 65% !important;
+                  @include media-breakpoint-down(sm){
+                    inset-inline-start: 50% !important;
+                  }
+              } 
               transform-origin: center;
               opacity: 0.9;
               border-radius: 10px;

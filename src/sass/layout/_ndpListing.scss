@@ -3,35 +3,45 @@
     background-repeat: no-repeat;
     background-size: inherit;
     background-position: bottom right;
-    min-height: 575px;
+    min-height: 700px;
   .ndp-details{
     position: relative;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 64px 0;
     // overflow: hidden;
+    @include media-breakpoint-down(xl){
+      padding: 44px 0;
+    }
     @include media-breakpoint-down(xxl){
       gap: 20px;
     }
     @include media-breakpoint-down(lg){
       flex-direction: column-reverse;
       gap: 5px;
+      padding: 32px 0;
     }
     @media (max-width: 499px) {
-      gap: 15px;
+      gap: 10px;
+      padding: 16px 0;
     }
     .ndp-content{
       width: 100%;
       max-width: 752px;
+      padding-top: 20px;
       // @include media-breakpoint-down(xxl){
       //   max-width: 680px;
       // }
       // @include media-breakpoint-down(xl){
       //   max-width: 500px;
       // }
-      // @include media-breakpoint-down(lg){
-      //   max-width: 100%;
-      // }
+      @include media-breakpoint-down(lg){
+        padding-top: 64px;
+      }
+      @include media-breakpoint-down(sm){
+        padding-top: 0;
+      }
       .p{
         line-height: 32px;
         opacity: 90%;
@@ -81,16 +91,18 @@
               position: absolute;
               width: 100%;
               height: 100%;
-              max-width: 352.51px;
-              max-height: 457.49px;
+              min-width: 352.51px;
+              min-height: 457.49px;
               inset-inline-start: -65% !important;
               @include media-breakpoint-down(sm){
                 inset-inline-start: -50% !important;
+                min-width: 220px;
+                min-height: 320px;
               }
               @media (max-width: 499px) {
                 inset-inline-start: -25% !important;
-                max-width: 220px;
-                max-height: 320px;
+                width: 190px;
+                height: 290px;
               }
               html[dir="rtl"] & {
                   inset-inline-start: 65% !important;
@@ -103,40 +115,68 @@
               border-radius: 10px;
               box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
               &:nth-child(1) {
-                transform: translate(50%, 0) rotate(15deg);
+                transform: translate(50%, 0) rotate(12deg);
                 top: 0;
                 inset-inline-start: 45%;
                 z-index: 5;
+                opacity: 90%;
               }
               &:nth-child(2) {
                 transform: translate(50%, 0) rotate(2deg);
                 top: 4px;
                 inset-inline-start: 40%;
                 z-index: 4;
+                opacity: 60%;
               }
               &:nth-child(3) {
-                transform: translate(50%, 0) rotate(-10deg);
+                transform: translate(50%, 0) rotate(-8deg);
                 top: 15px;
                 inset-inline-start: 35%;
                 z-index: 3;
+                opacity: 50%;
               }
               &:nth-child(4) {
-                transform: translate(50%, 0) rotate(-20deg);
+                transform: translate(50%, 0) rotate(-18deg);
                 top: 5px;
                 inset-inline-start: 33%;
                 z-index: 2;
+                opacity: 45%;
               }
               &:nth-child(5) {
                 transform: translate(50%, 0) rotate(-28deg);
                 top: 5px;
                 inset-inline-start: 30%;
                 z-index: 1;
+                opacity: 40%;
               }
               &:nth-child(6) {
                 transform: translate(50%, 0) rotate(-37deg);
                 top: 5px;
                 inset-inline-start: 30%;
                 z-index: 0;
+                opacity: 35%;
+              }
+            }
+            .orange-cirlce{
+              position: absolute;
+              width: 48px;
+              height: 48px;
+              border-radius: 50%;
+              background: linear-gradient(0deg, #F26522, #F26522),
+              linear-gradient(0deg, #F26522, #F26522),
+              linear-gradient(0deg, #F26522, #F26522),
+              linear-gradient(0deg, #F9783B, #F9783B);
+              z-index: 6;
+              top: 45%;
+              inset-inline-end: -20%;
+              @include media-breakpoint-down(sm){
+                inset-inline-end: -8%;
+                width: 38px;
+                height: 38px;
+              }
+              @media (max-width: 499px) {
+                inset-inline-end: 7%;
+                top: 34%;
               }
             }
           }
@@ -160,7 +200,7 @@
           }
           opacity: 0;
           visibility: hidden;
-          transition: opacity 0.5s ease-in-out, visibility 0.5s;
+          transition: opacity 0.7s ease-in-out, visibility 0.7s;
           overflow: hidden;
     
           .slide {

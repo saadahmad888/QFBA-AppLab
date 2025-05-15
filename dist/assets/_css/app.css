@@ -16868,13 +16868,19 @@ ul {
   background-repeat: no-repeat;
   background-size: inherit;
   background-position: bottom right;
-  min-height: 575px;
+  min-height: 700px;
 }
 .ndp-listing .ndp-details {
   position: relative;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 64px 0;
+}
+@media (max-width: 1199.98px) {
+  .ndp-listing .ndp-details {
+    padding: 44px 0;
+  }
 }
 @media (max-width: 1399.98px) {
   .ndp-listing .ndp-details {
@@ -16885,16 +16891,29 @@ ul {
   .ndp-listing .ndp-details {
     flex-direction: column-reverse;
     gap: 5px;
+    padding: 32px 0;
   }
 }
 @media (max-width: 499px) {
   .ndp-listing .ndp-details {
-    gap: 15px;
+    gap: 10px;
+    padding: 16px 0;
   }
 }
 .ndp-listing .ndp-details .ndp-content {
   width: 100%;
   max-width: 752px;
+  padding-top: 20px;
+}
+@media (max-width: 991.98px) {
+  .ndp-listing .ndp-details .ndp-content {
+    padding-top: 64px;
+  }
+}
+@media (max-width: 575.98px) {
+  .ndp-listing .ndp-details .ndp-content {
+    padding-top: 0;
+  }
 }
 .ndp-listing .ndp-details .ndp-content .p {
   line-height: 32px;
@@ -16950,8 +16969,8 @@ ul {
   position: absolute;
   width: 100%;
   height: 100%;
-  max-width: 352.51px;
-  max-height: 457.49px;
+  min-width: 352.51px;
+  min-height: 457.49px;
   inset-inline-start: -65% !important;
   transform-origin: center;
   opacity: 0.9;
@@ -16961,13 +16980,15 @@ ul {
 @media (max-width: 575.98px) {
   .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-img .image-container img {
     inset-inline-start: -50% !important;
+    min-width: 220px;
+    min-height: 320px;
   }
 }
 @media (max-width: 499px) {
   .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-img .image-container img {
     inset-inline-start: -25% !important;
-    max-width: 220px;
-    max-height: 320px;
+    width: 190px;
+    height: 290px;
   }
 }
 html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-img .image-container img {
@@ -16979,40 +17000,69 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   }
 }
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-img .image-container img:nth-child(1) {
-  transform: translate(50%, 0) rotate(15deg);
+  transform: translate(50%, 0) rotate(12deg);
   top: 0;
   inset-inline-start: 45%;
   z-index: 5;
+  opacity: 90%;
 }
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-img .image-container img:nth-child(2) {
   transform: translate(50%, 0) rotate(2deg);
   top: 4px;
   inset-inline-start: 40%;
   z-index: 4;
+  opacity: 60%;
 }
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-img .image-container img:nth-child(3) {
-  transform: translate(50%, 0) rotate(-10deg);
+  transform: translate(50%, 0) rotate(-8deg);
   top: 15px;
   inset-inline-start: 35%;
   z-index: 3;
+  opacity: 50%;
 }
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-img .image-container img:nth-child(4) {
-  transform: translate(50%, 0) rotate(-20deg);
+  transform: translate(50%, 0) rotate(-18deg);
   top: 5px;
   inset-inline-start: 33%;
   z-index: 2;
+  opacity: 45%;
 }
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-img .image-container img:nth-child(5) {
   transform: translate(50%, 0) rotate(-28deg);
   top: 5px;
   inset-inline-start: 30%;
   z-index: 1;
+  opacity: 40%;
 }
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-img .image-container img:nth-child(6) {
   transform: translate(50%, 0) rotate(-37deg);
   top: 5px;
   inset-inline-start: 30%;
   z-index: 0;
+  opacity: 35%;
+}
+.ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-img .image-container .orange-cirlce {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(0deg, #F26522, #F26522), linear-gradient(0deg, #F26522, #F26522), linear-gradient(0deg, #F26522, #F26522), linear-gradient(0deg, #F9783B, #F9783B);
+  z-index: 6;
+  top: 45%;
+  inset-inline-end: -20%;
+}
+@media (max-width: 575.98px) {
+  .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-img .image-container .orange-cirlce {
+    inset-inline-end: -8%;
+    width: 38px;
+    height: 38px;
+  }
+}
+@media (max-width: 499px) {
+  .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-img .image-container .orange-cirlce {
+    inset-inline-end: 7%;
+    top: 34%;
+  }
 }
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-slider {
   position: absolute;
@@ -17025,7 +17075,7 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   height: 575px;
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.5s ease-in-out, visibility 0.5s;
+  transition: opacity 0.7s ease-in-out, visibility 0.7s;
   overflow: hidden;
 }
 @media (max-width: 991.98px) {
@@ -26738,6 +26788,7 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
 @media (max-width: 768px) {
   .programCard .program-logo {
     text-align: center;
+    margin: auto;
     padding: 16px 16px 0 16px;
   }
 }
@@ -26757,7 +26808,7 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
 .programCard .program-details h3, .programCard .program-details .h3 {
   font-size: 24px;
   font-weight: 600;
-  margin-bottom: 16px;
+  margin-bottom: 5px;
 }
 @media (max-width: 992px) {
   .programCard .program-details h3, .programCard .program-details .h3 {
@@ -26770,6 +26821,12 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
   opacity: 90%;
   font-weight: 300;
   color: #76787C;
+}
+.programCard .program-details .card-description {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 .programCard .pg-gallery {
   display: flex;
@@ -26805,7 +26862,7 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
 }
 .programCard .pg-gallery .view-all {
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
   flex-direction: column;
   width: 99px;
@@ -26815,10 +26872,12 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
   background-color: #EFEFEF;
   font-size: 14px;
   font-weight: 500;
+  padding: 32px 25px;
 }
 @media (max-width: 768px) {
   .programCard .pg-gallery .view-all {
     height: 74px;
+    justify-content: center;
   }
 }
 

@@ -17486,6 +17486,9 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
     padding: 0 0 64px 0;
   }
 }
+.ndp-details .ndp-content .ndp-content__details .tab-content .structure {
+  padding-top: 0;
+}
 .ndp-details .ndp-content .ndp-content__details .tab-content .structure .structure-heading {
   margin-bottom: 32px;
 }
@@ -17586,6 +17589,12 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
     width: 100%;
   }
 }
+.ndp-details .ndp-content .eligibility .accordion .accordion-details .accordion-header {
+  background-color: rgba(35, 64, 142, 0.0784313725);
+}
+.ndp-details .ndp-content .eligibility .accordion .accordion-details .accordion-header h6, .ndp-details .ndp-content .eligibility .accordion .accordion-details .accordion-header .h6 {
+  padding: 16px;
+}
 .ndp-details .ndp-content .eligibility .accordion .accordion-img {
   width: 576px;
   border-radius: 10.8px;
@@ -17656,11 +17665,11 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   }
 }
 .ndp-details .ndp-content .main-partner {
-  padding: 32px 0 16px 0;
+  padding: 32px;
 }
 @media (max-width: 767.98px) {
   .ndp-details .ndp-content .main-partner {
-    padding: 16px 0 16px 0;
+    padding: 16px;
   }
 }
 .ndp-details .ndp-content .main-partner .logos-wrapper {
@@ -17727,14 +17736,8 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   }
 }
 .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.gallery-img {
-  padding-top: 32px;
   max-width: calc(25% - 16px);
   flex: 1 1 calc(25% - 16px);
-}
-@media (max-width: 991.98px) {
-  .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.gallery-img {
-    padding-top: 16px;
-  }
 }
 .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.gallery-img img {
   border-radius: 8px;
@@ -17754,11 +17757,19 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
     flex: 1 1 100%;
   }
 }
-.ndp-details .ndp-content .main-partner .gallery-heading {
-  margin-bottom: 16px;
+.ndp-details .ndp-content .gallery-imges {
+  background-color: rgba(250, 250, 252, 0.6980392157);
+  border-radius: 20px;
+  margin-top: 64px;
 }
-.ndp-details .ndp-content .main-partner .gallery-images {
-  padding: 96px 0 194px 0;
+@media (max-width: 991.98px) {
+  .ndp-details .ndp-content .gallery-imges {
+    margin-top: 32px;
+  }
+}
+.ndp-details .ndp-content .gallery-imges .logos-wrapper {
+  row-gap: 16px;
+  padding-top: 32px;
 }
 
 [dir=rtl] .ndp-details .open-calendar-details .professional-banker .organizer__logo .logo__img .register-badge::before {
@@ -17795,12 +17806,7 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   }
 }
 .extendable__calendar .calendar-heading {
-  margin-bottom: 32px;
-}
-@media (max-width: 991.98px) {
-  .extendable__calendar .calendar-heading {
-    margin-bottom: 22px;
-  }
+  margin-bottom: 22px;
 }
 @media (max-width: 575.98px) {
   .extendable__calendar .calendar-heading {
@@ -18359,6 +18365,10 @@ table tbody td.not-available::after {
   color: #76787C;
   opacity: 65%;
 }
+.form-step .input-wrapper input:hover, .form-step .input-wrapper select:hover {
+  background-color: #F9FAFA;
+  border: 1px solid rgba(1, 27, 112, 0.1);
+}
 .form-step .input-wrapper select {
   font-size: 14px;
   font-weight: 500;
@@ -18526,6 +18536,53 @@ table tbody td.not-available::after {
 }
 .custom-select2 .input-select2 .select2-arrow {
   width: 100%;
+}
+
+.success-modal .modal-dialog.modal-lg {
+  width: 100%;
+  width: 488px;
+  height: 222px;
+  border-radius: 12px;
+  background-color: #fff;
+  border: 4px solid #D4DBF2;
+  padding: 16px;
+}
+.success-modal .modal-dialog.modal-lg .modal-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+  border: none;
+}
+.success-modal .modal-dialog.modal-lg .success-content .heading {
+  font-weight: 600;
+  color: #011B70;
+}
+.success-modal svg {
+  display: block;
+  height: 175px;
+  width: 175px;
+  color: #39BB9D;
+}
+.success-modal .circle {
+  stroke-dasharray: 76;
+  stroke-dashoffset: 76;
+  animation: draw 1s forwards;
+}
+.success-modal .tick {
+  stroke-dasharray: 18;
+  stroke-dashoffset: 18;
+  animation: draw 1s forwards 1s;
+}
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.select2-container--open .select2-dropdown {
+  inset-inline-start: -16px;
+  top: 15px;
 }
 
 .cp-content .cp-details p {

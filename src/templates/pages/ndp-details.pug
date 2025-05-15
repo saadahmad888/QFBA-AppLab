@@ -715,9 +715,21 @@ html(lang="en")
 
                                                 .d-flex.align-items-center
                                                     button.secondary-outline-btn.prev-btn(type="button") Back
-                                                    button.secondary-btn.next-btn(type="button") 
+                                                    button.secondary-btn.next-btn(type="button" data-bs-toggle='modal' data-bs-target="#successModal") 
                                                         |Submit 
                                                         img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                // Success Modal
+                .modal.fade.success-modal(id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true")
+                    .modal-dialog.modal-lg
+                        .modal-content
+                            .success-icon 
+                                svg(viewbox='0 0 26 26' xmlns='http://www.w3.org/2000/svg')
+                                    g(stroke='currentColor' stroke-width='2' fill='none' fill-rule='evenodd' stroke-linecap='round' stroke-linejoin='round')
+                                        path.circle(d='M13 1C6.372583 1 1 6.372583 1 13s5.372583 12 12 12 12-5.372583 12-12S19.627417 1 13 1z')
+                                        path.tick(d='M6.5 13.5L10 17 l8.808621-8.308621')
+                            .success-content 
+                                p.p.heading Succesfully completed
+                                p.p Normal distribution of letters, as opposed to using 'Content here, content here',
 
         
         include ../partials/_footer

@@ -30,6 +30,7 @@
                     max-width: 864px;
                     width: 62%;
                     @include media-breakpoint-down(lg){
+                        width: 100%;
                         margin-top: 12px;
                     }
                     .content-details{
@@ -318,11 +319,13 @@
                 border-radius: 12px;
                 .qcb-logo{
                     &.sponsor{
+                        max-width: 192px;
+                        max-height: 99px;
+                        overflow: hidden;
+                        border-radius: 12.96px;
                         img{
-                            border-radius: 12.96px;
-                            width: 192px;
-                            height: 99px;
-                            object-fit: cover;
+                            min-width: 192px;
+                            min-height: 99px;
                         }
                         max-width: calc(100% / 6 - 16px); 
                         flex: 1 1 calc(16.66% - 16px);
@@ -331,8 +334,8 @@
                             flex: 1 1 calc(33.33% - 16px);
                         }
                         @include media-breakpoint-down(sm){
-                            max-width: calc(100% / 2 - 16px);
-                            flex: 1 1 calc(50% - 16px);
+                            max-width: calc(100%);
+                            flex: 1 1 100%;
                         }
                     }
                 }
@@ -365,27 +368,42 @@
                         flex: 1 1 calc(50% - 16px);
                     }
                     &.mp{
+                        max-width: 249.6px;
+                        max-height: 115px;
+                        overflow: hidden;
+                        border-radius: 16px;
+                        @include media-breakpoint-down(sm){
+                            max-width: calc(100%);
+                            flex: 1 1 100%;
+                        }
                         img{
-                            border-radius: 16px;
-                            width: 249.6px;
-                            height: 115px;
-                            object-fit: cover;
+                            min-width: 249.6px;
+                            min-height: 115px;
                         }
                     }
                     &.sp{
+                        max-width: 249.6px;
+                        max-height: 92px;
+                        overflow: hidden;
+                        border-radius: 6px;
+                        @include media-breakpoint-down(sm){
+                            max-width: calc(100%);
+                            flex: 1 1 100%;
+                        }
                         img{
-                            border-radius: 6px;
-                            width: 249.6px;
-                            height: 92px;
-                            object-fit: cover;
+                            min-width: 249.6px;
+                            min-height: 92px;
                         }
                     }
                     &.np{
+                        max-width: 405.33px;
+                        max-height: 142px;
+                        overflow: hidden;
+                        border-radius: 16px;
                         img{
-                            border-radius: 16px;
-                            width: 407px;
-                            height: 144px;
-                            object-fit: cover;
+                            min-width: 405.33px;
+                            min-height: 142px;
+                            // object-fit: cover;
                         }
                         max-width: calc(100% / 3 - 16px);
                         flex: 1 1 calc(33.33% - 16px);
@@ -403,11 +421,13 @@
                         // @include media-breakpoint-down(lg){
                         //     padding-top: 16px;
                         // }
+                        max-width: 332px;
+                        max-height: 206px;
+                        overflow: hidden;
+                        border-radius: 8px;
                         img{
-                            border-radius: 8px;
-                            width: 332px;
-                            height: 206px;
-                            object-fit: cover;
+                            min-width: 332px;
+                            min-height: 206px;
                         }
                         max-width: calc(100% / 4 - 16px); 
                         flex: 1 1 calc(25% - 16px);
@@ -568,6 +588,7 @@
             text-align: center;
             color: $gray;
             padding: 10px;
+            font-weight: 500;
             @include media-breakpoint-down(sm){
                 padding: 5px;
             }
@@ -575,8 +596,8 @@
         td {
             text-align: center;
             color: #333333;
-            padding: 10px;
-            border-radius: 10px;
+            padding: 8px;
+            border-radius: 4px;
             width: 80px;
             height: 39.6px;
             @include media-breakpoint-down(sm){
@@ -593,17 +614,18 @@
         grid-template-columns: repeat(4, 1fr);
         gap: 10px;
         margin-top: 20px;
-        @include media-breakpoint-down(xl){
+        @media (max-width: 1440px){
             grid-template-columns: repeat(3, 1fr);
+            align-items: center;
         }
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(xl){
             grid-template-columns: repeat(2, 1fr);
         }
         @include media-breakpoint-down(md){
             grid-template-columns: repeat(1, 1fr);
         }
         .month {
-            width: 330px;
+            width: 337.5px;
             height: 367px;
             padding: 15px;
             text-align: center;
@@ -643,7 +665,6 @@
         text-align: center;
         cursor: pointer;
         border-radius: 24px;
-        font-weight: bold;
         @include media-breakpoint-down(xxl){
             width: 290px;
             height: 75px;
@@ -1021,8 +1042,8 @@ table{
             justify-content: space-between;
             background-color: #f6f6f7;
             border-radius: 10px;
-            border-top: 1px dashed rgba(118, 120, 124, 0.08);
-            border-bottom: 1px dashed rgba(118, 120, 124, 0.08);
+            border-top: 1px dashed #00000040;
+            border-bottom: 1px dashed #00000040;
             min-height: 100.59px;
             padding: 32px;
             @include media-breakpoint-down(md){
@@ -1176,12 +1197,18 @@ table{
   .success-modal{
     .modal-dialog.modal-lg{
         width: 100%;
-        width: 488px;
+        max-width: 488px;
         height: 222px;
         border-radius: 12px;
         background-color: $white;
         border: 4px solid #D4DBF2;
         padding: 16px;
+        @include media-breakpoint-down(sm){
+            max-width: 420px;
+        }
+        @media (max-width: 440px){
+            max-width: 355px;
+        }
         .modal-content{
             display: flex;
             flex-direction: row;
@@ -1202,6 +1229,14 @@ table{
     height: 175px;
     width: 175px;
     color: #39BB9D;
+    @include media-breakpoint-down(sm){
+        height: 155px;
+        width: 155px;
+    }
+    @media (max-width: 440px){
+        height: 125px;
+        width: 125px;
+    }
     }
 
     .circle {

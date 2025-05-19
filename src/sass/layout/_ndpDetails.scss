@@ -53,11 +53,12 @@
             .organizer__logo{
                 background-color: $white;
                 max-width: 424px;
+                max-height: 311px;
                 border-radius: 8px;
                 display: flex;
                 justify-content: center;
                 align-items: center;
-                padding: 32px;
+                padding: 32px 32px 29px 32px;
                 @include media-breakpoint-down(lg){
                     margin: 0 auto;
 
@@ -207,9 +208,13 @@
             }
         }
         .target-audience{
+            .h2{
+                    margin-bottom: 0;
+                }
             .target-content{
                 display: block;
                 color: $offWhite !important;
+                margin-top: 22px;
                 .p{
                     // color: $white;
                     font-size: 15px;
@@ -233,13 +238,15 @@
                     .audience-details {
                         background-color: $secondary;
                         border-radius: 6px;
-                        padding: 20px;
-                        width: 338px;
+                        padding: 10px 20px;
+                        width: 100%;
+                        max-width: 338px;
                         @include media-breakpoint-down(lg){
                             max-width: 411px;
                         }
                         &.lg{
-                            width: 684px;
+                            width: 100%;
+                            max-width: 684px;
                             @include media-breakpoint-down(lg){
                                 max-width: 711px;
                             }
@@ -887,7 +894,7 @@ table{
         font-size: 18px;
         font-weight: 500;
         color: $dark;
-        margin-bottom: 32px;
+        margin-bottom: 20px;
         @include media-breakpoint-down(lg){
             font-size: 16px;
             margin-bottom: 16px;
@@ -897,6 +904,8 @@ table{
         }
     }
     .p{
+        font-weight: 500;
+        color: $gray;
         margin-bottom: 64px;
         @include media-breakpoint-down(lg){
             margin-bottom: 32px;
@@ -974,6 +983,9 @@ table{
         padding: 16px;
     }
   }
+  #pills-apply{
+    border-radius: 12px;
+  }
   .form-control:focus, .form-select:focus{
     outline: none;
     box-shadow: none;
@@ -999,9 +1011,9 @@ table{
         }
         input, select{
             height: 56px;
-            background-color: #f6f6f7;
+            background-color: #BBBEC412;
             border-radius: 10px;
-            border: 1px solid rgba(118, 120, 124, 0.08);
+            border: 1px solid #76787C14;
             &::placeholder{
                 font-size: 14px;
                 font-weight: 500;
@@ -1180,7 +1192,7 @@ table{
         background-color: #f6f6f7;
         border-radius: 10px;
         border: 1px solid rgba(118, 120, 124, 0.08);
-        padding: 16px;
+        padding: 0;
         &::placeholder{
             font-size: 14px;
             font-weight: 500;
@@ -1189,6 +1201,15 @@ table{
         }
         .select2-arrow{
             width: 100%;
+        }
+        .arrow-icon{
+            position: absolute;
+            inset-inline-end: 15px;
+        }
+        .select2-container .select2-search--inline .select2-search__field{
+            font-size: 85%;
+            margin-top: 8px;
+            margin-inline-start: 12px;
         }
       }
   }
@@ -1273,6 +1294,13 @@ table{
 //     }
 //   }
   .select2-container--open .select2-dropdown{
-    inset-inline-start: -16px;
-    top: 15px;
+    inset-inline-start: 0;
+    top: 16px;
+    box-shadow: 0px 4px 14px 0px #0000001A;
+    border: 1px solid #BBBEC44D;
+  }
+  .select2-container--default .select2-results__option{
+    font-size: 14px;
+    font-weight: 400;
+    border-bottom: 1px solid #BBBEC44D;
   }

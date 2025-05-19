@@ -16944,7 +16944,7 @@ ul {
   max-width: 555px;
 }
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-img {
-  transition: opacity 0.5s ease-in-out;
+  transition: opacity 0.9s ease-in-out;
 }
 @media (max-width: 991.98px) {
   .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-img {
@@ -17076,7 +17076,7 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   height: 575px;
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.7s ease-in-out, visibility 0.7s;
+  transition: opacity 0.9s ease-in-out, visibility 0.9s;
   overflow: hidden;
 }
 @media (max-width: 991.98px) {
@@ -17223,12 +17223,14 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
 }
 
 .register-badge {
+  background-image: url("../../assets/images/green-badge.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
   position: absolute;
   top: -20px;
   inset-inline-end: -31px;
   display: inline-flex;
   align-items: center;
-  background-color: #109E4C;
   color: white;
   width: 218px;
   height: 40px;
@@ -17245,31 +17247,10 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   width: 137.68px;
   height: 24px;
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
   font-size: 14px;
   font-weight: 500;
-}
-.register-badge:before, .register-badge:after {
-  content: "";
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 20px;
-  height: 40px;
-  background-color: #fff;
-  clip-path: polygon(0% 0%, 100% 50%, 0% 100%);
-}
-.register-badge:before {
-  inset-inline-start: -1px;
-}
-.register-badge:after {
-  inset-inline-end: -1px;
-  transform: translateY(-50%) rotate(180deg);
-}
-.register-badge .icon {
-  margin-inline-end: 7px;
-  font-size: 18px;
 }
 
 [dir=rtl] .register-badge {
@@ -17351,11 +17332,12 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
 .ndp-details .open-calendar-details .professional-banker .organizer__logo {
   background-color: #fff;
   max-width: 424px;
+  max-height: 311px;
   border-radius: 8px;
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 32px;
+  padding: 32px 32px 29px 32px;
 }
 @media (max-width: 991.98px) {
   .ndp-details .open-calendar-details .professional-banker .organizer__logo {
@@ -17525,9 +17507,13 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
     font-size: 16px;
   }
 }
+.ndp-details .ndp-content .target-audience .h2 {
+  margin-bottom: 0;
+}
 .ndp-details .ndp-content .target-audience .target-content {
   display: block;
   color: #F5F5EF !important;
+  margin-top: 22px;
 }
 .ndp-details .ndp-content .target-audience .target-content .p {
   font-size: 15px;
@@ -17556,8 +17542,9 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
 .ndp-details .ndp-content .target-audience .target-content .audience-details-wrapper .audience-details {
   background-color: #23408E;
   border-radius: 6px;
-  padding: 20px;
-  width: 338px;
+  padding: 10px 20px;
+  width: 100%;
+  max-width: 338px;
 }
 @media (max-width: 991.98px) {
   .ndp-details .ndp-content .target-audience .target-content .audience-details-wrapper .audience-details {
@@ -17565,7 +17552,8 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   }
 }
 .ndp-details .ndp-content .target-audience .target-content .audience-details-wrapper .audience-details.lg {
-  width: 684px;
+  width: 100%;
+  max-width: 684px;
 }
 @media (max-width: 991.98px) {
   .ndp-details .ndp-content .target-audience .target-content .audience-details-wrapper .audience-details.lg {
@@ -18264,7 +18252,7 @@ table tbody td.not-available::after {
   font-size: 18px;
   font-weight: 500;
   color: #091126;
-  margin-bottom: 32px;
+  margin-bottom: 20px;
 }
 @media (max-width: 991.98px) {
   .form-info .h6 {
@@ -18278,6 +18266,8 @@ table tbody td.not-available::after {
   }
 }
 .form-info .p {
+  font-weight: 500;
+  color: #76787C;
   margin-bottom: 64px;
 }
 @media (max-width: 991.98px) {
@@ -18360,6 +18350,10 @@ table tbody td.not-available::after {
   }
 }
 
+#pills-apply {
+  border-radius: 12px;
+}
+
 .form-control:focus, .form-select:focus {
   outline: none;
   box-shadow: none;
@@ -18390,9 +18384,9 @@ table tbody td.not-available::after {
 }
 .form-step .input-wrapper input, .form-step .input-wrapper select {
   height: 56px;
-  background-color: #f6f6f7;
+  background-color: rgba(187, 190, 196, 0.0705882353);
   border-radius: 10px;
-  border: 1px solid rgba(118, 120, 124, 0.08);
+  border: 1px solid rgba(118, 120, 124, 0.0784313725);
 }
 .form-step .input-wrapper input::placeholder, .form-step .input-wrapper select::placeholder {
   font-size: 14px;
@@ -18561,7 +18555,7 @@ table tbody td.not-available::after {
   background-color: #f6f6f7;
   border-radius: 10px;
   border: 1px solid rgba(118, 120, 124, 0.08);
-  padding: 16px;
+  padding: 0;
 }
 .custom-select2 .input-select2::placeholder {
   font-size: 14px;
@@ -18571,6 +18565,15 @@ table tbody td.not-available::after {
 }
 .custom-select2 .input-select2 .select2-arrow {
   width: 100%;
+}
+.custom-select2 .input-select2 .arrow-icon {
+  position: absolute;
+  inset-inline-end: 15px;
+}
+.custom-select2 .input-select2 .select2-container .select2-search--inline .select2-search__field {
+  font-size: 85%;
+  margin-top: 8px;
+  margin-inline-start: 12px;
 }
 
 .success-modal .modal-dialog.modal-lg {
@@ -18638,8 +18641,16 @@ table tbody td.not-available::after {
 }
 
 .select2-container--open .select2-dropdown {
-  inset-inline-start: -16px;
-  top: 15px;
+  inset-inline-start: 0;
+  top: 16px;
+  box-shadow: 0px 4px 14px 0px rgba(0, 0, 0, 0.1019607843);
+  border: 1px solid rgba(187, 190, 196, 0.3019607843);
+}
+
+.select2-container--default .select2-results__option {
+  font-size: 14px;
+  font-weight: 400;
+  border-bottom: 1px solid rgba(187, 190, 196, 0.3019607843);
 }
 
 .cp-content .cp-details p {
@@ -26945,7 +26956,7 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
 .programCard .pg-gallery {
   display: flex;
   column-gap: 7.65px;
-  margin: 24px 0;
+  margin: 20.5px 0;
 }
 .programCard .pg-gallery .pg-item img {
   width: 142px;

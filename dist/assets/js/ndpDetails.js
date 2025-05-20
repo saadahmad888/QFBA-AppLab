@@ -260,12 +260,15 @@ document.addEventListener("DOMContentLoaded", function () {
     let currentStep = 0;
 
     function updateForm() {
+       
         steps.forEach((step, index) => {
             step.classList.toggle("active", index === currentStep);
+           
         });
 
         stepIndicators.forEach((indicator, index) => {
             indicator.classList.toggle("active", index <= currentStep);
+            
         });
 
         progressLines.forEach((line, index) => {
@@ -278,6 +281,20 @@ document.addEventListener("DOMContentLoaded", function () {
             if (currentStep < steps.length - 1) {
                 currentStep++;
                 updateForm();
+                if(currentStep == 1){
+                    console.log($('.progress-content span').eq(0).text("✓"));
+                    console.log($('.progress-content span').eq(0).css("transform","rotate(13deg)"));
+                    
+                }else if(currentStep == 2){
+                    console.log($('.progress-content span').eq(0).text("✓"));
+                    console.log($('.progress-content span').eq(1).text("✓"));
+                    console.log($('.progress-content span').eq(0).css("transform","rotate(13deg)"));
+                    console.log($('.progress-content span').eq(1).css("transform","rotate(13deg)"));
+                }else{
+
+                    console.log(currentStep);
+                }
+                
             }
         });
     });

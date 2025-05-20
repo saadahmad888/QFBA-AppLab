@@ -56,8 +56,9 @@ html(lang="en")
                                 .banker-details 
                                     h2.h2.fs-white 
                                         |Professional Banker Certificate by Chartered Banker Institute
-                                    p.p.fs--light-white 
-                                        | The Diploma in International Financial Reporting Standards (DipIFR) enhances your understanding of IFRS, focusing on core concepts and principles for effective global application. It builds on your existing technical expertise and practical experience from country-specific accounting qualifications. By combining theory with practice, DipIFR provides a comprehensive grasp of IFRS, making it essential for professionals navigating international financial reporting.             
+                                    .para-content
+                                        p.p.fs--light-white 
+                                            | The Diploma in International Financial Reporting Standards (DipIFR) enhances your understanding of IFRS, focusing on core concepts and principles for effective global application. It builds on your existing technical expertise and practical experience from country-specific accounting qualifications. By combining theory with practice, DipIFR provides a comprehensive grasp of IFRS, making it essential for professionals navigating international financial reporting.             
                                     .content-details 
                                         span
                                             a(href="#").secondary-btn
@@ -105,6 +106,8 @@ html(lang="en")
                                                     img.img-fluid(src="assets/images/objective.svg", alt="objective")
                                                 h2.h2.fs-secondary.mb-0 Program Benefits
                                             .objective-content
+                                                p.p.fs--gray.mt-2.mb-0 
+                                                    |After completing this course 
                                                 ul.mt-4 
                                                     li.d-flex 
                                                         .heading-icon
@@ -271,7 +274,9 @@ html(lang="en")
                                                 h2.h2.fs-white
                                                         |Target Audience
                                             .target-content.mb-2 
-                                                .audience-details-wrapper
+                                                p.p 
+                                                    |Add the discription here for application requirements
+                                                .audience-details-wrapper.mt-2
                                                     .audience-details 
                                                         p.p For Qataris and/or Born to a Qatari Mother
                                                     .audience-details  
@@ -294,6 +299,8 @@ html(lang="en")
                                                         .accordion-header.d-flex.justify-content-between.align-items-center
                                                             h6.mb-0 Application Requirements
                                                         ul#course-list.accordion-content
+                                                            p.p.mt-2 
+                                                            |Add the discription here for application requirements
                                                             // Default 9 items
                                                             li.default-item 1. Copies of your academic qualifications
                                                             li.default-item 2. Copies of any professional certifications (if available)
@@ -709,9 +716,21 @@ html(lang="en")
 
                                                 .d-flex.align-items-center
                                                     button.secondary-outline-btn.prev-btn(type="button") Back
-                                                    button.secondary-btn.next-btn(type="button") 
+                                                    button.secondary-btn.next-btn(type="button" data-bs-toggle='modal' data-bs-target="#successModal") 
                                                         |Submit 
                                                         img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                // Success Modal
+                .modal.fade.success-modal(id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true")
+                    .modal-dialog.modal-lg
+                        .modal-content
+                            .success-icon 
+                                svg(viewbox='0 0 26 26' xmlns='http://www.w3.org/2000/svg')
+                                    g(stroke='currentColor' stroke-width='2' fill='none' fill-rule='evenodd' stroke-linecap='round' stroke-linejoin='round')
+                                        path.circle(d='M13 1C6.372583 1 1 6.372583 1 13s5.372583 12 12 12 12-5.372583 12-12S19.627417 1 13 1z')
+                                        path.tick(d='M6.5 13.5L10 17 l8.808621-8.308621')
+                            .success-content 
+                                p.p.heading Succesfully completed
+                                p.p Normal distribution of letters, as opposed to using 'Content here, content here',
 
         
         include ../partials/_footer

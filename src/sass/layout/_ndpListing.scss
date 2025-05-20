@@ -1,26 +1,46 @@
 .ndp-listing{
+    background-image: url("../../assets/images/counting-bg.png");
+    background-repeat: no-repeat;
+    background-size: inherit;
+    background-position: bottom right;
+    min-height: 700px;
   .ndp-details{
     position: relative;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    overflow: hidden;
+    padding: 64px 0;
+    // overflow: hidden;
+    @include media-breakpoint-down(xl){
+      padding: 44px 0;
+    }
+    @include media-breakpoint-down(xxl){
+      gap: 20px;
+    }
     @include media-breakpoint-down(lg){
       flex-direction: column-reverse;
+      gap: 5px;
+      padding: 32px 0;
     }
     @media (max-width: 499px) {
-      gap: 45px;
+      gap: 10px;
+      padding: 16px 0;
     }
     .ndp-content{
+      width: 100%;
       max-width: 752px;
-      @include media-breakpoint-down(xxl){
-        max-width: 680px;
-      }
-      @include media-breakpoint-down(xl){
-        max-width: 500px;
-      }
+      padding-top: 20px;
+      // @include media-breakpoint-down(xxl){
+      //   max-width: 680px;
+      // }
+      // @include media-breakpoint-down(xl){
+      //   max-width: 500px;
+      // }
       @include media-breakpoint-down(lg){
-        max-width: 100%;
+        padding-top: 64px;
+      }
+      @include media-breakpoint-down(sm){
+        padding-top: 0;
       }
       .p{
         line-height: 32px;
@@ -34,9 +54,12 @@
       max-width: 560px;
       display: flex;
       justify-content: center;
-      // @include media-breakpoint-down(lg){
-      //   max-width: 100%;
-      // }
+      @include media-breakpoint-down(lg){
+        margin: 30px 0;
+      }
+      @media (max-width: 499px) {
+        margin: 30px 0 0 0;
+      }
       .gallery-wrapper {
         position: relative;
         // width: fit-content;
@@ -44,10 +67,117 @@
         max-width: 555px;
     
         .gallery-img {
-          transition: opacity 0.5s ease-in-out;
+          transition: opacity 0.9s ease-in-out;
+          @include media-breakpoint-down(lg){
+            min-height: 460px;
+          }
+          @media (max-width: 499px) {
+            min-height: auto;
+          }
           .swiper-slide{
             img{
               object-fit: fill !important;
+            }
+          }
+
+          //rotated images
+          .image-container {
+            position: relative;
+            width: 100%;
+            max-width: 300px;
+            min-height: 400px;
+            margin: auto;
+            img {
+              position: absolute;
+              width: 100%;
+              height: 100%;
+              min-width: 352.51px;
+              min-height: 457.49px;
+              inset-inline-start: -65% !important;
+              @include media-breakpoint-down(sm){
+                inset-inline-start: -50% !important;
+                min-width: 220px;
+                min-height: 320px;
+              }
+              @media (max-width: 499px) {
+                inset-inline-start: -25% !important;
+                width: 190px;
+                height: 290px;
+              }
+              html[dir="rtl"] & {
+                  inset-inline-start: 65% !important;
+                  @include media-breakpoint-down(sm){
+                    inset-inline-start: 50% !important;
+                  }
+              } 
+              transform-origin: center;
+              opacity: 0.9;
+              border-radius: 10px;
+              box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+              &:nth-child(1) {
+                transform: translate(50%, 0) rotate(12deg);
+                top: 0;
+                inset-inline-start: 45%;
+                z-index: 5;
+                opacity: 90%;
+              }
+              &:nth-child(2) {
+                transform: translate(50%, 0) rotate(2deg);
+                top: 4px;
+                inset-inline-start: 40%;
+                z-index: 4;
+                opacity: 60%;
+              }
+              &:nth-child(3) {
+                transform: translate(50%, 0) rotate(-8deg);
+                top: 15px;
+                inset-inline-start: 35%;
+                z-index: 3;
+                opacity: 50%;
+              }
+              &:nth-child(4) {
+                transform: translate(50%, 0) rotate(-18deg);
+                top: 5px;
+                inset-inline-start: 33%;
+                z-index: 2;
+                opacity: 45%;
+              }
+              &:nth-child(5) {
+                transform: translate(50%, 0) rotate(-28deg);
+                top: 5px;
+                inset-inline-start: 30%;
+                z-index: 1;
+                opacity: 40%;
+              }
+              &:nth-child(6) {
+                transform: translate(50%, 0) rotate(-37deg);
+                top: 5px;
+                inset-inline-start: 30%;
+                z-index: 0;
+                opacity: 35%;
+              }
+            }
+            .orange-cirlce{
+              position: absolute;
+              width: 48px;
+              height: 48px;
+              border-radius: 50%;
+              background: linear-gradient(0deg, #F26522, #F26522),
+              linear-gradient(0deg, #F26522, #F26522),
+              linear-gradient(0deg, #F26522, #F26522),
+              linear-gradient(0deg, #F9783B, #F9783B);
+              z-index: 6;
+              top: 45%;
+              inset-inline-end: -20%;
+              @include media-breakpoint-down(sm){
+                inset-inline-end: -8%;
+                width: 38px;
+                height: 38px;
+              }
+              @media (max-width: 499px) {
+                inset-inline-end: 7%;
+                top: 34%;
+              }
             }
           }
         }
@@ -57,11 +187,12 @@
           display: flex;
           justify-content: center;
           align-items: center;
-          top: 0;
+          top: -20%;
           inset-inline-start: 0;
           width: 100%;
           height: 575px;
           @include media-breakpoint-down(lg){
+            top: 0%;
             height: 420px;
           }
           @media (max-width: 499px) {
@@ -69,7 +200,7 @@
           }
           opacity: 0;
           visibility: hidden;
-          transition: opacity 0.5s ease-in-out, visibility 0.5s;
+          transition: opacity 0.9s ease-in-out, visibility 0.9s;
           overflow: hidden;
     
           .slide {
@@ -103,7 +234,7 @@
               height: 450px;
             }
             @media (max-width: 499px) {
-              height: 370px;
+              height: 415px;
             }
           }
     
@@ -219,6 +350,9 @@
 
 //register badge
 .register-badge {
+  background-image: url("../../assets/images/green-badge.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
   position: absolute;
   top: -20px;
   inset-inline-end: -31px;
@@ -227,7 +361,7 @@
   }
   display: inline-flex;
   align-items: center;
-  background-color: #109E4C;
+  // background-color: #109E4C;
   color: white;
   width: 218px;
   height: 40px;
@@ -239,37 +373,37 @@
     width: 137.68px;
     height: 24px;
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
     font-size: 14px;
     font-weight: 500;
   }
   
-  &:before,
-  &:after {
-    content: "";
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 20px;
-    height: 40px;
-    background-color: $white;
-    clip-path: polygon(0% 0%, 100% 50%, 0% 100%);
-  }
+  // &:before,
+  // &:after {
+  //   content: "";
+  //   position: absolute;
+  //   top: 50%;
+  //   transform: translateY(-50%);
+  //   width: 20px;
+  //   height: 40px;
+  //   background-color: $white;
+  //   clip-path: polygon(0% 0%, 100% 50%, 0% 100%);
+  // }
 
-  &:before {
-    inset-inline-start: -1px;
-  }
+  // &:before {
+  //   inset-inline-start: -1px;
+  // }
 
-  &:after {
-    inset-inline-end: -1px;
-    transform: translateY(-50%) rotate(180deg);
-  }
+  // &:after {
+  //   inset-inline-end: -1px;
+  //   transform: translateY(-50%) rotate(180deg);
+  // }
 
-  .icon {
-    margin-inline-end: 7px;
-    font-size: 18px;
-  }
+  // .icon {
+  //   margin-inline-end: 7px;
+  //   font-size: 18px;
+  // }
 }
 [dir="rtl"] .register-badge{
   direction: ltr;

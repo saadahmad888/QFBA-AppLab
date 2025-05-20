@@ -25,8 +25,8 @@
 
   @font-face {
     font-family: 'Paralucent';
-    src: url('../../assets/fonts/Paralucent-Medium.ttf');
-    src: url('../../assets/fonts/Paralucent-Medium.otf') format('otf');
+    src: url('../../assets/fonts/Paralucent-Medium.otf');
+    src: url('../../assets/fonts/Paralucent-Medium.ttf') format('ttf');
     font-weight: 500; 
     font-style: normal;
   }
@@ -70,8 +70,9 @@
   
 
 :root {
-  --primary-font: "Paralucent", sans-serif;
+  --primary-font: "Paralucent";
   --secondary-font:"spaceGrotesk", sans-serif;
+ 
 } 
 
 // $paralucent:var(--primary-font);

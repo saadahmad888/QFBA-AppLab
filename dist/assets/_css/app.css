@@ -15909,6 +15909,7 @@ ul {
   }
   .professional-banker .content-details span {
     margin-bottom: 10px;
+    width: 100%;
   }
 }
 
@@ -17638,10 +17639,10 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
 }
 .ndp-details .ndp-content .partners .sponsors .qcb-logo.sponsor {
   max-width: 192px;
+  min-width: 192px;
   max-height: 99px;
   overflow: hidden;
   border-radius: 12.96px;
-  max-width: calc(16.6666666667% - 16px);
   flex: 1 1 calc(16.66% - 16px);
 }
 .ndp-details .ndp-content .partners .sponsors .qcb-logo.sponsor img {
@@ -17671,9 +17672,10 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
 .ndp-details .ndp-content .main-partner .logos-wrapper {
   display: flex;
   flex-wrap: wrap;
-  column-gap: 16px;
+  column-gap: 32px;
   row-gap: 32px;
   padding: 16px 0 16px 0;
+  justify-content: center;
 }
 @media (max-width: 575.98px) {
   .ndp-details .ndp-content .main-partner .logos-wrapper {
@@ -17776,6 +17778,23 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
     max-width: 100%;
     flex: 1 1 100%;
   }
+}
+.ndp-details .ndp-content .main-partner .main-partners {
+  column-gap: 16px;
+}
+.ndp-details .ndp-content .main-partner .national-partners {
+  justify-content: start;
+}
+@media (max-width: 1399.98px) {
+  .ndp-details .ndp-content .main-partner .national-partners {
+    justify-content: center;
+  }
+}
+.ndp-details .ndp-content .main-partner .national-partners .qcb-logo.np {
+  max-width: 405px;
+}
+.ndp-details .ndp-content .main-partner .strategic-partners {
+  column-gap: 16px;
 }
 .ndp-details .ndp-content .gallery-imges {
   background-color: rgba(250, 250, 252, 0.6980392157);
@@ -18003,6 +18022,11 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   gap: 10px;
   margin: 0 auto;
 }
+@media (max-width: 1399.98px) {
+  .extendable__calendar .month-buttons {
+    max-width: 471px;
+  }
+}
 @media (max-width: 1199.98px) {
   .extendable__calendar .month-buttons {
     max-width: 530px;
@@ -18017,7 +18041,7 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   }
 }
 .extendable__calendar .month-btn {
-  width: 331px;
+  width: 100%;
   height: 85px;
   padding: 10px;
   font-size: 16px;
@@ -18030,18 +18054,18 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
 }
 @media (max-width: 1399.98px) {
   .extendable__calendar .month-btn {
-    width: 290px;
+    width: 100%;
     height: 75px;
   }
 }
 @media (max-width: 1199.98px) {
   .extendable__calendar .month-btn {
-    width: 230px;
+    width: 180px;
   }
 }
 @media (max-width: 991.98px) {
   .extendable__calendar .month-btn {
-    width: 170px;
+    width: 100%;
     height: 65px;
     font-size: 14px;
     font-weight: 500;
@@ -18049,7 +18073,7 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
 }
 @media (max-width: 575.98px) {
   .extendable__calendar .month-btn {
-    width: 140px;
+    width: 100%;
     height: 50px;
   }
 }

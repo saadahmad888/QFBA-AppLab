@@ -329,14 +329,16 @@
                 .qcb-logo{
                     &.sponsor{
                         max-width: 192px;
+                        min-width: 192px;
                         max-height: 99px;
                         overflow: hidden;
                         border-radius: 12.96px;
+                       
                         img{
                             min-width: 192px;
                             min-height: 99px;
                         }
-                        max-width: calc(100% / 6 - 16px); 
+                        // max-width: calc(100% / 6 - 16px); 
                         flex: 1 1 calc(16.66% - 16px);
                         @include media-breakpoint-down(lg){
                             max-width: calc(100% / 3 - 16px);
@@ -358,9 +360,10 @@
             .logos-wrapper{
                 display: flex;
                 flex-wrap: wrap;
-                column-gap: 16px;
+                column-gap: 32px;
                 row-gap: 32px;
                 padding: 16px 0 16px 0;
+                justify-content: center;
                 @include media-breakpoint-down(sm){
                     justify-content: center;
                     text-align: center;
@@ -450,6 +453,22 @@
                         }
                     }
                 }
+            }
+            .main-partners{
+                column-gap: 16px;
+            }
+            .national-partners{
+                justify-content: start;
+                @include media-breakpoint-down(xxl){
+                    justify-content: center;
+                }
+                .qcb-logo.np{
+                    max-width: 405px;
+                
+                }
+            }
+            .strategic-partners{
+                column-gap: 16px;
             }
         }
         .gallery-imges{
@@ -653,6 +672,9 @@
         grid-template-columns: 1fr 1fr;
         gap: 10px;
         margin: 0 auto;
+        @include media-breakpoint-down(xxl){
+            max-width: 471px;
+        }
         @include media-breakpoint-down(xl){
             max-width: 530px;
             justify-content: center;
@@ -663,8 +685,9 @@
             margin: 0 auto;
         }
     }
+
     .month-btn {
-        width: 331px;
+        width: 100%;
         height: 85px;
         padding: 10px;
         font-size: 16px;
@@ -675,20 +698,20 @@
         cursor: pointer;
         border-radius: 24px;
         @include media-breakpoint-down(xxl){
-            width: 290px;
+            width: 100%;
             height: 75px;
         }
         @include media-breakpoint-down(xl){
-            width: 230px;
+            width: 180px;
         }
         @include media-breakpoint-down(lg){
-            width: 170px;
+            width: 100%;
             height: 65px;
             font-size: 14px;
             font-weight: 500;
         }
         @include media-breakpoint-down(sm){
-            width: 140px;
+            width: 100%;
             height: 50px;
         }
     }

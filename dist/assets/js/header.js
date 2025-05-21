@@ -1,3 +1,5 @@
+// const { divide } = require("lodash");
+
 document.addEventListener('DOMContentLoaded', () => {
     const langSwitcher = document.querySelector('.lang-switcher');
     const langAr = langSwitcher.querySelector('.lang-ar');
@@ -21,7 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-document.addEventListener('DOMContentLoaded', () => {
+  document.addEventListener('DOMContentLoaded', () => {
     const fontSwitcher = document.querySelector('.font-sizing');
     const fontClose = fontSwitcher.querySelector('.font-close');
     const fontOpen = fontSwitcher.querySelector('.font-open');
@@ -42,7 +44,6 @@ document.addEventListener('DOMContentLoaded', () => {
   document.addEventListener("DOMContentLoaded", () => {
     const navToggler = document.querySelector(".nav-toggler");
     const headerContent = document.querySelector(".header-content");
-  
     navToggler.addEventListener("click", () => {
       headerContent.classList.toggle("expanded");
     });
@@ -62,33 +63,69 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
 //toggele icon
-document.addEventListener("DOMContentLoaded", function () {
-  const dropdownToggle = document.querySelector("#dropdownUser2");
-  const closeIcon = document.querySelector("#closeDropdown");
+// document.addEventListener("DOMContentLoaded", function () {
+//   const dropdownToggle = document.querySelector("#dropdownUser2");
+//   const closeIcon = document.querySelector("#closeDropdown");
 
-  dropdownToggle.addEventListener("click", function () {
-    toggleIcon(this);
+//   dropdownToggle.addEventListener("click", function () {
+//     toggleIcon(this);
+//   });
+
+
+//   closeIcon.addEventListener("click", function () {
+//     // Trigger the dropdown toggle to close
+//     dropdownToggle.click();
+//   });
+
+//   function toggleIcon(toggleElement) {
+//     const icon = toggleElement.querySelector(".toggle-icon");
+
+//     if (icon.classList.contains("fa-angle-down")) {
+//       // Replace with up arrow
+//       icon.classList.remove("fa-angle-down");
+//       icon.classList.add("fa-angle-up");
+//     } else {
+//       // Replace with down arrow
+//       icon.classList.remove("fa-angle-up");
+//       icon.classList.add("fa-angle-down");
+      
+//     }
+//   }
+// });
+
+$(document).ready(function () {
+  const $dropdownToggle = $('#dropdownUser2');
+  const $closeIcon = $('#closeDropdown');
+
+  $('.bg-blur').on('click', function(){
+    $('.bg-blur').toggleClass('d-none');
+  })
+
+  $dropdownToggle.on('click', function () {
+      $('.bg-blur').toggleClass("d-none"); 
+      toggleIcon($(this));
   });
 
-  closeIcon.addEventListener("click", function () {
+  $closeIcon.on('click', function () {
     // Trigger the dropdown toggle to close
-    dropdownToggle.click();
+    $dropdownToggle.click();
   });
 
-  function toggleIcon(toggleElement) {
-    const icon = toggleElement.querySelector(".toggle-icon");
+  function toggleIcon($toggleElement) {
+    const $icon = $toggleElement.find('.toggle-icon');
 
-    if (icon.classList.contains("fa-angle-down")) {
+    if ($icon.hasClass('fa-angle-down')) {
       // Replace with up arrow
-      icon.classList.remove("fa-angle-down");
-      icon.classList.add("fa-angle-up");
+      $icon.removeClass('fa-angle-down').addClass('fa-angle-up');
     } else {
       // Replace with down arrow
-      icon.classList.remove("fa-angle-up");
-      icon.classList.add("fa-angle-down");
+      $icon.removeClass('fa-angle-up').addClass('fa-angle-down');
     }
   }
 });
+
+
+
 
 
 //phone input with flag

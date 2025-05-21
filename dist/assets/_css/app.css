@@ -12535,6 +12535,16 @@ header .header-content .nav-toggler i {
   display: block;
 }
 
+.bg-blur {
+  height: 100vh;
+  width: 100%;
+  position: fixed;
+  background-color: black;
+  opacity: 50%;
+  z-index: 999;
+  overflow: hidden;
+}
+
 .h2 {
   font-size: 36px;
   font-weight: 600 !important;
@@ -17675,9 +17685,9 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   column-gap: 32px;
   row-gap: 32px;
   padding: 16px 0 16px 0;
-  justify-content: center;
+  justify-content: start;
 }
-@media (max-width: 575.98px) {
+@media (max-width: 767.98px) {
   .ndp-details .ndp-content .main-partner .logos-wrapper {
     justify-content: center;
     text-align: center;
@@ -17704,6 +17714,7 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   max-height: 115px;
   overflow: hidden;
   border-radius: 16px;
+  min-width: 249.6px;
 }
 @media (max-width: 575.98px) {
   .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.mp {
@@ -17720,6 +17731,7 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   max-height: 92px;
   overflow: hidden;
   border-radius: 6px;
+  min-width: 249.6px;
 }
 @media (max-width: 575.98px) {
   .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.sp {
@@ -17736,12 +17748,24 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   max-height: 142px;
   overflow: hidden;
   border-radius: 16px;
+  min-width: 405.33px;
   max-width: calc(33.3333333333% - 16px);
   flex: 1 1 calc(33.33% - 16px);
+}
+@media (max-width: 575.98px) {
+  .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.np {
+    min-width: 100%;
+  }
 }
 .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.np img {
   min-width: 405.33px;
   min-height: 142px;
+}
+@media (max-width: 575.98px) {
+  .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.np img {
+    min-width: 100%;
+    min-height: auto;
+  }
 }
 @media (max-width: 1199.98px) {
   .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.np {
@@ -17764,12 +17788,14 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   flex: 1 1 calc(25% - 16px);
 }
 .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.gallery-img img {
-  min-width: 332px;
-  min-height: 206px;
+  width: 332px;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
 }
 @media (max-width: 991.98px) {
   .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.gallery-img {
-    max-width: calc(50% - 16px);
+    max-width: calc(50% - 56px);
     flex: 1 1 calc(50% - 16px);
   }
 }
@@ -17781,11 +17807,17 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
 }
 .ndp-details .ndp-content .main-partner .main-partners {
   column-gap: 16px;
+  justify-content: start;
+}
+@media (max-width: 767.98px) {
+  .ndp-details .ndp-content .main-partner .main-partners {
+    justify-content: center;
+  }
 }
 .ndp-details .ndp-content .main-partner .national-partners {
   justify-content: start;
 }
-@media (max-width: 1399.98px) {
+@media (max-width: 767.98px) {
   .ndp-details .ndp-content .main-partner .national-partners {
     justify-content: center;
   }
@@ -17807,6 +17839,7 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   }
 }
 .ndp-details .ndp-content .gallery-imges .logos-wrapper {
+  column-gap: 16px;
   row-gap: 16px;
   padding-top: 32px;
 }

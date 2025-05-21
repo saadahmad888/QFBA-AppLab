@@ -670,4 +670,12 @@ header {
 	}
   }
   
-  
+  .bg-blur{
+	height: 100vh;
+	width:100%;
+	position: fixed;
+	background-color: black;
+	opacity: 50%;
+	z-index: 999;
+	overflow: hidden;
+  }

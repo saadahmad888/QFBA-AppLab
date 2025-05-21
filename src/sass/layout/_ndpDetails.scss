@@ -356,6 +356,7 @@
             padding: 32px;
             @include media-breakpoint-down(md){
                 padding: 16px;
+                
             }
             .logos-wrapper{
                 display: flex;
@@ -363,8 +364,8 @@
                 column-gap: 32px;
                 row-gap: 32px;
                 padding: 16px 0 16px 0;
-                justify-content: center;
-                @include media-breakpoint-down(sm){
+                justify-content: start;
+                @include media-breakpoint-down(md){
                     justify-content: center;
                     text-align: center;
                 }
@@ -384,6 +385,7 @@
                         max-height: 115px;
                         overflow: hidden;
                         border-radius: 16px;
+                        min-width: 249.6px;
                         @include media-breakpoint-down(sm){
                             max-width: calc(100%);
                             flex: 1 1 100%;
@@ -398,6 +400,7 @@
                         max-height: 92px;
                         overflow: hidden;
                         border-radius: 6px;
+                        min-width: 249.6px;
                         @include media-breakpoint-down(sm){
                             max-width: calc(100%);
                             flex: 1 1 100%;
@@ -412,9 +415,18 @@
                         max-height: 142px;
                         overflow: hidden;
                         border-radius: 16px;
+                        min-width: 405.33px;
+                        @include media-breakpoint-down(sm){
+                            min-width: 100%;
+                        }
                         img{
                             min-width: 405.33px;
                             min-height: 142px;
+
+                            @include media-breakpoint-down(sm){
+                                min-width: 100%;
+                                min-height: auto;
+                            }
                             // object-fit: cover;
                         }
                         max-width: calc(100% / 3 - 16px);
@@ -438,13 +450,15 @@
                         overflow: hidden;
                         border-radius: 8px;
                         img{
-                            min-width: 332px;
-                            min-height: 206px;
+                           width: 332px;
+                           height: 100%;
+                           object-fit: cover;
+                           border-radius: 12px;
                         }
                         max-width: calc(100% / 4 - 16px); 
                         flex: 1 1 calc(25% - 16px);
                         @include media-breakpoint-down(lg){
-                            max-width: calc(100% / 2 - 16px);
+                            max-width: calc(100% / 2 - 56px);
                             flex: 1 1 calc(50% - 16px);
                         }
                         @include media-breakpoint-down(sm){
@@ -456,10 +470,14 @@
             }
             .main-partners{
                 column-gap: 16px;
+                justify-content: start;
+                @include media-breakpoint-down(md){
+                    justify-content: center;
+                }
             }
             .national-partners{
                 justify-content: start;
-                @include media-breakpoint-down(xxl){
+                @include media-breakpoint-down(md){
                     justify-content: center;
                 }
                 .qcb-logo.np{
@@ -479,6 +497,7 @@
                 margin-top: 32px;
             }
             .logos-wrapper{
+                column-gap: 16px;
                 row-gap: 16px;
                 padding-top: 32px;
             }

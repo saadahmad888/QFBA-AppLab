@@ -17561,18 +17561,19 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
 .ndp-details .ndp-content .target-audience .target-content .audience-details-wrapper .audience-details:nth-last-child(1):nth-child(odd) {
   width: 100%;
 }
-@media (max-width: 991.98px) {
+@media (max-width: 1440px) {
   .ndp-details .ndp-content .target-audience .target-content .audience-details-wrapper .audience-details {
-    max-width: 411px;
+    width: 49.5%;
   }
 }
-.ndp-details .ndp-content .target-audience .target-content .audience-details-wrapper .audience-details.lg {
-  width: 100%;
-  max-width: 684px;
+@media (max-width: 1199.98px) {
+  .ndp-details .ndp-content .target-audience .target-content .audience-details-wrapper .audience-details {
+    width: 49.4%;
+  }
 }
 @media (max-width: 991.98px) {
-  .ndp-details .ndp-content .target-audience .target-content .audience-details-wrapper .audience-details.lg {
-    max-width: 711px;
+  .ndp-details .ndp-content .target-audience .target-content .audience-details-wrapper .audience-details {
+    width: 100%;
   }
 }
 .ndp-details .ndp-content .eligibility {

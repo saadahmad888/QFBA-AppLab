@@ -246,15 +246,14 @@
                         &:nth-last-child(1):nth-child(odd){
                             width: 100%;
                         }
-                        @include media-breakpoint-down(lg){
-                            max-width: 411px;
+                        @media (max-width: 1440px){
+                            width: 49.5%;
                         }
-                        &.lg{
+                        @include media-breakpoint-down(xl){
+                            width: 49.4%;
+                        }
+                        @include media-breakpoint-down(lg){
                             width: 100%;
-                            max-width: 684px;
-                            @include media-breakpoint-down(lg){
-                                max-width: 711px;
-                            }
                         }
                     }
                 }

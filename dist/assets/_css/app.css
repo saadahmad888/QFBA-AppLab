@@ -17540,6 +17540,7 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
 }
 .ndp-details .ndp-content .target-audience .target-content .audience-details-wrapper {
   display: flex;
+  flex-wrap: wrap;
   gap: 10px;
 }
 @media (max-width: 991.98px) {
@@ -17555,8 +17556,10 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   background-color: #23408E;
   border-radius: 6px;
   padding: 10px 20px;
+  width: 49.6%;
+}
+.ndp-details .ndp-content .target-audience .target-content .audience-details-wrapper .audience-details:nth-last-child(1):nth-child(odd) {
   width: 100%;
-  max-width: 338px;
 }
 @media (max-width: 991.98px) {
   .ndp-details .ndp-content .target-audience .target-content .audience-details-wrapper .audience-details {

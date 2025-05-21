@@ -229,6 +229,7 @@
                 }
                 .audience-details-wrapper{
                     display: flex;
+                    flex-wrap: wrap;
                     gap: 10px;
                     @include media-breakpoint-down(lg){
                         flex-wrap: wrap;
@@ -241,8 +242,10 @@
                         background-color: $secondary;
                         border-radius: 6px;
                         padding: 10px 20px;
-                        width: 100%;
-                        max-width: 338px;
+                        width: 49.6%;
+                        &:nth-last-child(1):nth-child(odd){
+                            width: 100%;
+                        }
                         @include media-breakpoint-down(lg){
                             max-width: 411px;
                         }

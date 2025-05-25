@@ -247,6 +247,9 @@
                     font-size: 14px;
                 }
             }
+            &.cp-content{
+                min-height: 230px;
+            }
         }
         // @include media-breakpoint-down(xl){
         //     max-width: 100%;

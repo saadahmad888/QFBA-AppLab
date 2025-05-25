@@ -15909,6 +15909,9 @@ ul {
     font-size: 14px;
   }
 }
+.professional-banker .banker-details .para-content.cp-content {
+  min-height: 230px;
+}
 .professional-banker .content-details {
   display: flex;
   column-gap: 8px;

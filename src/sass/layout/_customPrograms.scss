@@ -1,5 +1,9 @@
 .cp-content{
     .cp-details{
+        padding-top: 24px;
+        @include media-breakpoint-down(md){
+            padding-top: 12px;
+        }
         p{
             font-weight: 300;
         }
@@ -48,6 +52,9 @@
             flex-direction: column;
             h2{
                 margin: 10px 0;
+            }
+            p{
+                opacity: 80%;
             }
             @include media-breakpoint-down(sm){
                 h2{
@@ -165,6 +172,9 @@
                       }
                     &:last-child::before{
                         width: 230px;
+                        @include media-breakpoint-down(md){
+                            width: 100%;
+                        }
                     }
                     .item-content{
                         margin-top: 25px;
@@ -231,6 +241,9 @@
             flex-direction: column;
             h2{
                 margin: 22px 0;
+            }
+            p{
+                opacity: 80%;
             }
             @include media-breakpoint-down(sm){
                 h2{
@@ -346,6 +359,9 @@
 //our clients 
 .our-clients{
     padding: 64px 0;
+    @include media-breakpoint-down(md){
+        padding: 32px 0;
+    }
     .our-clients-content{
         .our-clients-heading{
             p{
@@ -361,7 +377,6 @@
         .area-of-focus-heading{
             @include media-breakpoint-down(md){
                 display: flex;
-                align-items: center;
                 justify-content: center;
                 flex-direction: column;
             }
@@ -448,9 +463,9 @@
     .tab-heading{
         display: flex;
         align-items: center;
-        @include media-breakpoint-down(md){
-            justify-content: center;
-        }
+        // @include media-breakpoint-down(md){
+        //     justify-content: center;
+        // }
         h2{
             margin: 0 40px 0 0;
         }
@@ -530,6 +545,10 @@
 
 //detail page style
 .cp-details{
+    padding-top: 24px;
+    @include media-breakpoint-down(md){
+        padding-top: 12px;
+    }
     .professional-banker{
         padding: 64px 62px;
         @include media-breakpoint-down(lg){
@@ -540,3 +559,15 @@
         }
     }
 }
+
+//cp card
+.cp-cards{
+        .card{
+             &:hover {
+                .sci{
+                    transform: translateY(0px);
+                }
+
+            }
+        }
+    }

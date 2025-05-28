@@ -15693,10 +15693,17 @@ ul {
     margin: 0 auto;
     position: unset;
     height: auto;
+    margin-top: 1.3rem;
   }
 }
 .right-content.cp-right {
   margin-top: -25rem;
+}
+@media (max-width: 1399.98px) {
+  .right-content.cp-right {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+  }
 }
 .right-content .buy-now-form {
   position: sticky;
@@ -15735,6 +15742,11 @@ ul {
 .right-content .buy-now-form.small-form .form-img img {
   min-height: 326.61px;
 }
+@media (max-width: 575.98px) {
+  .right-content .buy-now-form.small-form .form-img img {
+    min-height: auto;
+  }
+}
 .right-content .buy-now-form .form-img {
   max-height: 200px;
   overflow: hidden;
@@ -15771,6 +15783,9 @@ ul {
     flex-direction: column;
     row-gap: 16px;
   }
+  .right-content .buy-now-form .form-content .appointment-btns .outline-btns .secondary-outline-btn {
+    width: 100%;
+  }
 }
 .right-content .buy-now-form .form-content .appointment-btns .outline-btns img {
   margin-inline-end: 10px;
@@ -15784,8 +15799,8 @@ ul {
 }
 .right-content .buy-now-form .share-news {
   position: absolute;
-  inset-inline-end: 50px;
-  top: 56px;
+  inset-inline-end: 48px;
+  top: 48px;
   width: 54px;
   height: 37px;
   display: flex;
@@ -15793,6 +15808,12 @@ ul {
   align-items: center;
   border-radius: 22px;
   background: rgba(255, 254, 254, 0.66);
+}
+@media (max-width: 575.98px) {
+  .right-content .buy-now-form .share-news {
+    top: 38px;
+    inset-inline-end: 38px;
+  }
 }
 
 .heading-icon {
@@ -15882,6 +15903,11 @@ ul {
     min-height: auto;
   }
 }
+@media (max-width: 991.98px) {
+  .professional-banker {
+    padding: 22px;
+  }
+}
 .professional-banker .banker-details {
   width: 58%;
   max-width: 774px;
@@ -15960,6 +15986,7 @@ ul {
 @media (max-width: 991.98px) {
   .target-audience {
     margin-top: 32px;
+    padding: 20px;
   }
 }
 .target-audience .target-content {
@@ -16098,6 +16125,7 @@ ul {
 @media (max-width: 991.98px) {
   .examination .examintaion-content {
     margin-top: 16px;
+    padding: 20px 20px;
   }
 }
 .examination .examintaion-content .p {
@@ -16195,6 +16223,11 @@ ul {
 .course-pre-requisite ul li {
   margin-inline-end: 40px;
 }
+@media (max-width: 991.98px) {
+  .course-pre-requisite ul li {
+    margin-inline-end: 0;
+  }
+}
 .course-pre-requisite .check-items .heading-icon {
   width: 26px;
   height: 26px;
@@ -16247,7 +16280,7 @@ ul {
   list-style: revert;
   font-size: 17px;
   font-weight: 500;
-  line-height: 30px;
+  line-height: 29px;
   color: #76787C;
 }
 @media (max-width: 991.98px) {
@@ -16362,6 +16395,11 @@ ul {
 .other-timings .other-timings-heading {
   margin-bottom: 32px;
 }
+@media (max-width: 991.98px) {
+  .other-timings .other-timings-heading {
+    margin-bottom: 16px;
+  }
+}
 .other-timings .other-timings-content {
   padding: 40px 40px 32px 40px;
   border-radius: 12px;
@@ -16424,6 +16462,11 @@ ul {
 }
 .client-testimonials .client-testimonials-heading {
   margin-bottom: 32px;
+}
+@media (max-width: 991.98px) {
+  .client-testimonials .client-testimonials-heading {
+    margin-bottom: 16px;
+  }
 }
 .client-testimonials .video-slider {
   padding: 0 0 0 40px;
@@ -16534,6 +16577,11 @@ ul {
 .courses-slider {
   padding-inline-start: 40px;
 }
+@media (max-width: 460px) {
+  .courses-slider {
+    padding-inline-start: 0;
+  }
+}
 .courses-slider .slick-prev:before {
   content: "‹";
   display: block;
@@ -16590,12 +16638,22 @@ ul {
 .related-courses .related-courses-heading {
   margin-bottom: 32px;
 }
+@media (max-width: 991.98px) {
+  .related-courses .related-courses-heading {
+    margin-bottom: 16px;
+  }
+}
 .related-courses .card {
   width: 360px;
   height: auto;
 }
 .related-courses .card .card-image {
   height: auto;
+}
+@media (max-width: 440px) {
+  .related-courses .card {
+    width: auto;
+  }
 }
 .related-courses .card .card-content {
   padding: 17px 9px 20px !important;
@@ -18754,6 +18812,14 @@ table tbody td.not-available::after {
   display: none;
 }
 
+.cp-content .cp-details {
+  padding-top: 24px;
+}
+@media (max-width: 767.98px) {
+  .cp-content .cp-details {
+    padding-top: 12px;
+  }
+}
 .cp-content .cp-details p {
   font-weight: 300;
 }
@@ -18809,6 +18875,9 @@ table tbody td.not-available::after {
 }
 .service .service-details .service-heading h2, .service .service-details .service-heading .h2 {
   margin: 10px 0;
+}
+.service .service-details .service-heading p {
+  opacity: 80%;
 }
 @media (max-width: 575.98px) {
   .service .service-details .service-heading h2, .service .service-details .service-heading .h2 {
@@ -18937,6 +19006,11 @@ table tbody td.not-available::after {
 .service .service-details .service-content .service-item:hover:last-child::before {
   width: 230px;
 }
+@media (max-width: 767.98px) {
+  .service .service-details .service-content .service-item:hover:last-child::before {
+    width: 100%;
+  }
+}
 .service .service-details .service-content .service-item:hover .item-content {
   margin-top: 25px;
 }
@@ -18983,6 +19057,9 @@ table tbody td.not-available::after {
 }
 .design .design-details .design-heading h2, .design .design-details .design-heading .h2 {
   margin: 22px 0;
+}
+.design .design-details .design-heading p {
+  opacity: 80%;
 }
 @media (max-width: 575.98px) {
   .design .design-details .design-heading h2, .design .design-details .design-heading .h2 {
@@ -19106,6 +19183,11 @@ table tbody td.not-available::after {
 .our-clients {
   padding: 64px 0;
 }
+@media (max-width: 767.98px) {
+  .our-clients {
+    padding: 32px 0;
+  }
+}
 .our-clients .our-clients-content .our-clients-heading p {
   font-weight: 300;
 }
@@ -19113,7 +19195,6 @@ table tbody td.not-available::after {
 @media (max-width: 767.98px) {
   .area-of-focus .area-of-focus-details .area-of-focus-heading {
     display: flex;
-    align-items: center;
     justify-content: center;
     flex-direction: column;
   }
@@ -19189,11 +19270,6 @@ table tbody td.not-available::after {
   display: flex;
   align-items: center;
 }
-@media (max-width: 767.98px) {
-  .tab-content .tab-heading {
-    justify-content: center;
-  }
-}
 .tab-content .tab-heading h2, .tab-content .tab-heading .h2 {
   margin: 0 40px 0 0;
 }
@@ -19265,6 +19341,14 @@ table tbody td.not-available::after {
   transform: scale(1);
 }
 
+.cp-details {
+  padding-top: 24px;
+}
+@media (max-width: 767.98px) {
+  .cp-details {
+    padding-top: 12px;
+  }
+}
 .cp-details .professional-banker {
   padding: 64px 62px;
 }
@@ -19275,6 +19359,10 @@ table tbody td.not-available::after {
 }
 .cp-details .professional-banker .p {
   margin-bottom: 3px;
+}
+
+.cp-cards .card:hover .sci {
+  transform: translateY(0px);
 }
 
 .all-news .search {

@@ -54,9 +54,8 @@ $(document).ready(function () {
             {
                 breakpoint: 400,
                 settings: {
-                    slidesToShow: 2,
-                    slidesToScroll: 2,
-                    dots: true,
+                    slidesToShow: 1,
+                    slidesToScroll: 1,
                 },
             },
         ],

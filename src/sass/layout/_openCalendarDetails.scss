@@ -50,9 +50,14 @@
         margin: 0 auto;
         position: unset;
         height: auto;
+        margin-top: 1.3rem;
     }
     &.cp-right{
         margin-top: -25rem;
+        @include media-breakpoint-down(xxl){
+            margin-top: 1rem;
+            margin-bottom: 1rem;
+        }
     }
     .buy-now-form{
         position: sticky;
@@ -80,6 +85,9 @@
                 overflow: hidden;
                 img{
                     min-height: 326.61px;
+                    @include media-breakpoint-down(sm){
+                        min-height: auto;
+                    }
                 }
             }
         }
@@ -122,6 +130,9 @@
                     @include media-breakpoint-down(sm){
                         flex-direction: column;
                         row-gap: 16px;
+                        .secondary-outline-btn{
+                            width: 100%;
+                        }
                     }
                     column-gap: 8px;
                     img{
@@ -139,8 +150,8 @@
         }
         .share-news {
             position: absolute;
-            inset-inline-end: 50px;
-            top: 56px;
+            inset-inline-end: 48px;
+            top: 48px;
             width: 54px;
             height: 37px;
             display: flex;
@@ -148,6 +159,10 @@
             align-items: center;
             border-radius: 22px;
             background: rgba(255, 254, 254, 0.66);
+            @include media-breakpoint-down(sm){
+                top: 38px;
+                inset-inline-end: 38px;
+            }
         }
     }
 }
@@ -228,6 +243,9 @@
     @include media-breakpoint-down(xxl){
         min-height: auto;
     }
+    @include media-breakpoint-down(lg){
+        padding: 22px;
+    }
     .banker-details{
         width: 58%;
         max-width: 774px;
@@ -292,6 +310,7 @@
     margin-top: 64px;
     @include media-breakpoint-down(lg){
         margin-top: 32px;
+        padding: 20px;
     }
     background-color: $primary;
     padding: 32px;
@@ -420,6 +439,7 @@
         color: $offWhite;
         @include media-breakpoint-down(lg){
             margin-top: 16px;
+            padding: 20px 20px;
         }
         .p{
             font-size: 16px;
@@ -507,6 +527,9 @@
     }
     ul li{
         margin-inline-end: 40px;
+        @include media-breakpoint-down(lg){
+            margin-inline-end: 0;
+        }
     }
     .check-items{
         .heading-icon{
@@ -557,7 +580,7 @@
                   list-style: revert;
                   font-size: 17px;
                   font-weight: 500;
-                  line-height: 30px;
+                  line-height: 29px;
                   color: $gray;
                   @include media-breakpoint-down(lg){
                         font-size: 14px;
@@ -681,6 +704,9 @@
     }
     .other-timings-heading{
         margin-bottom: 32px;
+        @include media-breakpoint-down(lg){
+            margin-bottom: 16px;
+        }
     }
     .other-timings-content{
         padding: 40px 40px 32px 40px ;
@@ -751,6 +777,9 @@
     // }
     .client-testimonials-heading{
         margin-bottom: 32px;
+        @include media-breakpoint-down(lg){
+            margin-bottom: 16px;
+        }
     }
     .video-slider {
         padding:0 0 0 40px;
@@ -888,6 +917,9 @@
 
 .courses-slider{
     padding-inline-start:40px;  
+    @media (max-width: 460px){
+        padding-inline-start: 0;
+    }
     .slick-prev:before {
         content: "\2039";
         display: block;
@@ -944,12 +976,18 @@
     }
     .related-courses-heading{
         margin-bottom: 32px;
+        @include media-breakpoint-down(lg){
+            margin-bottom: 16px;
+        }
     }
     .card{
         width: 360px;
         height: auto;
         .card-image{
             height: auto;
+        }
+        @media (max-width: 440px){
+            width: auto;
         }
         .card-content{
             padding: 17px 9px 20px !important;

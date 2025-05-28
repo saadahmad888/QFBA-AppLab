@@ -84,6 +84,10 @@ $(document).ready(function () {
     sliderFor.slick("slickGoTo", index);
   });
 
+   sliderFor.on("afterChange", function () {
+    progressBar.css("width", "100%");
+  });
+
   function updateNavVisibleClasses() {
     sliderNav.find(".slick-slide").removeClass("first-visible last-visible");
     const visibleSlides = sliderNav.find(".slick-slide.slick-active");
@@ -96,6 +100,8 @@ $(document).ready(function () {
 
   // Manually trigger initial nav state
   sliderNav.slick("slickGoTo", 0);
+
+  progressBar.css("width", "100%");
 });
 
 

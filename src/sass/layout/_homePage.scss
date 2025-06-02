@@ -185,7 +185,7 @@
                 }
 
                 p {
-                    font-size: 24px;
+                    font-size: 22px;
                     // font-weight: 500;
                     margin-bottom: 32px;
                     opacity: 80%;
@@ -312,10 +312,16 @@
                     }
                     &.first-visible .nav-item{
                         border-radius: 12px 0 0 12px;
+                        @media (max-width: 745px) {
+                          border-radius: 12px;
+                        }
                       }
                     
                       &.last-visible .nav-item{
                         border-radius: 0 12px 12px 0;
+                        @media (max-width: 745px) {
+                          border-radius: 12px;
+                        }
                       }
                   }
 
@@ -340,6 +346,7 @@
                 }
 
                 @media(max-width:575px) {
+                    width: 250px !important;
                     padding: 13px 7px;
                     font-size: 16px;
                     height: 70px;
@@ -436,7 +443,7 @@
 
             @media (max-width: 575px) {
                 max-width: 266px;
-                bottom: 26px;
+                bottom: 36px;
             }
 
 
@@ -1795,12 +1802,15 @@
     .latest-news-content {
         display: flex;
         justify-content: space-between;
-        align-items: center;
+        // align-items: center;
 
         .latest-news-heading {
             margin-bottom: 44px;
             @include media-breakpoint-down(lg){
                 margin-bottom: 22px;
+            }
+            @include media-breakpoint-down(sm){
+                margin-bottom: 0;
             }
             p {
                 font-size: 18px;
@@ -1813,6 +1823,13 @@
                     font-size: 14px;
                 }
             }
+        }
+        @include media-breakpoint-down(sm){
+            flex-direction: column;
+        }
+        .see-all{
+            justify-content: start !important;
+            margin-bottom: 12px;
         }
     }
 
@@ -2066,7 +2083,7 @@
     .upcoming-events-content {
         display: flex;
         justify-content: space-between;
-        align-items: center;
+        // align-items: center;
         @include media-breakpoint-down(sm){
             flex-direction: column;
         }
@@ -2085,6 +2102,9 @@
                     font-size: 14px;
                 }
             }
+        }
+        .see-all{
+            justify-content: start !important;
         }
     }
 
@@ -2189,6 +2209,7 @@
     height: auto;
     overflow: hidden;
     margin-bottom: 194px;
+    padding: 0 10px;
 
     @include media-breakpoint-down(xl) {
         flex-direction: column;

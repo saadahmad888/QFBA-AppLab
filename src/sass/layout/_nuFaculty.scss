@@ -4,7 +4,7 @@
         background-image: url("../../assets/images/counting-bg.png");
         background-repeat: no-repeat;
         background-size: inherit;
-        padding: 100px 0;
+        padding: 140px 0;
         @include media-breakpoint-down(xl){
             padding: 100px 0 70px 0;
         }
@@ -95,16 +95,17 @@
                 row-gap: 32px; 
                 margin-top: 16px;
                 .faculty-item{
-                    border-radius: 16px;
+                    border-radius: 22px;
                     .faculty-img{
                         border-radius: 16px;
                         overflow: hidden;
-                        max-height: 314px;
+                        min-height: 314px;
                         img{
                             width: 100%;
                             transition: transform 500ms ease;
                             transform: translateZ(0);
                             min-height: 314px;
+                            border-radius: 16px;
                         }
                     }
                     .faculty-content{
@@ -167,14 +168,20 @@
         background-image: url("../../assets/images/counting-bg.png");
         background-repeat: no-repeat;
         background-size: inherit;
+        padding-top: 34px;
+        @include media-breakpoint-down(lg){
+            padding-top: 18px;
+        }
         .faculty-content-wrapper{
             display: flex;
-            gap: 80px;
+            gap: 70px;
             @include media-breakpoint-down(lg){
                 flex-direction: column-reverse;
                 gap: 40px;
             }
             .faculty-content{
+                width: 100%;
+                max-width: 890px;
                 .h3{
                     font-size: 24px;
                     @include media-breakpoint-down(lg){
@@ -215,16 +222,23 @@
                 }
             }
             .faculty-img {
-                max-height: 572px;
+                // max-height: 572px;
+                // max-width: 480px;
+                // overflow: hidden;
+                border-radius: 22px;
                 @include media-breakpoint-down(lg){
                     margin: 0 auto;
                 }
                 img{
-                    max-width: 377px;
-                    min-height: 572px;
+                    // min-width: 480px;
+                    // min-height: 572px;
+                    width: 480px;
+                    height: 572px;
+                    object-fit: cover;
+                    border-radius: 22px;
                     @include media-breakpoint-down(md){
-                        max-width: 100%;
-                        min-height: auto;
+                        width: 100%;
+                        height: auto;
                     }
                 }
             }

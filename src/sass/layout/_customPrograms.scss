@@ -296,8 +296,8 @@
                     flex-direction: column;
                 }
                 @include media-breakpoint-down(sm){
-                    flex: 1 1 calc(30% - 3px); 
-                    max-width: calc(30% - 3px);
+                    flex: 1 1 calc(50% - 3px); 
+                    max-width: calc(50% - 3px);
                 }
                 .outer-circle{
                     box-shadow: 0px 0px 53.753px rgba(0, 0, 0, 0.15);
@@ -350,6 +350,11 @@
                             }
                         }
                     }
+                }
+            }
+            .dashed-line{
+                @include media-breakpoint-down(sm){
+                    display: none;
                 }
             }
         }

@@ -8,6 +8,11 @@
     .about-us{
         padding-top: 10px;
         .about-details{
+            .about-content{
+                @include media-breakpoint-down(md){
+                    padding-top: 32px;
+                }
+            }
             .about-img{
                 position: relative;
                 width: calc(38% - 12px);
@@ -34,9 +39,14 @@
             .apply-btn{
                 position: absolute;
                 bottom: -12%;
-                inset-inline-end: 37%;
+                inset-inline-end: 40%;
+                @include media-breakpoint-down(md){
+                    bottom: -3%;
+                    inset-inline-end: 50%;
+                }
                 @media (max-width: 440px){
-                    inset-inline-end: 35%;
+                    bottom: 1%;
+                    // inset-inline-end: 35%;
                 }
                 // width: 115px;
                 // height: 115px;
@@ -56,32 +66,27 @@
                 padding: 0 0 64px 0;
             }
             .ceo-content-wrapper{
-                align-items: unset;
+                // align-items: unset;
+                padding-top: 64px;
                 @include media-breakpoint-down(lg){
+                    padding-top: 32px;
                     align-items: center;
                 }
             }
             .h4{
                 color: $black;
+                margin-top: 40px;
             }
             .ceo-image{
                 height: auto;
+                background-color: $black;
+                border-radius: 20px;
+                img{
+                    margin-top: -10%;
+                }
             }
             .ceo-image::after{
-                background-color: $dark;
-                top: 25%;
-                @include media-breakpoint-down(xxl){
-                    top: 37%;
-                }
-                @include media-breakpoint-down(lg){
-                    height: 250px;
-                }
-                @include media-breakpoint-down(md){
-                    height: 200px;
-                }
-                @include media-breakpoint-down(sm){
-                    height: 150px;
-                }
+                display: none;
             }
         }
     }
@@ -91,6 +96,7 @@
 .nu-academic-program{
     .academic-program{
         padding: 0 0 140px 0;
+        background-color: $white;
         @include media-breakpoint-down(lg){
             padding: 0;
         }
@@ -104,8 +110,8 @@
         }
     }
     .programs-details{
-        margin-top: -15%;
-        background-color: $white;
+        // margin-top: -15%;
+        background-color: #F5F5EFB2;
         position: relative;
         z-index: 333;
         .programs-heading{

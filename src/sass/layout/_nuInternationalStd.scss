@@ -1,6 +1,10 @@
 .international-students{
+    padding-top: 40px;
     position: relative;
     z-index: 1;
+    @include media-breakpoint-down(lg){
+        padding-top: 20px;
+    }
     .left-bg{
         position: absolute;
         top: 0;
@@ -45,14 +49,23 @@
     .why-qatar-content{
         .why-qatar-wrapper{
             display: flex;
-            padding-top: 32px;
+            padding-top: 28px;
             flex-wrap: wrap;
+            @include media-breakpoint-down(lg){
+                padding-top: 18px;
+            }
             .why-qatar-item{
                 width: calc(100% / 6);
                 display: flex;
                 justify-content: center;
                 align-items: center;
                 flex-direction: column;
+                .item-icon{
+                    svg, img{
+                        width: 80px;
+                        height: 80px;
+                    }
+                }
                 @include media-breakpoint-down(xl){
                     width: calc(100%/3);
                 }
@@ -87,6 +100,10 @@
             margin-bottom: 64px;
             @include media-breakpoint-down(lg){
                 margin-bottom: 32px;
+            }
+            .p{
+                font-weight: 500;
+                color: $gray;
             }
         }
         .faqs-accordion{

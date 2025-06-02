@@ -12,8 +12,17 @@
         }
     }
     .northumbria-university{
+        .academic-program{
+            background-color: $white;
+        }
         .card{
             box-shadow: none;
+            .card-content{
+                background-color: $white !important;
+            }
+            &:hover{
+                border: 1px solid #76787C33;
+            }
         }
     }
 }

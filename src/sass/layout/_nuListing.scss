@@ -15,7 +15,7 @@
         .nu-content {
             .h2{
                 font-size: 56px;
-                font-weight: 400 !important;
+                font-weight: 500 !important;
                 line-height: 66.08px;
                 color: $white;
                 @include media-breakpoint-down(xxl){
@@ -133,11 +133,37 @@
                     align-items: center;
                     gap: 72px;
                     margin-bottom: 40px;
+                    .nu-logo{
+                        max-width: 178px;
+                        max-height: 56px;
+                        overflow: hidden;
+                        img{
+                            min-width: 178px;
+                            min-height: 56px;
+                        }
+                    }
+                    .qfba-logo{
+                        max-width: 300px;
+                        max-height: 57px;
+                        overflow: hidden;
+                        img{
+                            min-width: 300px;
+                            min-height: 57px;
+                        }
+                    }
                     @include media-breakpoint-down(lg){
                         gap: 40px;
                         margin-bottom: 20px;
                     }
                     @include media-breakpoint-down(md){
+                        gap: 20px;
+                        width: 100%;
+                    }
+                    @include media-breakpoint-down(sm){
+                        flex-direction: column;
+                        justify-content: start;
+                        align-items: start;
+                        gap: 10px;
                         width: 100%;
                     }
                 }
@@ -227,6 +253,7 @@
 
     //academic program section
     .academic-program{
+        background-color: #F5F5EFB2;
         padding: 140px 0;
         @include media-breakpoint-down(xxl){
             padding: 90px 0;
@@ -258,7 +285,7 @@
             @include media-breakpoint-down(md){
                 width: 400px;
             }
-            background-color: $grayLight;
+            background-color: #B8B8B433;
             height: 48px;
             display: flex;
             align-items: center;
@@ -310,6 +337,10 @@
                     height: 492px;
                     width: 455.33px;
                     margin: 0;
+                    box-shadow: none;
+                    .card-details{
+                        transform: none;
+                    }
                     .card-image{
                         max-height: 288px;
                         max-width: 455px;
@@ -323,6 +354,7 @@
                         }
                     }
                     .card-content{
+                        background-color: #FBFBF8;
                         .card-title{
                             min-height: 60px;
                             @include media-breakpoint-down(lg){
@@ -349,6 +381,17 @@
                             -webkit-line-clamp: 3;
                             -webkit-box-orient: vertical;  
                             overflow: hidden;
+                        }
+                    }
+                    &:hover{
+                        .card-details{
+                            .card-content{
+                                transform: translateY(-65px);
+                                background-color: $white;
+                                .sci{
+                                    transform: translateY(45px);
+                                }
+                            }
                         }
                     }
                 }
@@ -450,9 +493,10 @@
             }
         }
         .p{
+            margin-top: 12px;
             color: $black;
             font-weight: 500;
-            opacity: 80%;
+            opacity: 70%;
         }
         .why-nu-wrapper{
             display: flex;
@@ -480,6 +524,7 @@
                 .why-nu-content{
                     width: 315px;
                     .p{
+                        min-height: 48px;
                         font-size: 16px;
                         font-weight: 300;
                         line-height: 24px;
@@ -830,6 +875,7 @@
                 border-radius: 11px;
                 font-size: 13px;
                 padding: 12px 16px;
+                font-weight: 500;
                 svg{
                     margin-inline-end: 10px;
                 }

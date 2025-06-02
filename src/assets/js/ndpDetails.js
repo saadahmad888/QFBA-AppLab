@@ -71,6 +71,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const monthBtns = document.querySelectorAll(".month-btn");
     const prevMonthBtn = document.querySelector(".prev-month");
     const nextMonthBtn = document.querySelector(".next-month");
+    const labelsWrapper = document.querySelector(".labels-wrapper");
 
     let isExpanded = false;
     let currentDate = new Date(); // Current date
@@ -136,7 +137,8 @@ document.addEventListener("DOMContentLoaded", function () {
         calendarDetails.style.display = "none";
         calendarWrapper.style.flexDirection = "column";
         calendarLabels.style.display = "flex";
-        buttonsLabels.style.width = "100%";
+        // buttonsLabels.style.width = "100%";
+        labelsWrapper.style.display = "none";
         document.getElementById("calendar-container").style.width = "100%";
 
         // Hide expand-btn and show expand-btn1
@@ -155,11 +157,12 @@ document.addEventListener("DOMContentLoaded", function () {
         nextMonthBtn.style.display = "flex";
         calendarDetails.style.display = "block";
         calendarLabels.style.display = "none";
-        buttonsLabels.style.width = "auto";
+        // buttonsLabels.style.width = "auto";
         // Show expand-btn and hide expand-btn1
         expandBtn.style.display = "inline-block";
         calendarWrapper.style.flexDirection = "row";
         expandBtn1.style.display = "none";
+        labelsWrapper.style.display = "flex";
     });
 
     // **Show Selected Month**

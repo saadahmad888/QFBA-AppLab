@@ -1,23 +1,43 @@
 .all-news{
     .search{
-        width: 798px !important;
-        @media (max-width: 1440px){
-            width: 580px !important;
-        }
-        @include media-breakpoint-down(xl){
-            width: 400px !important;
-        }
-        @include media-breakpoint-down(lg){
-            width: 100% !important;
-        }
+        width: 100%;
+        max-width: 798px !important;
+        // @media (max-width: 1440px){
+        //     width: 580px !important;
+        // }
+        // @include media-breakpoint-down(xl){
+        //     width: 400px !important;
+        // }
+        // @include media-breakpoint-down(lg){
+        //     width: 100% !important;
+        // }
     }
     .nav-pills{
+        width: 100%;
+        max-width: 629px;
         @include media-breakpoint-down(md){
             justify-content: center;
         }
     }
+    .all-news-btn{
+        width: 100%;
+        max-width: 154px;
+        button{
+            width: 100%;
+            max-width: 154px;
+        }
+    }
+    .featured-btn{
+        width: 100%;
+        max-width: 171px;
+        button{
+            width: 100%;
+            max-width: 171px;
+        }
+    }
     .date-range{
-        width: 288px;
+        width: 100%;
+        max-width: 288px;
         .nav-link{
             padding: 0 !important;
             .name-icon{
@@ -26,6 +46,7 @@
             }
             .name-input{
                 padding-inline-start: 66px;
+                background-color: #EFF2FF80;
             }
             input[name="date_range"] {
                 font-size: 16px;

@@ -620,6 +620,14 @@ header {
 		box-shadow: 0px 10px 22px 2px #7A7B7E1A;
 		z-index: 10;
 		border-top: 6px solid $orange;
+		&.sm{
+			width: 185px;
+			ul{
+				li{
+					width: 153px;
+				}
+			}
+		}
 		@include media-breakpoint-down(xl) {
 			inset-inline-start: 0;
 		}

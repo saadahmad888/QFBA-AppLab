@@ -94,6 +94,7 @@
         .nav-link {
             color: #76787C;
             font-size: 20px;
+            font-weight: 500;
             flex: auto;
             text-align: center;
             border: none;
@@ -306,12 +307,22 @@
       }
 
       .educate-student{
-
+        .h2{
+            margin-bottom: 24px;
+            @include media-breakpoint-down(lg){
+                margin-bottom: 12px;
+            }
+        }
+        .p{
+            font-weight: 500;
+            color: #4F4F4F;
+            opacity: 90%;
+        }
         .donate-to-qatar-bar{
             border-radius: 25px;
             padding: 21px 25px;
             margin-top: 40px;
-
+            
             .dtq-images{
                 display: flex;
                 justify-content: space-between;
@@ -447,9 +458,9 @@
               }
 
             .board {
-                padding: 64px 0;
+                padding: 120px 0 64px 0;
                 @include media-breakpoint-down(lg){
-                    padding: 32px 0;
+                    padding: 60px 0 32px 0;
                 }
                 .boar-wrapper{
                     display: flex;
@@ -601,11 +612,27 @@
                 color: #000000B2;
             }
             input, select, textarea{
-                background: #fff;
+                background-color: #09112605;
                 border:0.5px solid #0911264D;
+                &:hover{
+                    background-color: $white;
+                }
             }
             .input-wrapper{
                 width: 49%;
+                @include media-breakpoint-down(md){
+                    width: 100%;
+                }
+            }
+        }
+        #Comments{
+            background-color: #09112605 !important;
+            &:hover{
+                background-color: $white !important;
+            }
+            &:focus{
+                outline: none;
+                border-color: #0911264D;
             }
         }
       }
@@ -844,11 +871,25 @@
                 flex-wrap: wrap;
                 gap: 10px;
              }
-
+             @include media-breakpoint-down(md){
+                padding: 0 10px;
+                overflow-x: auto;
+                flex-wrap: nowrap;
+                scroll-snap-type: x mandatory;
+                -webkit-overflow-scrolling: touch;
+                gap: 10px; 
+                &::-webkit-scrollbar {
+                    display: none;
+                }
+             }
              .sa-events-item{
                 border-radius: 40px;
                 overflow: hidden;
                 position: relative;
+                @include media-breakpoint-down(md){
+                    flex: 0 0 100%; // 1 card per view
+                    scroll-snap-align: start;
+                }
                 img.events{
                     width: 100%;
                 }

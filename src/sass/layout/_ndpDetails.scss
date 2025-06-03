@@ -556,7 +556,7 @@
         width: 100%;
         transition: all 0.3s ease-in-out;
         @include media-breakpoint-down(lg){
-            flex-direction: column-reverse;
+            flex-direction: column-reverse !important;
             align-items: center;
             .calendar-details{
                 margin: 0 auto;
@@ -688,6 +688,7 @@
         }
     }
     .month-buttons { 
+        width: 100%;
         max-width: 678px;
         display: grid;
         grid-template-columns: 1fr 1fr;

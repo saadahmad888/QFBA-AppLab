@@ -13657,6 +13657,7 @@ header .header-content .nav-toggler i {
   display: inline-block;
   text-decoration: underline;
   color: #23408E;
+  font-weight: 500;
 }
 @media (max-width: 991.98px) {
   .national-development .round-slide .circle-carousel-N .slide-N .slide-content {
@@ -13806,7 +13807,7 @@ header .header-content .nav-toggler i {
   border-radius: 30px;
   padding: 5px 4px;
   display: flex;
-  gap: 3px;
+  gap: 12px;
   flex-direction: column;
   justify-content: center;
   align-items: center;
@@ -17996,7 +17997,7 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
 }
 @media (max-width: 991.98px) {
   .extendable__calendar .calendar-wrapper {
-    flex-direction: column-reverse;
+    flex-direction: column-reverse !important;
     align-items: center;
   }
   .extendable__calendar .calendar-wrapper .calendar-details {
@@ -18147,6 +18148,7 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   border-spacing: 3px;
 }
 .extendable__calendar .month-buttons {
+  width: 100%;
   max-width: 678px;
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -24276,6 +24278,7 @@ table tbody td.not-available::after {
 .student-life .sl-tabs-wrap .nav-link {
   color: #76787C;
   font-size: 20px;
+  font-weight: 500;
   flex: auto;
   text-align: center;
   border: none;
@@ -24475,6 +24478,19 @@ table tbody td.not-available::after {
 .student-life .io-rows .col-md-7 {
   border: 1px solid rgba(0, 0, 0, 0.0705882353);
 }
+.student-life .educate-student .h2 {
+  margin-bottom: 24px;
+}
+@media (max-width: 991.98px) {
+  .student-life .educate-student .h2 {
+    margin-bottom: 12px;
+  }
+}
+.student-life .educate-student .p {
+  font-weight: 500;
+  color: #4F4F4F;
+  opacity: 90%;
+}
 .student-life .educate-student .donate-to-qatar-bar {
   border-radius: 25px;
   padding: 21px 25px;
@@ -24613,11 +24629,11 @@ table tbody td.not-available::after {
   margin-inline-start: calc(-50vw + 50%);
 }
 .student-life .our-alumni .alumni-gallary .board {
-  padding: 64px 0;
+  padding: 120px 0 64px 0;
 }
 @media (max-width: 991.98px) {
   .student-life .our-alumni .alumni-gallary .board {
-    padding: 32px 0;
+    padding: 60px 0 32px 0;
   }
 }
 .student-life .our-alumni .alumni-gallary .board .boar-wrapper {
@@ -24780,11 +24796,29 @@ table tbody td.not-available::after {
   color: rgba(0, 0, 0, 0.6980392157);
 }
 .student-life .stay-connected-form .inputs-wrapper input, .student-life .stay-connected-form .inputs-wrapper select, .student-life .stay-connected-form .inputs-wrapper textarea {
-  background: #fff;
+  background-color: rgba(9, 17, 38, 0.0196078431);
   border: 0.5px solid rgba(9, 17, 38, 0.3019607843);
+}
+.student-life .stay-connected-form .inputs-wrapper input:hover, .student-life .stay-connected-form .inputs-wrapper select:hover, .student-life .stay-connected-form .inputs-wrapper textarea:hover {
+  background-color: #fff;
 }
 .student-life .stay-connected-form .inputs-wrapper .input-wrapper {
   width: 49%;
+}
+@media (max-width: 767.98px) {
+  .student-life .stay-connected-form .inputs-wrapper .input-wrapper {
+    width: 100%;
+  }
+}
+.student-life .stay-connected-form #Comments {
+  background-color: rgba(9, 17, 38, 0.0196078431) !important;
+}
+.student-life .stay-connected-form #Comments:hover {
+  background-color: #fff !important;
+}
+.student-life .stay-connected-form #Comments:focus {
+  outline: none;
+  border-color: rgba(9, 17, 38, 0.3019607843);
 }
 .student-life .student-club p {
   opacity: 0.8;
@@ -25020,10 +25054,29 @@ table tbody td.not-available::after {
     gap: 10px;
   }
 }
+@media (max-width: 767.98px) {
+  .student-life .sa-upcoming-events .sa-upcoming-events-items {
+    padding: 0 10px;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 10px;
+  }
+  .student-life .sa-upcoming-events .sa-upcoming-events-items::-webkit-scrollbar {
+    display: none;
+  }
+}
 .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item {
   border-radius: 40px;
   overflow: hidden;
   position: relative;
+}
+@media (max-width: 767.98px) {
+  .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+  }
 }
 .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item img.events {
   width: 100%;
@@ -27309,6 +27362,18 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
 @media (max-width: 575px) {
   .card:hover .card-details .card-content {
     transform: translateY(-12px);
+  }
+}
+@media (max-width: 767.98px) {
+  .card .sci {
+    transform: translateY(15px);
+    opacity: 1;
+  }
+  .card .card-details {
+    transform: translateY(-25px);
+  }
+  .card .card-content {
+    transform: translateY(-40px);
   }
 }
 

@@ -205,4 +205,18 @@
         }
 
     }
+    @include media-breakpoint-down(md) {
+        .sci {
+            transform: translateY(15px);
+            opacity: 1;
+        }
+
+        .card-details {
+            transform: translateY(-25px);
+        }
+
+        .card-content {
+            transform: translateY(-40px);
+        }
+  }
 }

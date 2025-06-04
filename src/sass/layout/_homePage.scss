@@ -1829,7 +1829,9 @@
             flex-direction: column;
         }
         .see-all{
-            justify-content: start !important;
+            @include media-breakpoint-down(sm){
+                justify-content: start !important;
+            }
             margin-bottom: 12px;
         }
     }
@@ -2105,7 +2107,9 @@
             }
         }
         .see-all{
-            justify-content: start !important;
+            @include media-breakpoint-down(sm){
+                justify-content: start !important;
+            }
         }
     }
 

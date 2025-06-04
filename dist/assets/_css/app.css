@@ -14153,8 +14153,12 @@ header .header-content .nav-toggler i {
   }
 }
 .latest-news .latest-news-content .see-all {
-  justify-content: start !important;
   margin-bottom: 12px;
+}
+@media (max-width: 575.98px) {
+  .latest-news .latest-news-content .see-all {
+    justify-content: start !important;
+  }
 }
 .latest-news .news-items {
   column-gap: 12px;
@@ -14407,8 +14411,10 @@ header .header-content .nav-toggler i {
     font-size: 14px;
   }
 }
-.upcoming-events .upcoming-events-content .see-all {
-  justify-content: start !important;
+@media (max-width: 575.98px) {
+  .upcoming-events .upcoming-events-content .see-all {
+    justify-content: start !important;
+  }
 }
 .upcoming-events .events-list {
   display: flex;

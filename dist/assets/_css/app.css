@@ -23962,6 +23962,7 @@ table tbody td.not-available::after {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  color: #000;
 }
 .faqs .faqs-content .faqs-accordion .accordion .accordion-item .p button i {
   font-size: 14px;
@@ -23993,6 +23994,10 @@ table tbody td.not-available::after {
 }
 .faqs .faqs-content .accordion-button:focus {
   box-shadow: none;
+}
+
+.why-qatar-item .p.fs--light-white {
+  opacity: 1;
 }
 
 .faculty-and-staff .faculty-hero, .faculty-and-staff .faculty-staff-hero {
@@ -24590,7 +24595,7 @@ table tbody td.not-available::after {
   color: #000;
 }
 .student-life .campus-facilitites .light {
-  opacity: 0.8;
+  color: #76787C;
 }
 .student-life .campus-ex-grid {
   display: flex;
@@ -24679,6 +24684,9 @@ table tbody td.not-available::after {
 .student-life .internship-opportunities .heading-btn .dark-btn img {
   margin-inline-end: 10px;
 }
+.student-life .internship-opportunities p.light {
+  color: #76787C;
+}
 .student-life .internship-opportunities .filters {
   display: flex;
   -moz-column-gap: 8px;
@@ -24697,7 +24705,6 @@ table tbody td.not-available::after {
 .student-life .internship-opportunities .filters .select2-container--default .select2-selection--single .select2-selection__placeholder {
   color: #000 !important;
   font-weight: 500;
-  opacity: 90%;
 }
 .student-life .internship-opportunities .filters .name-input {
   font-size: 16px !important;
@@ -24797,9 +24804,8 @@ table tbody td.not-available::after {
   }
 }
 .student-life .educate-student .p {
-  font-weight: 500;
+  font-weight: 400;
   color: #4F4F4F;
-  opacity: 90%;
 }
 .student-life .educate-student .donate-to-qatar-bar {
   border-radius: 25px;
@@ -24828,7 +24834,14 @@ table tbody td.not-available::after {
 }
 .student-life .educate-student .donate-to-qatar-bar .dtq-cta .fs-white {
   color: #fff;
-  margin-bottom: 12px;
+  margin-bottom: 20px;
+  font-size: 30px;
+}
+@media (max-width: 991.98px) {
+  .student-life .educate-student .donate-to-qatar-bar .dtq-cta .fs-white {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
 }
 .student-life .educate-student .donate-to-qatar-bar .dtq-cta a {
   width: 203px;
@@ -24909,8 +24922,9 @@ table tbody td.not-available::after {
 .student-life .our-alumni .ag-scores .ag-scorebox p strong small, .student-life .our-alumni .ag-scores .ag-scorebox p strong .small {
   font-size: 18px;
   color: #76787C;
-  font-weight: 400;
+  font-weight: 500;
   display: block;
+  margin-top: 6px;
 }
 @media (max-width: 991.98px) {
   .student-life .our-alumni .ag-scores .ag-scorebox p strong small, .student-life .our-alumni .ag-scores .ag-scorebox p strong .small {
@@ -25456,6 +25470,25 @@ table tbody td.not-available::after {
   .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item {
     margin: 0 auto;
   }
+}
+
+.io-row-content p {
+  color: #000;
+  font-weight: 300;
+}
+
+.alumni-grades p {
+  color: #76787C;
+  font-weight: 500;
+}
+
+.sa-row-content h3, .sa-row-content .h3 {
+  color: #000;
+}
+.sa-row-content p {
+  opacity: 1 !important;
+  color: #000;
+  font-weight: 300;
 }
 
 .academic-details .right-bg {

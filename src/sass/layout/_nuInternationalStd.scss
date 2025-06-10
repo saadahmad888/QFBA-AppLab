@@ -120,6 +120,7 @@
                             display: flex;
                             justify-content: space-between;
                             align-items: center;
+                            color: $black;
                             i{
                                 font-size: 14px;
                                 transition:transform 500ms ease;
@@ -151,6 +152,13 @@
         }
         .accordion-button:focus{
             box-shadow: none;
+        }
+    }
+}
+.why-qatar-item {
+    .p {
+        &.fs--light-white {
+            opacity: 1;
         }
     }
 }

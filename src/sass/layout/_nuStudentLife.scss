@@ -114,7 +114,8 @@
 
     .campus-facilitites{
         .light{
-            opacity: 0.8;
+            // opacity: 0.8;
+            color: $gray;
         }
     }
 
@@ -203,6 +204,11 @@
                 }
             }
         }
+        p {
+            &.light {
+                color: $gray;
+            }
+        }
         .filters{
             display: flex;
             column-gap: 8px;
@@ -222,7 +228,7 @@
             .select2-container--default .select2-selection--single .select2-selection__placeholder{
                 color: #000 !important;
                 font-weight: 500;
-                opacity: 90%;
+                // opacity: 90%;
             }
             .name-input {
                 font-size: 16px !important;
@@ -314,9 +320,9 @@
             }
         }
         .p{
-            font-weight: 500;
+            font-weight: 400;
             color: #4F4F4F;
-            opacity: 90%;
+            // opacity: 90%;
         }
         .donate-to-qatar-bar{
             border-radius: 25px;
@@ -346,7 +352,13 @@
 
                 .fs-white{
                     color: $white;
-                    margin-bottom: 12px;
+                    margin-bottom: 20px;
+                    font-size: 30px;
+
+                    @include media-breakpoint-down(lg){
+                        font-size: 20px;
+                        margin-bottom: 10px;
+                    }
                 }
 
                 a{
@@ -422,8 +434,9 @@
                     small {
                             font-size: 18px;
                             color: #76787C;
-                            font-weight: 400;
+                            font-weight: 500;
                             display: block;
+                            margin-top: 6px;
                             @include media-breakpoint-down(lg){
                                 font-size: 16px;
                             }
@@ -955,5 +968,29 @@
                  }
              }
         }
+    }
+}
+
+
+.io-row-content {
+    p {
+        color: $black;
+        font-weight: 300;
+    }
+}
+.alumni-grades {
+    p {
+        color: $gray;
+        font-weight: 500;
+    }
+}
+.sa-row-content {
+    h3 {
+        color: $black;
+    }
+    p {
+        opacity: 1 !important;
+        color: $black;
+        font-weight: 300;
     }
 }

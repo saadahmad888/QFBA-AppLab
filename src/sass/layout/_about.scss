@@ -20,9 +20,9 @@
                 width: 100%;
             }
             .p{
-                opacity: 85%;
+                opacity: 97%;
                 color: $gray;
-                font-weight: 500;
+                font-weight: 400;
             }
         }
         .about-video{
@@ -391,7 +391,7 @@
             //     max-width: 835px;
             // }
             .p{
-                font-size: 19px;
+                font-size: 20px;
                 line-height: 32px;
                 color: $gray;
                 @include media-breakpoint-down(xxl){

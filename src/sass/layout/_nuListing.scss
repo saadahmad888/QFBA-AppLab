@@ -120,7 +120,7 @@
                 .p{
                     color: $gray;
                     opacity: 80%;
-                    font-weight: 500;
+                    font-weight: 400;
                     margin-bottom: 40px;
                     @include media-breakpoint-down(lg){
                         margin-bottom: 20px;
@@ -299,6 +299,7 @@
                     width: 352.5px;
                     color: $dark;
                     font-size: 18px;
+                    opacity: 0.9;
                     @include media-breakpoint-down(lg){
                         width: 300px;
                         font-size: 16px;
@@ -315,7 +316,7 @@
                         border-radius: 24px;
                         height: 48px;
                         background-color: $black !important;
-                        color: $white !important;
+                        color: $offWhite !important;
                     }
                 }
             }
@@ -363,6 +364,7 @@
                         }
                         .h3{
                             color: $dark;
+                            font-weight: 600;
                         }
                         p{
                             margin-bottom: 0;
@@ -381,6 +383,8 @@
                             -webkit-line-clamp: 3;
                             -webkit-box-orient: vertical;  
                             overflow: hidden;
+                            color: $gray;
+                            font-weight: 400;
                         }
                     }
                     &:hover{
@@ -543,6 +547,7 @@
             margin: 64px 0;
             .p{
                 color: $grayLight;
+                opacity: 80%;
             }
         }
     }
@@ -884,5 +889,13 @@
                 }
             }
         }
+    }
+}
+
+.academic-heading {
+    p {
+        color: $gray;
+        font-weight: 500;
+        opacity: 0.90;
     }
 }

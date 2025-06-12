@@ -1826,13 +1826,19 @@
             }
         }
         @include media-breakpoint-down(sm){
-            flex-direction: column;
+            // flex-direction: column;
         }
         .see-all{
             @include media-breakpoint-down(sm){
                 justify-content: start !important;
             }
             margin-bottom: 12px;
+        }
+
+        .w-25 {
+            @include media-breakpoint-down(sm){
+                width: 100% !important;
+            }
         }
     }
 

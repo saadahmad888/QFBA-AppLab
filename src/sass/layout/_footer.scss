@@ -171,6 +171,11 @@ footer{
                             font-size: 16px;
                             font-weight: 600;
                         }
+                        @include media-breakpoint-down(sm){
+                            width: 100%;
+                            padding: 0 14px;
+                            font-size: 14px;
+                        }
                         img{
                             margin-inline-end: 10px;
                         }

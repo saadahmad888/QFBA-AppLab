@@ -1892,10 +1892,10 @@ header {
 }
 @media (max-width: 991.98px) {
   header {
-    position: absolute;
     z-index: 88888;
     overflow: hidden;
     background-color: white;
+    position: fixed;
   }
 }
 header .header-content {
@@ -3802,17 +3802,17 @@ header .header-content .nav-toggler i {
     font-size: 14px;
   }
 }
-@media (max-width: 575.98px) {
-  .latest-news .latest-news-content {
-    flex-direction: column;
-  }
-}
 .latest-news .latest-news-content .see-all {
   margin-bottom: 12px;
 }
 @media (max-width: 575.98px) {
   .latest-news .latest-news-content .see-all {
     justify-content: start !important;
+  }
+}
+@media (max-width: 575.98px) {
+  .latest-news .latest-news-content .w-25 {
+    width: 100% !important;
   }
 }
 .latest-news .news-items {
@@ -11847,7 +11847,7 @@ table tbody td.secondary {
 @media (max-width: 575.98px) {
   .northumbria-university .academic-program .nav-pills {
     margin: 0 auto;
-    width: 340px;
+    width: 290px;
   }
 }
 .northumbria-university .academic-program .nav-pills .nav-item .nav-link {
@@ -11871,7 +11871,8 @@ table tbody td.secondary {
 }
 @media (max-width: 575.98px) {
   .northumbria-university .academic-program .nav-pills .nav-item .nav-link {
-    width: 170px;
+    width: 136px;
+    font-size: 12px;
   }
 }
 .northumbria-university .academic-program .nav-pills .nav-item .nav-link.active {
@@ -11905,8 +11906,23 @@ table tbody td.secondary {
   margin: 0;
   box-shadow: none;
 }
+@media (max-width: 767.98px) {
+  .northumbria-university .academic-program .tab-content .card-wrapper .card {
+    height: 100%;
+  }
+}
 .northumbria-university .academic-program .tab-content .card-wrapper .card .card-details {
   transform: none;
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .academic-program .tab-content .card-wrapper .card .card-details {
+    transition: none;
+  }
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .academic-program .tab-content .card-wrapper .card .sci {
+    transform: none !important;
+  }
 }
 .northumbria-university .academic-program .tab-content .card-wrapper .card .card-image {
   max-height: 288px;
@@ -11922,6 +11938,12 @@ table tbody td.secondary {
 }
 .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content {
   background-color: #FBFBF8;
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content {
+    transform: none;
+    height: 100%;
+  }
 }
 .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content .card-title {
   min-height: 60px;
@@ -11946,6 +11968,7 @@ table tbody td.secondary {
 @media (max-width: 767.98px) {
   .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content p {
     font-size: 14px;
+    margin-bottom: 10px;
   }
 }
 .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content .primary-btn {
@@ -11962,6 +11985,11 @@ table tbody td.secondary {
 .northumbria-university .academic-program .tab-content .card-wrapper .card:hover .card-details .card-content {
   transform: translateY(-65px);
   background-color: #fff;
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .academic-program .tab-content .card-wrapper .card:hover .card-details .card-content {
+    transform: none;
+  }
 }
 .northumbria-university .academic-program .tab-content .card-wrapper .card:hover .card-details .card-content .sci {
   transform: translateY(45px);
@@ -16430,6 +16458,11 @@ input[type=radio]:checked::after {
   transition: height 0.5s ease-in-out;
   transition: max-width 0.5s ease-in-out, transform 0.5s ease-in-out;
 }
+@media (max-width: 991.98px) {
+  .sticky-menu {
+    display: none;
+  }
+}
 .sticky-menu .menu-wrapper {
   display: flex;
   align-items: center;
@@ -16439,15 +16472,21 @@ input[type=radio]:checked::after {
   gap: 10px;
   display: none;
 }
+@media (min-width: 1100px) and (max-width: 1400px) {
+  .sticky-menu .menu-wrapper {
+    gap: 6px;
+  }
+}
 .sticky-menu .menu-item a {
   color: #fff;
   font-size: 18px;
   padding: 14px;
   font-weight: 400;
 }
-@media (max-width: 991.98px) {
+@media (min-width: 1100px) and (max-width: 1400px) {
   .sticky-menu .menu-item a {
-    font-size: 16px;
+    font-size: 15px;
+    padding: 10px;
   }
 }
 @media (max-width: 991.98px) {
@@ -16467,6 +16506,12 @@ input[type=radio]:checked::after {
   border: 1px solid transparent;
   background-clip: padding-box;
   position: relative;
+}
+@media (min-width: 1100px) and (max-width: 1400px) {
+  .sticky-menu .menu-item.active {
+    min-width: 110px;
+    padding: 10px 6px;
+  }
 }
 .sticky-menu .menu-item.active::before {
   content: "";
@@ -16722,6 +16767,13 @@ footer .footer-content .map-content .map .iframe-map .po-box {
   footer .footer-content .map-content .map .iframe-map .po-box {
     font-size: 16px;
     font-weight: 600;
+  }
+}
+@media (max-width: 575.98px) {
+  footer .footer-content .map-content .map .iframe-map .po-box {
+    width: 100%;
+    padding: 0 14px;
+    font-size: 14px;
   }
 }
 footer .footer-content .map-content .map .iframe-map .po-box img {

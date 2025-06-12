@@ -291,7 +291,7 @@
             align-items: center;
             @include media-breakpoint-down(sm){
                 margin: 0 auto;
-                width: 340px;
+                width: 290px;
             }
             border-radius: 24px;
             .nav-item{
@@ -309,7 +309,8 @@
                         font-size: 14px;
                     }
                     @include media-breakpoint-down(sm){
-                        width: 170px;
+                        width: 136px;
+                        font-size: 12px;
                     }
                     font-weight: 400;
                     &.active{
@@ -339,8 +340,21 @@
                     width: 455.33px;
                     margin: 0;
                     box-shadow: none;
+
+                    @include media-breakpoint-down(md){
+                        height: 100%;
+                    }
                     .card-details{
                         transform: none;
+
+                        @include media-breakpoint-down(md){
+                            transition: none;
+                        }
+                    }
+                    .sci {
+                        @include media-breakpoint-down(md){
+                            transform: none !important;
+                        }
                     }
                     .card-image{
                         max-height: 288px;
@@ -356,6 +370,11 @@
                     }
                     .card-content{
                         background-color: #FBFBF8;
+
+                        @include media-breakpoint-down(md){
+                            transform: none;
+                            height: 100%;
+                        }
                         .card-title{
                             min-height: 60px;
                             @include media-breakpoint-down(lg){
@@ -373,6 +392,7 @@
                             }
                             @include media-breakpoint-down(md){
                                 font-size: 14px;
+                                margin-bottom: 10px;
                             }
                         }
                         .primary-btn{
@@ -392,6 +412,10 @@
                             .card-content{
                                 transform: translateY(-65px);
                                 background-color: $white;
+
+                                @include media-breakpoint-down(md){
+                                    transform: none;
+                                }
                                 .sci{
                                     transform: translateY(45px);
                                 }

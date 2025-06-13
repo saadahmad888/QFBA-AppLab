@@ -24163,7 +24163,7 @@ table tbody td.not-available::after {
 }
 @media (max-width: 991.98px) {
   .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper {
-    flex-direction: column-reverse;
+    flex-direction: column;
     justify-content: center;
   }
 }
@@ -24186,12 +24186,10 @@ table tbody td.not-available::after {
 @media (max-width: 991.98px) {
   .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper .faculty-staff-content {
     width: 100%;
-    margin-top: 16px;
-  }
-}
-@media (max-width: 1199.98px) {
-  .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper .faculty-staff-content {
-    padding: 50px 50px 0 50px;
+    margin-bottom: 20px;
+    padding: 20px;
+    min-height: 100%;
+    max-width: 100%;
   }
 }
 .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper .faculty-staff-content .faculty-content-details {
@@ -24226,6 +24224,7 @@ table tbody td.not-available::after {
 .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper .faculty-staff-img img {
   max-width: 100%;
   min-height: 430px;
+  min-height: 100%;
 }
 .faculty-and-staff .meet-faculty {
   background-image: url("../../assets/images/counting-bg.png");
@@ -24257,12 +24256,22 @@ table tbody td.not-available::after {
   overflow: hidden;
   min-height: 314px;
 }
+@media (max-width: 767.98px) {
+  .faculty-and-staff .meet-faculty .meet-faculty-content .faculty-wrapper .faculty-item .faculty-img {
+    min-height: auto;
+  }
+}
 .faculty-and-staff .meet-faculty .meet-faculty-content .faculty-wrapper .faculty-item .faculty-img img {
   width: 100%;
   transition: transform 500ms ease;
   transform: translateZ(0);
   min-height: 314px;
   border-radius: 16px;
+}
+@media (max-width: 767.98px) {
+  .faculty-and-staff .meet-faculty .meet-faculty-content .faculty-wrapper .faculty-item .faculty-img img {
+    min-height: 100%;
+  }
 }
 .faculty-and-staff .meet-faculty .meet-faculty-content .faculty-wrapper .faculty-item .faculty-content {
   padding: 32px 32px 16px 32px;
@@ -24288,7 +24297,13 @@ table tbody td.not-available::after {
     max-width: calc(50% - 14px);
   }
 }
-@media (max-width: 575.98px) {
+@media (max-width: 767.98px) {
+  .faculty-and-staff .meet-faculty .meet-faculty-content .faculty-wrapper .faculty-item {
+    flex: 1 1 40%;
+    max-width: 50%;
+  }
+}
+@media (max-width: 400px) {
   .faculty-and-staff .meet-faculty .meet-faculty-content .faculty-wrapper .faculty-item {
     flex: 1 1 100%;
     max-width: 100%;
@@ -24687,6 +24702,11 @@ table tbody td.not-available::after {
 .student-life .sl-tabs-wrap {
   padding: 50px 0;
 }
+@media (max-width: 767.98px) {
+  .student-life .sl-tabs-wrap {
+    padding: 20px 0;
+  }
+}
 .student-life .sl-tabs-wrap .nav {
   border: none;
 }
@@ -24784,9 +24804,15 @@ table tbody td.not-available::after {
 .student-life .facilities-grid {
   margin-top: 50px;
 }
+@media (max-width: 991.98px) {
+  .student-life .facilities-grid {
+    margin-top: 0px;
+  }
+}
 .student-life .facilities-grid .facilities-grid-item {
   padding: 15px;
   border-radius: 30px;
+  height: 100%;
 }
 @media (max-width: 991.98px) {
   .student-life .facilities-grid .facilities-grid-item {
@@ -24817,6 +24843,18 @@ table tbody td.not-available::after {
     font-size: 12px;
     line-height: 15px;
     min-height: 60px;
+  }
+}
+@media (max-width: 767.98px) {
+  .student-life .facilities-grid .col-md-3 {
+    flex: 0 0 auto;
+    width: 50%;
+    margin-bottom: 20px;
+  }
+}
+@media (max-width: 460px) {
+  .student-life .facilities-grid .col-md-3 {
+    width: 100%;
   }
 }
 .student-life .internship-opportunities .heading-btn {

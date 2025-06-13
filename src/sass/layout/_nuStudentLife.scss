@@ -85,6 +85,10 @@
 
     .sl-tabs-wrap{
         padding: 50px 0;
+
+        @include media-breakpoint-down(md){
+            padding: 20px 0;
+        }
         .nav{
             border: none;
             @include media-breakpoint-down(xl) {
@@ -178,9 +182,13 @@
 
       .facilities-grid{
         margin-top: 50px;
+        @include media-breakpoint-down(lg){
+            margin-top: 0px;
+        }
             .facilities-grid-item{
                 padding: 15px;
                 border-radius: 30px;
+                height: 100%;
                 @include media-breakpoint-down(lg){
                     margin-bottom: 15px;
                 }
@@ -209,6 +217,16 @@
                         line-height: 15px;
                         min-height: 60px;
                     }
+                }
+            }
+            .col-md-3 {
+                @include media-breakpoint-down(md){
+                    flex: 0 0 auto;
+                    width: 50%;
+                    margin-bottom: 20px;
+                }
+                @media (max-width: 460px) {
+                    width: 100%;
                 }
             }
       }

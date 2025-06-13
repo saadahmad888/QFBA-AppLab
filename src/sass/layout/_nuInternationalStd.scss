@@ -46,6 +46,11 @@
     background-color: $black;
     padding: 80px 0;
     margin-top: 64px;
+
+    @include media-breakpoint-down(lg){
+        margin-top: 0px;
+        padding: 30px 0;
+    }
     .why-qatar-content{
         .why-qatar-wrapper{
             display: flex;
@@ -53,6 +58,7 @@
             flex-wrap: wrap;
             @include media-breakpoint-down(lg){
                 padding-top: 18px;
+                gap: 12px;
             }
             .why-qatar-item{
                 width: calc(100% / 6);
@@ -64,16 +70,25 @@
                     svg, img{
                         width: 80px;
                         height: 80px;
+
+                        @include media-breakpoint-down(lg){
+                            width: 50px;
+                            height: 50px;
+                        }
                     }
                 }
                 @include media-breakpoint-down(xl){
                     width: calc(100%/3);
                 }
                 @include media-breakpoint-down(lg){
-                    width: calc(100%/2);
+                    width: 48%;
+                    padding: 10px;
+                    border-radius: 8px;
+                    border: 1px solid rgba(187, 190, 196, 0.25);
                 }
                 @include media-breakpoint-down(sm){
-                    width: calc(100%);
+                    width: 47%;
+                    
                 }
             }
         }
@@ -159,6 +174,12 @@
     .p {
         &.fs--light-white {
             opacity: 1;
+
+            @include media-breakpoint-down(lg){
+                line-height: inherit;
+                margin-bottom: 0;
+                font-size: 14px;
+            }
         }
     }
 }

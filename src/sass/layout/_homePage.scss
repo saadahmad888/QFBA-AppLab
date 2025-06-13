@@ -867,6 +867,9 @@
                         line-height: 22px;
                     }
                 }
+                .card-description {
+                    font-weight: 400;
+                }
             }
         }
 
@@ -2281,7 +2284,7 @@
 
     p {
         color: $black;
-        opacity: 45%;
+        opacity: 60%;
         font-size: 18px;
         font-weight: 300;
         line-height: 32px;

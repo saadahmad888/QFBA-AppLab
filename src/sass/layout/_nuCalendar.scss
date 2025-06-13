@@ -115,6 +115,10 @@
                 .nav{
                     border-radius: 35px;
                     background-color: #eee;
+
+                    @include media-breakpoint-down(md){
+                        flex-direction: column;
+                    }
                     .nav-item{
                        
                         .nav-link{
@@ -122,6 +126,10 @@
                             padding: 15px 24px;
                             border-radius: 35px;
                             color: black;
+
+                            @include media-breakpoint-down(md){
+                                width: 100%;
+                            }
                            
                         }
                         .nav-link.active{

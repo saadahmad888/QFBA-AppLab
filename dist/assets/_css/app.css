@@ -13424,6 +13424,9 @@ header .header-content .nav-toggler i {
     line-height: 22px;
   }
 }
+.freature-training .card .card-details .card-content .card-description {
+  font-weight: 400;
+}
 .freature-training .card:hover .card-details .card-content {
   transform: translateY(-40px);
 }
@@ -14741,7 +14744,7 @@ header .header-content .nav-toggler i {
 }
 .about-qfba p {
   color: #000;
-  opacity: 45%;
+  opacity: 60%;
   font-size: 18px;
   font-weight: 300;
   line-height: 32px;
@@ -19520,6 +19523,31 @@ table tbody td.not-available::after {
   color: #fff;
   opacity: 90%;
 }
+@media (max-width: 767.98px) {
+  .area-of-focus .area-of-focus-details .area-focus-content .success-list li {
+    width: 47%;
+    background: rgba(242, 101, 34, 0.06);
+    border-radius: 8px;
+    border: 1px solid rgba(242, 101, 34, 0.05);
+  }
+  .area-of-focus .area-of-focus-details .area-focus-content .success-list li .success-item {
+    background: inherit;
+    border-radius: 0;
+    border: none;
+    width: 100%;
+  }
+  .area-of-focus .area-of-focus-details .area-focus-content .success-list li .nav-link {
+    width: 100%;
+  }
+  .area-of-focus .area-of-focus-details .area-focus-content .success-list li .active .success-item {
+    border-radius: 8px;
+  }
+}
+@media (max-width: 460px) {
+  .area-of-focus .area-of-focus-details .area-focus-content .success-list li {
+    width: 100%;
+  }
+}
 
 .nav {
   --bs-nav-link-padding-x: 0;
@@ -19584,6 +19612,16 @@ table tbody td.not-available::after {
   height: 381.44px;
   margin: 0;
 }
+@media (max-width: 767.98px) {
+  .tab-content .cards-wrapper .card {
+    width: 45%;
+  }
+}
+@media (max-width: 460px) {
+  .tab-content .cards-wrapper .card {
+    width: 100%;
+  }
+}
 .tab-content .cards-wrapper .card .card-image {
   max-height: 236px;
 }
@@ -19613,10 +19651,12 @@ table tbody td.not-available::after {
   line-height: 22.29px;
   margin-bottom: 0;
 }
-.tab-content .cards-wrapper .card .card-content .sci .secondary-btn, .tab-content .cards-wrapper .card .card-content .sci .share-btn {
+.tab-content .cards-wrapper .card .card-content .sci .secondary-btn,
+.tab-content .cards-wrapper .card .card-content .sci .share-btn {
   display: none;
 }
-.tab-content .cards-wrapper .card .date, .tab-content .cards-wrapper .card .time {
+.tab-content .cards-wrapper .card .date,
+.tab-content .cards-wrapper .card .time {
   display: none !important;
 }
 .tab-content .cards-wrapper .card:hover .h3 {
@@ -23377,12 +23417,18 @@ table tbody td.not-available::after {
 }
 @media (max-width: 991.98px) {
   .northumbria-university .why-northumbria .why-northumbria-content {
-    padding: 32px 0;
+    padding: 0px;
   }
 }
 .northumbria-university .why-northumbria .why-northumbria-heading {
   display: flex;
   align-items: center;
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .why-northumbria .why-northumbria-heading {
+    flex-direction: column;
+    align-items: baseline;
+  }
 }
 .northumbria-university .why-northumbria .why-northumbria-heading .border-img {
   margin-inline-start: 158px;
@@ -23392,9 +23438,9 @@ table tbody td.not-available::after {
     margin-inline-start: 80px;
   }
 }
-@media (max-width: 767.98px) {
+@media (max-width: 991.98px) {
   .northumbria-university .why-northumbria .why-northumbria-heading .border-img {
-    margin-inline-start: 40px;
+    margin-inline-start: 0px;
   }
 }
 @media (max-width: 575.98px) {
@@ -23421,6 +23467,14 @@ table tbody td.not-available::after {
   margin: 0 auto;
   padding: 45px 0;
 }
+@media (max-width: 767.98px) {
+  .northumbria-university .why-northumbria .why-nu-wrapper {
+    -moz-column-gap: 0px;
+         column-gap: 0px;
+    row-gap: 0px;
+    padding: 0;
+  }
+}
 .northumbria-university .why-northumbria .why-nu-wrapper .why-nu-box {
   width: 442px;
   flex: 1 1 calc(33.33% - 20px);
@@ -23429,15 +23483,33 @@ table tbody td.not-available::after {
   .northumbria-university .why-northumbria .why-nu-wrapper .why-nu-box {
     display: flex;
     align-items: center;
-    flex-direction: column;
     justify-content: center;
+    flex: auto;
+    gap: 12px;
+    border: 1px solid rgba(187, 190, 196, 0.25);
+    border-radius: 8px;
+    margin-bottom: 15px;
+    padding: 14px;
+  }
+  .northumbria-university .why-northumbria .why-nu-wrapper .why-nu-box:last-child {
+    margin-bottom: 0;
   }
 }
 .northumbria-university .why-northumbria .why-nu-wrapper .why-nu-box.end {
   width: 320px;
 }
+@media (max-width: 767.98px) {
+  .northumbria-university .why-northumbria .why-nu-wrapper .why-nu-box.end {
+    width: 100%;
+  }
+}
 .northumbria-university .why-northumbria .why-nu-wrapper .why-nu-box .why-nu-content {
   width: 315px;
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .why-northumbria .why-nu-wrapper .why-nu-box .why-nu-content {
+    width: 100%;
+  }
 }
 .northumbria-university .why-northumbria .why-nu-wrapper .why-nu-box .why-nu-content .p {
   min-height: 48px;
@@ -23449,6 +23521,14 @@ table tbody td.not-available::after {
 @media (max-width: 767.98px) {
   .northumbria-university .why-northumbria .why-nu-wrapper .why-nu-box .why-nu-content .p {
     font-size: 14px;
+    margin: 0;
+    min-height: auto;
+  }
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .why-northumbria .why-nu-wrapper .why-nu-img svg {
+    width: 50px;
+    height: 50px;
   }
 }
 .northumbria-university .why-northumbria.dark-bg {
@@ -23908,6 +23988,12 @@ table tbody td.not-available::after {
   padding: 80px 0;
   margin-top: 64px;
 }
+@media (max-width: 991.98px) {
+  .why-qatar {
+    margin-top: 0px;
+    padding: 30px 0;
+  }
+}
 .why-qatar .why-qatar-content .why-qatar-wrapper {
   display: flex;
   padding-top: 28px;
@@ -23916,6 +24002,7 @@ table tbody td.not-available::after {
 @media (max-width: 991.98px) {
   .why-qatar .why-qatar-content .why-qatar-wrapper {
     padding-top: 18px;
+    gap: 12px;
   }
 }
 .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item {
@@ -23929,6 +24016,12 @@ table tbody td.not-available::after {
   width: 80px;
   height: 80px;
 }
+@media (max-width: 991.98px) {
+  .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .item-icon svg, .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .item-icon img {
+    width: 50px;
+    height: 50px;
+  }
+}
 @media (max-width: 1199.98px) {
   .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item {
     width: 33.3333333333%;
@@ -23936,12 +24029,15 @@ table tbody td.not-available::after {
 }
 @media (max-width: 991.98px) {
   .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item {
-    width: 50%;
+    width: 48%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid rgba(187, 190, 196, 0.25);
   }
 }
 @media (max-width: 575.98px) {
   .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item {
-    width: 100%;
+    width: 47%;
   }
 }
 
@@ -24026,6 +24122,13 @@ table tbody td.not-available::after {
 
 .why-qatar-item .p.fs--light-white {
   opacity: 1;
+}
+@media (max-width: 991.98px) {
+  .why-qatar-item .p.fs--light-white {
+    line-height: inherit;
+    margin-bottom: 0;
+    font-size: 14px;
+  }
 }
 
 .faculty-and-staff .faculty-hero, .faculty-and-staff .faculty-staff-hero {
@@ -24348,19 +24451,8 @@ table tbody td.not-available::after {
 }
 .nu-about .about-us .about-details .apply-btn {
   position: absolute;
-  bottom: -12%;
-  inset-inline-end: 40%;
-}
-@media (max-width: 767.98px) {
-  .nu-about .about-us .about-details .apply-btn {
-    bottom: -3%;
-    inset-inline-end: 50%;
-  }
-}
-@media (max-width: 440px) {
-  .nu-about .about-us .about-details .apply-btn {
-    bottom: 1%;
-  }
+  inset-inline-start: 50%;
+  transform: translate(-50%, -50%);
 }
 .nu-about .about-us .ceo-msg {
   padding: 0 0 194px 0;
@@ -24598,8 +24690,21 @@ table tbody td.not-available::after {
 .student-life .sl-tabs-wrap .nav {
   border: none;
 }
+@media (max-width: 1199.98px) {
+  .student-life .sl-tabs-wrap .nav {
+    flex-wrap: nowrap;
+    overflow: auto;
+    width: 100%;
+    gap: 25px;
+  }
+}
 .student-life .sl-tabs-wrap .tab-content {
   padding: 50px 0px;
+}
+@media (max-width: 1199.98px) {
+  .student-life .sl-tabs-wrap .tab-content {
+    padding: 10px 0px;
+  }
 }
 .student-life .sl-tabs-wrap .nav-link {
   color: #76787C;
@@ -24615,12 +24720,28 @@ table tbody td.not-available::after {
     display: flex;
     width: 100%;
     margin-bottom: 15px;
+    white-space: nowrap;
+    border-bottom-width: 3px;
+    padding-bottom: 7px;
+    border-bottom-color: #E5E8EB;
+  }
+}
+@media (max-width: 767.98px) {
+  .student-life .sl-tabs-wrap .nav-link {
+    font-size: 14px;
   }
 }
 .student-life .sl-tabs-wrap .nav-link.active {
   border: none;
   border-bottom: 2px solid;
   color: #000;
+}
+@media (max-width: 1199.98px) {
+  .student-life .sl-tabs-wrap .nav-link.active {
+    border-bottom-width: 3px;
+    border-bottom-color: #F26522;
+    color: #F26522;
+  }
 }
 .student-life .campus-facilitites .light {
   color: #76787C;
@@ -24905,6 +25026,14 @@ table tbody td.not-available::after {
   background: #F5F5EF;
   border: 1px solid var(--Grey-light, #BBBEC4);
 }
+@media (max-width: 767.98px) {
+  .student-life .our-alumni .ag-scores {
+    padding: 15px;
+    -moz-column-gap: 10px;
+         column-gap: 10px;
+    row-gap: 10px;
+  }
+}
 .student-life .our-alumni .ag-scores .ag-scorebox {
   width: 251px;
 }
@@ -24928,12 +25057,6 @@ table tbody td.not-available::after {
     border: none !important;
   }
 }
-@media (max-width: 575.98px) {
-  .student-life .our-alumni .ag-scores .ag-scorebox {
-    width: 100%;
-    border: none !important;
-  }
-}
 .student-life .our-alumni .ag-scores .ag-scorebox p {
   margin: 0;
   line-height: 26px;
@@ -24947,6 +25070,11 @@ table tbody td.not-available::after {
     font-size: 28px;
   }
 }
+@media (max-width: 991.98px) {
+  .student-life .our-alumni .ag-scores .ag-scorebox p strong {
+    font-size: 18px;
+  }
+}
 .student-life .our-alumni .ag-scores .ag-scorebox p strong small, .student-life .our-alumni .ag-scores .ag-scorebox p strong .small {
   font-size: 18px;
   color: #76787C;
@@ -24957,6 +25085,11 @@ table tbody td.not-available::after {
 @media (max-width: 991.98px) {
   .student-life .our-alumni .ag-scores .ag-scorebox p strong small, .student-life .our-alumni .ag-scores .ag-scorebox p strong .small {
     font-size: 16px;
+  }
+}
+@media (max-width: 991.98px) {
+  .student-life .our-alumni .ag-scores .ag-scorebox p strong small, .student-life .our-alumni .ag-scores .ag-scorebox p strong .small {
+    font-size: 14px;
   }
 }
 @media (max-width: 1199.98px) {
@@ -24987,6 +25120,11 @@ table tbody td.not-available::after {
 @media (max-width: 991.98px) {
   .student-life .our-alumni .alumni-gallary .board {
     padding: 60px 0 32px 0;
+  }
+}
+@media (max-width: 767.98px) {
+  .student-life .our-alumni .alumni-gallary .board {
+    padding: 20px 0 20px 0;
   }
 }
 .student-life .our-alumni .alumni-gallary .board .boar-wrapper {
@@ -25035,6 +25173,11 @@ table tbody td.not-available::after {
     gap: 20px;
   }
 }
+@media (max-width: 767.98px) {
+  .student-life .our-alumni .alumni-gallary .board .boar-wrapper .member-wrapper {
+    order: 2;
+  }
+}
 .student-life .our-alumni .alumni-gallary .board .boar-wrapper .member {
   max-width: 218px;
 }
@@ -25057,10 +25200,10 @@ table tbody td.not-available::after {
     flex: 1 1 calc(50% - 16px);
   }
 }
-@media (max-width: 575.98px) {
+@media (max-width: 767.98px) {
   .student-life .our-alumni .alumni-gallary .board .boar-wrapper .member {
-    max-width: 100%;
-    flex: 1 1 100%;
+    max-width: 50%;
+    flex: 1 1 40%;
   }
 }
 .student-life .our-alumni .alumni-gallary .board .boar-wrapper .member .member-img {
@@ -25072,6 +25215,11 @@ table tbody td.not-available::after {
   min-height: 223px;
   transition: transform 500ms ease;
   transform: translateZ(0);
+}
+@media (max-width: 767.98px) {
+  .student-life .our-alumni .alumni-gallary .board .boar-wrapper .member .member-img img {
+    min-height: 100%;
+  }
 }
 .student-life .our-alumni .alumni-gallary .board .boar-wrapper .member:hover img {
   transform: scale3d(1.2, 1.2, 1.2);
@@ -25086,6 +25234,12 @@ table tbody td.not-available::after {
   width: 100%;
   max-width: 440px;
   min-height: 593px;
+}
+@media (max-width: 767.98px) {
+  .student-life .our-alumni .alumni-gallary .board .boar-wrapper .main-member {
+    order: 1;
+    min-height: 100%;
+  }
 }
 .student-life .our-alumni .alumni-gallary .board .boar-wrapper .main-member .main-member-img {
   max-height: 536px;
@@ -25220,6 +25374,7 @@ table tbody td.not-available::after {
     padding: 20px !important;
     padding-inline-end: 0%;
     margin-top: 15px;
+    border: none;
   }
 }
 .student-life .student-club .pedal-club .col-md-6.p-custom .sc-row-content.large .h3 {
@@ -25253,6 +25408,11 @@ table tbody td.not-available::after {
 @media (max-width: 767.98px) {
   .student-life .student-club .pedal-club .col-md-6.p-custom .sc-row-content.large .p {
     font-size: 16px;
+  }
+}
+@media (max-width: 767.98px) {
+  .student-life .student-club .pedal-club .col-md-6.p-custom .sc-row-content .d-flex {
+    justify-content: space-between;
   }
 }
 .student-life .student-club .pedal-club .col-md-6.p-custom .p {
@@ -25709,6 +25869,7 @@ table tbody td.not-available::after {
   .academic-details .bof-bar .bof-bar-wrapper .bof-bar-leftside .bof-text-icon .icon-text {
     margin-bottom: 15px;
     align-items: center;
+    border-inline-end: none;
   }
 }
 .academic-details .bof-bar .bof-bar-wrapper .bof-bar-leftside .bof-text-icon .icon-text h3, .academic-details .bof-bar .bof-bar-wrapper .bof-bar-leftside .bof-text-icon .icon-text .h3 {
@@ -25739,6 +25900,13 @@ table tbody td.not-available::after {
   -moz-column-gap: 20px;
        column-gap: 20px;
   align-items: center;
+}
+@media (max-width: 767.98px) {
+  .academic-details .bof-bar .bof-bar-wrapper .bof-bar-rightside {
+    flex-direction: column;
+    align-items: baseline;
+    gap: 15px;
+  }
 }
 .academic-details .bof-bar .bof-bar-wrapper .bof-bar-rightside .bof-text-icon {
   display: flex;
@@ -26536,12 +26704,18 @@ table tbody td.not-available::after {
 }
 @media (max-width: 991.98px) {
   .academic-details .why-northumbria .why-northumbria-content {
-    padding: 32px 0;
+    padding: 0px;
   }
 }
 .academic-details .why-northumbria .why-northumbria-heading {
   display: flex;
   align-items: center;
+}
+@media (max-width: 991.98px) {
+  .academic-details .why-northumbria .why-northumbria-heading {
+    flex-direction: column;
+    align-items: baseline;
+  }
 }
 .academic-details .why-northumbria .why-northumbria-heading .border-img {
   margin-inline-start: 158px;
@@ -26551,9 +26725,9 @@ table tbody td.not-available::after {
     margin-inline-start: 80px;
   }
 }
-@media (max-width: 767.98px) {
+@media (max-width: 991.98px) {
   .academic-details .why-northumbria .why-northumbria-heading .border-img {
-    margin-inline-start: 40px;
+    margin-inline-start: 0px;
   }
 }
 @media (max-width: 575.98px) {
@@ -26579,6 +26753,14 @@ table tbody td.not-available::after {
   margin: 0 auto;
   padding: 45px 0;
 }
+@media (max-width: 767.98px) {
+  .academic-details .why-northumbria .why-nu-wrapper {
+    -moz-column-gap: 0px;
+         column-gap: 0px;
+    row-gap: 0px;
+    padding: 0;
+  }
+}
 .academic-details .why-northumbria .why-nu-wrapper .why-nu-box {
   width: 442px;
   flex: 1 1 calc(33.33% - 20px);
@@ -26587,15 +26769,33 @@ table tbody td.not-available::after {
   .academic-details .why-northumbria .why-nu-wrapper .why-nu-box {
     display: flex;
     align-items: center;
-    flex-direction: column;
     justify-content: center;
+    flex: auto;
+    gap: 12px;
+    border: 1px solid rgba(187, 190, 196, 0.25);
+    border-radius: 8px;
+    margin-bottom: 15px;
+    padding: 14px;
+  }
+  .academic-details .why-northumbria .why-nu-wrapper .why-nu-box:last-child {
+    margin-bottom: 0;
   }
 }
 .academic-details .why-northumbria .why-nu-wrapper .why-nu-box.end {
   width: 320px;
 }
+@media (max-width: 767.98px) {
+  .academic-details .why-northumbria .why-nu-wrapper .why-nu-box.end {
+    width: 100%;
+  }
+}
 .academic-details .why-northumbria .why-nu-wrapper .why-nu-box .why-nu-content {
   width: 315px;
+}
+@media (max-width: 767.98px) {
+  .academic-details .why-northumbria .why-nu-wrapper .why-nu-box .why-nu-content {
+    width: 100%;
+  }
 }
 .academic-details .why-northumbria .why-nu-wrapper .why-nu-box .why-nu-content .p {
   font-size: 16px;
@@ -26606,6 +26806,14 @@ table tbody td.not-available::after {
 @media (max-width: 767.98px) {
   .academic-details .why-northumbria .why-nu-wrapper .why-nu-box .why-nu-content .p {
     font-size: 14px;
+    margin: 0;
+    min-height: auto;
+  }
+}
+@media (max-width: 767.98px) {
+  .academic-details .why-northumbria .why-nu-wrapper .why-nu-img svg {
+    width: 50px;
+    height: 50px;
   }
 }
 .academic-details .why-northumbria.dark-bg {
@@ -26748,11 +26956,21 @@ table tbody td.not-available::after {
   border-radius: 35px;
   background-color: #eee;
 }
+@media (max-width: 767.98px) {
+  .nu-calendar .ndp-details .ndp-content .buttons-labels .nav {
+    flex-direction: column;
+  }
+}
 .nu-calendar .ndp-details .ndp-content .buttons-labels .nav .nav-item .nav-link {
   width: 336px;
   padding: 15px 24px;
   border-radius: 35px;
   color: black;
+}
+@media (max-width: 767.98px) {
+  .nu-calendar .ndp-details .ndp-content .buttons-labels .nav .nav-item .nav-link {
+    width: 100%;
+  }
 }
 .nu-calendar .ndp-details .ndp-content .buttons-labels .nav .nav-item .nav-link.active {
   background-color: black !important;

@@ -38,16 +38,12 @@
             }
             .apply-btn{
                 position: absolute;
-                bottom: -12%;
-                inset-inline-end: 40%;
-                @include media-breakpoint-down(md){
-                    bottom: -3%;
-                    inset-inline-end: 50%;
-                }
-                @media (max-width: 440px){
-                    bottom: 1%;
-                    // inset-inline-end: 35%;
-                }
+                inset-inline-start: 50%;
+                transform: translate(-50%, -50%);
+                // bottom: -12%;
+                // inset-inline-end: 40%;
+                
+                
                 // width: 115px;
                 // height: 115px;
                 // @include media-breakpoint-down(md){

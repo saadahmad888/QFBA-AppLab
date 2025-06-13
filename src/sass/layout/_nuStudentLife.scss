@@ -87,9 +87,19 @@
         padding: 50px 0;
         .nav{
             border: none;
+            @include media-breakpoint-down(xl) {
+                flex-wrap: nowrap;
+                overflow: auto;
+                width: 100%;
+                gap: 25px;
+            }
         }
         .tab-content{
         padding: 50px 0px;
+
+        @include media-breakpoint-down(xl) {
+            padding: 10px 0px;
+        }
         }
         .nav-link {
             color: #76787C;
@@ -103,12 +113,26 @@
                 display: flex;
                 width: 100%;
                 margin-bottom: 15px;
+                white-space: nowrap;
+                border-bottom-width: 3px;
+                padding-bottom: 7px;
+                border-bottom-color: #E5E8EB;
+            }
+            @include media-breakpoint-down(md) {
+                font-size: 14px;
             }
         }
         .nav-link.active {
             border: none;
             border-bottom: 2px solid;
             color: #000;
+
+            @include media-breakpoint-down(xl) {
+                border-bottom-width: 3px;
+                border-bottom-color: $orange;
+                color: $orange;
+              
+            }
         }
     }
 
@@ -399,6 +423,12 @@
             background: #F5F5EF;
             border: 1px solid var(--Grey-light, #BBBEC4);
 
+            @include media-breakpoint-down(md){
+                padding: 15px;
+                column-gap: 10px;
+                row-gap: 10px;
+            }
+
             .ag-scorebox {
                 width: 251px;
                 &:nth-child(odd) {
@@ -415,10 +445,7 @@
                     width: 48%;
                     border: none !important
                 }
-                @include media-breakpoint-down(sm){
-                    width: 100%;
-                    border: none !important
-                }
+                
 
                 p {
                     margin: 0;
@@ -430,6 +457,9 @@
                         @include media-breakpoint-down(lg){
                             font-size: 28px;
                         }
+                        @include media-breakpoint-down(lg){
+                            font-size: 18px;
+                        }
     
                     small {
                             font-size: 18px;
@@ -439,6 +469,9 @@
                             margin-top: 6px;
                             @include media-breakpoint-down(lg){
                                 font-size: 16px;
+                            }
+                            @include media-breakpoint-down(lg){
+                                font-size: 14px;
                             }
                         }
                     }
@@ -475,6 +508,9 @@
                 @include media-breakpoint-down(lg){
                     padding: 60px 0 32px 0;
                 }
+                @include media-breakpoint-down(md){
+                    padding: 20px 0 20px 0;
+                }
                 .boar-wrapper{
                     display: flex;
                     justify-content: center;
@@ -510,6 +546,9 @@
                         @include media-breakpoint-down(xxl){
                             gap: 20px;
                         }
+                        @include media-breakpoint-down(md){
+                            order: 2;
+                        }
                     }
                     .member{
                         max-width: 218px;
@@ -526,9 +565,9 @@
                             max-width: calc(100% / 2 - 16px);
                             flex: 1 1 calc(50% - 16px);
                         }
-                        @include media-breakpoint-down(sm){
-                            max-width: calc(100%);
-                            flex: 1 1 100%;
+                        @include media-breakpoint-down(md){
+                            max-width: 50%;
+                            flex: 1 1 40%;
                         }
                         .member-img{
                             max-height: 223px;
@@ -538,6 +577,10 @@
                                 min-height: 223px;
                                 transition: transform 500ms ease;
                                 transform: translateZ(0);
+
+                                @include media-breakpoint-down(md){
+                                    min-height: 100%;
+                                }
                             }
                         }
                         &:hover{
@@ -556,6 +599,10 @@
                         width: 100%;
                         max-width: 440px;
                         min-height: 593px;
+                        @include media-breakpoint-down(md){
+                            order: 1;
+                            min-height: 100%;
+                        }
                         .main-member-img{
                             max-height: 536px;
                             max-width: 440px;
@@ -696,6 +743,7 @@
                     padding: 20px !important;
                     padding-inline-end: 0%;
                     margin-top: 15px;
+                    border: none;
                 }
                 .sc-row-content{
                     &.large{
@@ -724,6 +772,11 @@
                             @include media-breakpoint-down(md) {
                                 font-size: 16px;
                             }
+                        }
+                    }
+                    .d-flex {
+                        @include media-breakpoint-down(md) {
+                            justify-content: space-between;
                         }
                     }
                 }

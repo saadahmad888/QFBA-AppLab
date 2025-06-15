@@ -286,16 +286,16 @@
                     width: 45%;
                 }
                 @include media-breakpoint-down(md){
-                    width: 55%;
+                    width: 100%;
                 }
-                @include media-breakpoint-down(sm){
-                    width: 65%;
-                }
+                // @include media-breakpoint-down(sm){
+                //     width: 65%;
+                // }
             }
             .ceo-text-wrapper{
                 width: 59%;
                 @include media-breakpoint-down(lg){
-                    width: 88%;
+                    width: 100%;
                 }
             }
             @include media-breakpoint-down(lg){
@@ -370,6 +370,10 @@
             padding: 32px;
             width: 100%;
             // max-width: 835px;
+
+            @include media-breakpoint-down(lg){
+                padding: 20px;
+            }
             .msg-frame1{
                 position: absolute;
                 top: 0;
@@ -396,6 +400,9 @@
                 color: $gray;
                 @include media-breakpoint-down(xxl){
                     font-size: 18px;
+                }
+                @include media-breakpoint-down(lg){
+                    font-size: 17px;
                 }
             }
         }
@@ -590,6 +597,9 @@
                 @include media-breakpoint-down(xxl){
                     gap: 20px;
                 }
+                @include media-breakpoint-down(lg){
+                    justify-content: space-between;
+                }
             }
             .member{
                 max-width: 223px;
@@ -607,7 +617,7 @@
                     max-width: calc(100% / 2 - 16px);
                     flex: 1 1 calc(50% - 16px);
                 }
-                @include media-breakpoint-down(sm){
+                @media (max-width: 400px) {
                     max-width: calc(100%);
                     flex: 1 1 100%;
                 }
@@ -621,6 +631,11 @@
                         min-width: 223px;
                         transition: transform 500ms ease;
                         transform: translateZ(0);
+
+                        @include media-breakpoint-down(lg){
+                            min-height: 100%;
+                            min-width: 100%;
+                        }
                     }
                 }
                 &:hover{
@@ -636,6 +651,9 @@
                 }
                 .member-content{
                     margin-top: 20px;
+                    @include media-breakpoint-down(lg){
+                        min-height: 70px;
+                    }
                 }
             }
             .main-member{
@@ -654,10 +672,12 @@
                         transform: translateZ(0);
                     }
                     @include media-breakpoint-down(sm){
-                        max-height: 400px;
+                        max-height: 100%;
                         img{
-                            min-height: 400px;
-                            min-width: 440px;
+                            // min-height: 400px;
+                            // min-width: 440px;
+                            min-height: 100%;
+                            min-width: 100%;
                         }
                     }
                 }
@@ -713,11 +733,21 @@
                     max-height: 250px;
                     max-width: 344px;
                     border-radius: 8px;
+
+                    @include media-breakpoint-down(lg){
+                        max-height: 100%;
+                        max-width: 100%;
+                    }
                     img{
                         min-height: 250px;
                         min-width: 344px;
                         transition: transform 500ms ease;
                         transform: translateZ(0);
+
+                        @include media-breakpoint-down(lg){
+                            min-width: 100%;
+                            object-fit: cover;
+                        }
                     }
                     &:hover{
                         img{
@@ -739,7 +769,7 @@
                     max-width: calc(100% / 2 - 16px);
                     flex: 1 1 calc(50% - 16px);
                 }
-                @include media-breakpoint-down(sm){
+                @media (max-width: 400px) {
                     max-width: calc(100%);
                     flex: 1 1 100%;
                 }
@@ -755,6 +785,11 @@
                     font-weight: 500;
                     color: $grayLight;
                     opacity: 90%;
+                }
+            }
+            .member-content {
+                @include media-breakpoint-down(lg){
+                    min-height: 70px;
                 }
             }
         }

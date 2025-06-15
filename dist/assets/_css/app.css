@@ -22211,12 +22211,7 @@ table tbody td.not-available::after {
 }
 @media (max-width: 767.98px) {
   .about-us .ceo-msg .ceo-content-wrapper .ceo-img-wrapper {
-    width: 55%;
-  }
-}
-@media (max-width: 575.98px) {
-  .about-us .ceo-msg .ceo-content-wrapper .ceo-img-wrapper {
-    width: 65%;
+    width: 100%;
   }
 }
 .about-us .ceo-msg .ceo-content-wrapper .ceo-text-wrapper {
@@ -22224,7 +22219,7 @@ table tbody td.not-available::after {
 }
 @media (max-width: 991.98px) {
   .about-us .ceo-msg .ceo-content-wrapper .ceo-text-wrapper {
-    width: 88%;
+    width: 100%;
   }
 }
 @media (max-width: 991.98px) {
@@ -22300,6 +22295,11 @@ table tbody td.not-available::after {
   padding: 32px;
   width: 100%;
 }
+@media (max-width: 991.98px) {
+  .about-us .ceo-msg .ceo-text {
+    padding: 20px;
+  }
+}
 .about-us .ceo-msg .ceo-text .msg-frame1 {
   position: absolute;
   top: 0;
@@ -22318,6 +22318,11 @@ table tbody td.not-available::after {
 @media (max-width: 1399.98px) {
   .about-us .ceo-msg .ceo-text .p {
     font-size: 18px;
+  }
+}
+@media (max-width: 991.98px) {
+  .about-us .ceo-msg .ceo-text .p {
+    font-size: 17px;
   }
 }
 .about-us .ceo-msg .h4 {
@@ -22559,6 +22564,11 @@ table tbody td.not-available::after {
     gap: 20px;
   }
 }
+@media (max-width: 991.98px) {
+  .about-us .board .boar-wrapper .member-wrapper {
+    justify-content: space-between;
+  }
+}
 .about-us .board .boar-wrapper .member {
   max-width: 223px;
   min-height: 280px;
@@ -22582,7 +22592,7 @@ table tbody td.not-available::after {
     flex: 1 1 calc(50% - 16px);
   }
 }
-@media (max-width: 575.98px) {
+@media (max-width: 400px) {
   .about-us .board .boar-wrapper .member {
     max-width: 100%;
     flex: 1 1 100%;
@@ -22600,6 +22610,12 @@ table tbody td.not-available::after {
   transition: transform 500ms ease;
   transform: translateZ(0);
 }
+@media (max-width: 991.98px) {
+  .about-us .board .boar-wrapper .member .member-img img {
+    min-height: 100%;
+    min-width: 100%;
+  }
+}
 .about-us .board .boar-wrapper .member:hover img {
   transform: scale3d(1.1, 1.1, 1.1);
 }
@@ -22611,6 +22627,11 @@ table tbody td.not-available::after {
 }
 .about-us .board .boar-wrapper .member .member-content {
   margin-top: 20px;
+}
+@media (max-width: 991.98px) {
+  .about-us .board .boar-wrapper .member .member-content {
+    min-height: 70px;
+  }
 }
 .about-us .board .boar-wrapper .main-member {
   width: 100%;
@@ -22631,11 +22652,11 @@ table tbody td.not-available::after {
 }
 @media (max-width: 575.98px) {
   .about-us .board .boar-wrapper .main-member .main-member-img {
-    max-height: 400px;
+    max-height: 100%;
   }
   .about-us .board .boar-wrapper .main-member .main-member-img img {
-    min-height: 400px;
-    min-width: 440px;
+    min-height: 100%;
+    min-width: 100%;
   }
 }
 .about-us .board .boar-wrapper .main-member:hover img {
@@ -22690,11 +22711,24 @@ table tbody td.not-available::after {
   max-width: 344px;
   border-radius: 8px;
 }
+@media (max-width: 991.98px) {
+  .about-us .committee .committe-wrapper .committe-member .member-img {
+    max-height: 100%;
+    max-width: 100%;
+  }
+}
 .about-us .committee .committe-wrapper .committe-member .member-img img {
   min-height: 250px;
   min-width: 344px;
   transition: transform 500ms ease;
   transform: translateZ(0);
+}
+@media (max-width: 991.98px) {
+  .about-us .committee .committe-wrapper .committe-member .member-img img {
+    min-width: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
 }
 .about-us .committee .committe-wrapper .committe-member .member-img:hover img {
   transform: scale3d(1.1, 1.1, 1.1);
@@ -22715,7 +22749,7 @@ table tbody td.not-available::after {
     flex: 1 1 calc(50% - 16px);
   }
 }
-@media (max-width: 575.98px) {
+@media (max-width: 400px) {
   .about-us .committee .committe-wrapper .committe-member {
     max-width: 100%;
     flex: 1 1 100%;
@@ -22733,6 +22767,11 @@ table tbody td.not-available::after {
   font-weight: 500;
   color: #BBBEC4;
   opacity: 90%;
+}
+@media (max-width: 991.98px) {
+  .about-us .committee .committe-wrapper .member-content {
+    min-height: 70px;
+  }
 }
 .about-us .explore-qfba {
   background-image: url("../../assets/images/counting-bg.png");
@@ -25717,6 +25756,9 @@ table tbody td.not-available::after {
   font-weight: 300;
 }
 
+.academic-details {
+  overflow: hidden;
+}
 .academic-details .right-bg {
   position: absolute;
   bottom: -200px;
@@ -26374,7 +26416,15 @@ table tbody td.not-available::after {
 }
 @media (max-width: 991.98px) {
   .academic-details .student-testimonial-academic {
-    padding: 70px 0 200px 0;
+    padding: 30px 0;
+    background-image: none;
+    background-color: #000;
+  }
+}
+@media (max-width: 991.98px) {
+  .academic-details .student-testimonial-academic .student-video video {
+    width: 100%;
+    height: 100%;
   }
 }
 .academic-details .student-testimonial-academic .student-testimonial-details {
@@ -26382,6 +26432,11 @@ table tbody td.not-available::after {
   width: 100%;
   max-width: 1196px;
   height: 579px;
+}
+@media (max-width: 991.98px) {
+  .academic-details .student-testimonial-academic .student-testimonial-details {
+    height: 100%;
+  }
 }
 .academic-details .student-testimonial-academic .student-testimonial-details .student-heading-content {
   text-align: center;
@@ -26392,6 +26447,11 @@ table tbody td.not-available::after {
 .academic-details .student-testimonial-academic .student-testimonial-details .student-heading-content .p {
   opacity: 80%;
 }
+@media (max-width: 991.98px) {
+  .academic-details .student-testimonial-academic .student-testimonial-details .quote {
+    display: none;
+  }
+}
 .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper {
   margin-top: 82px;
   border: 1px solid #b9b9b9;
@@ -26400,12 +26460,22 @@ table tbody td.not-available::after {
 }
 @media (max-width: 991.98px) {
   .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper {
-    margin-top: 42px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 0;
+    overflow: inherit;
   }
 }
 .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box {
   display: flex;
   position: relative;
+}
+@media (max-width: 991.98px) {
+  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
 }
 .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-img {
   width: 100%;
@@ -26418,16 +26488,17 @@ table tbody td.not-available::after {
     height: auto;
   }
 }
-@media (max-width: 880px) {
-  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-img {
-    display: none;
-  }
-}
 .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-img img {
   max-width: 100%;
   height: 100%;
   -o-object-fit: cover;
      object-fit: cover;
+}
+@media (max-width: 991.98px) {
+  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-img img {
+    height: 300px;
+    margin: 0 auto;
+  }
 }
 .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content {
   width: 100%;
@@ -26442,24 +26513,9 @@ table tbody td.not-available::after {
 }
 @media (max-width: 991.98px) {
   .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content {
-    padding: 32px 50px 0 50px;
-  }
-}
-@media (max-width: 880px) {
-  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content {
-    max-width: 100%;
-    height: 475px;
-  }
-}
-@media (max-width: 680px) {
-  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content {
-    height: 540px;
-  }
-}
-@media (max-width: 575.98px) {
-  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content {
-    height: 600px;
-    padding: 12px 20px 0 20px;
+    padding: 20px;
+    background-color: inherit;
+    text-align: center;
   }
 }
 .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-testimonial-name {
@@ -26468,9 +26524,8 @@ table tbody td.not-available::after {
 .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-testimonial-name .std-img {
   display: none;
 }
-@media (max-width: 880px) {
+@media (max-width: 991.98px) {
   .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-testimonial-name .std-img {
-    display: block;
     padding-bottom: 20px;
   }
 }
@@ -26507,9 +26562,10 @@ table tbody td.not-available::after {
   width: 100%;
   max-width: 496px;
 }
-@media (max-width: 880px) {
+@media (max-width: 991.98px) {
   .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-comment {
     max-width: 100%;
+    text-align: center;
   }
 }
 .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-comment h4, .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-comment .h4 {
@@ -26626,20 +26682,9 @@ table tbody td.not-available::after {
 @media (max-width: 991.98px) {
   .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev,
   .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next {
-    max-width: 200px;
-  }
-}
-@media (max-width: 780px) {
-  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev,
-  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next {
-    top: 92%;
-    max-width: 150px;
-  }
-}
-@media (max-width: 575.98px) {
-  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev,
-  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next {
-    top: 93%;
+    max-width: 140px;
+    top: 100%;
+    height: 52px;
   }
 }
 .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev span,
@@ -26671,12 +26716,7 @@ table tbody td.not-available::after {
 }
 @media (max-width: 991.98px) {
   .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next {
-    inset-inline-start: 200px;
-  }
-}
-@media (max-width: 780px) {
-  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next {
-    inset-inline-start: 150px;
+    inset-inline-start: 50%;
   }
 }
 .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next::before {

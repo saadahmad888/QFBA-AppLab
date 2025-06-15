@@ -26416,7 +26416,8 @@ table tbody td.not-available::after {
 }
 @media (max-width: 991.98px) {
   .academic-details .student-testimonial-academic {
-    padding: 30px 0;
+    padding-top: 30px;
+    padding-bottom: 0;
     background-image: none;
     background-color: #000;
   }
@@ -26464,6 +26465,7 @@ table tbody td.not-available::after {
     border: none;
     border-radius: 0;
     overflow: inherit;
+    padding-bottom: 130px;
   }
 }
 .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box {
@@ -26498,6 +26500,8 @@ table tbody td.not-available::after {
   .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-img img {
     height: 300px;
     margin: 0 auto;
+    border-radius: 8px;
+    overflow: hidden;
   }
 }
 .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content {
@@ -26620,23 +26624,8 @@ table tbody td.not-available::after {
 }
 @media (max-width: 991.98px) {
   .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-dots {
-    inset-inline-start: 12%;
-  }
-}
-@media (max-width: 900px) {
-  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-dots {
-    inset-inline-start: 16%;
-  }
-}
-@media (max-width: 880px) {
-  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-dots {
-    inset-inline-start: 25%;
-  }
-}
-@media (max-width: 575.98px) {
-  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-dots {
-    bottom: 100px;
     inset-inline-start: 0;
+    bottom: 10px;
   }
 }
 .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-dots li {
@@ -26702,6 +26691,15 @@ table tbody td.not-available::after {
   inset-inline-start: 0;
   background-color: rgba(98, 100, 105, 0.7294117647);
 }
+@media (max-width: 991.98px) {
+  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev {
+    top: auto;
+    bottom: 60px;
+    inset-inline-end: 50%;
+    transform: translateY(0);
+    inset-inline-start: auto;
+  }
+}
 .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev::before {
   content: "";
   background: url("../../assets/images/arrow-right.svg") no-repeat;
@@ -26716,6 +26714,10 @@ table tbody td.not-available::after {
 }
 @media (max-width: 991.98px) {
   .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next {
+    top: auto;
+    bottom: 60px;
+    inset-inline-end: auto;
+    transform: translateY(0);
     inset-inline-start: 50%;
   }
 }
@@ -26741,18 +26743,7 @@ table tbody td.not-available::after {
     inset-inline-start: 48%;
   }
 }
-@media (max-width: 900px) {
-  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-counter {
-    inset-inline-start: 52%;
-  }
-}
-@media (max-width: 880px) {
-  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-counter {
-    bottom: 6%;
-    inset-inline-start: 60%;
-  }
-}
-@media (max-width: 680px) {
+@media (max-width: 991.98px) {
   .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-counter {
     display: none;
   }

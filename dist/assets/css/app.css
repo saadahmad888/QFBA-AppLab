@@ -14952,7 +14952,8 @@ table tbody td.secondary {
 }
 @media (max-width: 991.98px) {
   .academic-details .student-testimonial-academic {
-    padding: 30px 0;
+    padding-top: 30px;
+    padding-bottom: 0;
     background-image: none;
     background-color: #000;
   }
@@ -15000,6 +15001,7 @@ table tbody td.secondary {
     border: none;
     border-radius: 0;
     overflow: inherit;
+    padding-bottom: 130px;
   }
 }
 .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box {
@@ -15034,6 +15036,8 @@ table tbody td.secondary {
   .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-img img {
     height: 300px;
     margin: 0 auto;
+    border-radius: 8px;
+    overflow: hidden;
   }
 }
 .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content {
@@ -15136,18 +15140,7 @@ table tbody td.secondary {
     inset-inline-start: 48%;
   }
 }
-@media (max-width: 900px) {
-  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-counter {
-    inset-inline-start: 52%;
-  }
-}
-@media (max-width: 880px) {
-  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-counter {
-    bottom: 6%;
-    inset-inline-start: 60%;
-  }
-}
-@media (max-width: 680px) {
+@media (max-width: 991.98px) {
   .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-counter {
     display: none;
   }

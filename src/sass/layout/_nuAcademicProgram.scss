@@ -561,7 +561,8 @@
     .student-testimonial-academic{
         padding: 140px 0 350px 0;
         @include media-breakpoint-down(lg){
-            padding: 30px 0;
+            padding-top: 30px;
+            padding-bottom: 0;
             background-image: none;
             background-color: $black;
         }
@@ -605,6 +606,7 @@
                     border: none;
                     border-radius: 0;
                     overflow: inherit;
+                    padding-bottom: 130px;
                 }
                 border: 1px solid #b9b9b9;
                 border-radius: 20px;
@@ -636,6 +638,8 @@
                             @include media-breakpoint-down(lg){
                                 height: 300px;
                                 margin: 0 auto;
+                                border-radius: 8px;
+                                overflow: hidden;
                             }
                         }
                     }
@@ -748,18 +752,10 @@
                         inset-inline-start: 8%;
                     }
                     @include media-breakpoint-down(lg){
-                        inset-inline-start: 12%;
-                    }
-                    @media (max-width: 900px){
-                        inset-inline-start: 16%;
-                    }
-                    @media (max-width: 880px){
-                        inset-inline-start: 25%;
-                    }
-                    @include media-breakpoint-down(sm){
-                        bottom: 100px;
                         inset-inline-start: 0;
+                        bottom: 10px;
                     }
+                    
                     li {
                         // margin: 0 10px;
                         width: auto;
@@ -832,6 +828,13 @@
                 .slick-prev {
                     inset-inline-start: 0;
                     background-color: #626469BA;
+                    @include media-breakpoint-down(lg){
+                        top: auto;
+                        bottom: 60px;
+                        inset-inline-end: 50%;
+                        transform: translateY(0);
+                        inset-inline-start: auto;
+                    }
                     &::before{
                         content: "";
                         background: url("../../assets/images/arrow-right.svg") no-repeat;
@@ -847,6 +850,10 @@
                     // inset-inline-end: 742px;
                     inset-inline-start: 226px;
                     @include media-breakpoint-down(lg){
+                        top: auto;
+                        bottom: 60px;
+                        inset-inline-end: auto;
+                        transform: translateY(0);
                         inset-inline-start: 50%;
                     }
                     // @media (max-width: 780px){
@@ -872,16 +879,14 @@
                 @media (max-width: 1120px){
                     inset-inline-start: 48%;
                 }
-                @media (max-width: 900px){
-                    inset-inline-start: 52%;
-                }
-                @media (max-width: 880px){
-                    bottom: 6%;
-                    inset-inline-start: 60%;
-                }
-                @media (max-width: 680px){
+                @include media-breakpoint-down(lg){
                     display: none;
                 }
+                // @media (max-width: 880px){
+                //     bottom: 6%;
+                //     inset-inline-start: 60%;
+                // }
+                
                 bottom: 5%;
                 span{
                     color: $white;

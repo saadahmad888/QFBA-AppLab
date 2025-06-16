@@ -3007,14 +3007,9 @@ header .header-content .nav-toggler i {
     padding: 6px 0px 16px;
   }
 }
-@media (max-width: 991.98px) {
+@media (max-width: 1199.98px) {
   .custom-programs {
-    padding: 60px 0 20px 0;
-  }
-}
-@media (max-width: 767.98px) {
-  .custom-programs {
-    padding: 40px 0 20px 0;
+    padding: 0px 0 20px 0;
   }
 }
 .custom-programs p {
@@ -3768,6 +3763,7 @@ header .header-content .nav-toggler i {
   background: url("../../assets/images/latest-news-bg.png");
   background-position: left top;
   background-repeat: no-repeat;
+  overflow: hidden;
 }
 
 .latest-news {
@@ -3860,17 +3856,20 @@ header .header-content .nav-toggler i {
   max-height: 620px;
   overflow: hidden;
 }
-@media (max-width: 1420px) {
-  .latest-news .news-items .large {
-    display: none;
-  }
-}
 .latest-news .news-items .large .news-detail {
   padding: 24px 36px !important;
 }
 .latest-news .news-items .large .large-news {
   min-width: 724px;
   min-height: 620px;
+}
+@media (max-width: 991.98px) {
+  .latest-news .news-items .large .large-news {
+    width: 100%;
+    height: 100%;
+    min-width: auto;
+    min-height: auto;
+  }
 }
 .latest-news .news-items .large .news-shared-by .share-news {
   width: 69px !important;
@@ -5137,7 +5136,7 @@ ul {
   -moz-column-gap: 18px;
        column-gap: 18px;
 }
-@media (max-width: 1399.98px) {
+@media (max-width: 1199.98px) {
   .page-content-wrapper {
     flex-direction: column-reverse;
     justify-content: center;
@@ -5153,7 +5152,7 @@ ul {
   width: 58%;
   max-width: 829px;
 }
-@media (max-width: 1399.98px) {
+@media (max-width: 1199.98px) {
   .left-content {
     width: 100%;
     max-width: 100%;
@@ -5173,7 +5172,7 @@ ul {
   top: 4rem;
   height: 891px;
 }
-@media (max-width: 1399.98px) {
+@media (max-width: 1199.98px) {
   .right-content {
     width: auto;
     margin: 0 auto;
@@ -5185,7 +5184,7 @@ ul {
 .right-content.cp-right {
   margin-top: -25rem;
 }
-@media (max-width: 1399.98px) {
+@media (max-width: 1199.98px) {
   .right-content.cp-right {
     margin-top: 1rem;
     margin-bottom: 1rem;
@@ -5202,7 +5201,7 @@ ul {
   border-radius: 12px;
   padding: 32px;
 }
-@media (max-width: 1399.98px) {
+@media (max-width: 1199.98px) {
   .right-content .buy-now-form {
     max-width: 500px;
     padding: 20px;
@@ -5385,7 +5384,7 @@ ul {
   min-height: 382px;
   padding: 44px;
 }
-@media (max-width: 1399.98px) {
+@media (max-width: 1199.98px) {
   .professional-banker {
     min-height: auto;
   }
@@ -5399,7 +5398,7 @@ ul {
   width: 58%;
   max-width: 774px;
 }
-@media (max-width: 1399.98px) {
+@media (max-width: 1199.98px) {
   .professional-banker .banker-details {
     width: 100%;
     max-width: 100%;
@@ -5973,6 +5972,11 @@ ul {
   overflow: hidden;
   max-width: 353px;
 }
+@media (max-width: 1199.98px) {
+  .client-testimonials .video-slider .video-slide .video-wrapper {
+    max-width: 280px;
+  }
+}
 .client-testimonials .video-slider .video-slide .video-wrapper img, .client-testimonials .video-slider .video-slide .video-wrapper video {
   width: 100%;
   min-height: 200.64px;
@@ -6062,6 +6066,11 @@ ul {
 .related-courses .card {
   width: 360px;
   height: auto;
+}
+@media (max-width: 1199.98px) {
+  .related-courses .card {
+    width: 280px;
+  }
 }
 .related-courses .card .card-image {
   height: auto;
@@ -13503,7 +13512,7 @@ table tbody td.secondary {
   text-align: start !important;
   direction: ltr;
 }
-@media (max-width: 1399.98px) {
+@media (max-width: 1199.98px) {
   .student-life .internship-opportunities .filters {
     flex-wrap: wrap;
   }
@@ -15327,8 +15336,31 @@ table tbody td.secondary {
   padding-top: 64px;
   padding-bottom: 160px;
 }
+@media (max-width: 767.98px) {
+  .nu-calendar-hero-section {
+    padding-top: 25px;
+    padding-bottom: 120px;
+  }
+}
 .nu-calendar-hero-section .hero-content-wrapper {
   row-gap: 64px;
+}
+@media (max-width: 1399.98px) {
+  .nu-calendar-hero-section .hero-content-wrapper {
+    -moz-column-gap: 70px;
+         column-gap: 70px;
+  }
+}
+@media (max-width: 991.98px) {
+  .nu-calendar-hero-section .hero-content-wrapper {
+    -moz-column-gap: 0px;
+         column-gap: 0px;
+  }
+}
+@media (min-width: 1300px) {
+  .nu-calendar-hero-section .hero-content-wrapper.flex-xxl-row {
+    flex-direction: row !important;
+  }
 }
 .nu-calendar-hero-section .hero-content-wrapper .hero-textual-content {
   max-width: 581px;
@@ -15347,6 +15379,11 @@ table tbody td.secondary {
 }
 .nu-calendar-hero-section .hero-content-wrapper .hero-textual-content .nu-badge-wrapper {
   margin-top: 64px;
+}
+@media (max-width: 767.98px) {
+  .nu-calendar-hero-section .hero-content-wrapper .hero-textual-content .nu-badge-wrapper {
+    margin-top: 25px;
+  }
 }
 .nu-calendar-hero-section .hero-content-wrapper .hero-textual-content .nu-hero-badge {
   background-color: #fff;
@@ -15421,6 +15458,7 @@ table tbody td.secondary {
 .nu-calendar .ndp-details .ndp-content .buttons-labels .nav {
   border-radius: 35px;
   background-color: #eee;
+  justify-content: space-between;
 }
 @media (max-width: 767.98px) {
   .nu-calendar .ndp-details .ndp-content .buttons-labels .nav {
@@ -15432,6 +15470,11 @@ table tbody td.secondary {
   padding: 15px 24px;
   border-radius: 35px;
   color: black;
+}
+@media (min-width: 1200px) and (max-width: 1440px) {
+  .nu-calendar .ndp-details .ndp-content .buttons-labels .nav .nav-item .nav-link {
+    width: 216px;
+  }
 }
 @media (max-width: 767.98px) {
   .nu-calendar .ndp-details .ndp-content .buttons-labels .nav .nav-item .nav-link {
@@ -15747,7 +15790,12 @@ table tbody td.secondary {
     border-inline-end: none;
     border-bottom: 1px solid rgba(187, 190, 196, 0.3019607843);
     margin-bottom: 32px;
-    min-height: 90px;
+    min-height: 0px;
+    max-height: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    display: flex;
+    align-items: center;
   }
 }
 .start-application-page .start-application .application-details .bages-content::-webkit-scrollbar {
@@ -16150,12 +16198,7 @@ input[type=radio]:checked::after {
 }
 @media (max-width: 991.98px) {
   .badge-container.completed {
-    padding: 9px 20px;
-  }
-}
-@media (max-width: 767.98px) {
-  .badge-container.completed {
-    padding: 16px 20px;
+    padding: 12px 20px;
   }
 }
 @media (max-width: 1199.98px) {
@@ -16166,12 +16209,8 @@ input[type=radio]:checked::after {
 }
 @media (max-width: 991.98px) {
   .badge-container {
-    padding: 9px 20px;
-  }
-}
-@media (max-width: 767.98px) {
-  .badge-container {
-    padding: 16px 20px;
+    padding: 12px 20px;
+    min-width: 260px;
   }
 }
 .badge-container .custom-badge {

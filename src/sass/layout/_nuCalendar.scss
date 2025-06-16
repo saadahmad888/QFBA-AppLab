@@ -5,8 +5,26 @@
     background-position: top left;
     padding-top: 64px;
     padding-bottom: 160px;
+
+    @include media-breakpoint-down(md){
+        padding-top: 25px;
+        padding-bottom: 120px;
+    }
     .hero-content-wrapper{
         row-gap:64px;
+
+        @include media-breakpoint-down(xxl){
+            column-gap: 70px;
+        }
+        @include media-breakpoint-down(lg){
+            column-gap: 0px;
+        }
+
+        &.flex-xxl-row {
+            @media (min-width: 1300px) {
+                flex-direction: row !important;
+            }
+        }
         .hero-textual-content{
             max-width: 581px;
             h1{
@@ -22,6 +40,10 @@
             }
             .nu-badge-wrapper{
                 margin-top: 64px;
+
+                @include media-breakpoint-down(md){
+                    margin-top: 25px;
+                }
             }
             .nu-hero-badge{
                 background-color: #fff;
@@ -115,6 +137,7 @@
                 .nav{
                     border-radius: 35px;
                     background-color: #eee;
+                    justify-content: space-between;
 
                     @include media-breakpoint-down(md){
                         flex-direction: column;
@@ -126,7 +149,10 @@
                             padding: 15px 24px;
                             border-radius: 35px;
                             color: black;
-
+                            @media (min-width: 1200px) and (max-width: 1440px) {
+                                width: 216px;
+                            }
+                            
                             @include media-breakpoint-down(md){
                                 width: 100%;
                             }

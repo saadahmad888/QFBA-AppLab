@@ -300,7 +300,7 @@
                     direction: ltr;
                 }
             }
-            @include media-breakpoint-down(xxl){
+            @include media-breakpoint-down(xl){
                 flex-wrap: wrap;
                 .name-input{
                     margin-bottom: 10px;

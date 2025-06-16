@@ -14495,6 +14495,8 @@ table tbody td.secondary {
     margin-bottom: 15px;
     align-items: center;
     border-inline-end: none;
+    -moz-column-gap: 60px;
+         column-gap: 60px;
   }
 }
 .academic-details .bof-bar .bof-bar-wrapper .bof-bar-leftside .bof-text-icon .icon-text h3, .academic-details .bof-bar .bof-bar-wrapper .bof-bar-leftside .bof-text-icon .icon-text .h3 {
@@ -14505,6 +14507,11 @@ table tbody td.secondary {
 @media (max-width: 1399.98px) {
   .academic-details .bof-bar .bof-bar-wrapper .bof-bar-leftside .bof-text-icon .icon-text h3, .academic-details .bof-bar .bof-bar-wrapper .bof-bar-leftside .bof-text-icon .icon-text .h3 {
     width: 100%;
+  }
+}
+@media (max-width: 991.98px) {
+  .academic-details .bof-bar .bof-bar-wrapper .bof-bar-leftside .bof-text-icon .icon-text h3 span, .academic-details .bof-bar .bof-bar-wrapper .bof-bar-leftside .bof-text-icon .icon-text .h3 span {
+    display: block;
   }
 }
 @media (max-width: 575.98px) {

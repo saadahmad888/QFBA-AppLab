@@ -158,6 +158,7 @@
                             margin-bottom: 15px;
                             align-items: center;
                             border-inline-end: none;
+                            column-gap: 60px;
                         }
                         h3{
                             font-size: 18px;
@@ -165,6 +166,11 @@
                             margin: 0;
                             @include media-breakpoint-down(xxl){
                                 width: 100%;
+                            }
+                            @include media-breakpoint-down(lg){
+                               span {
+                                display: block;
+                               }
                             }
                             @include media-breakpoint-down(sm){
                                 font-size: 16px;

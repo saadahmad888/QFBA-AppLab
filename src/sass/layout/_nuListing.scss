@@ -617,16 +617,30 @@
     .student-testimonial{
         padding: 140px 0 350px 0;
         @include media-breakpoint-down(lg){
-            padding: 70px 0 200px 0;
+            padding-top: 30px;
+            padding-bottom: 0;
+            background-image: none;
+            background-color: $black;
         }
         background-image: url("../../assets/images/testimonials-bg.png");
         background-repeat: no-repeat;
         background-size: cover;
+        .student-video {
+            video {
+                @include media-breakpoint-down(lg){
+                    width: 100%;
+                    height: 100%;
+                }
+            }
+        }
         .student-testimonial-details{
             margin: 0 auto;
             width: 100%;
             max-width: 1196px;
             height: 579px;
+            @include media-breakpoint-down(lg){
+                height: 100%;
+            }
             .student-heading-content{
                 text-align: center;
                 .student-testimonial-heading{
@@ -636,10 +650,19 @@
                     opacity: 80%;
                 }
             }
+            .quote {
+                @include media-breakpoint-down(lg){
+                    display: none;
+                }
+            }
             .student-testimonial-wrapper {
                 margin-top: 82px;
                 @include media-breakpoint-down(lg){
-                    margin-top: 42px;
+                    margin-top: 20px;
+                    border: none;
+                    border-radius: 0;
+                    overflow: inherit;
+                    padding-bottom: 130px;
                 }
                 border: 1px solid #b9b9b9;
                 border-radius: 20px;
@@ -648,6 +671,13 @@
                 .student-testimonial-box {
                     display: flex;
                     position: relative;
+
+                    @include media-breakpoint-down(lg){
+                        flex-direction: column;
+                        align-items: center;
+                        justify-content: center;
+                    }
+
                     .student-testimonial-img {
                         width: 100%;
                         max-width: 452px;
@@ -655,14 +685,18 @@
                             max-width: 400px;
                             height: auto;
                         }
-                        @media (max-width: 880px){
-                            display: none;
-                        }
-                        height: 578px;
+                        
                         img {
-                            width: 452px;
-                            height: 578px;
+                            max-width: 100%;
+                            height: 100%;
                             object-fit: cover;
+
+                            @include media-breakpoint-down(lg){
+                                height: 300px;
+                                margin: 0 auto;
+                                border-radius: 8px;
+                                overflow: hidden;
+                            }
                         }
                     }
             
@@ -675,24 +709,26 @@
                             padding: 42px 50px 0 50px;
                         }
                         @include media-breakpoint-down(lg){
-                            padding: 32px 50px 0 50px;
+                            padding: 20px;
+                            background-color: inherit;
+                            text-align: center;
                         }
-                        @media (max-width: 880px){
-                            max-width: 100%;
-                            height: 475px;
-                        }
-                        @media (max-width: 680px){
-                            height: 540px;
-                        }
-                        @include media-breakpoint-down(sm){
-                            height: 600px;
-                            padding: 12px 20px 0 20px;
-                        }
+                        // @media (max-width: 880px){
+                        //     max-width: 100%;
+                        //     height: 475px;
+                        // }
+                        // @media (max-width: 680px){
+                        //     height: 540px;
+                        // }
+                        // @include media-breakpoint-down(sm){
+                        //     height: 600px;
+                        //     padding: 12px 20px 0 20px;
+                        // }
                         .student-testimonial-name{
                             .std-img{
                                 display: none;
                                 @media (max-width: 880px){
-                                    display: block;
+                                    // display: block;
                                     padding-bottom: 20px;
                                 }
                             }
@@ -722,8 +758,9 @@
                         .student-comment{
                             width: 100%;
                             max-width: 496px;
-                            @media (max-width: 880px){
+                            @include media-breakpoint-down(lg){
                                 max-width: 100%;
+                                text-align: center;
                             }
                             h4{
                                 font-size: 22px;
@@ -770,17 +807,8 @@
                         inset-inline-start: 8%;
                     }
                     @include media-breakpoint-down(lg){
-                        inset-inline-start: 12%;
-                    }
-                    @media (max-width: 900px){
-                        inset-inline-start: 16%;
-                    }
-                    @media (max-width: 880px){
-                        inset-inline-start: 25%;
-                    }
-                    @include media-breakpoint-down(sm){
-                        bottom: 100px;
                         inset-inline-start: 0;
+                        bottom: 10px;
                     }
                     li {
                         // margin: 0 10px;
@@ -816,14 +844,9 @@
                     width: 100%;
                     max-width: 226px;
                     @include media-breakpoint-down(lg){
-                        max-width: 200px;
-                    }
-                    @media (max-width: 780px){
-                        top: 92%;
-                        max-width: 150px;
-                    }
-                    @include media-breakpoint-down(sm){
-                        top: 93%;
+                        max-width: 140px;
+                        top: 100%;
+                        height: 52px;
                     }
                     height: 86px;
                     background-color: #707070;
@@ -852,6 +875,13 @@
                 .slick-prev {
                     inset-inline-start: 0;
                     background-color: #626469BA;
+                    @include media-breakpoint-down(lg){
+                        top: auto;
+                        bottom: 60px;
+                        inset-inline-end: 50%;
+                        transform: translateY(0);
+                        inset-inline-start: auto;
+                    }
                     &::before{
                         content: "";
                         background: url("../../assets/images/arrow-right.svg") no-repeat;
@@ -867,10 +897,11 @@
                     // inset-inline-end: 742px;
                     inset-inline-start: 226px;
                     @include media-breakpoint-down(lg){
-                        inset-inline-start: 200px;
-                    }
-                    @media (max-width: 780px){
-                        inset-inline-start: 150px;
+                        top: auto;
+                        bottom: 60px;
+                        inset-inline-end: auto;
+                        transform: translateY(0);
+                        inset-inline-start: 50%;
                     }
                     &::before{
                         content: "";
@@ -892,14 +923,7 @@
                 @media (max-width: 1120px){
                     inset-inline-start: 48%;
                 }
-                @media (max-width: 900px){
-                    inset-inline-start: 52%;
-                }
-                @media (max-width: 880px){
-                    bottom: 6%;
-                    inset-inline-start: 60%;
-                }
-                @media (max-width: 680px){
+                @include media-breakpoint-down(lg){
                     display: none;
                 }
                 bottom: 5%;

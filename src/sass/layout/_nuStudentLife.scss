@@ -96,6 +96,10 @@
                 overflow: auto;
                 width: 100%;
                 gap: 25px;
+
+                &::-webkit-scrollbar {
+                    display: none;
+                }
             }
         }
         .tab-content{
@@ -275,6 +279,19 @@
             .name-input {
                 font-size: 16px !important;
                 font-weight: 500;
+                @include media-breakpoint-down(sm){
+                    width: 100%;
+                }
+                .input-select2.md, .input-select2.lg, .select2-arrow {
+                    @include media-breakpoint-down(sm){
+                        width: 100%;
+                    }
+                }
+                .certificate-wrapper .select2,.knowledge-wrapper .select2{ 
+                    @include media-breakpoint-down(sm){
+                        width: 100% !important;
+                    }
+                }
                 .name-content{
                     height: 60px;
                     display: flex;

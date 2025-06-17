@@ -168,13 +168,12 @@
                                 width: 100%;
                             }
                             @include media-breakpoint-down(lg){
+                                font-size: 15px;
                                span {
                                 display: block;
                                }
                             }
-                            @include media-breakpoint-down(sm){
-                                font-size: 16px;
-                            }
+                            
                         }
                         .vert-slide{
                             width: 90px;
@@ -223,11 +222,12 @@
                     height: 50px;
                     @include media-breakpoint-down(xl){
                         min-width: auto;
-                        padding: 10px 20px;
-                        font-size: 13px;
+                        padding: 16px 35px;
+                        font-size: 16px;
                         height: auto;
                         text-wrap-mode: nowrap;               
                     }
+                    
                     img{
                         margin-inline-start: 15px;
                         @include media-breakpoint-down(xl){
@@ -521,6 +521,11 @@
             border: 1px solid #00000012;
             border-radius: 20px;
             padding: 30px 50px;
+            @include media-breakpoint-down(lg) {
+                flex-direction: column;
+                align-items: center;
+                display: flex;
+            }
             @include media-breakpoint-down(sm){
                 padding: 15px 25px;
             }
@@ -540,8 +545,8 @@
                         font-weight: 500;
                         padding: 6px 26px;
                         @include media-breakpoint-down(sm){
-                            padding: 6px 24px;
-                            font-size: 16px;
+                            padding: 6px 18px;
+                            font-size: 15px;
                         }
                         &.active{
                             background-color: #000;
@@ -556,6 +561,10 @@
                 p{
                     font-size: 18px;
                     color: #76787C;
+
+                    @include media-breakpoint-down(md){
+                        font-size: 16px;
+                    }
                     img{
                         margin-inline-end: 15px;
                     }

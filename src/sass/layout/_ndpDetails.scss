@@ -575,7 +575,8 @@
         @include media-breakpoint-down(xl){
             width: 540px;
         }
-        @include media-breakpoint-down(md){
+        @include media-breakpoint-down(lg){
+            width: 100%;
             padding: 22px;
         }
         @include media-breakpoint-down(sm){

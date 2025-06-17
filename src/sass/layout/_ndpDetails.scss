@@ -50,6 +50,11 @@
                                 }
                             }
                         }
+                        .secondary-btn {
+                            @media (min-width: 1300px) and (max-width: 1600px) {
+                                font-size: 14px;
+                            }
+                        }
                 }
             }
             .organizer__logo{

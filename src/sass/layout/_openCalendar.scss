@@ -295,6 +295,12 @@ ul{
                 margin-bottom: 10px;
             }
         }
+        .name-input, .certificate-wrapper .select2, .select2-arrow, .select2-search--inline,
+        .language .select2  {
+            @include media-breakpoint-down(lg){
+                width: 100% !important;
+            }
+        }
         i{
             width: 23px;
             height: 23px;
@@ -302,6 +308,14 @@ ul{
         .search{
             width: 456px;
             height: 60px;
+
+            @media (min-width: 1300px) and (max-width: 1400px) {
+                width: 300px;
+            }
+            @include media-breakpoint-down(lg){
+                width: 100%;
+            }
+
             .name-input{
                 // padding: 10px 15px 10px 54px;
                 height: 60px;
@@ -321,6 +335,12 @@ ul{
         }
         .calendar{
             width: 288px;
+            @media (min-width: 1300px) and (max-width: 1400px) {
+                width: 230px;
+            }
+            @include media-breakpoint-down(lg){
+                width: 100%;
+            }
             .name-input{
                 height: 60px;
                 padding-top: 10px;
@@ -349,6 +369,9 @@ ul{
         .knowledge{
             height: 60px;
             width: 241px;
+            @include media-breakpoint-down(lg){
+                width: 100%;
+            }
             .name-input{
                 appearance: none;
                 color: #888;
@@ -357,9 +380,21 @@ ul{
             }
             
         }
+        .input-select2 , .knowledge-wrapper .select2{
+            @include media-breakpoint-down(lg){
+                width: 100% !important;
+            }
+        }
         .language{
             height: 60px;
             width: 189px;
+
+            @media (min-width: 1300px) and (max-width: 1400px) {
+                width: 160px;
+            }
+            @include media-breakpoint-down(lg){
+                width: 100%;
+            }
             .name-input{
                 appearance: none;
                 color: #888;

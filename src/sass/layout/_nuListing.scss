@@ -945,15 +945,15 @@
     .latest-news{
         padding: 64px 0 194px 0;
         @include media-breakpoint-down(lg){
-            padding: 32px 0 64px 0;
+            padding: 20px 0 30px 0;
         }
         .news-item{
-            // &.large{
-            //     max-height: 608px;
-            //     .large-news{
-            //         min-height: 608px;
-            //     }
-            // }
+            &.large{
+                @include media-breakpoint-down(lg){
+                    max-width: 346px !important;
+                    max-height: 308px;
+                }
+            }
             .news-time{
                 justify-content: space-between;
             }

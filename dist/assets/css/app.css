@@ -1758,6 +1758,9 @@ textarea.form-control {
   .d-lg-block {
     display: block !important;
   }
+  .d-lg-flex {
+    display: flex !important;
+  }
   .d-lg-none {
     display: none !important;
   }
@@ -7320,19 +7323,8 @@ ul {
 @media (max-width: 991.98px) {
   .extendable__calendar .calendar-container {
     width: 100%;
-    padding: 22px;
-  }
-}
-@media (max-width: 575.98px) {
-  .extendable__calendar .calendar-container {
-    width: 400px;
     padding: 12px;
     font-size: 12px;
-  }
-}
-@media (max-width: 440px) {
-  .extendable__calendar .calendar-container {
-    width: 320px;
   }
 }
 .extendable__calendar .calendar-header {
@@ -12512,7 +12504,13 @@ table tbody td.secondary {
 }
 @media (max-width: 991.98px) {
   .northumbria-university .latest-news {
-    padding: 32px 0 64px 0;
+    padding: 20px 0 30px 0;
+  }
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .latest-news .news-item.large {
+    max-width: 346px !important;
+    max-height: 308px;
   }
 }
 .northumbria-university .latest-news .news-item .news-time {
@@ -14841,6 +14839,9 @@ table tbody td.secondary {
 .academic-details .arf-main .arf-cols .arf-col {
   flex: 1;
 }
+.academic-details .arf-main .arf-cols .arf-col .arf-heading h2, .academic-details .arf-main .arf-cols .arf-col .arf-heading .h2 {
+  font-weight: 500 !important;
+}
 .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper {
   min-height: 433px;
   border: 0.89px solid rgba(0, 0, 0, 0.0784313725);
@@ -15537,6 +15538,11 @@ table tbody td.secondary {
   padding: 24px;
   background-color: #F9FAFA;
   margin-bottom: 194px;
+}
+@media (max-width: 991.98px) {
+  .nu-calendar .nu-academic-calendar {
+    margin-bottom: 40px;
+  }
 }
 @media (max-width: 767.98px) {
   .nu-calendar .nu-academic-calendar {

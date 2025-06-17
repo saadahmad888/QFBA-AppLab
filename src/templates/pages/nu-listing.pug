@@ -91,7 +91,7 @@ html(lang="en")
                                 .academic-heading 
                                     h2.h2.fs-dark Academic programs 
                                     p.p Stay tuned for comprehensive coverage and balanced reporting. 
-                                .w-25.d-flex.justify-content-end.view-all  
+                                .w-25.d-none.justify-content-end.view-all.d-lg-flex  
                                     a(href="nu-program-listing.html").dark-btn
                                         |view all 
                             ul.nav.nav-pills#pills-tab(role='tablist') 
@@ -180,6 +180,9 @@ html(lang="en")
                                                             .read-attend.d-flex                        
                                                                 li
                                                                     a(href="nu-academic-program.html").primary-btn View More 
+                            .d-flex.justify-content-center.view-all.d-lg-none  
+                                a(href="nu-program-listing.html").dark-btn
+                                    |view all
                 section
                     .ranking 
                         .container 
@@ -435,7 +438,7 @@ html(lang="en")
                                         |News & Events
                                     p.p 
                                         |Stay tuned for comprehensive coverage and balanced reporting
-                                .w-25.d-flex.justify-content-end  
+                                .w-25.d-lg-flex.justify-content-end.d-none  
                                     a(href="#").dark-btn
                                         |Explore All 
                             .news-items.d-flex
@@ -587,8 +590,10 @@ html(lang="en")
                                                         path(d='M1.7474 10.5C1.59269 10.5 1.44431 10.4385 1.33492 10.3291C1.22552 10.2197 1.16406 10.0714 1.16406 9.91667V2.33333C1.16406 2.17862 1.22552 2.03025 1.33492 1.92085C1.44431 1.81146 1.59269 1.75 1.7474 1.75H4.66406C5.2829 1.75 5.87639 1.99583 6.31398 2.43342C6.75156 2.871 6.9974 3.46449 6.9974 4.08333C6.9974 3.46449 7.24323 2.871 7.68081 2.43342C8.1184 1.99583 8.71189 1.75 9.33073 1.75H12.2474C12.4021 1.75 12.5505 1.81146 12.6599 1.92085C12.7693 2.03025 12.8307 2.17862 12.8307 2.33333V9.91667C12.8307 10.0714 12.7693 10.2197 12.6599 10.3291C12.5505 10.4385 12.4021 10.5 12.2474 10.5H8.7474C8.28327 10.5 7.83815 10.6844 7.50996 11.0126C7.18177 11.3408 6.9974 11.7859 6.9974 12.25C6.9974 11.7859 6.81302 11.3408 6.48483 11.0126C6.15664 10.6844 5.71152 10.5 5.2474 10.5H1.7474Z' stroke='white' stroke-linecap='round' stroke-linejoin='round')
                                                         path(d='M3.5 7H4.66667' stroke='white' stroke-linecap='round' stroke-linejoin='round')
                                                         path(d='M3.5 4.66406H4.66667' stroke='white' stroke-linecap='round' stroke-linejoin='round')
-                                                    |Read more
-                                            
+                                                    |Read more                                            
+                            .d-lg-none.justify-content-center.d-flex.mt-3
+                                a(href="#").dark-btn
+                                    |Explore All    
         include ../partials/_footer
         script(src='assets/js/vendor/jquery-3.6.3.min.js')
 

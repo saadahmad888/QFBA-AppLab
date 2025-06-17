@@ -424,6 +424,12 @@
             }
             .arf-col{
                 flex: 1;
+                .arf-heading {
+                    h2 {
+                        font-weight: 500 !important;
+                    }
+                    
+                }
                 .arf-col-req-wrapper{
                     min-height: 433px;
                     border: 0.89px solid rgba(0, 0, 0, 0.0784313725);

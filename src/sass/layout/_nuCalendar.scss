@@ -176,6 +176,9 @@
         padding: 24px;
         background-color: #F9FAFA;
         margin-bottom: 194px;
+        @include media-breakpoint-down(lg){
+            margin-bottom: 40px;
+        }
         @include media-breakpoint-down(md){
             padding:10px;
         }

@@ -577,16 +577,10 @@
         }
         @include media-breakpoint-down(lg){
             width: 100%;
-            padding: 22px;
-        }
-        @include media-breakpoint-down(sm){
-            width: 400px;
             padding: 12px;
             font-size: 12px;
         }
-        @media (max-width: 440px) {
-            width: 320px;
-        }
+ 
     }
     .calendar-header {
         display: flex;

@@ -18042,19 +18042,8 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
 @media (max-width: 991.98px) {
   .extendable__calendar .calendar-container {
     width: 100%;
-    padding: 22px;
-  }
-}
-@media (max-width: 575.98px) {
-  .extendable__calendar .calendar-container {
-    width: 400px;
     padding: 12px;
     font-size: 12px;
-  }
-}
-@media (max-width: 440px) {
-  .extendable__calendar .calendar-container {
-    width: 320px;
   }
 }
 .extendable__calendar .calendar-header {
@@ -26805,6 +26794,11 @@ table tbody td.not-available::after {
   padding: 24px;
   background-color: #F9FAFA;
   margin-bottom: 194px;
+}
+@media (max-width: 991.98px) {
+  .nu-calendar .nu-academic-calendar {
+    margin-bottom: 40px;
+  }
 }
 @media (max-width: 767.98px) {
   .nu-calendar .nu-academic-calendar {

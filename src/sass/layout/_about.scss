@@ -608,7 +608,7 @@
             .member{
                 // max-width: 223px;
                 // min-height: 280px;
-                @include media-breakpoint-down(xl) {
+                @include media-breakpoint-down(lg) {
                     min-width: 40%;
                 }
                 @include media-breakpoint-down(xxl){

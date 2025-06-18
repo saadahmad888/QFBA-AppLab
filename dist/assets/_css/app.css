@@ -22351,7 +22351,7 @@ table tbody td.not-available::after {
     flex-wrap: wrap;
   }
 }
-@media (max-width: 1199.98px) {
+@media (max-width: 991.98px) {
   .about-us .board .boar-wrapper .member {
     min-width: 40%;
   }

@@ -29,6 +29,15 @@
             }
         }
         .stepper{
+            @include media-breakpoint-down(md){
+                overflow: auto;
+                white-space: nowrap;
+                flex-direction: row;
+
+                &::-webkit-scrollbar {
+                    display: none;
+                }
+            }
             .steps{
                 width: 23%;
                 @include media-breakpoint-down(md){

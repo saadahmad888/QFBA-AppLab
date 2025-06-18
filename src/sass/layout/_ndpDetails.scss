@@ -134,6 +134,17 @@
                         justify-content: center;
                         row-gap: 5px;
                     }
+                    @include media-breakpoint-down(sm) { 
+                        flex-wrap: nowrap;
+                        overflow: auto;
+                        justify-content: flex-start;
+                        column-gap: 12px;
+                        row-gap: 0;
+
+                        &::-webkit-scrollbar {
+                            display: none;
+                        }
+                    }
                     .nav-item{
                         .nav-link{
                             width: 274.8px;
@@ -146,8 +157,13 @@
                             @include media-breakpoint-down(lg){
                                 width: 230px;
                             }
-                            @media (max-width: 522px) {
-                                border-radius: 24px;
+                            @include media-breakpoint-down(sm) { 
+                                width: 120px;
+                                border-radius: 0;
+                                background-color: inherit;
+                                font-size: 14px;
+                                padding: 10px 0;
+                                border-bottom: 3px solid #E5E8EB;
                             }
                             padding: 18px 24px;
                             background-color: #BBBEC433;
@@ -157,18 +173,25 @@
                             &.active{
                                 color: $white !important;
                                 background-color: $orange !important;
+
+                                @include media-breakpoint-down(sm) { 
+                                    background-color: inherit !important;
+                                    color: $orange !important;
+                                    border-bottom: 3px solid $orange !important;
+                                    border-radius: 0 !important;
+                                }
                             }
                         }
                         #pills-info-tab{
                             border-radius: 24px 0 0 24px;
-                            @media (max-width: 522px) {
-                                border-radius: 24px;
+                            @include media-breakpoint-down(sm) { 
+                                border-radius: 0;
                             }
                         }
                         #pills-apply-tab{
                             border-radius: 0 24px 24px 0;
-                            @media (max-width: 522px) {
-                                border-radius: 24px;
+                            @include media-breakpoint-down(sm) { 
+                                border-radius: 0;
                             }
                         }
                     }
@@ -970,10 +993,13 @@ table{
     position: relative;
     margin-bottom: 28px;
     gap: 32px;
+    @include media-breakpoint-down(lg){
+        gap: 16px;
+    }
     @include media-breakpoint-down(md){
         flex-direction: column;
         margin-bottom: 16px;
-        gap: 16px;
+       
     }
     .progress-line {
       flex-grow: 1;
@@ -1003,6 +1029,10 @@ table{
             font-weight: 500;
             margin-inline-start: 16px;
             color: $gray;
+
+            @include media-breakpoint-down(lg){
+                margin-inline-start: 12px;
+            }
         }
         &.active{
             span{

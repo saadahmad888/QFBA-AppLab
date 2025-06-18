@@ -569,7 +569,7 @@
             justify-content: center;
             align-items: center;
             gap: 19px;
-            @media (max-width:1440px){
+            @include media-breakpoint-down(xl){
                 flex-direction: column;
             }
             h5{
@@ -590,21 +590,28 @@
                 justify-content: center;
             }
             .member-wrapper{
-                display: flex;
-                flex-wrap: wrap;
+                // display: flex;
+                // flex-wrap: wrap;
                 row-gap: 32px;
                 column-gap: 20px;
+                display: grid;
+                grid-template-columns: 1fr 1fr;
                 @include media-breakpoint-down(xxl){
                     gap: 20px;
                 }
-                @include media-breakpoint-down(lg){
-                    justify-content: space-between;
+                @include media-breakpoint-down(xl){
+                    justify-content: center;
+                    display: flex;
+                    flex-wrap: wrap;
                 }
             }
             .member{
-                max-width: 223px;
-                min-height: 280px;
-                @include media-breakpoint-down(lg){
+                // max-width: 223px;
+                // min-height: 280px;
+                @include media-breakpoint-down(xl) {
+                    min-width: 40%;
+                }
+                @include media-breakpoint-down(xxl){
                     display: flex;
                     justify-content: center;
                     align-items: center;
@@ -614,12 +621,13 @@
                     max-width: 215px;
                 }
                 @include media-breakpoint-down(lg){
-                    max-width: calc(100% / 2 - 16px);
-                    flex: 1 1 calc(50% - 16px);
+                    // max-width: calc(100% / 2 - 16px);
+                    // flex: 1 1 calc(50% - 16px);
                 }
                 @media (max-width: 400px) {
                     max-width: calc(100%);
                     flex: 1 1 100%;
+                    // min-width: 100%;
                 }
                 .member-img{
                     max-height: 223px;
@@ -631,7 +639,10 @@
                         min-width: 223px;
                         transition: transform 500ms ease;
                         transform: translateZ(0);
-
+                        object-fit: cover;
+                        @include media-breakpoint-down(xxl) {
+                            min-width: auto;
+                        }
                         @include media-breakpoint-down(lg){
                             min-height: 100%;
                             min-width: 100%;
@@ -695,6 +706,9 @@
                 .main-member-content{
                     margin-top: 20px;
                     text-align: center;
+                }
+                @include media-breakpoint-down(lg) {
+                    min-height: auto;
                 }
             }
         }

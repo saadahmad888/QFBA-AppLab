@@ -22307,7 +22307,7 @@ table tbody td.not-available::after {
   align-items: center;
   gap: 19px;
 }
-@media (max-width: 1440px) {
+@media (max-width: 1199.98px) {
   .about-us .board .boar-wrapper {
     flex-direction: column;
   }
@@ -22334,26 +22334,29 @@ table tbody td.not-available::after {
   }
 }
 .about-us .board .boar-wrapper .member-wrapper {
-  display: flex;
-  flex-wrap: wrap;
   row-gap: 32px;
   column-gap: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
 }
 @media (max-width: 1399.98px) {
   .about-us .board .boar-wrapper .member-wrapper {
     gap: 20px;
   }
 }
-@media (max-width: 991.98px) {
+@media (max-width: 1199.98px) {
   .about-us .board .boar-wrapper .member-wrapper {
-    justify-content: space-between;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
   }
 }
-.about-us .board .boar-wrapper .member {
-  max-width: 223px;
-  min-height: 280px;
+@media (max-width: 1199.98px) {
+  .about-us .board .boar-wrapper .member {
+    min-width: 40%;
+  }
 }
-@media (max-width: 991.98px) {
+@media (max-width: 1399.98px) {
   .about-us .board .boar-wrapper .member {
     display: flex;
     justify-content: center;
@@ -22364,12 +22367,6 @@ table tbody td.not-available::after {
 @media (max-width: 1440px) {
   .about-us .board .boar-wrapper .member {
     max-width: 215px;
-  }
-}
-@media (max-width: 991.98px) {
-  .about-us .board .boar-wrapper .member {
-    max-width: calc(50% - 16px);
-    flex: 1 1 calc(50% - 16px);
   }
 }
 @media (max-width: 400px) {
@@ -22389,6 +22386,12 @@ table tbody td.not-available::after {
   min-width: 223px;
   transition: transform 500ms ease;
   transform: translateZ(0);
+  object-fit: cover;
+}
+@media (max-width: 1399.98px) {
+  .about-us .board .boar-wrapper .member .member-img img {
+    min-width: auto;
+  }
 }
 @media (max-width: 991.98px) {
   .about-us .board .boar-wrapper .member .member-img img {
@@ -22451,6 +22454,11 @@ table tbody td.not-available::after {
 .about-us .board .boar-wrapper .main-member .main-member-content {
   margin-top: 20px;
   text-align: center;
+}
+@media (max-width: 991.98px) {
+  .about-us .board .boar-wrapper .main-member {
+    min-height: auto;
+  }
 }
 .about-us .committee {
   position: relative;

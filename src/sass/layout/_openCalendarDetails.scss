@@ -827,18 +827,19 @@
 
         .video-slide {
           text-align: center;
+          margin-right: 30px;
           .video-wrapper {
             position: relative;
             border-radius: 10px;
             overflow: hidden;
-            max-width: 353px;
+            // max-width: 353px;
 
             @include media-breakpoint-down(xl){
-                max-width: 280px;
+                // max-width: 280px;
             }
             img, video {
               width: 100%;
-              min-height: 200.64px;
+            //   min-height: 200.64px;
               border-radius: 10px;
             }
             .play-button {
@@ -871,8 +872,8 @@
         }
         .video-wrapper {
             position: relative;
-            width: 354px;
-            height: 202px;
+            // width: 354px;
+            // height: 202px;
         }
         .video-wrapper video,
         .video-wrapper img {
@@ -921,6 +922,9 @@
 
 .courses-slider{
     padding-inline-start:40px;  
+    .slick-slide {
+        margin-right: 30px;
+    }
     @media (max-width: 460px){
         padding-inline-start: 0;
     }
@@ -963,9 +967,13 @@
         }
        
     }
-    .card{
+    div.card{
      margin: 0;
      box-shadow: 0px 10px 15px 0px rgb(211 204 204 / 18%);
+     width: 100%;
+     img {
+        object-fit: cover;
+     }
     }
 }
 

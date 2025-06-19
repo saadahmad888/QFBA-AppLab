@@ -40,20 +40,20 @@ document.addEventListener("DOMContentLoaded", function () {
         // autoplaySpeed: 3000,
         responsive: [
           {
-            breakpoint: 1400,
+            breakpoint: 1200,
             settings:{
               slidesToShow: 3,
             }
           },
           {
-            breakpoint: 1240,
+            breakpoint: 1024,
             settings:{
               slidesToShow: 2,
             }
 
           },
           {
-            breakpoint: 850,
+            breakpoint: 600,
             settings: {
               slidesToShow: 1,
               arrows: false,
@@ -93,7 +93,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         // },
           {
-            breakpoint: 850,
+            breakpoint: 600,
             settings: {
               slidesToShow: 1,
               arrows: false,

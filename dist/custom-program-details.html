@@ -168,13 +168,12 @@
                 <h2 class="h2 fs-white">
                    Stress Management</h2>
                 <div class="para-content cp-content">
-                  <p class="p fs--light-white">
-                     This stress management course is designed to help professionals understand, manage, and reduce stress in their lives. Participants will learn about the concept of stress, its effects on health and productivity, and effective strategies for coping with stress. Through interactive sessions, self-assessment tools, and group discussions, participants will develop personalized stress management plans tailored to their unique needs.The course covers a range of topics, including identifying stressors, relaxation techniques, time management, and building resilience. Participants will also learn how to create a supportive work environment that promotes well-being and reduces stress levels.             </p>
+                  <p class="p fs--light-white read-more-text">This stress management course is designed to help professionals understand, manage, and reduce stress in their lives. Participants will learn about the concept of stress, its effects on health and productivity, and effective strategies for coping with stress. <span class="more-text" style="display: none;">Through interactive sessions, self-assessment tools, and group discussions, participants will develop personalized stress management plans tailored to their unique needs.The course covers a range of topics, including identifying stressors, relaxation techniques, time management, and building resilience. Participants will also learn how to create a supportive work environment that promotes well-being and reduces stress levels.             </span></p><a class="read-more-toggle" href="#" style="display:none;">Read More</a>
                 </div>
               </div>
             </div>
           </div>
-          <div class="page-content-wrapper d-flex">
+          <div class="page-content-wrapper d-flex request-course-wrapper">
             <div class="left-content">
               <div class="objective-gain mt-3">
                 <div class="objective-heading d-flex align-items-center"> 
@@ -516,6 +515,33 @@
       $(function(){
           $('[data-bs-toggle="tooltip"]').tooltip();
       })
+    </script>
+    <script>
+      $(document).ready(function () {
+          function toggleReadMoreVisibility() {
+              if (window.innerWidth <= 767) {
+              $('.more-text').hide();
+              $('.read-more-toggle').show().text('Read More');
+              } else {
+              $('.more-text').show();
+              $('.read-more-toggle').hide();
+              }
+          }
+          toggleReadMoreVisibility();
+      
+          $(window).on('resize', function () {
+              toggleReadMoreVisibility();
+          });
+          $('.read-more-toggle').on('click', function (e) {
+              e.preventDefault();
+              if (window.innerWidth <= 767) {
+              var $this = $(this);
+              var $moreText = $('.read-more-text .more-text');
+              $moreText.slideToggle(200);
+              $this.text($this.text() === 'Read More' ? 'Read Less' : 'Read More');
+              }
+          });
+      });
     </script>
   </body>
 </html>

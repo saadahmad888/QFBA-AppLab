@@ -773,3 +773,32 @@
         }
     }
 }
+.open-calendar-details {
+    .cp-content {
+        @include media-breakpoint-down(md) {
+            min-height: auto  !important;
+        }
+    }
+}
+.read-more-toggle {
+    color: $orange;
+}
+.request-course-wrapper {
+    @include media-breakpoint-down(md) {
+        .right-content {
+            max-width: 100%;
+            width: 100%;
+        }
+        .buy-now-form {
+            max-width: 100%;
+        }
+        .form-img {
+            img {
+                width: 100%;
+            }
+        }
+        .outline-btns {
+            justify-content: center;
+        }
+    }
+}

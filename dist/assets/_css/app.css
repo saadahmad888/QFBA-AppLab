@@ -19604,6 +19604,32 @@ table tbody td.not-available::after {
   transform: translateY(0px);
 }
 
+@media (max-width: 767.98px) {
+  .open-calendar-details .cp-content {
+    min-height: auto !important;
+  }
+}
+
+.read-more-toggle {
+  color: #F26522;
+}
+
+@media (max-width: 767.98px) {
+  .request-course-wrapper .right-content {
+    max-width: 100%;
+    width: 100%;
+  }
+  .request-course-wrapper .buy-now-form {
+    max-width: 100%;
+  }
+  .request-course-wrapper .form-img img {
+    width: 100%;
+  }
+  .request-course-wrapper .outline-btns {
+    justify-content: center;
+  }
+}
+
 .all-news .search {
   width: 100%;
   max-width: 798px !important;

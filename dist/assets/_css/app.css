@@ -20308,6 +20308,11 @@ table tbody td.not-available::after {
     font-size: 28px;
   }
 }
+@media (max-width: 991.98px) {
+  .event-details-page .fs-secondary {
+    font-size: 20px;
+  }
+}
 .event-details-page .p {
   color: #919396;
   line-height: 30px;
@@ -20320,6 +20325,13 @@ table tbody td.not-available::after {
   background-repeat: no-repeat;
   background-size: inherit;
   padding: 66px 0;
+}
+@media (max-width: 767.98px) {
+  .event-details-page .virtual-event {
+    background-image: none;
+    border-radius: 16px;
+    padding: 20px 0;
+  }
 }
 .event-details-page .virtual-event .h2 {
   max-width: 829px;
@@ -20334,6 +20346,11 @@ table tbody td.not-available::after {
     max-width: 525px;
   }
 }
+@media (max-width: 767.98px) {
+  .event-details-page .virtual-event .h2 {
+    font-size: 18px;
+  }
+}
 .event-details-page .main-content {
   display: flex;
   position: relative;
@@ -20342,6 +20359,7 @@ table tbody td.not-available::after {
 @media (max-width: 991.98px) {
   .event-details-page .main-content {
     flex-direction: column-reverse;
+    gap: 10px;
   }
 }
 .event-details-page .main-content .left-content {
@@ -20357,8 +20375,18 @@ table tbody td.not-available::after {
 .event-details-page .main-content .left-content .about-event {
   padding: 30px 0 40px 0;
 }
+@media (max-width: 991.98px) {
+  .event-details-page .main-content .left-content .about-event {
+    padding: 10px 0;
+  }
+}
 .event-details-page .main-content .left-content .event-details {
   margin-bottom: 50px;
+}
+@media (max-width: 991.98px) {
+  .event-details-page .main-content .left-content .event-details {
+    margin-bottom: 10px;
+  }
 }
 .event-details-page .main-content .left-content .event-details .event-details-content .content-data {
   background-color: #23408E;
@@ -20487,6 +20515,11 @@ table tbody td.not-available::after {
 .event-details-page .event-location {
   padding: 50px 0 40px 0;
 }
+@media (max-width: 991.98px) {
+  .event-details-page .event-location {
+    padding: 20px 0 20px 0;
+  }
+}
 .event-details-page .event-location .map {
   width: 100%;
 }
@@ -20589,7 +20622,7 @@ table tbody td.not-available::after {
     padding: 132px 0 0 0;
   }
 }
-@media (max-width: 767.98px) {
+@media (max-width: 575.98px) {
   .register .register-content .heading-wrapper {
     flex-direction: column;
   }
@@ -20704,6 +20737,11 @@ table tbody td.not-available::after {
 .register .registration-form .form-container .input-wrapper {
   min-height: 130px;
 }
+@media (max-width: 1199.98px) {
+  .register .registration-form .form-container .input-wrapper {
+    min-height: 110px;
+  }
+}
 .register .registration-form .form-container .input-wrapper label {
   font-size: 14px;
   font-weight: 500;
@@ -20714,22 +20752,30 @@ table tbody td.not-available::after {
 .register .registration-form .form-container .input-wrapper label span {
   color: #F26522;
 }
-.register .registration-form .form-container .input-wrapper input, .register .registration-form .form-container .input-wrapper select, .register .registration-form .form-container .input-wrapper textarea {
+.register .registration-form .form-container .input-wrapper input,
+.register .registration-form .form-container .input-wrapper select,
+.register .registration-form .form-container .input-wrapper textarea {
   height: 56px;
   background-color: #f6f6f7;
   border-radius: 10px;
   border: 1px solid #BBBEC4;
 }
-.register .registration-form .form-container .input-wrapper input::placeholder, .register .registration-form .form-container .input-wrapper select::placeholder, .register .registration-form .form-container .input-wrapper textarea::placeholder {
+.register .registration-form .form-container .input-wrapper input::placeholder,
+.register .registration-form .form-container .input-wrapper select::placeholder,
+.register .registration-form .form-container .input-wrapper textarea::placeholder {
   font-size: 14px;
   font-weight: 500;
   color: #76787C;
   opacity: 90%;
 }
-.register .registration-form .form-container .input-wrapper input.text-area, .register .registration-form .form-container .input-wrapper select.text-area, .register .registration-form .form-container .input-wrapper textarea.text-area {
+.register .registration-form .form-container .input-wrapper input.text-area,
+.register .registration-form .form-container .input-wrapper select.text-area,
+.register .registration-form .form-container .input-wrapper textarea.text-area {
   height: 78px;
 }
-.register .registration-form .form-container .input-wrapper input:hover, .register .registration-form .form-container .input-wrapper select:hover, .register .registration-form .form-container .input-wrapper textarea:hover {
+.register .registration-form .form-container .input-wrapper input:hover,
+.register .registration-form .form-container .input-wrapper select:hover,
+.register .registration-form .form-container .input-wrapper textarea:hover {
   background-color: #fff;
 }
 .register .registration-form .form-container .input-wrapper select {
@@ -20737,7 +20783,8 @@ table tbody td.not-available::after {
   font-weight: 500;
   color: #76787C;
 }
-.register .registration-form .form-container .input-wrapper #phoneNum-input, .register .registration-form .form-container .input-wrapper .phone_number {
+.register .registration-form .form-container .input-wrapper #phoneNum-input,
+.register .registration-form .form-container .input-wrapper .phone_number {
   padding-inline-start: 150px !important;
 }
 .register .registration-form .form-container .input-wrapper .error {
@@ -20773,15 +20820,18 @@ table tbody td.not-available::after {
 .register .registration-form .form-container .input-wrapper .eye-icon {
   cursor: pointer;
 }
-.register .registration-form .form-container a, .register .registration-form .form-container button {
+.register .registration-form .form-container a,
+.register .registration-form .form-container button {
   width: 290px;
   height: 56px;
 }
-.register .registration-form .form-container a.secondary-outline-btn, .register .registration-form .form-container button.secondary-outline-btn {
+.register .registration-form .form-container a.secondary-outline-btn,
+.register .registration-form .form-container button.secondary-outline-btn {
   background-color: #fff;
   margin-inline-end: 8px;
 }
-.register .registration-form .form-container a.secondary-btn img, .register .registration-form .form-container button.secondary-btn img {
+.register .registration-form .form-container a.secondary-btn img,
+.register .registration-form .form-container button.secondary-btn img {
   margin-inline-start: 16px;
 }
 .register .registration-form .form-container .eye-icon {
@@ -20831,7 +20881,7 @@ table tbody td.not-available::after {
 }
 @media (max-width: 991.98px) {
   .register .registration-form .otp-input-wrapper {
-    padding-top: 32px;
+    padding-top: 0px;
   }
 }
 .register .registration-form .otp-input-wrapper .otp-input {
@@ -20847,6 +20897,12 @@ table tbody td.not-available::after {
 @media (max-width: 991.98px) {
   .register .registration-form .otp-input-wrapper .otp-input {
     font-size: 16px;
+  }
+}
+@media (max-width: 575.98px) {
+  .register .registration-form .otp-input-wrapper .otp-input {
+    width: 50px;
+    height: 50px;
   }
 }
 .register .registration-form .circle-img {
@@ -20901,6 +20957,13 @@ table tbody td.not-available::after {
   color: #F26522;
   text-decoration: underline;
   margin-inline-start: 10px;
+}
+@media (max-width: 575.98px) {
+  .register .registration-form .back-btn, .register .registration-form .next-btn {
+    width: 100px !important;
+    height: 40px !important;
+    font-size: 15px;
+  }
 }
 .register .forgot-password {
   margin: 32px 0;
@@ -20970,6 +21033,11 @@ table tbody td.not-available::after {
 
 [dir=rtl] .register .registration-form .form-container button.secondary-btn img {
   rotate: 180deg;
+}
+
+.password-wrapper input[type=password]::-ms-reveal,
+.password-wrapper input[type=password]::-ms-clear {
+  display: none;
 }
 
 .contact {
@@ -25561,6 +25629,11 @@ table tbody td.not-available::after {
 .student-life .sa-upcoming-events {
   margin-top: 70px;
 }
+@media (max-width: 991.98px) {
+  .student-life .sa-upcoming-events {
+    margin-top: 0px;
+  }
+}
 .student-life .sa-upcoming-events h2, .student-life .sa-upcoming-events .h2 {
   margin-bottom: 20px;
 }
@@ -25674,6 +25747,11 @@ table tbody td.not-available::after {
 
 .sa-row-content h3, .sa-row-content .h3 {
   color: #000;
+}
+@media (max-width: 767.98px) {
+  .sa-row-content h3, .sa-row-content .h3 {
+    font-weight: 600;
+  }
 }
 .sa-row-content p {
   opacity: 1 !important;

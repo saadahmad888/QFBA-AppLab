@@ -12,6 +12,9 @@
         @include media-breakpoint-down(xl){
             font-size: 28px;
         }
+        @include media-breakpoint-down(lg){
+            font-size: 20px;
+        }
     }
     .p{
         color: #919396;
@@ -25,6 +28,12 @@
         background-repeat: no-repeat;
         background-size: inherit;
         padding: 66px 0;
+
+        @include media-breakpoint-down(md){
+            background-image: none;
+            border-radius: 16px;
+            padding: 20px 0;
+        }
         .h2{
             max-width: 829px;
             @include media-breakpoint-down(xxl){
@@ -32,6 +41,9 @@
             }
             @include media-breakpoint-down(xl){
                 max-width: 525px;
+            }
+            @include media-breakpoint-down(md){
+                font-size: 18px;
             }
         }
     }
@@ -42,6 +54,7 @@
         gap: 30px;
         @include media-breakpoint-down(lg){
             flex-direction: column-reverse;
+            gap: 10px;
         }
         .left-content{
             width: 60%;
@@ -52,10 +65,17 @@
             }
             .about-event{
                 padding: 30px 0 40px 0;
+
+                @include media-breakpoint-down(lg){
+                    padding: 10px 0;
+                }
             }
             //event details
             .event-details{
                 margin-bottom: 50px;
+                @include media-breakpoint-down(lg){
+                    margin-bottom: 10px;
+                }
                 .event-details-content{
                     .content-data{
                         background-color: $secondary;
@@ -177,6 +197,10 @@
     }
     .event-location{
         padding: 50px 0 40px 0;
+
+        @include media-breakpoint-down(lg){
+            padding: 20px 0 20px 0;
+        }
         .map{
             width: 100%;
             .iframe-map{

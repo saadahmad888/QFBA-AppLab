@@ -108,6 +108,12 @@
                 flex: 1;
                 transition: all 0.3s ease-in-out;
 
+                @include media-breakpoint-down(sm) {
+                    display: flex;
+                    align-items: baseline;
+                    gap: 25px;
+                }
+
                 .item-content {
                     width: 274px;
                     margin-top: 16px;
@@ -141,6 +147,15 @@
                     background: $grayLight;
                     transition: background-color 0.5s linear, width 0.5s ease-in-out;
                     transform: translateY(-50%);
+
+                    @include media-breakpoint-down(sm) {
+                        width: 2.24px;
+                        height: 100%;
+                        transform: none;
+                        top: auto;
+                        bottom: -12%;
+                        inset-inline-start: 5%;
+                    }
                 }
 
                 // Blue overlay animation
@@ -155,6 +170,11 @@
                     transform: translateY(-50%);
                     transition: width 0.5s ease-in-out;
                     z-index: 3;
+
+                    @include media-breakpoint-down(sm) {
+                        height: 0;
+                        height: 2.24px;
+                    }
                 }
 
                 &:last-child::after {
@@ -162,6 +182,10 @@
 
                     @include media-breakpoint-down(md) {
                         width: 100%;
+                    }
+                    @include media-breakpoint-down(sm) {
+                        width: 2.24px;
+                        height: 100%;
                     }
                 }
 
@@ -178,12 +202,22 @@
                     align-items: center;
                     z-index: 5;
 
+                    @include media-breakpoint-down(sm) {
+                        width: 30px;
+                        height: 30px;
+                    }
+
                     .inner-circle {
                         width: 26px;
                         height: 26px;
                         border-radius: 50%;
                         background: $grayLight;
                         transition: background-color 0.3s ease-in-out;
+
+                        @include media-breakpoint-down(sm) {
+                            width: 16px;
+                            height: 16px;
+                        }
                     }
                 }
 
@@ -199,6 +233,18 @@
                     &::before {
                         background: $primary;
                         width: 100%;
+                        @include media-breakpoint-down(sm) {
+                            display: none;
+                        }
+                        
+                    }
+                    &::after {
+                        @include media-breakpoint-down(sm) {
+                            width: 2.24px;
+                            height: 100%;
+                            background: $primary;
+                            bottom: -16%;
+                        }
                     }
 
                     &:not(:hover)::before {
@@ -354,8 +400,8 @@
                 }
 
                 @include media-breakpoint-down(sm) {
-                    flex: 1 1 calc(50% - 3px);
-                    max-width: calc(50% - 3px);
+                    flex: 1 1 calc(30% - 3px);
+                    max-width: calc(30% - 3px);
                 }
 
                 .outer-circle {
@@ -373,8 +419,8 @@
                     }
 
                     @include media-breakpoint-down(sm) {
-                        width: 110.22px;
-                        height: 110.22px;
+                        width: 100px;
+                        height: 100px;
                     }
 
                     .inner-circle {
@@ -387,8 +433,8 @@
                         }
 
                         @include media-breakpoint-down(sm) {
-                            width: 73.44px;
-                            height: 73.44px;
+                            width: 60px;
+                            height: 60px;
                         }
 
                         background: $orange;
@@ -422,9 +468,9 @@
             }
 
             .dashed-line {
-                @include media-breakpoint-down(sm) {
-                    display: none;
-                }
+                // @include media-breakpoint-down(sm) {
+                //     display: none;
+                // }
             }
         }
     }

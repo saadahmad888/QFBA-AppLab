@@ -940,6 +940,10 @@
     height: 584px;
     margin: 0 auto;
 
+    @include media-breakpoint-down(md) {
+        background-image: none;
+    }
+
     @media (max-width:767px) and (min-width:576px){
         .container{
             padding:0 15px;
@@ -1794,6 +1798,13 @@
 }
 
 //latest news section
+.home-latest-news {
+    .latest-news-content {
+        @include media-breakpoint-down(sm){
+            flex-direction: column;
+        }
+    }
+}
 .latest-news-section{
     background: url('../../assets/images/latest-news-bg.png');
     background-position: left top;
@@ -1802,6 +1813,10 @@
 }
 .latest-news {
     padding: 64px 0;
+
+    @include media-breakpoint-down(lg){
+        padding: 30px 0;
+    }
     .latest-news-content {
         display: flex;
         justify-content: space-between;
@@ -2094,6 +2109,9 @@
     background-repeat: no-repeat;
     background-size: contain;
     padding: 64px 0 86px;
+    @include media-breakpoint-down(lg){
+        padding: 30px 0;
+    }
     @include media-breakpoint-down(sm){
         padding:30px 0;
     }

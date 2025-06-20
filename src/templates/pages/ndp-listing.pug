@@ -84,7 +84,9 @@ html(lang="en")
                             //-         img(src="assets/images/white-phone.svg", alt="phone") 
                             //-         |Inquire now
                         .our-programs-text
-                            p.p It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here.
+                            p.p.read-more-text It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here.
+                                span.more-text(style='display: none;') Lorem ipsum dolor sit amet consectetur. Volutpat eget sagittis quam aliquam nulla ornare felis. Nisi lectus enim aenean tincidunt aliquam.
+                            a.read-more-toggle(href='#', style='display:none;') Read More
                         include ../mixins/_programCard
                         .our-programs-cards
                             +programCard('assets/images/kawader-lg.png', 'Kawader Malia', 'Three month long development program designed for Qatari fresh graduates, within the spectrum of the financial industry,The program equips recent graduates with the necessary skills, competencies, practical and professional knowledge.')
@@ -118,3 +120,29 @@ html(lang="en")
             $(function(){
                 $('[data-bs-toggle="tooltip"]').tooltip();
             })
+        script.
+            $(document).ready(function () {
+                function toggleReadMoreVisibility() {
+                    if (window.innerWidth <= 767) {
+                    $('.more-text').hide();
+                    $('.read-more-toggle').show().text('Read More');
+                    } else {
+                    $('.more-text').show();
+                    $('.read-more-toggle').hide();
+                    }
+                }
+                toggleReadMoreVisibility();
+
+                $(window).on('resize', function () {
+                    toggleReadMoreVisibility();
+                });
+                $('.read-more-toggle').on('click', function (e) {
+                    e.preventDefault();
+                    if (window.innerWidth <= 767) {
+                    var $this = $(this);
+                    var $moreText = $('.read-more-text .more-text');
+                    $moreText.slideToggle(200);
+                    $this.text($this.text() === 'Read More' ? 'Read Less' : 'Read More');
+                    }
+                });
+            });    

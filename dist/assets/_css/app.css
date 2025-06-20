@@ -17299,9 +17299,20 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   overflow: hidden;
   border-radius: 24px;
 }
+@media (max-width: 767.98px) {
+  .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-slider .slide .slide-img {
+    width: 100%;
+    max-width: 100%;
+  }
+}
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-slider .slide .slide-img img {
   min-width: 267px;
   min-height: 344px;
+}
+@media (max-width: 767.98px) {
+  .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-slider .slide .slide-img img {
+    min-width: 100%;
+  }
 }
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper:hover .gallery-img {
   opacity: 0;
@@ -28139,6 +28150,7 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
   .programCard {
     flex-direction: column;
     justify-content: center;
+    border-color: rgba(0, 0, 0, 0.08);
   }
 }
 .programCard .program-logo {
@@ -28158,6 +28170,12 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
     min-height: 133px;
   }
 }
+@media (max-width: 767.98px) {
+  .programCard .program-logo img {
+    min-width: 100%;
+    width: 100%;
+  }
+}
 @media (max-width: 768px) {
   .programCard .program-logo {
     text-align: center;
@@ -28175,7 +28193,7 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
 }
 @media (max-width: 768px) {
   .programCard .program-details {
-    text-align: center;
+    text-align: start;
   }
 }
 .programCard .program-details h3, .programCard .program-details .h3 {
@@ -28226,7 +28244,7 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
 @media (max-width: 768px) {
   .programCard .pg-gallery {
     margin: 12px 0;
-    justify-content: center;
+    justify-content: start;
   }
   .programCard .pg-gallery .pg-item img {
     min-width: 100px;
@@ -28251,6 +28269,16 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
   .programCard .pg-gallery .view-all {
     height: 74px;
     justify-content: center;
+  }
+}
+@media (max-width: 767.98px) {
+  .programCard .pg-gallery .view-all {
+    display: none;
+  }
+}
+@media (max-width: 575.98px) {
+  .programCard .register-badge {
+    inset-inline-end: 0px;
   }
 }
 
@@ -29205,6 +29233,19 @@ footer .footer-content .map-content .map .direction img {
   .dark-btn {
     font-size: 16px;
   }
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 40px;
+}
+.action-btn a {
+  background-color: #76787C;
+  color: #fff;
+  border-radius: 50px;
+  padding: 12px 30px;
 }
 
 body, html {

@@ -216,11 +216,19 @@
               max-height: 344px;
               overflow: hidden;
               border-radius: 24px;
+              @include media-breakpoint-down(md){
+                width: 100%;
+                max-width: 100%;
+              }
               img {
                 min-width: 267px;
                 min-height: 344px;
                 // object-fit: cover;
                 // border-radius: 24px;
+
+                @include media-breakpoint-down(md){
+                  min-width: 100%
+                }
               }
             }
           }

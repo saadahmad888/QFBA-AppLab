@@ -219,7 +219,7 @@
               <h2 class="h2 fs-secondary">Our Programs</h2>
             </div>
             <div class="our-programs-text">
-              <p class="p">It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here.</p>
+              <p class="p read-more-text">It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here.<span class="more-text" style="display: none;">Lorem ipsum dolor sit amet consectetur. Volutpat eget sagittis quam aliquam nulla ornare felis. Nisi lectus enim aenean tincidunt aliquam.</span></p><a class="read-more-toggle" href="#" style="display:none;">Read More</a>
             </div>
             <div class="our-programs-cards">
                           <div class="programCard">
@@ -450,6 +450,33 @@
       $(function(){
           $('[data-bs-toggle="tooltip"]').tooltip();
       })
+    </script>
+    <script>
+      $(document).ready(function () {
+          function toggleReadMoreVisibility() {
+              if (window.innerWidth <= 767) {
+              $('.more-text').hide();
+              $('.read-more-toggle').show().text('Read More');
+              } else {
+              $('.more-text').show();
+              $('.read-more-toggle').hide();
+              }
+          }
+          toggleReadMoreVisibility();
+      
+          $(window).on('resize', function () {
+              toggleReadMoreVisibility();
+          });
+          $('.read-more-toggle').on('click', function (e) {
+              e.preventDefault();
+              if (window.innerWidth <= 767) {
+              var $this = $(this);
+              var $moreText = $('.read-more-text .more-text');
+              $moreText.slideToggle(200);
+              $this.text($this.text() === 'Read More' ? 'Read Less' : 'Read More');
+              }
+          });
+      });    
     </script>
   </body>
 </html>

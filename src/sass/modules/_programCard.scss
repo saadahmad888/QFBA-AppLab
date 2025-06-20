@@ -9,6 +9,7 @@
     @media (max-width: 768px) {
         flex-direction: column;
         justify-content: center;
+        border-color: rgba(0, 0, 0, 0.08);
     }
     background-color: $white;
     position: relative;
@@ -29,6 +30,12 @@
                 min-height: 133px;
             }
         }
+        @include media-breakpoint-down(md) {
+            img {
+                min-width: 100%;
+                width: 100%;
+            }
+        }
         @media (max-width: 768px) {
             text-align: center;
             margin: auto;
@@ -41,7 +48,7 @@
             padding: 20px;
         }
         @media (max-width: 768px) {
-            text-align: center;
+            text-align: start;
         }
         h3{
             font-size: 24px;
@@ -90,7 +97,7 @@
         }
         @media (max-width: 768px) {
             margin: 12px 0;
-            justify-content: center;
+            justify-content: start;
             .pg-item{
                 img{
                     min-width: 100px;
@@ -98,6 +105,14 @@
                 }
             }
         }
+        // @media (max-width: 380px) {
+        //     .pg-item{
+        //         img{
+        //             min-width: 75px;
+        //             width: 75px;
+        //         }
+        //     }
+        // }
         .view-all{
             display: flex;
             justify-content: space-between;
@@ -115,6 +130,15 @@
             font-size: 14px;
             font-weight: 500;
             padding: 32px 25px;
+
+            @include media-breakpoint-down(md){
+                display: none;
+            }
+        }
+    }
+    .register-badge {
+        @include media-breakpoint-down(sm) {
+            inset-inline-end: 0px;
         }
     }
 }

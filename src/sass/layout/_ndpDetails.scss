@@ -1323,6 +1323,7 @@ table{
   //success modal
   .success-modal{
     .modal-dialog.modal-lg{
+        max-width: 488px;
         .modal-content{
             width: 100%;
             max-width: 488px;

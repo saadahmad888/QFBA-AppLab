@@ -18883,6 +18883,9 @@ table tbody td.not-available::after {
   margin-inline-start: 12px;
 }
 
+.success-modal .modal-dialog.modal-lg {
+  max-width: 488px;
+}
 .success-modal .modal-dialog.modal-lg .modal-content {
   width: 100%;
   max-width: 488px;

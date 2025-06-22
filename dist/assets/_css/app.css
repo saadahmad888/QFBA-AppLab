@@ -18883,136 +18883,39 @@ table tbody td.not-available::after {
   margin-inline-start: 12px;
 }
 
-.success-modal.sm .modal-dialog.modal-lg {
-  --bs-modal-width: 488px;
-}
-.success-modal.sm .modal-content {
+.success-modal .modal-dialog.modal-lg .modal-content {
+  width: 100%;
   max-width: 488px;
   height: 222px;
-  gap: 16px;
-}
-@media (max-width: 575.98px) {
-  .success-modal.sm .modal-content {
-    max-width: 420px;
-  }
-}
-@media (max-width: 440px) {
-  .success-modal.sm .modal-content {
-    max-width: 355px;
-  }
-}
-.success-modal.sm svg {
-  display: block;
-  height: 175px;
-  width: 175px;
-  color: #39BB9D;
-}
-@media (max-width: 575.98px) {
-  .success-modal.sm svg {
-    height: 155px;
-    width: 155px;
-  }
-}
-@media (max-width: 440px) {
-  .success-modal.sm svg {
-    height: 125px;
-    width: 125px;
-  }
-}
-@media (max-width: 991.98px) {
-  .success-modal .modal-dialog.modal-lg {
-    max-width: 688px;
-  }
-}
-@media (max-width: 767.98px) {
-  .success-modal .modal-dialog.modal-lg {
-    max-width: 578px;
-  }
-}
-@media (max-width: 575.98px) {
-  .success-modal .modal-dialog.modal-lg {
-    max-width: 440px;
-  }
-}
-.success-modal .modal-dialog.modal-lg .modal-content {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 32px;
-  border: none;
-  width: 100%;
-  max-width: 800px;
-  height: 400px;
   border-radius: 12px;
   background-color: #fff;
   border: 4px solid #D4DBF2;
   padding: 16px;
-}
-@media (max-width: 767.98px) {
-  .success-modal .modal-dialog.modal-lg .modal-content {
-    gap: 16px;
-  }
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+  border: none;
 }
 @media (max-width: 575.98px) {
   .success-modal .modal-dialog.modal-lg .modal-content {
-    flex-direction: column;
-    height: 550px;
+    max-width: 420px;
   }
 }
-.success-modal .modal-dialog.modal-lg .modal-content .success-icon {
-  background-color: rgba(245, 245, 239, 0.3019607843);
-  border-radius: 16px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  max-width: 368px;
-  height: 368px;
-}
-@media (max-width: 991.98px) {
-  .success-modal .modal-dialog.modal-lg .modal-content .success-icon {
-    max-width: 328px;
-    height: 328px;
+@media (max-width: 440px) {
+  .success-modal .modal-dialog.modal-lg .modal-content {
+    max-width: 355px;
   }
-}
-.success-modal .modal-dialog.modal-lg .success-content {
-  width: 100%;
-  max-width: 368px;
 }
 .success-modal .modal-dialog.modal-lg .success-content .heading {
   font-weight: 600;
   color: #011B70;
 }
-.success-modal .modal-dialog.modal-lg .success-content .btn-wrappers {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-@media (max-width: 767.98px) {
-  .success-modal .modal-dialog.modal-lg .success-content .btn-wrappers {
-    flex-direction: column;
-  }
-}
-.success-modal .modal-dialog.modal-lg .success-content .btn-wrappers .primary-btn {
-  display: flex;
-  background-color: #3351A1;
-}
-.success-modal .modal-dialog.modal-lg .success-content .btn-wrappers .primary-btn svg {
-  margin-inline-end: 10px;
-  width: 24px;
-  height: 24px;
-}
 .success-modal svg {
   display: block;
-  height: 224px;
-  width: 224px;
+  height: 175px;
+  width: 175px;
   color: #39BB9D;
-}
-@media (max-width: 991.98px) {
-  .success-modal svg {
-    height: 175px;
-    width: 175px;
-  }
 }
 @media (max-width: 575.98px) {
   .success-modal svg {

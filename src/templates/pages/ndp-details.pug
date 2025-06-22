@@ -718,9 +718,21 @@ html(lang="en")
                                                     button.secondary-btn.next-btn(type="button" data-bs-toggle='modal' data-bs-target="#successModal") 
                                                         |Submit 
                                                         img(src="assets/images/arrow-right.svg", alt="right-arrow")
-                // Success Modal
+                // Success Modal Old
+                //- .modal.fade.success-modal.sm(id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true")
+                //-     .modal-dialog.modal-lg.modal-dialog-centered
+                //-         .modal-content
+                //-             .success-icon 
+                //-                 svg(viewbox='0 0 26 26' xmlns='http://www.w3.org/2000/svg')
+                //-                     g(stroke='currentColor' stroke-width='2' fill='none' fill-rule='evenodd' stroke-linecap='round' stroke-linejoin='round')
+                //-                         path.circle(d='M13 1C6.372583 1 1 6.372583 1 13s5.372583 12 12 12 12-5.372583 12-12S19.627417 1 13 1z')
+                //-                         path.tick(d='M6.5 13.5L10 17 l8.808621-8.308621')
+                //-             .success-content 
+                //-                 p.p.heading Succesfully completed
+                //-                 p.p Normal distribution of letters, as opposed to using 'Content here, content here',
+                // Success Modal New
                 .modal.fade.success-modal(id="successModal" tabindex="-1" aria-labelledby="successModalLabel" aria-hidden="true")
-                    .modal-dialog.modal-lg
+                    .modal-dialog.modal-lg.modal-dialog-centered
                         .modal-content
                             .success-icon 
                                 svg(viewbox='0 0 26 26' xmlns='http://www.w3.org/2000/svg')
@@ -729,7 +741,21 @@ html(lang="en")
                                         path.tick(d='M6.5 13.5L10 17 l8.808621-8.308621')
                             .success-content 
                                 p.p.heading Succesfully completed
-                                p.p Normal distribution of letters, as opposed to using 'Content here, content here',
+                                p.p It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, 
+                                .btn-wrappers 
+                                    a(href="#").primary-btn  
+                                        .icon 
+                                            svg(width='24' height='24' viewbox='0 0 24 25' fill='none' xmlns='http://www.w3.org/2000/svg')
+                                                path(d='M18 6.5L7 17.5L2 12.5' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                                path(d='M22 10.5L14.5 18L13 16.5' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                        |Complete profile
+                                    a(href="#").primary-btn  
+                                        .icon 
+                                            svg(width='24' height='24' viewbox='0 0 24 25' fill='none' xmlns='http://www.w3.org/2000/svg')
+                                                path(d='M5 4.5L15 12.5L5 20.5V4.5Z' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                                path(d='M19 5.5V19.5' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                        |skip
+
 
         
         include ../partials/_footer

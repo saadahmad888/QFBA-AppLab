@@ -19,6 +19,12 @@
             box-shadow: none;
             .card-content{
                 background-color: $white !important;
+                .h3{
+                    color: $dark;
+                }
+                .primary-btn{
+                    background-color: $dark;
+                }
             }
             &:hover{
                 border: 1px solid #76787C33;

@@ -788,3 +788,16 @@ $(document).ready(function () {
   // Set interval to autoplay sliders
   setInterval(moveSliders, 2000);
 });
+
+
+  //common slider
+$(document).ready(function () {
+    $(".common-slider").slick({
+        rtl: isRTL,
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        dots: false,
+        infinite: true,
+        arrows: false,
+    });
+});

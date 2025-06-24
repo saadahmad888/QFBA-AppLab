@@ -13317,7 +13317,7 @@ header .header-content .nav-toggler i {
   padding: 127px 0 20px 0;
   /* Animation Keyframes */
 }
-@media (max-width: 767.98px) {
+@media (max-width: 575.98px) {
   .custom-programs {
     background-image: none;
   }
@@ -13380,6 +13380,11 @@ header .header-content .nav-toggler i {
   overflow: hidden;
   margin: 81px 0 23px 0;
   height: 100px;
+}
+@media (max-width: 575.98px) {
+  .custom-programs .clients-slider {
+    margin: 40px 0 10px 0;
+  }
 }
 .custom-programs .clients-slider ul {
   display: flex;
@@ -23263,7 +23268,7 @@ table tbody td.not-available::after {
 @media (max-width: 575.98px) {
   .northumbria-university .academic-program .nav-pills {
     margin: 0 auto;
-    width: 290px;
+    width: 275px;
   }
 }
 .northumbria-university .academic-program .nav-pills .nav-item .nav-link {
@@ -24560,6 +24565,11 @@ table tbody td.not-available::after {
 .nu-about .about-us .ceo-msg .h4 {
   color: #000;
   margin-top: 40px;
+}
+@media (max-width: 767.98px) {
+  .nu-about .about-us .ceo-msg .h4 {
+    margin-top: 20px;
+  }
 }
 .nu-about .about-us .ceo-msg .ceo-image {
   height: auto;
@@ -26962,6 +26972,12 @@ table tbody td.not-available::after {
 }
 .available-courses .northumbria-university .card .card-content {
   background-color: #fff !important;
+}
+.available-courses .northumbria-university .card .card-content .h3 {
+  color: #091126;
+}
+.available-courses .northumbria-university .card .card-content .primary-btn {
+  background-color: #091126;
 }
 .available-courses .northumbria-university .card:hover {
   border: 1px solid rgba(118, 120, 124, 0.2);

@@ -7,6 +7,8 @@ html(lang="en")
         link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin)
         link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
         
@@ -326,7 +328,7 @@ html(lang="en")
                                                         img.img-fluid(src="assets/images/heart-handshake.svg", alt="heart-handshake")
                                                     h2.h2.fs-secondary.mb-0 Main Partners
                                                 p.p Our main partners include prominent financial institutions and stakeholders committed to national development. 
-                                                .logos-wrapper.main-partners 
+                                                .logos-wrapper.main-partners.d-none.d-sm-flex 
                                                     .qcb-logo.mp 
                                                         img.img-fluid(src="assets/images/qcb.png", alt="qcb")
                                                     .qcb-logo.mp 
@@ -348,26 +350,49 @@ html(lang="en")
                                                         img.img-fluid(src="assets/images/qcb.png", alt="qcb")
                                                     .qcb-logo.mp 
                                                         img.img-fluid(src="assets/images/qcb.png", alt="qcb")
+                                                .common-slider.mt-3.d-block.d-sm-none
+                                                    div 
+                                                        .qcb-logo.mp 
+                                                            img.img-fluid(src="assets/images/qcb.png", alt="qcb")
+                                                    div 
+                                                        .qcb-logo.mp 
+                                                            img.img-fluid(src="assets/images/qcb.png", alt="qcb")
+                                                    div 
+                                                        .qcb-logo.mp 
+                                                            img.img-fluid(src="assets/images/qcb.png", alt="qcb")
+                                                    div 
+                                                        .qcb-logo.mp 
+                                                            img.img-fluid(src="assets/images/qcb.png", alt="qcb")
                                             .main-partner 
                                                 .main-partner-heading.d-flex.align-items-center 
                                                     .heading-icon
                                                         img.img-fluid(src="assets/images/heart-handshake.svg", alt="heart-handshake")
                                                     h2.h2.fs-secondary.mb-0 National Partners
                                                 p.p National Partners of QFBA’s Kawader Malia program collaborate to support Qatar’s national development objectives by equipping graduates with essential skills for the financial sector. 
-                                                .logos-wrapper.national-partners 
+                                                .logos-wrapper.national-partners.d-none.d-sm-flex 
                                                     .qcb-logo.np 
                                                         img.img-fluid(src="assets/images/csgb.png", alt="csgb")
                                                     .qcb-logo.np 
                                                         img.img-fluid(src="assets/images/mol.png", alt="mol")
                                                     .qcb-logo.np 
                                                         img.img-fluid(src="assets/images/csgb.png", alt="csgb")
+                                                .common-slider.mt-3.d-block.d-sm-none
+                                                    div 
+                                                        .qcb-logo.np 
+                                                            img.img-fluid(src="assets/images/csgb.png", alt="csgb")
+                                                    div 
+                                                        .qcb-logo.np 
+                                                            img.img-fluid(src="assets/images/mol.png", alt="mol")
+                                                    div 
+                                                        .qcb-logo.np 
+                                                            img.img-fluid(src="assets/images/csgb.png", alt="csgb")
                                             .main-partner 
                                                 .main-partner-heading.d-flex.align-items-center 
                                                     .heading-icon
                                                         img.img-fluid(src="assets/images/target-blue.svg", alt="target")
                                                     h2.h2.fs-secondary.mb-0 Strategic Partners
                                                 p.p Strategic Partners in QFBA’s National Development Programs play a critical role in fostering Qatar’s talent development. 
-                                                .logos-wrapper.strategic-partners
+                                                .logos-wrapper.strategic-partners.d-none.d-sm-flex
                                                     .qcb-logo.sp 
                                                         img.img-fluid(src="assets/images/qia.png", alt="qia")
                                                     .qcb-logo.sp 
@@ -389,13 +414,26 @@ html(lang="en")
                                                         img.img-fluid(src="assets/images/qia.png", alt="qia")
                                                     .qcb-logo.sp 
                                                         img.img-fluid(src="assets/images/qia.png", alt="qia")
+                                                .common-slider.my-3.d-block.d-sm-none
+                                                    div 
+                                                        .qcb-logo.sp 
+                                                            img.img-fluid(src="assets/images/qia.png", alt="qia")
+                                                    div 
+                                                        .qcb-logo.sp 
+                                                            img.img-fluid(src="assets/images/qia.png", alt="qia")
+                                                    div 
+                                                        .qcb-logo.sp 
+                                                            img.img-fluid(src="assets/images/qia.png", alt="qia")
+                                                    div 
+                                                        .qcb-logo.sp 
+                                                            img.img-fluid(src="assets/images/qia.png", alt="qia")
                                             .sponsors.main-partner 
                                                 .sponsors-heading.d-flex.align-items-center 
                                                     .heading-icon
                                                         img.img-fluid(src="assets/images/heart-handshake.svg", alt="heart-handshake")
                                                     h2.h2.fs-secondary.mb-0 Sponsors
                                                 p.p National Partners of QFBA’s Kawader Malia program collaborate to support Qatar’s national development objectives by equipping graduates with essential skills for the financial sector.  
-                                                .logos-wrapper 
+                                                .logos-wrapper.d-none.d-sm-flex  
                                                     .qcb-logo.sponsor 
                                                         img.img-fluid(src="assets/images/dukhan-bank.png", alt="dukhan-bank")
                                                     .qcb-logo.sponsor 
@@ -408,6 +446,25 @@ html(lang="en")
                                                         img.img-fluid(src="assets/images/dukhan-bank.png", alt="dukhan-bank")
                                                     .qcb-logo.sponsor 
                                                         img.img-fluid(src="assets/images/dukhan-bank.png", alt="dukhan-bank")
+                                                .common-slider.mt-3.d-block.d-sm-none
+                                                    div 
+                                                        .qcb-logo.sponsor 
+                                                            img.img-fluid(src="assets/images/dukhan-bank.png", alt="dukhan-bank")
+                                                    div 
+                                                        .qcb-logo.sponsor 
+                                                            img.img-fluid(src="assets/images/dukhan-bank.png", alt="dukhan-bank")
+                                                    div 
+                                                        .qcb-logo.sponsor 
+                                                            img.img-fluid(src="assets/images/dukhan-bank.png", alt="dukhan-bank")
+                                                    div 
+                                                        .qcb-logo.sponsor 
+                                                            img.img-fluid(src="assets/images/dukhan-bank.png", alt="dukhan-bank")
+                                                    div 
+                                                        .qcb-logo.sponsor 
+                                                            img.img-fluid(src="assets/images/dukhan-bank.png", alt="dukhan-bank")
+                                                    div 
+                                                        .qcb-logo.sponsor 
+                                                            img.img-fluid(src="assets/images/dukhan-bank.png", alt="dukhan-bank")
                                                     
                                         #pills-gallery.tab-pane(role='tabpanel' aria-labelledby='pills-gallery-tab')
                                             .gallery-imges.main-partner 
@@ -415,7 +472,7 @@ html(lang="en")
                                                     .heading-icon
                                                         img.img-fluid(src="assets/images/gallery.svg", alt="gallery")
                                                     h2.h2.fs-secondary.mb-0 Programme images
-                                                .logos-wrapper 
+                                                .logos-wrapper.d-none.d-sm-flex 
                                                     .qcb-logo.gallery-img
                                                         img.img-fluid(src="assets/images/gallery1.png", alt="gallery")
                                                     .qcb-logo.gallery-img
@@ -432,6 +489,26 @@ html(lang="en")
                                                         img.img-fluid(src="assets/images/gallery6.png", alt="gallery")
                                                     .qcb-logo.gallery-img
                                                         img.img-fluid(src="assets/images/gallery7.png", alt="gallery")
+
+                                                .common-slider.mt-3.d-block.d-sm-none 
+                                                    div 
+                                                        .qcb-logo.gallery-img
+                                                            img.img-fluid(src="assets/images/gallery1.png", alt="gallery")
+                                                    div 
+                                                        .qcb-logo.gallery-img
+                                                            img.img-fluid(src="assets/images/gallery2.png", alt="gallery")
+                                                    div 
+                                                        .qcb-logo.gallery-img
+                                                            img.img-fluid(src="assets/images/gallery3.png", alt="gallery")
+                                                    div 
+                                                        .qcb-logo.gallery-img
+                                                            img.img-fluid(src="assets/images/gallery1.png", alt="gallery")
+                                                    div 
+                                                        .qcb-logo.gallery-img
+                                                            img.img-fluid(src="assets/images/gallery2.png", alt="gallery")
+                                                    div 
+                                                        .qcb-logo.gallery-img
+                                                            img.img-fluid(src="assets/images/gallery3.png", alt="gallery")
 
                                     #pills-apply.tab-pane.fade(role='tabpanel' aria-labelledby='pills-apply-tab')
                                         .form-info 
@@ -738,10 +815,12 @@ html(lang="en")
         script(src='assets/js/vendor/jquery-3.6.3.min.js')
 
         script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')
         script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
         script(src='https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js')
         script(src='assets/js/header.js')
         script(src='assets/js/ndpDetails.js')
+        script(src='assets/js/commonslider.js')
         script(type="importmap" defer).
             {
                 "imports": {

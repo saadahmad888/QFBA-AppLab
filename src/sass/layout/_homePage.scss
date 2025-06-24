@@ -940,7 +940,7 @@
     height: 584px;
     margin: 0 auto;
 
-    @include media-breakpoint-down(md) {
+    @include media-breakpoint-down(sm) {
         background-image: none;
     }
 
@@ -1011,6 +1011,9 @@
         overflow: hidden;
         margin: 81px 0 23px 0;
         height: 100px;
+        @include media-breakpoint-down(sm){
+            margin: 40px 0 10px 0;
+        }
 
         ul {
             display: flex;

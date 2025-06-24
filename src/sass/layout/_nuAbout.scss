@@ -72,6 +72,9 @@
             .h4{
                 color: $black;
                 margin-top: 40px;
+                @include media-breakpoint-down(md){
+                    margin-top: 20px;
+                }
             }
             .ceo-image{
                 height: auto;

@@ -228,8 +228,8 @@ html(lang="en" dir="ltr")
                             p 
                                 |At QFBA, we believe that our work goes well beyond training. Therefore, in the design and delivery of QFBA educational programs, we focus on both education and training. Through in-depth research in education and a vast experience in training, we can deliver quality programs and excellent techniques in both public and professional training.
                             a(href="custom-programs.html").primary-btn  View more
-                        figure.d-md-none.d-block.mt-3
-                            img.img-fluid.w-100(src="assets/images/home-custom-program-mb.png", alt="bank")
+                        figure.d-sm-none.d-block.mt-3
+                            img.img-fluid.w-100.rounded(src="assets/images/home-custom-program-mb.png", alt="bank")
                         .clients-slider 
                             .client 
                                 img(src="assets/images/dukhan-bank.png", alt="bank")
@@ -510,7 +510,7 @@ html(lang="en" dir="ltr")
                             .see-all.w-25.d-sm-flex.justify-content-end.d-none
                                 a(href="news-listing.html")
                                     |See All 
-                        .news-items.d-flex
+                        .news-items.d-none.d-sm-flex
                             .news-list 
                                 .news-item.sm 
                                     img.sm-news(src="assets/images/news1.png", alt="news")
@@ -594,6 +594,60 @@ html(lang="en" dir="ltr")
                                             img(src="assets/images/news-time.svg", alt="news-time")
                                             h6.mb-0 
                                                 | 07 Oct 2024,
+                        .news-items.mt-3.d-block.d-sm-none
+                            .common-slider
+                                div 
+                                    .news-item.sm 
+                                        img.sm-news(src="assets/images/news1.png", alt="news")
+                                        .news-shared-by
+                                            .nu-label 
+                                                |NU
+                                            a(href="#").share-news     
+                                                img(src="assets/images/share-icon.svg", alt="share")
+                                        .news-detail 
+                                            h5 
+                                                |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                                            p 
+                                                |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                                            .news-time 
+                                                img(src="assets/images/news-time.svg", alt="news-time")
+                                                h6.mb-0 
+                                                    | 07 Oct 2024,
+                                div 
+                                    .news-item.sm 
+                                        img.sm-news(src="assets/images/news2.png", alt="news")
+                                        .news-shared-by
+                                            .qfba-label 
+                                                |QFBA
+                                            a(href="#").share-news     
+                                                img(src="assets/images/share-icon.svg", alt="share")
+                                        .news-detail 
+                                            h5 
+                                                |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                                            p 
+                                                |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                                            .news-time 
+                                                img(src="assets/images/news-time.svg", alt="news-time")
+                                                h6.mb-0 
+                                                    | 07 Oct 2024,
+                                div 
+                                    .news-item.sm 
+                                        img.large-news(src="assets/images/latest-news-hero.png", alt="news")
+                                        .news-shared-by
+                                            .nu-label 
+                                                |NU
+                                            a(href="#" data-bs-toggle='modal' data-bs-target='#share').share-news     
+                                                img(src="assets/images/share-icon.svg", alt="share")
+                                        .news-detail 
+                                            h5 
+                                                |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                                            p 
+                                                |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                                            .news-time 
+                                                img(src="assets/images/news-time.svg", alt="news-time")
+                                                h6.mb-0 
+                                                    | 07 Oct 2024,
+
                         .see-all.d-sm-none.justify-content-center.d-flex.mt-3
                                 a(href="news-listing.html")
                                     |See All     
@@ -609,7 +663,7 @@ html(lang="en" dir="ltr")
                                 .see-all.w-25.d-sm-flex.justify-content-end.d-none
                                     a(href="events-listing.html")
                                         | See All
-                        .events-list 
+                        .events-list.d-none.d-sm-flex 
                             .event-item
                                  .event-img-wrapper 
                                     img.event-img(src="assets/images/event1.png", alt="events")
@@ -682,6 +736,57 @@ html(lang="en" dir="ltr")
                                         a(href="#").primary-btn View more
                                         a(href="#").secondary-btn
                                             |Attend 
+                        .common-slider.mt-3.d-block.d-sm-none.events-list
+                            div     
+                                .event-item
+                                    .event-img-wrapper 
+                                        img.event-img(src="assets/images/event1.png", alt="events")
+                                    .label 
+                                        .nu-label 
+                                            |NU
+                                    .event-content     
+                                        h3.h3.fs-dark1  
+                                            | IF Qatar Dialogues 2023 Review 
+                                        p.mb-0 
+                                            |Doha, Qatar 
+                                        .date-and-time.d-flex.align-items-center
+                                            .date.d-flex.align-items-center  
+                                                img(src="assets/images/calendar.svg", alt="calendar")
+                                                h6.mb-0  
+                                                    |02/11/2024
+                                            .time.d-flex.align-items-center  
+                                                img(src="assets/images/time.svg", alt="time")
+                                                h6.mb-0  
+                                                    |09:00 - 16:00
+                                            .event-btns
+                                                a(href="#").primary-btn View more
+                                                a(href="#").secondary-btn
+                                                        |Attend 
+                            div 
+                                .event-item 
+                                    .event-img-wrapper
+                                        img.event-img(src="assets/images/event2.png", alt="events")
+                                    .label 
+                                        .qfba-label 
+                                            |QFBA
+                                    .event-content     
+                                        h3.h3.fs-dark1  
+                                            | Qatar Tourism hosts massive Indian!
+                                        p.mb-0 
+                                            |Doha, Qatar 
+                                        .date-and-time.d-flex.align-items-center
+                                            .date.d-flex.align-items-center  
+                                                img(src="assets/images/calendar.svg", alt="calendar")
+                                                h6.mb-0  
+                                                    |03/11/2024
+                                            .time.d-flex.align-items-center  
+                                                img(src="assets/images/time.svg", alt="time")
+                                                h6.mb-0  
+                                                    |09:00 - 16:00
+                                        .event-btns
+                                            a(href="#").primary-btn View more
+                                            a(href="#").secondary-btn
+                                                    |Attend 
                         .see-all.d-sm-none.justify-content-center.d-flex.mt-3
                                 a(href="news-listing.html")
                                     |See All     
@@ -793,7 +898,6 @@ html(lang="en" dir="ltr")
         script(src='assets/js/header.js')
         script(src='assets/js/home.js')
         script(src='assets/js/share.js')
-      
         script(type="importmap" defer).
             {
                 "imports": {

@@ -29,11 +29,13 @@
         }
         .apply-btn{
             position: absolute;
-            bottom: -12%;
+            bottom: -37%;
             inset-inline-end: 37%;
             width: 115px;
             height: 115px;
             @include media-breakpoint-down(md){
+                inset-inline-start: 45% !important;
+                bottom: -12%;
                 width: 75px;
                 height: 75px;
             }

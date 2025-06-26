@@ -24050,13 +24050,15 @@ table tbody td.not-available::after {
 }
 .international-students .about-details .apply-btn {
   position: absolute;
-  bottom: -12%;
+  bottom: -37%;
   inset-inline-end: 37%;
   width: 115px;
   height: 115px;
 }
 @media (max-width: 767.98px) {
   .international-students .about-details .apply-btn {
+    inset-inline-start: 45% !important;
+    bottom: -12%;
     width: 75px;
     height: 75px;
   }
@@ -25807,9 +25809,6 @@ table tbody td.not-available::after {
   font-weight: 300;
 }
 
-.academic-details {
-  overflow: hidden;
-}
 .academic-details .right-bg {
   position: absolute;
   bottom: -200px;
@@ -25956,6 +25955,14 @@ table tbody td.not-available::after {
   background-color: #000;
   color: #fff;
   padding: 30px 0;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+@media (max-width: 991.98px) {
+  .academic-details .bof-bar {
+    top: 88px;
+  }
 }
 .academic-details .bof-bar .bof-bar-wrapper {
   display: flex;

@@ -3,14 +3,7 @@
     @include media-breakpoint-down(lg){
         padding: 64px 0;
     }
-    .arf-heading{
-        .h2{
-            font-weight: 500 !important;
-            img{
-                margin-inline-end: 24px;
-            }
-        }
-    }
+    
     .northumbria-university{
         .academic-program{
             background-color: $white;
@@ -31,4 +24,15 @@
             }
         }
     }
+}
+.arf-heading{
+        .h2{
+            font-weight: 500 !important;
+            img{
+                margin-inline-end: 24px;
+                @include media-breakpoint-down(lg){
+                    margin-inline-end: 12px;
+                }
+            }
+        }
 }

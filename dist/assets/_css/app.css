@@ -16753,7 +16753,6 @@ ul {
 .courses-slider div.card {
   margin: 0;
   box-shadow: 0px 10px 15px 0px rgba(211, 204, 204, 0.18);
-  width: 100%;
 }
 .courses-slider div.card img {
   object-fit: cover;
@@ -18883,6 +18882,7 @@ table tbody td.not-available::after {
   border-radius: 10px;
   border: 1px solid rgba(118, 120, 124, 0.08);
   padding: 0;
+  overflow-y: auto;
 }
 .custom-select2 .input-select2::placeholder {
   font-size: 14px;
@@ -26041,6 +26041,7 @@ table tbody td.not-available::after {
 }
 .academic-details .bof-bar .bof-bar-wrapper .bof-bar-leftside .bof-text-icon .icon-text .vert-slide {
   width: 90px;
+  margin-inline-end: 20px;
 }
 @media (max-width: 1399.98px) {
   .academic-details .bof-bar .bof-bar-wrapper .bof-bar-leftside .bof-text-icon .icon-text .vert-slide {

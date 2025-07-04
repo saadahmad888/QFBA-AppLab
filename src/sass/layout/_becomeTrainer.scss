@@ -88,6 +88,9 @@
                     }
                 }
             }
+            .custom-select2 .input-select2{
+                border: 1px solid rgba(9, 17, 38, 0.3019607843) !important;
+            }
             .form-step{
                 .input-wrapper{
                     @include media-breakpoint-down(md){

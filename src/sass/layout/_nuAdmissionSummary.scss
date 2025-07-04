@@ -27,27 +27,6 @@
 
     .course{
         margin-bottom:32px;
-        .course-edit-btn{
-            .edit-btn{
-                display: flex;
-                align-items: center;
-                background-color: #091126;
-                color: #fff;
-                border-radius: 44px;
-                padding: 3px 14px 3px 3px;
-                column-gap: 8px;
-                border: 1px solid #4194B34D;
-                .edit-icon-wrapper{
-                    display: flex;
-                    align-items: center;
-                    justify-content: center;
-                    width: 32px;
-                    height: 32px;
-                    border-radius: 50%;
-                    background-color: #F4F4F4;
-                }
-            }
-        }
         .course-name{
             .program-title{
                 font-size:18px;
@@ -67,6 +46,32 @@
     }
 }
 }
+
+//edit button
+.edit-btn{
+        display: flex;
+        align-items: center;
+        background-color: #091126;
+        color: #fff;
+        border-radius: 44px;
+        padding: 3px 14px 3px 3px;
+        column-gap: 8px;
+        border: 1px solid #4194B34D;
+        font-size: 16px;
+        font-weight: normal;
+        &.accordion-edit{
+            margin-inline-end: 20px;
+        }
+        .edit-icon-wrapper{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background-color: #F4F4F4;
+        }
+    }
 
 .nu-admission-summary-accordion{
 

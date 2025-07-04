@@ -21935,6 +21935,9 @@ table tbody td.not-available::after {
     width: 90%;
   }
 }
+.become-trainer .cp-request-course .cp-form .custom-select2 .input-select2 {
+  border: 1px solid rgba(9, 17, 38, 0.3019607843) !important;
+}
 @media (max-width: 767.98px) {
   .become-trainer .cp-request-course .cp-form .form-step .input-wrapper {
     width: 100%;
@@ -27264,25 +27267,6 @@ table tbody td.not-available::after {
 .nu-admission-summary-accordion .courses-wrapper .course {
   margin-bottom: 32px;
 }
-.nu-admission-summary-accordion .courses-wrapper .course .course-edit-btn .edit-btn {
-  display: flex;
-  align-items: center;
-  background-color: #091126;
-  color: #fff;
-  border-radius: 44px;
-  padding: 3px 14px 3px 3px;
-  column-gap: 8px;
-  border: 1px solid rgba(65, 148, 179, 0.3019607843);
-}
-.nu-admission-summary-accordion .courses-wrapper .course .course-edit-btn .edit-btn .edit-icon-wrapper {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  background-color: #F4F4F4;
-}
 .nu-admission-summary-accordion .courses-wrapper .course .course-name .program-title {
   font-size: 18px;
   font-weight: 500;
@@ -27296,6 +27280,31 @@ table tbody td.not-available::after {
 }
 .nu-admission-summary-accordion .courses-wrapper .course:last-child {
   margin-bottom: 0;
+}
+
+.edit-btn {
+  display: flex;
+  align-items: center;
+  background-color: #091126;
+  color: #fff;
+  border-radius: 44px;
+  padding: 3px 14px 3px 3px;
+  column-gap: 8px;
+  border: 1px solid rgba(65, 148, 179, 0.3019607843);
+  font-size: 16px;
+  font-weight: normal;
+}
+.edit-btn.accordion-edit {
+  margin-inline-end: 20px;
+}
+.edit-btn .edit-icon-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #F4F4F4;
 }
 
 .nu-admission-summary-accordion .accordion-item {

@@ -371,14 +371,26 @@
                 padding: 20px;
             }
             .msg-frame1{
+                width: 100%;
+                display: block;
                 position: absolute;
                 top: 0;
                 inset-inline-start: 0;
+                svg{
+                    width: 100%;
+                    display: block;
+                }
             }
             .msg-frame2{
+                width: 100%;
+                display: block;
                 position: absolute;
                 bottom: -25px;
                 inset-inline-start: 0;
+                svg{
+                    width: 100%;
+                    display: block;
+                }
             }
             // @include media-breakpoint-down(xxl){
             //     max-width: 770px;

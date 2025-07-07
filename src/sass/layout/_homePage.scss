@@ -2,7 +2,7 @@
     font-size: 36px;
     font-weight: 600 !important;
 
-    @include media-breakpoint-down(xl) {
+    @include media-breakpoint-down(xxl) {
         font-size: 32px;
     }
 
@@ -43,7 +43,7 @@
     &.fs--2 {
         font-size: 45px;
 
-        @include media-breakpoint-down(xl) {
+        @include media-breakpoint-down(xxl) {
             font-size: 32px;
         }
 
@@ -64,7 +64,9 @@
 .h3 {
     font-size: 22px;
     font-weight: 500;
-
+    @include media-breakpoint-down(xxl){
+        font-size: 20px;
+    }
     @include media-breakpoint-down(lg) {
         font-size: 18px;
     }
@@ -91,6 +93,10 @@
 
     &.fs--1 {
         font-size: 52px;
+
+        @include media-breakpoint-down(xxl) {
+            font-size: 36px;
+        }
 
         @include media-breakpoint-down(xl) {
             font-size: 28px;
@@ -157,7 +163,12 @@
                     font-weight: 600;
                     margin-bottom: 16px;
                     text-align: center;
-
+                    @media (max-width: 1575px) {
+                          font-size: 54px;
+                    }
+                    @media (max-width: 1440px) {
+                          font-size: 40px;
+                    }
 
                     @include media-breakpoint-down(xl) {
                         font-size: 36px;
@@ -179,9 +190,9 @@
                 @media (max-height: 724px) and (min-width: 992px){
                     align-items: start;
                     padding-top: 30px;
-                    h1{
-                        font-size:46px;
-                    }
+                    // h1{
+                    //     font-size:46px;
+                    // }
                 }
 
                 p {
@@ -189,7 +200,9 @@
                     // font-weight: 500;
                     margin-bottom: 32px;
                     opacity: 80%;
-
+                    @include media-breakpoint-down(xxl){
+                        font-size: 18px;
+                    }
                     @include media-breakpoint-down(lg) {
                         font-size: 18px;
                     }
@@ -203,6 +216,9 @@
                     // font-weight: 500; 
                     position: relative;
                     z-index: 0;
+                    @include media-breakpoint-down(xxl){
+                        font-size: 18px;
+                    }
 
                     &::after {
                         content: "";
@@ -286,7 +302,9 @@
                         color: $primary;
                         font-size: 22px;
                         font-weight: 500;
-                  
+                        @include media-breakpoint-down(xxl){
+                            font-size: 18px;
+                        }
                         @media (max-width: 745px) {
                           padding: 13px 7px;
                           font-size: 18px;
@@ -339,7 +357,10 @@
                 transition: all 0.3s ease;
                 font-size: 22px;
                 //   font-weight: 500;
-
+                @include media-breakpoint-down(xxl){
+                    height: 80px;
+                    font-size: 18px;
+                }
                 @media(max-width:745px) {
                     padding: 13px 7px;
                     font-size: 18px;
@@ -687,6 +708,9 @@
    
 
     padding: 64px 0 80px;
+     @media(max-width:1575px) {
+        padding: 64px 0 10px;
+    }
 
     @include media-breakpoint-down(md) {
         padding: 24px 0;
@@ -939,7 +963,9 @@
     max-width: 1920px;
     height: 584px;
     margin: 0 auto;
-
+    @media (max-width: 1440px) {
+        height: 520px;
+    }
     @include media-breakpoint-down(sm) {
         background-image: none;
     }
@@ -984,6 +1010,10 @@
     }
 
     padding: 127px 0 20px 0;
+     @media (max-width:1440px) {
+        padding: 64px 0 20px 0;
+    }
+
     @include media-breakpoint-down(xl){
         padding: 0px 0 20px 0;
     }
@@ -1865,7 +1895,7 @@
     .news-items {
         column-gap: 12px;
 
-        @media (max-width: 1420px) {
+        @media (max-width: 1260px) {
             flex-wrap: wrap;
             justify-content: center;
             row-gap: 10px;
@@ -1881,7 +1911,7 @@
             }
         }
 
-        @include media-breakpoint-down(xl) {
+        @media (max-width: 1260px) {
             flex-wrap: wrap;
             justify-content: center;
 
@@ -1901,9 +1931,13 @@
             max-width: 724px !important;
             max-height: 620px;
             overflow: hidden;
-            // @media (max-width: 1420px) {
-            //     display: none;
-            // }
+            @media (max-width: 1420px) {
+                max-width: 560px !important;
+                max-height: 520px;
+            }
+            @media (max-width: 1259px) {
+                max-width: 635px !important;
+            }
 
             .news-detail {
                 padding: 24px 36px !important;
@@ -1912,12 +1946,21 @@
             .large-news {
                 min-width: 724px;
                 min-height: 620px;
-
+                @media (max-width: 1420px) {
+                    min-width: 560px;
+                    min-height: 520px;
+                }
+                @media (max-width: 1259px) {
+                    min-width: 635px;
+                }
                 @include media-breakpoint-down(lg) {
                     width: 100%;
                     height: 100%;
-                    min-width: auto;
+                    // min-width: auto;
                     min-height: auto;
+                }
+                @include media-breakpoint-down(md){
+                    min-width: auto;
                 }
             }
             .news-shared-by{
@@ -1940,10 +1983,18 @@
             &.sm{
                 max-width: 346px;
                 max-height: 308px;
+                @media (max-width: 1420px) {
+                    max-width: 305px;
+                    max-height: 255px;
+                }
             }
             .sm-news{
                 min-width: 346px;
                 min-height: 308px;
+                @media (max-width: 1420px) {
+                    min-width: 305px;
+                    min-height: 255px;
+                }
             }
             img {
                 border-radius: 24px;
@@ -2179,10 +2230,16 @@
                 max-width: 466px;
                 max-height: 317px;
                 overflow: hidden;
+                @media (max-width: 1440px) {
+                    max-height: 250px;
+                }
             }
             .event-img{
                 min-width: 466px;
                 min-height: 317px;
+                @media (max-width: 1440px) {
+                    min-height: 250px;
+                }
             }
             .event-content {
                 // height: 206px;
@@ -2402,19 +2459,37 @@
         max-width: 443px;
         max-height: 312px;
         overflow: hidden;
+        @media (max-width:1440px) {
+            max-width: 320px;
+        }
+        @include media-breakpoint-down(xl){
+            max-width: 443px;
+        }
     }
     .small-img{
         min-width: 443px;
         min-height: 312px;
+        @media (max-width:1440px) {
+            min-width: 320px;
+        }
+        @include media-breakpoint-down(xl){
+            min-width: 443px;
+        }
     }
     .large-img-wrapper{
         overflow: hidden;
         max-width: 443px;
         max-height: 504px;
+        @media (max-width:1440px) {
+            max-width: 320px;
+        }
     }
     .large-img{
         min-width: 443px;
         min-height: 504px;
+        @media (max-width:1440px) {
+            min-width: 320px;
+        }
     }
     @include media-breakpoint-down(xl){
         margin: 0 auto;

@@ -72,6 +72,9 @@ header {
 			img{
 				width: 422px;
 				height: 91px;
+				@include media-breakpoint-down(xxl){
+					height: 75px;
+				}
 				@include media-breakpoint-down(xl){
 					width: 310px;
 				}

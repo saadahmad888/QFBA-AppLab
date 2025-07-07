@@ -66,9 +66,12 @@
         box-shadow: 0px 4px 16px 0px #0000000A;
         width: 100%;
         max-width: 542px;
+        @include media-breakpoint-down(xxl){
+            padding: 20px;
+            min-height: auto;
+        }
         @include media-breakpoint-down(xl){
             max-width: 500px;
-            padding: 20px;
             // margin-inline-end: 24px;
         }
         @include media-breakpoint-down(xl){
@@ -99,10 +102,26 @@
             overflow: hidden;
             border-radius: 8px;
             margin-bottom: 16px;
+            @include media-breakpoint-down(xxl){
+                max-height: 150px;
+                margin-bottom: 12px;
+            }
+            @include media-breakpoint-down(xl){
+                max-height: 200px;
+                margin-bottom: 16px;
+            }
             img{
                 min-height: 200px;
                 border-radius: 8px;
                 margin-bottom: 16px;
+                @include media-breakpoint-down(xxl){
+                    min-height: 150px;
+                    margin-bottom: 12px;
+                }
+                @include media-breakpoint-down(xl){
+                    min-height: 200px;
+                    margin-bottom: 16px;
+                }
             }
         }
         .form-content{
@@ -111,6 +130,9 @@
                 color: $dark;
                 font-weight: 500;
                 margin-bottom: 12px;
+                @include media-breakpoint-down(xxl){
+                    font-size: 16px;
+                }
                 @include media-breakpoint-down(md){
                     font-size: 16px;
                     margin-bottom: 8px;
@@ -127,6 +149,11 @@
             .appointment-btns{
 
                 .outline-btns{
+                    .secondary-outline-btn{
+                        @include media-breakpoint-down(xxl){
+                            font-size: 16px;
+                        }
+                    }
                     @include media-breakpoint-down(sm){
                         flex-direction: column;
                         row-gap: 16px;
@@ -532,6 +559,9 @@
         }
     }
     .check-items{
+        @include media-breakpoint-down(sm){
+            flex-direction: column;
+        }
         .heading-icon{
             width: 26px;
             height: 26px;
@@ -546,6 +576,7 @@
         .check-items{
             display: flex;
             flex-wrap: wrap;
+            gap: 10px;
             li{
                 margin-bottom: 10px;
             }
@@ -664,6 +695,9 @@
     //styling in form
     &.form-schedule{
         margin: 28px 0;
+        @include media-breakpoint-down(xxl){
+            margin: 10px 0;
+        }
         @include media-breakpoint-down(lg){
             margin: 16px 0; 
         }
@@ -721,6 +755,12 @@
         &.bg-light-dark{
             background-color: #CCD4F11A;
             padding: 22px;
+            @include media-breakpoint-down(xxl){
+                padding: 16px;
+            }
+            @include media-breakpoint-down(xl){
+                padding: 22px;
+            }
             @include media-breakpoint-down(lg){
                 padding: 12px;
             }
@@ -970,7 +1010,7 @@
     div.card{
      margin: 0;
      box-shadow: 0px 10px 15px 0px rgb(211 204 204 / 18%);
-    //  width: 100%;
+     width: 100%;
      img {
         object-fit: cover;
      }
@@ -1008,15 +1048,23 @@
             padding: 17px 9px 20px !important;
             .card-title{
                 min-height: 60px;
+                @include media-breakpoint-down(xxl){
+                    font-size: 18px;
+                }
                 @include media-breakpoint-down(lg){
                     min-height: auto;
+                }
+            }
+            .card-description{
+                @include media-breakpoint-down(xxl){
+                    font-size: 16px;
                 }
             }
             .date{
                 margin-bottom: 12px !important;
                 h6{
                     font-size: 17px;
-                    @include media-breakpoint-down(lg){
+                    @include media-breakpoint-down(xxl){
                         font-size: 16px;
                     }
                     @include media-breakpoint-down(sm){
@@ -1026,7 +1074,7 @@
             }
             .time h6{
                 font-size: 17px;
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(xxl){
                     font-size: 16px;
                 }
                 @include media-breakpoint-down(sm){

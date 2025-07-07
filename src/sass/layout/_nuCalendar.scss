@@ -149,10 +149,18 @@
                             padding: 15px 24px;
                             border-radius: 35px;
                             color: black;
-                            @media (min-width: 1200px) and (max-width: 1440px) {
+                            @media (max-width: 1440px) {
                                 width: 216px;
                             }
-                            
+                            @include media-breakpoint-down(xxl){
+                                width: 266px;
+                            }
+                            @media (max-width: 1200px) {
+                                width: 185px;
+                            }
+                            @include media-breakpoint-down(lg){
+                                width: 335px;
+                            }
                             @include media-breakpoint-down(md){
                                 width: 100%;
                             }
@@ -216,6 +224,9 @@
             align-items: center;
             column-gap: 16px;
             padding-bottom:12px;
+            @include media-breakpoint-down(md){
+                padding-top: 8px;
+            }
             border-bottom: 2px solid #BBBEC41A;
             h3{
                 color: #000000;

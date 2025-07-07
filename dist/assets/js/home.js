@@ -31,7 +31,7 @@ $(document).ready(function () {
     infinite: true,
     focusOnSelect: true,
     responsive: [
-      { breakpoint: 1440, settings: { slidesToShow: 3 } },
+      { breakpoint: 1512, settings: { slidesToShow: 3 } },
       { breakpoint: 1100, settings: { slidesToShow: 2 } },
       { breakpoint: 745, settings: { slidesToShow: 1 } }
     ]

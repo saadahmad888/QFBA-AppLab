@@ -683,6 +683,9 @@
                 img {
                     min-height: 236px;
                     transition: transform 0.3s ease, height 0.3s ease;
+                    @include media-breakpoint-down(sm){
+                        width: 100%;
+                    }
                 }
             }
 

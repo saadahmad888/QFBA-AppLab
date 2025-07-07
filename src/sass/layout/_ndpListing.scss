@@ -11,11 +11,9 @@
     align-items: center;
     padding: 64px 0;
     // overflow: hidden;
-    @include media-breakpoint-down(xl){
-      padding: 44px 0;
-    }
     @include media-breakpoint-down(xxl){
       gap: 20px;
+      padding: 24px 0;
     }
     @include media-breakpoint-down(lg){
       flex-direction: column-reverse;

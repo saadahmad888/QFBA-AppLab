@@ -150,4 +150,16 @@ document.addEventListener('DOMContentLoaded', () => {
     separateDialCode: true, // Separate dial code from the number
     utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
   });
+}); 
+
+//phone input with flag
+document.addEventListener('DOMContentLoaded', () => {
+  const phoneInput = document.querySelector('#phone-input-sm');
+
+  // Initialize intl-tel-input
+  window.intlTelInput(phoneInput, {
+    initialCountry: "qa", // Default country
+    separateDialCode: true, // Separate dial code from the number
+    utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
+  });
 });

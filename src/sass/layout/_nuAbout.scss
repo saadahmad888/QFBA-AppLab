@@ -87,8 +87,21 @@
             .ceo-image::after{
                 display: none;
             }
+            .ceo-text-wrapper{
+                .ceo-text{
+                    .msg-frame1{
+                        top: -4px;
+                    }
+                    .msg-frame2{
+                        bottom: -28px;
+                    }
+                }
+            }
         }
         .why-northumbria-content {
+            .why-nu-wrapper{
+                padding-bottom: 0;
+            }
             @include media-breakpoint-down(lg){
                 padding: 30px 0;
             }

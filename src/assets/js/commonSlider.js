@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", function () {
           rtl: isRTL,
           slidesToShow: 1,
           arrows: false,
-          dots: false,
+          dots: true,
           infinite: true
         });
       }

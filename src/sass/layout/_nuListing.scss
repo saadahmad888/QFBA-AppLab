@@ -10,7 +10,7 @@
             padding: 100px 0 70px 0;
         }
         @include media-breakpoint-down(lg){
-            padding: 100px 0 40px 0;
+            padding: 120px 0 40px 0;
         }
         .nu-content {
             .h2{
@@ -340,7 +340,10 @@
                     width: 455.33px;
                     margin: 0;
                     box-shadow: none;
-
+                    @media (max-width: 1440px){
+                        height: 460px;
+                        width: 385.33px;
+                    }
                     @include media-breakpoint-down(md){
                         height: 100%;
                     }
@@ -360,12 +363,18 @@
                         max-height: 288px;
                         max-width: 455px;
                         overflow: hidden;
+                        @media (max-width: 1440px){
+                            max-height: 255px;
+                        }
                         img{
                             transform: none;
                             min-height: 288px;
                             border-radius: 6px;
                             min-height: 288px;
                             min-width: 455px;
+                            @media (max-width: 1440px){
+                                min-height: 255px;
+                            }
                         }
                     }
                     .card-content{

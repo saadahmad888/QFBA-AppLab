@@ -2,6 +2,11 @@
     .news-banner{
         position: relative;
         border-radius: 20px;
+        @include media-breakpoint-down(sm){
+            .banner-img{
+                height: 280px;
+            }
+        }
         .news-content{
             width: 100%;
             padding: 37px 120px;
@@ -121,9 +126,17 @@
             .news-item{
                 max-width: 461px;
                 max-height: 474px;
+                @media (max-width: 1440px){
+                    max-width: 380px;
+                    max-height: 410px;
+                }
                 .news{
                     min-width: 461px;
                     min-height: 474px;
+                    @media (max-width: 1440px){
+                        min-width: 380px;
+                        min-height: 410px;
+                    }
                 }
             }
         }

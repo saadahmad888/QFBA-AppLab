@@ -17,7 +17,7 @@ footer
                             i.fa-solid.fa-paper-plane 
                         a(href="#").whatsapp.icon-style 
                             i.fa-brands.fa-whatsapp
-                .col-lg-7.d-flex.justify-content-start.justify-content-lg-end
+                .col-lg-7.d-flex.justify-content-start.justify-content-lg-end.d-none.d-lg-flex 
                     .news-form 
                         h5  
                             |Subscribe to our News letter 
@@ -68,7 +68,7 @@ footer
                                 li 
                                     a(href="become-trainer.html")
                                         | Become a Trainer 
-                        .col-sm-6   
+                        .col-sm-6.mt-3.mt-sm-0   
                             ul 
                                 li 
                                     a(href="nu-listing.html").university
@@ -88,6 +88,33 @@ footer
                                 //- li 
                                 //-     a(href="#")
                                 //-         | Gallery 
+                .col-lg-7.d-flex.justify-content-start.justify-content-lg-end.d-lg-none
+                    .news-form 
+                        h5  
+                            |Subscribe to our News letter 
+                        .name-input
+                            .name-input-wrapper.position-relative
+                                .name-content
+                                    .name-icon
+                                        img(src="assets/images/footer-form-name-icon.png", alt="", srcset="")
+                                    input.name-input(type="text" placeholder="Type your name")
+                        .d-flex.flex-column.flex-sm-row.email-phone-gap
+                            .email-field
+                                .name-input
+                                    .name-input-wrapper.position-relative
+                                        .name-content
+                                            .name-icon
+                                                img(src="assets/images/footer-email-icon.png", alt="", srcset="")
+                                            input.name-input(type="text" placeholder="Email")
+                            .phone-field
+                                .name-input
+                                    .name-input-wrapper.position-relative
+                                        .name-content
+                                            .name-content
+                                                input#phone-input-sm.name-input(type="tel" placeholder="70960409")
+                        a(href="#").secondary-btn.footer-secondary-btn
+                            |Subscribe 
+                            img(src="assets/images/subscribe-arrow.svg", alt="", srcset="")
                 .col-lg-7.map-content.d-flex.justify-content-start.justify-content-lg-end
                     .location-details
                         h6  

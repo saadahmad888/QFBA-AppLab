@@ -11876,8 +11876,8 @@ textarea.form-control-lg {
 }
 @font-face {
   font-family: "Paralucent";
-  src: url("../../assets/fonts/Paralucent-Medium.otf");
-  src: url("../../assets/fonts/Paralucent-Medium.ttf") format("ttf");
+  src: url("../../assets/fonts/Paralucent-Medium.ttf");
+  src: url("../../assets/fonts/Paralucent-Medium.otf") format("otf");
   font-weight: 500;
   font-style: normal;
 }
@@ -11885,6 +11885,18 @@ textarea.form-control-lg {
   font-family: "Paralucent";
   src: url("../../assets/fonts/ParalucentText-Book.ttf");
   src: url("../../assets/fonts/ParalucentText-Book.otf") format("otf");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Paralucent-demibold";
+  src: url("../../assets/fonts/Paralucent-DemiBold.ttf");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Paralucent-medium";
+  src: url("../../assets/fonts/Paralucent-Medium.ttf");
   font-weight: 400;
   font-style: normal;
 }
@@ -11914,7 +11926,7 @@ textarea.form-control-lg {
   font-weight: 300;
 }
 :root {
-  --primary-font: "Paralucent";
+  --primary-font: "Paralucent", sans-serif;
   --secondary-font:"spaceGrotesk", sans-serif;
 }
 
@@ -19876,13 +19888,23 @@ table tbody td.not-available::after {
   }
 }
 
+@media (max-width: 1199.98px) {
+  .all-news .all-events-content .tabs {
+    flex-direction: column;
+  }
+}
 .all-news .search {
   width: 100%;
   max-width: 798px !important;
 }
+@media (max-width: 1440px) {
+  .all-news .search {
+    width: 550px !important;
+  }
+}
 .all-news .nav-pills {
   width: 100%;
-  max-width: 629px;
+  max-width: 639px !important;
 }
 @media (max-width: 767.98px) {
   .all-news .nav-pills {
@@ -19944,9 +19966,21 @@ table tbody td.not-available::after {
   border-radius: 24px;
   cursor: pointer;
 }
+@media (max-width: 1440px) {
+  .all-news .latest-news .news-items .news-item {
+    max-width: 385px;
+    max-height: 450px;
+  }
+}
 .all-news .latest-news .news-items .news-item .news {
   min-width: 465px;
   min-height: 500px;
+}
+@media (max-width: 1440px) {
+  .all-news .latest-news .news-items .news-item .news {
+    min-width: 385px;
+    min-height: 450px;
+  }
 }
 .all-news .latest-news .news-items .news-item .news-shared-by {
   width: auto;
@@ -20079,6 +20113,11 @@ table tbody td.not-available::after {
 .news-detail-page .news-banner {
   position: relative;
   border-radius: 20px;
+}
+@media (max-width: 575.98px) {
+  .news-detail-page .news-banner .banner-img {
+    height: 280px;
+  }
 }
 .news-detail-page .news-banner .news-content {
   width: 100%;
@@ -20239,9 +20278,21 @@ table tbody td.not-available::after {
   max-width: 461px;
   max-height: 474px;
 }
+@media (max-width: 1440px) {
+  .news-detail-page .more-news .news-items .news-item {
+    max-width: 380px;
+    max-height: 410px;
+  }
+}
 .news-detail-page .more-news .news-items .news-item .news {
   min-width: 461px;
   min-height: 474px;
+}
+@media (max-width: 1440px) {
+  .news-detail-page .more-news .news-items .news-item .news {
+    min-width: 380px;
+    min-height: 410px;
+  }
 }
 .news-detail-page .more-news .see-all a {
   color: #23408E;
@@ -20339,7 +20390,7 @@ table tbody td.not-available::after {
 }
 .all-events .all-events-content .tabs .nav-pills {
   width: 100%;
-  max-width: 640px;
+  max-width: 478px;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -20434,7 +20485,7 @@ table tbody td.not-available::after {
 }
 .all-events .all-events-content .tabs .search {
   width: 100%;
-  max-width: 780px !important;
+  max-width: 954.5px;
 }
 @media (max-width: 991.98px) {
   .all-events .all-events-content .tabs .search {
@@ -20486,6 +20537,11 @@ table tbody td.not-available::after {
   transition: transform 0.3s ease-in-out;
   overflow: unset;
 }
+@media (max-width: 1440px) {
+  .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item {
+    max-width: 385px;
+  }
+}
 @media (max-width: 575.98px) {
   .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item {
     max-width: 100%;
@@ -20502,6 +20558,11 @@ table tbody td.not-available::after {
   max-height: 292px;
   max-width: 466px;
   overflow: hidden;
+}
+@media (max-width: 1440px) {
+  .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item .event-detail .card-img {
+    max-height: 240px;
+  }
 }
 @media (max-width: 575.98px) {
   .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item .event-detail .card-img {
@@ -20716,6 +20777,11 @@ table tbody td.not-available::after {
   height: auto;
   max-width: 576px;
 }
+@media (max-width: 1440px) {
+  .event-details-page .main-content .right-content .buy-now-form {
+    min-height: auto;
+  }
+}
 @media (max-width: 991.98px) {
   .event-details-page .main-content .right-content .buy-now-form {
     width: 100%;
@@ -20729,8 +20795,18 @@ table tbody td.not-available::after {
 .event-details-page .main-content .right-content .buy-now-form .form-img {
   max-height: 380px;
 }
+@media (max-width: 1440px) {
+  .event-details-page .main-content .right-content .buy-now-form .form-img {
+    max-height: auto;
+  }
+}
 .event-details-page .main-content .right-content .buy-now-form .form-img img {
   min-height: 380px;
+}
+@media (max-width: 1440px) {
+  .event-details-page .main-content .right-content .buy-now-form .form-img img {
+    min-height: auto;
+  }
 }
 .event-details-page .main-content .right-content .buy-now-form .form-content .other-timings.form-schedule {
   margin: 14px 0 32px 0;
@@ -21500,6 +21576,7 @@ table tbody td.not-available::after {
   display: flex;
   justify-content: center;
   height: 90px;
+  width: 251px;
 }
 .contact .contact-details .contact-content .contact-wrapper .contact-info .chat-on-whatsapp .whatsapp-icon svg {
   animation: bounceUpDown 2s ease-in-out infinite;
@@ -21645,22 +21722,12 @@ table tbody td.not-available::after {
     padding: 20px;
   }
 }
-@media (max-width: 575.98px) {
-  .contact .contact-details .visit-us .visit-us-content .address {
-    text-align: center;
-  }
-}
 .contact .contact-details .visit-us .visit-us-content .address .h3 {
   margin-bottom: 16px;
 }
 .contact .contact-details .visit-us .visit-us-content .address .location, .contact .contact-details .visit-us .visit-us-content .address .working-hours {
   display: flex;
   align-items: center;
-}
-@media (max-width: 575.98px) {
-  .contact .contact-details .visit-us .visit-us-content .address .location, .contact .contact-details .visit-us .visit-us-content .address .working-hours {
-    justify-content: center;
-  }
 }
 .contact .contact-details .visit-us .visit-us-content .address .location .h6, .contact .contact-details .visit-us .visit-us-content .address .working-hours .h6 {
   font-size: 20px;
@@ -23173,7 +23240,7 @@ table tbody td.not-available::after {
 }
 @media (max-width: 991.98px) {
   .northumbria-university .nu-hero {
-    padding: 100px 0 40px 0;
+    padding: 120px 0 40px 0;
   }
 }
 .northumbria-university .nu-hero .nu-content .h2 {
@@ -23571,6 +23638,12 @@ table tbody td.not-available::after {
   margin: 0;
   box-shadow: none;
 }
+@media (max-width: 1440px) {
+  .northumbria-university .academic-program .tab-content .card-wrapper .card {
+    height: 460px;
+    width: 385.33px;
+  }
+}
 @media (max-width: 767.98px) {
   .northumbria-university .academic-program .tab-content .card-wrapper .card {
     height: 100%;
@@ -23594,12 +23667,22 @@ table tbody td.not-available::after {
   max-width: 455px;
   overflow: hidden;
 }
+@media (max-width: 1440px) {
+  .northumbria-university .academic-program .tab-content .card-wrapper .card .card-image {
+    max-height: 255px;
+  }
+}
 .northumbria-university .academic-program .tab-content .card-wrapper .card .card-image img {
   transform: none;
   min-height: 288px;
   border-radius: 6px;
   min-height: 288px;
   min-width: 455px;
+}
+@media (max-width: 1440px) {
+  .northumbria-university .academic-program .tab-content .card-wrapper .card .card-image img {
+    min-height: 255px;
+  }
 }
 .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content {
   background-color: #FBFBF8;
@@ -24827,6 +24910,15 @@ table tbody td.not-available::after {
 }
 .nu-about .about-us .ceo-msg .ceo-image::after {
   display: none;
+}
+.nu-about .about-us .ceo-msg .ceo-text-wrapper .ceo-text .msg-frame1 {
+  top: -4px;
+}
+.nu-about .about-us .ceo-msg .ceo-text-wrapper .ceo-text .msg-frame2 {
+  bottom: -28px;
+}
+.nu-about .about-us .why-northumbria-content .why-nu-wrapper {
+  padding-bottom: 0;
 }
 @media (max-width: 991.98px) {
   .nu-about .about-us .why-northumbria-content {
@@ -28910,6 +29002,11 @@ footer .footer-content .social-icons .icon-style {
   margin-top: 53px;
   color: #181A1B;
 }
+@media (max-width: 991.98px) {
+  footer .footer-content .social-icons .icon-style {
+    margin-top: 25px;
+  }
+}
 footer .footer-content .social-icons i {
   font-size: 19px;
 }
@@ -29155,15 +29252,14 @@ footer .footer-content .map-content .map .direction img {
   padding: 21px 0;
 }
 
-#phone-input {
+#phone-input, #phone-input-sm {
   padding-inline-start: 169px !important;
   color: Grey;
 }
-#phone-input::placeholder {
+#phone-input::placeholder, #phone-input-sm::placeholder {
   color: Grey;
 }
-
-[dir=rtl] #phone-input {
+html[dir=rtl] #phone-input, html[dir=rtl] #phone-input-sm {
   padding-inline-start: 56px !important;
 }
 

@@ -128,6 +128,9 @@
             .buy-now-form{
                 height: auto;
                 max-width: 576px;
+                @media (max-width: 1440px){
+                    min-height: auto;
+                }
                 @include media-breakpoint-down(lg){
                     width: 100%;
                 }
@@ -136,8 +139,14 @@
                 }
                 .form-img{
                     max-height: 380px;
+                    @media (max-width: 1440px){
+                        max-height: auto;
+                    }
                     img{
                         min-height: 380px;
+                        @media (max-width: 1440px){
+                            min-height: auto;
+                        }
                     }
                 }
                 .form-content{

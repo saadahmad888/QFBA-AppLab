@@ -22,6 +22,9 @@ footer{
                 margin-inline-end: 10px;
                 margin-top: 53px;
                 color: #181A1B;
+                @include media-breakpoint-down(lg){
+                    margin-top: 25px;
+                }
             }
             i{
                 font-size: 19px;
@@ -268,17 +271,19 @@ footer{
 
 
 //phone input with flag
-#phone-input{
+#phone-input, #phone-input-sm{
     padding-inline-start: 169px !important;
      color:Grey;
      &::placeholder{
          color:Grey;
-
+     }
+     html[dir="rtl"] & {
+        padding-inline-start: 56px !important;
      }
 }
-[dir="rtl"] #phone-input{
-    padding-inline-start: 56px !important;
-  }
+// [dir="rtl"] #phone-input, #phone-input-sm{
+//     padding-inline-start: 56px !important;
+//   }
 .email-phone-gap{
 
     column-gap: 12px;

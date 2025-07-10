@@ -112,6 +112,32 @@
                     inset-inline-start: -15px;
                     top: -15px;
                 }
+                .right-line{
+                    content: "";
+                    position: absolute;
+                    width: 23px;
+                    height: 208px;
+                    background-color: $orange;
+                    border-radius: 16px;
+                    inset-inline-end: -7px;
+                    z-index: -1;
+                    top: 15px;
+                    @include media-breakpoint-down(xl){
+                        inset-inline-end: -5px;
+                    }
+                    @include media-breakpoint-down(lg){
+                        height: 140px;
+                    }
+                    @include media-breakpoint-down(md){
+                        height: 100px;
+                    }
+                    @include media-breakpoint-down(sm){
+                        height: 140px;
+                    }
+                    @media (max-width: 440px){
+                        height: 100px;
+                    }
+                }
                 &::after{
                     content: "";
                     position: absolute;
@@ -138,16 +164,17 @@
         }
         .bof-bar-wrapper{
             display: flex;
-            column-gap: 65px;
+            justify-content: space-between;
+            // column-gap: 65px;
             @include media-breakpoint-down(md){
                 flex-direction: column;
             }
             .bof-bar-leftside{
                 display: flex;
                 column-gap: 65px;
-                @include media-breakpoint-down(md){
-                    flex-direction: column;
-                }
+                // @include media-breakpoint-down(md){
+                //     flex-direction: column;
+                // }
                 .bof-text-icon{
                     display: flex;
                     column-gap: 10px;
@@ -929,9 +956,9 @@
 
      //why northumbria section
      .why-northumbria{
-        padding: 15px 0 70px;
+        padding: 15px 0 130px;
         @include media-breakpoint-down(xl){
-            padding: 56px 0;
+            padding: 64px 0;
         }
         @include media-breakpoint-down(md){
             padding: 32px 0;

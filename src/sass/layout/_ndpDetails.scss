@@ -669,8 +669,12 @@
             text-align: center;
             color: #333333;
             padding: 8px;
+            vertical-align: middle;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
             border-radius: 4px;
-            width: 80px;
+            width: 60px;
             height: 39.6px;
             @include media-breakpoint-down(sm){
                 padding: 5px;
@@ -823,13 +827,20 @@ table{
                 &::before, &::after{
                     content: "";
                     position: absolute;
-                    top: -17px;
+                    top: -20px;
                     inset-inline-start: 50%;
                     width: 1px;
-                    height: 75px;
+                    height: 80px;
+                    @include media-breakpoint-down(xxl){
+                        top: -15px;
+                        height: 70px;
+                    }
                     @include media-breakpoint-down(xl){
                         height: 65px;
                         top: -10px;
+                    }
+                    @include media-breakpoint-down(lg){
+                        top: -11px;
                     }
                     background-color: #FFB28E;
                     transform: rotate(60deg);

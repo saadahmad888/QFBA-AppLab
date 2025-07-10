@@ -14697,6 +14697,12 @@ header .header-content .nav-toggler i {
   font-weight: 600;
   margin-bottom: 24px;
 }
+@media (max-width: 1440px) {
+  .about-qfba h3, .about-qfba .h3 {
+    font-size: 22px;
+    margin-bottom: 16px;
+  }
+}
 @media (max-width: 991.98px) {
   .about-qfba h3, .about-qfba .h3 {
     font-size: 20px;
@@ -14715,6 +14721,12 @@ header .header-content .nav-toggler i {
   line-height: 32px;
   margin-bottom: 24px;
   max-width: 834px;
+}
+@media (max-width: 1440px) {
+  .about-qfba p {
+    font-size: 17px;
+    margin-bottom: 16px;
+  }
 }
 @media (max-width: 991.98px) {
   .about-qfba p {
@@ -18456,8 +18468,12 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   text-align: center;
   color: #333333;
   padding: 8px;
+  vertical-align: middle;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
   border-radius: 4px;
-  width: 80px;
+  width: 60px;
   height: 39.6px;
 }
 @media (max-width: 575.98px) {
@@ -18624,18 +18640,29 @@ table tbody td.not-available {
 table tbody td.not-available::before, table tbody td.not-available::after {
   content: "";
   position: absolute;
-  top: -17px;
+  top: -20px;
   inset-inline-start: 50%;
   width: 1px;
-  height: 75px;
+  height: 80px;
   background-color: #FFB28E;
   transform: rotate(60deg);
   transform-origin: center;
+}
+@media (max-width: 1399.98px) {
+  table tbody td.not-available::before, table tbody td.not-available::after {
+    top: -15px;
+    height: 70px;
+  }
 }
 @media (max-width: 1199.98px) {
   table tbody td.not-available::before, table tbody td.not-available::after {
     height: 65px;
     top: -10px;
+  }
+}
+@media (max-width: 991.98px) {
+  table tbody td.not-available::before, table tbody td.not-available::after {
+    top: -11px;
   }
 }
 table tbody td.not-available::after {
@@ -22249,7 +22276,7 @@ table tbody td.not-available::after {
 }
 @media (max-width: 991.98px) {
   .about-us .about-details {
-    flex-direction: column-reverse;
+    flex-direction: column;
   }
 }
 .about-us .about-details .about-content {
@@ -24342,6 +24369,18 @@ table tbody td.not-available::after {
   opacity: 0.9;
 }
 
+.nu-international-stds .why-northumbria .why-northumbria-content {
+  padding: 0;
+}
+@media (max-width: 991.98px) {
+  .nu-international-stds .why-northumbria .why-northumbria-content {
+    padding: 0 !important;
+  }
+}
+.nu-international-stds .why-northumbria .why-northumbria-content .why-nu-wrapper {
+  padding-top: 25px;
+}
+
 .international-students {
   padding-top: 40px;
   position: relative;
@@ -24420,6 +24459,19 @@ table tbody td.not-available::after {
   align-items: center;
   flex-direction: column;
 }
+.why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .p {
+  font-size: 17px;
+}
+@media (max-width: 991.98px) {
+  .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .p {
+    font-size: 16px;
+  }
+}
+@media (max-width: 767.98px) {
+  .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .p {
+    font-size: 14px;
+  }
+}
 .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .item-icon svg, .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .item-icon img {
   width: 80px;
   height: 80px;
@@ -24446,6 +24498,7 @@ table tbody td.not-available::after {
 @media (max-width: 575.98px) {
   .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item {
     width: 47%;
+    height: 135px;
   }
 }
 
@@ -24457,7 +24510,7 @@ table tbody td.not-available::after {
 }
 @media (max-width: 991.98px) {
   .faqs {
-    padding: 32px 0 64px 0;
+    padding: 0 0 64px 0;
   }
 }
 .faqs .faqs-content .faqs-heading {
@@ -24487,7 +24540,11 @@ table tbody td.not-available::after {
   --bs-accordion-bg: $light;
 }
 .faqs .faqs-content .faqs-accordion .accordion .accordion-item {
+  border: 0;
   background-color: #F9FAFA;
+}
+.faqs .faqs-content .faqs-accordion .accordion .accordion-item .p {
+  border-bottom: 1px solid #dee2e6;
 }
 .faqs .faqs-content .faqs-accordion .accordion .accordion-item .p button {
   font-weight: 500;
@@ -24544,7 +24601,7 @@ table tbody td.not-available::after {
   background-image: url("../../assets/images/counting-bg.png");
   background-repeat: no-repeat;
   background-size: inherit;
-  padding: 140px 0;
+  padding: 120px 0;
 }
 @media (max-width: 1199.98px) {
   .faculty-and-staff .faculty-hero, .faculty-and-staff .faculty-staff-hero {
@@ -24588,7 +24645,7 @@ table tbody td.not-available::after {
 }
 @media (max-width: 1199.98px) {
   .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper .faculty-staff-content {
-    padding: 50px 50px 0 50px;
+    padding: 20px 50px 0 50px;
   }
 }
 @media (max-width: 991.98px) {
@@ -24613,9 +24670,19 @@ table tbody td.not-available::after {
 .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper .faculty-staff-content .faculty-content-details .border-img {
   margin-top: 11%;
 }
-@media (max-width: 1199.98px) {
+@media (max-width: 1440px) {
   .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper .faculty-staff-content .faculty-content-details .border-img {
     margin-top: 6%;
+  }
+}
+@media (max-width: 1399.98px) {
+  .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper .faculty-staff-content .faculty-content-details .border-img {
+    margin-top: 4%;
+  }
+}
+@media (max-width: 1199.98px) {
+  .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper .faculty-staff-content .faculty-content-details .border-img {
+    margin-top: 1%;
   }
 }
 .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper .faculty-staff-img {
@@ -24663,6 +24730,11 @@ table tbody td.not-available::after {
   overflow: hidden;
   min-height: 314px;
 }
+@media (max-width: 1440px) {
+  .faculty-and-staff .meet-faculty .meet-faculty-content .faculty-wrapper .faculty-item .faculty-img {
+    min-height: 270px;
+  }
+}
 @media (max-width: 767.98px) {
   .faculty-and-staff .meet-faculty .meet-faculty-content .faculty-wrapper .faculty-item .faculty-img {
     min-height: auto;
@@ -24674,6 +24746,11 @@ table tbody td.not-available::after {
   transform: translateZ(0);
   min-height: 314px;
   border-radius: 16px;
+}
+@media (max-width: 1440px) {
+  .faculty-and-staff .meet-faculty .meet-faculty-content .faculty-wrapper .faculty-item .faculty-img img {
+    min-height: 270px;
+  }
 }
 @media (max-width: 767.98px) {
   .faculty-and-staff .meet-faculty .meet-faculty-content .faculty-wrapper .faculty-item .faculty-img img {
@@ -24836,11 +24913,6 @@ table tbody td.not-available::after {
 .nu-about .about-us {
   padding-top: 10px;
 }
-@media (max-width: 767.98px) {
-  .nu-about .about-us .about-details .about-content {
-    padding-top: 32px;
-  }
-}
 .nu-about .about-us .about-details .about-img {
   position: relative;
   width: calc(38% - 12px);
@@ -24849,13 +24921,12 @@ table tbody td.not-available::after {
 @media (max-width: 991.98px) {
   .nu-about .about-us .about-details .about-img {
     width: 90%;
-    margin-bottom: 30px;
+    margin-bottom: 60px;
   }
 }
 @media (max-width: 575.98px) {
   .nu-about .about-us .about-details .about-img {
     width: 98%;
-    margin-bottom: 20px;
   }
 }
 .nu-about .about-us .about-details .about-img img {
@@ -24928,11 +24999,11 @@ table tbody td.not-available::after {
 
 .nu-academic-program .academic-program {
   padding: 0 0 140px 0;
-  background-color: #fff;
+  background-color: rgba(245, 245, 239, 0.6980392157);
 }
 @media (max-width: 991.98px) {
   .nu-academic-program .academic-program {
-    padding: 0;
+    padding: 0 0 64px 0;
   }
 }
 .nu-academic-program .academic-program .img-banner img {
@@ -24948,11 +25019,6 @@ table tbody td.not-available::after {
 }
 .nu-academic-program .programs-details .programs-heading {
   padding-top: 110px;
-}
-@media (max-width: 767.98px) {
-  .nu-academic-program .programs-details .programs-heading {
-    text-align: center;
-  }
 }
 .nu-academic-program .programs-details .programs-heading.ms {
   padding-top: 64px;
@@ -24980,6 +25046,11 @@ table tbody td.not-available::after {
     height: 120px;
     top: -1.3%;
     inset-inline-start: 35%;
+  }
+}
+@media (max-width: 991.98px) {
+  .nu-academic-program .inquire-card {
+    margin-bottom: 0;
   }
 }
 
@@ -26277,6 +26348,42 @@ table tbody td.not-available::after {
   inset-inline-start: -15px;
   top: -15px;
 }
+.academic-details .ac-top-sec .academic-content-wrapper .academic-img .right-line {
+  content: "";
+  position: absolute;
+  width: 23px;
+  height: 208px;
+  background-color: #F26522;
+  border-radius: 16px;
+  inset-inline-end: -7px;
+  z-index: -1;
+  top: 15px;
+}
+@media (max-width: 1199.98px) {
+  .academic-details .ac-top-sec .academic-content-wrapper .academic-img .right-line {
+    inset-inline-end: -5px;
+  }
+}
+@media (max-width: 991.98px) {
+  .academic-details .ac-top-sec .academic-content-wrapper .academic-img .right-line {
+    height: 140px;
+  }
+}
+@media (max-width: 767.98px) {
+  .academic-details .ac-top-sec .academic-content-wrapper .academic-img .right-line {
+    height: 100px;
+  }
+}
+@media (max-width: 575.98px) {
+  .academic-details .ac-top-sec .academic-content-wrapper .academic-img .right-line {
+    height: 140px;
+  }
+}
+@media (max-width: 440px) {
+  .academic-details .ac-top-sec .academic-content-wrapper .academic-img .right-line {
+    height: 100px;
+  }
+}
 .academic-details .ac-top-sec .academic-content-wrapper .academic-img::after {
   content: "";
   position: absolute;
@@ -26302,7 +26409,7 @@ table tbody td.not-available::after {
 }
 .academic-details .bof-bar .bof-bar-wrapper {
   display: flex;
-  column-gap: 65px;
+  justify-content: space-between;
 }
 @media (max-width: 767.98px) {
   .academic-details .bof-bar .bof-bar-wrapper {
@@ -26312,11 +26419,6 @@ table tbody td.not-available::after {
 .academic-details .bof-bar .bof-bar-wrapper .bof-bar-leftside {
   display: flex;
   column-gap: 65px;
-}
-@media (max-width: 767.98px) {
-  .academic-details .bof-bar .bof-bar-wrapper .bof-bar-leftside {
-    flex-direction: column;
-  }
 }
 .academic-details .bof-bar .bof-bar-wrapper .bof-bar-leftside .bof-text-icon {
   display: flex;
@@ -27157,11 +27259,11 @@ table tbody td.not-available::after {
   opacity: 0;
 }
 .academic-details .why-northumbria {
-  padding: 15px 0 70px;
+  padding: 15px 0 130px;
 }
 @media (max-width: 1199.98px) {
   .academic-details .why-northumbria {
-    padding: 56px 0;
+    padding: 64px 0;
   }
 }
 @media (max-width: 767.98px) {
@@ -27458,6 +27560,11 @@ table tbody td.not-available::after {
   width: 100%;
   max-width: 672px;
 }
+@media (max-width: 1399.98px) {
+  .nu-calendar .ndp-details .ndp-content .buttons-labels {
+    max-width: 534px;
+  }
+}
 .nu-calendar .ndp-details .ndp-content .buttons-labels .nav {
   border-radius: 35px;
   background-color: #eee;
@@ -27491,7 +27598,7 @@ table tbody td.not-available::after {
 }
 @media (max-width: 991.98px) {
   .nu-calendar .ndp-details .ndp-content .buttons-labels .nav .nav-item .nav-link {
-    width: 335px;
+    width: 266px;
   }
 }
 @media (max-width: 767.98px) {
@@ -27534,11 +27641,14 @@ table tbody td.not-available::after {
     padding: 10px;
   }
 }
+.nu-calendar .nu-academic-calendar .academic-schedule table tr td.text-dangerDark {
+  color: rgba(77, 18, 0, 0.7);
+}
 .nu-calendar .nu-academic-calendar .academic-schedule table tr td:nth-of-type(2) {
   white-space: nowrap;
 }
 .nu-calendar .nu-academic-calendar .academic-schedule table tr:nth-child(even) td {
-  background-color: #fff;
+  background-color: rgba(255, 255, 255, 0.6);
   border-radius: 12px;
 }
 .nu-calendar .nu-academic-calendar .schedule-title {

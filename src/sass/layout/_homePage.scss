@@ -2356,7 +2356,10 @@
         font-size: 26px;
         font-weight: 600;
         margin-bottom: 24px;
-
+        @media (max-width:1440px) {
+            font-size: 22px;
+            margin-bottom: 16px;
+        }
         @include media-breakpoint-down(lg) {
             font-size: 20px;
         }
@@ -2374,7 +2377,10 @@
         line-height: 32px;
         margin-bottom: 24px;
         max-width: 834px;
-
+        @media (max-width:1440px) {
+            font-size: 17px;
+            margin-bottom: 16px;
+        }
         @include media-breakpoint-down(lg) {
             font-size: 16px;
         }

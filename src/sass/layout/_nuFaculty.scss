@@ -4,7 +4,7 @@
         background-image: url("../../assets/images/counting-bg.png");
         background-repeat: no-repeat;
         background-size: inherit;
-        padding: 140px 0;
+        padding: 120px 0;
         @include media-breakpoint-down(xl){
             padding: 100px 0 70px 0;
         }
@@ -33,7 +33,7 @@
                 min-height: 430px;
                 padding: 50px 70px 0 50px;
                 @include media-breakpoint-down(xl){
-                    padding: 50px 50px 0 50px;
+                    padding: 20px 50px 0 50px;
                 }
                 @include media-breakpoint-down(lg){
                     width: 100%;
@@ -59,8 +59,14 @@
                     }
                     .border-img{
                         margin-top: 11%;
-                        @include media-breakpoint-down(xl){
+                        @media (max-width:1440px) {
                             margin-top: 6%;
+                        }
+                        @include media-breakpoint-down(xxl){
+                            margin-top: 4%;
+                        }
+                        @include media-breakpoint-down(xl){
+                            margin-top: 1%;
                         }
                     }
                 }
@@ -104,6 +110,9 @@
                         border-radius: 16px;
                         overflow: hidden;
                         min-height: 314px;
+                        @media (max-width:1440px) {
+                            min-height: 270px;
+                        }
                         @include media-breakpoint-down(md) {
                             min-height: auto;
                         }
@@ -113,6 +122,9 @@
                             transform: translateZ(0);
                             min-height: 314px;
                             border-radius: 16px;
+                            @media (max-width:1440px) {
+                                min-height: 270px;
+                            }
                             @include media-breakpoint-down(md) {
                                 min-height: 100%;
                             }

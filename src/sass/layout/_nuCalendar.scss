@@ -134,6 +134,9 @@
             .buttons-labels{
                 width: 100%;
                 max-width: 672px;
+                @include media-breakpoint-down(xxl){
+                    max-width: 534px;
+                }
                 .nav{
                     border-radius: 35px;
                     background-color: #eee;
@@ -159,7 +162,7 @@
                                 width: 185px;
                             }
                             @include media-breakpoint-down(lg){
-                                width: 335px;
+                                width: 266px;
                             }
                             @include media-breakpoint-down(md){
                                 width: 100%;
@@ -204,6 +207,9 @@
                         @include media-breakpoint-down(md){
                             padding:10px;
                         }
+                        &.text-dangerDark{
+                            color: rgba(77, 18, 0, 0.7);
+                        }
                     }
                     td:nth-of-type(2){
                         white-space: nowrap;
@@ -211,7 +217,7 @@
                 }
                 tr:nth-child(even){
                     td{
-                        background-color: #fff;
+                        background-color: rgba(255, 255, 255, 0.6);
                         border-radius: 12px;
 
                     }

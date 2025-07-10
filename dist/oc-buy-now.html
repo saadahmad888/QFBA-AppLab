@@ -268,13 +268,86 @@
                     </label>
                     <p class="p mb-0">By selecting "I agree" to the terms and conditions.</p>
                   </div>
-                  <div class="d-flex align-items-center justify-content-between"><a class="secondary-outline-btn" href="open-calendar-details.html">Back</a><a class="secondary-btn next-btn" href="#" id="nextBtn">Next <img src="assets/images/arrow-right.svg" alt="right-arrow"></a></div>
+                  <div class="d-flex align-items-center justify-content-between"><a class="secondary-outline-btn" href="open-calendar-details.html">Back</a><a class="secondary-btn next-btn" id="nextBtn" href="#" type="button" data-bs-toggle="modal" data-bs-target="#paymentSuccessModal">
+                       Next <img src="assets/images/arrow-right.svg" alt="right-arrow"></a></div>
                 </div>
                 <!-- Step 2: OTP Verification (Initially Hidden)-->
               </div>
             </div>
           </div>
         </section>
+      </div>
+    </div>
+    <!-- Payment Success Modal -->
+    <div class="modal fade payment-success-modal" id="paymentSuccessModal" tabindex="-1" aria-labelledby="paymentSuccessModal" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="success-icon"> 
+            <svg viewbox="0 0 26 26" xmlns="http://www.w3.org/2000/svg">
+              <g stroke="currentColor" stroke-width="2" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+                <path class="circle" d="M13 1C6.372583 1 1 6.372583 1 13s5.372583 12 12 12 12-5.372583 12-12S19.627417 1 13 1z"></path>
+                <path class="tick" d="M6.5 13.5L10 17 l8.808621-8.308621"></path>
+              </g>
+            </svg>
+          </div>
+          <div class="success-content"> 
+            <p class="p heading mb-0">Payment Succesfull</p>
+            <div class="d-flex justify-content-between align-items-center payment-table"> 
+              <div class="title">Order ID </div>
+              <div class="details">Sq487bfwjefbjh</div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center payment-table"> 
+              <div class="title">Student Name </div>
+              <div class="details">Amjad Afghani</div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center payment-table"> 
+              <div class="title">Course Name</div>
+              <div class="details">Anti Money</div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center payment-table"> 
+              <div class="title">Total Amount </div>
+              <div class="details">1000 QAR</div>
+            </div>
+            <div class="d-flex justify-content-between align-items-center payment-table"> 
+              <div class="title">Date & Time </div>
+              <div class="details">May 8, 2025</div>
+            </div>
+            <div class="btn-wrappers"><a class="primary-btn w-100 text-center" href="#">  
+                <div class="icon"> 
+                  <svg width="24" height="24" viewbox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18 6.5L7 17.5L2 12.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M22 10.5L14.5 18L13 16.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </div>Go to Dashboard</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Payment Failed Modal -->
+    <div class="modal fade payment-success-modal" id="paymentFailedModal" tabindex="-1" aria-labelledby="paymentFailedModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="success-icon"> 
+            <svg width="228" height="228" viewbox="0 0 228 228" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g opacity="0.4261">
+                <path d="M114 2C175.813 2 226 52.1872 226 114C226 175.813 175.813 226 114 226C52.1872 226 2 175.813 2 114C2 52.1872 52.1872 2 114 2Z" stroke="#E9580C" stroke-width="2.70151"></path>
+              </g>
+              <path d="M114.571 13.4805C169.995 13.4805 214.924 58.4098 214.924 113.833C214.924 169.256 169.995 214.186 114.571 214.186C59.1481 214.186 14.2188 169.256 14.2188 113.833C14.2188 58.4098 59.1481 13.4805 114.571 13.4805Z" fill="#E9580C"></path>
+              <path d="M115.117 141.856C121.852 141.856 126.551 147.925 126.551 153.372C126.551 159.752 121.852 165.821 115.117 165.821C107.285 165.821 102.586 159.752 102.586 153.372C102.586 147.925 107.285 141.856 115.117 141.856ZM118.29 57.3477C121.303 57.3477 123.877 59.7776 124.022 62.6935L124.028 62.952V121.116C124.028 124.059 121.54 126.573 118.555 126.714L118.29 126.72H110.846C107.834 126.72 105.26 124.29 105.115 121.375L105.109 121.116V62.952C105.109 60.0092 107.596 57.4952 110.582 57.354L110.846 57.3477H118.29Z" fill="white"></path>
+            </svg>
+          </div>
+          <div class="success-content"> 
+            <p class="p heading mb-0">Payment Failed</p>
+            <p class="p">It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, </p>
+            <div class="btn-wrappers"><a class="primary-btn w-100 text-center" href="#">  
+                <div class="icon"> 
+                  <svg width="24" height="24" viewbox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18 6.5L7 17.5L2 12.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M22 10.5L14.5 18L13 16.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </div>Retry Payment</a></div>
+          </div>
+        </div>
       </div>
     </div>
     <div class="bg-blur">   </div>

@@ -158,7 +158,7 @@
         padding: 30px 0;
         position: sticky;
         top: 0;
-        z-index: 999;
+        z-index: 32;
         @include media-breakpoint-down(lg){
             top: 88px;
         }
@@ -285,6 +285,10 @@
             border-radius: 25px;
             display: flex;
             column-gap: 60px;
+            @include media-breakpoint-down(xl){
+                column-gap: 30px;
+                padding: 32px;
+            }
             @include media-breakpoint-down(sm){
                 flex-direction: column;
                 padding: 20px;
@@ -292,7 +296,7 @@
             }
             .bof-modules-imgbox{
                 width: 30%;
-                @include media-breakpoint-down(sm){
+                @include media-breakpoint-down(md){
                     width: 100%;
                 }
                 .image-hover-wrapper{
@@ -315,7 +319,7 @@
             }
             .bof-modules-tabs{
                 width: 70%;
-                @include media-breakpoint-down(sm){
+                @include media-breakpoint-down(md){
                     width: 100%;
                 }
                 .bof-heading-tabs {
@@ -323,13 +327,16 @@
                     column-gap: 30px;
                     align-items: center;
                     padding-bottom: 10px;
-                    @include media-breakpoint-down(sm){
+                    @include media-breakpoint-down(md){
                         flex-direction: column;
                         row-gap: 15px;
                     }
                     h3 {
                         margin: 0;
                         font-size: 36px;
+                        @include media-breakpoint-down(xxl){
+                            font-size: 30px;
+                        }
                         @include media-breakpoint-down(xl){
                             font-size: 25px;
                         }
@@ -338,28 +345,54 @@
                         }
                     }
                     ul{
+                        display: flex;justify-content: space-between;
                         border: none;
                         background-color: #BBBEC433;
                         border-radius: 50px;
                         align-items: center;
+                        width: 100%;
+                        max-width: 630px;
+                        @media (max-width: 1440px){
+                            max-width: 490px;
+                        }
+                        @include media-breakpoint-down(xl){
+                            max-width: 430px;
+                        }
+                        @include media-breakpoint-down(lg){
+                            max-width: 370px;
+                        }
                         li{
+                            flex: 1;
+                            width: 100%;
+                            max-width: 200px;
+                            @media (max-width: 1440px){
+                                max-width: 150px;
+                            }
                             button{
+                                width: 100%;
+                                max-width: 200px;
+                                @media (max-width: 1440px){
+                                    max-width: 150px;
+                                }
                                 border: none;
                                 background-color: transparent;
                                 border-radius: 50px;
                                 color: #000;
                                 font-size: 18px;
                                 font-weight: 500;
-                                padding: 13px 85px;
-                                @include media-breakpoint-down(xxl){
-                                    padding: 13px 56px;
-                                }   
+                                padding: 9px 0;
+                                @media (max-width: 1440px){
+                                    font-size: 16px;
+                                }
+                                // @include media-breakpoint-down(xxl){
+                                //     padding: 13px 56px;
+                                // }   
                                 @include media-breakpoint-down(xl){
-                                    padding: 6px 33px;
+                                    padding: 6px 0;
                                 }       
                                 @include media-breakpoint-down(lg){
                                     font-size: 15px;
-                                    padding: 3px 19px;
+                                    padding: 3px 0;
                                 }                        
                             }
                             .active{

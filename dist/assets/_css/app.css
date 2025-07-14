@@ -26550,7 +26550,7 @@ table tbody td.not-available::after {
   padding: 30px 0;
   position: sticky;
   top: 0;
-  z-index: 999;
+  z-index: 32;
 }
 @media (max-width: 991.98px) {
   .academic-details .bof-bar {
@@ -26698,6 +26698,12 @@ table tbody td.not-available::after {
   display: flex;
   column-gap: 60px;
 }
+@media (max-width: 1199.98px) {
+  .academic-details .bof-modules .bof-modules-wrapper {
+    column-gap: 30px;
+    padding: 32px;
+  }
+}
 @media (max-width: 575.98px) {
   .academic-details .bof-modules .bof-modules-wrapper {
     flex-direction: column;
@@ -26708,7 +26714,7 @@ table tbody td.not-available::after {
 .academic-details .bof-modules .bof-modules-wrapper .bof-modules-imgbox {
   width: 30%;
 }
-@media (max-width: 575.98px) {
+@media (max-width: 767.98px) {
   .academic-details .bof-modules .bof-modules-wrapper .bof-modules-imgbox {
     width: 100%;
   }
@@ -26733,7 +26739,7 @@ table tbody td.not-available::after {
 .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs {
   width: 70%;
 }
-@media (max-width: 575.98px) {
+@media (max-width: 767.98px) {
   .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs {
     width: 100%;
   }
@@ -26744,7 +26750,7 @@ table tbody td.not-available::after {
   align-items: center;
   padding-bottom: 10px;
 }
-@media (max-width: 575.98px) {
+@media (max-width: 767.98px) {
   .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs {
     flex-direction: column;
     row-gap: 15px;
@@ -26753,6 +26759,11 @@ table tbody td.not-available::after {
 .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs h3, .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs .h3 {
   margin: 0;
   font-size: 36px;
+}
+@media (max-width: 1399.98px) {
+  .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs h3, .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs .h3 {
+    font-size: 30px;
+  }
 }
 @media (max-width: 1199.98px) {
   .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs h3, .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs .h3 {
@@ -26765,34 +26776,70 @@ table tbody td.not-available::after {
   }
 }
 .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul {
+  display: flex;
+  justify-content: space-between;
   border: none;
   background-color: rgba(187, 190, 196, 0.2);
   border-radius: 50px;
   align-items: center;
+  width: 100%;
+  max-width: 630px;
+}
+@media (max-width: 1440px) {
+  .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul {
+    max-width: 490px;
+  }
+}
+@media (max-width: 1199.98px) {
+  .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul {
+    max-width: 430px;
+  }
+}
+@media (max-width: 991.98px) {
+  .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul {
+    max-width: 370px;
+  }
+}
+.academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul li {
+  flex: 1;
+  width: 100%;
+  max-width: 200px;
+}
+@media (max-width: 1440px) {
+  .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul li {
+    max-width: 150px;
+  }
 }
 .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul li button {
+  width: 100%;
+  max-width: 200px;
   border: none;
   background-color: transparent;
   border-radius: 50px;
   color: #000;
   font-size: 18px;
   font-weight: 500;
-  padding: 13px 85px;
+  padding: 9px 0;
 }
-@media (max-width: 1399.98px) {
+@media (max-width: 1440px) {
   .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul li button {
-    padding: 13px 56px;
+    max-width: 150px;
+  }
+}
+@media (max-width: 1440px) {
+  .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul li button {
+    font-size: 16px;
   }
 }
 @media (max-width: 1199.98px) {
   .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul li button {
-    padding: 6px 33px;
+    padding: 6px 0;
   }
 }
 @media (max-width: 991.98px) {
   .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul li button {
     font-size: 15px;
-    padding: 3px 19px;
+    padding: 3px 0;
   }
 }
 .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul li .active {

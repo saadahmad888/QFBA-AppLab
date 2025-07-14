@@ -139,7 +139,26 @@ html(lang="en")
                                 button.accordion-button.collapsed(type='button' data-bs-toggle='collapse' data-bs-target='#collapseFour' aria-expanded='false' aria-controls='collapseFour')
                                     | Attachment
                             #collapseFour.accordion-collapse.collapse(data-bs-parent='#summaryAccordion')
-                                .accordion-body
+                                .accordion-body.step9
+                                    .inputs-wrapper
+                                        .input
+                                            label.academic-documents-label 
+                                                p College Transcript
+                                                    span *
+                                                .upload-file
+                                                    img.attachIcon(src="assets/images/attach-icon.png", alt="")
+                                                    span.placeholder-text#fileName-02 Upload File
+                                                    img.addIcon(src="assets/images/orange-eye.svg", alt="")
+                                                    input#fileUpload-02(type="file")
+                                        .input
+                                            label.academic-documents-label 
+                                                p College Certificate
+                                                    span *
+                                                .upload-file
+                                                    img.attachIcon(src="assets/images/attach-icon.png", alt="")
+                                                    span.placeholder-text#fileName-03 Upload File
+                                                    img.addIcon(src="assets/images/cancel-file.svg", alt="")
+                                                    input#fileUpload-03(type="file")
                                     strong This is the third item&rsquo;s accordion body.
                                     |  It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It&rsquo;s also worth noting that just about any HTML can go within the 
                                     code .accordion-body

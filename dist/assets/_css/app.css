@@ -28283,6 +28283,20 @@ table tbody td.not-available::after {
     padding-inline-start: 0;
   }
 }
+@media (max-width: 991.98px) {
+  .start-application-page .start-application .application-details .content-box-wrapper .application-btns-wrapper {
+    flex-direction: column;
+  }
+  .start-application-page .start-application .application-details .content-box-wrapper .application-btns-wrapper .action-btn {
+    margin-top: 20px;
+    justify-content: space-between;
+    width: 100%;
+  }
+  .start-application-page .start-application .application-details .content-box-wrapper .application-btns-wrapper .action-btn a {
+    text-align: center;
+    width: 165px;
+  }
+}
 .start-application-page .start-application .application-details .content-box-wrapper .btns-wrapper {
   display: flex;
   justify-content: space-between;
@@ -28377,17 +28391,7 @@ table tbody td.not-available::after {
 .start-application-page .start-application .progress-bar.percent-100 .progress-moved .progress-bar2 {
   width: 100%;
 }
-
-.step9 .upload-file, .step9 select {
-  height: 69px;
-}
-@media (max-width: 575.98px) {
-  .step9 .upload-file, .step9 select {
-    width: 100% !important;
-    max-width: 100% !important;
-  }
-}
-.step9 .inputs-wrapper {
+.start-application-page .inputs-wrapper {
   display: flex;
   align-items: center;
   gap: 20px;
@@ -28395,41 +28399,41 @@ table tbody td.not-available::after {
   flex-wrap: wrap;
 }
 @media (max-width: 575.98px) {
-  .step9 .inputs-wrapper {
+  .start-application-page .inputs-wrapper {
     flex-direction: column;
   }
 }
-.step9 .inputs-wrapper .input {
+.start-application-page .inputs-wrapper .input {
   width: 100%;
   flex: 1 1 calc(50% - 26px);
   max-width: calc(50% - 32px);
 }
 @media (max-width: 575.98px) {
-  .step9 .inputs-wrapper .input {
+  .start-application-page .inputs-wrapper .input {
     flex: 1 1 100%;
     max-width: 100%;
   }
 }
-.step9 .inputs-wrapper .input label {
+.start-application-page .inputs-wrapper .input label {
   margin-bottom: 8px;
   display: block;
   font-size: 14px;
   font-weight: 500;
   color: rgba(0, 0, 0, 0.6980392157);
 }
-.step9 .inputs-wrapper .input label span {
+.start-application-page .inputs-wrapper .input label span {
   color: #F26522;
 }
-.step9 .inputs-wrapper .input .academic-documents-label {
+.start-application-page .inputs-wrapper .input .academic-documents-label {
   margin-bottom: 0;
 }
-.step9 .inputs-wrapper .input .academic-documents-label p {
+.start-application-page .inputs-wrapper .input .academic-documents-label p {
   margin-bottom: 8px;
 }
-.step9 .inputs-wrapper .input .academic-documents-label input[type=file] {
+.start-application-page .inputs-wrapper .input .academic-documents-label input[type=file] {
   display: none;
 }
-.step9 .inputs-wrapper .input .academic-documents-label .upload-file {
+.start-application-page .inputs-wrapper .input .academic-documents-label .upload-file {
   cursor: pointer;
   padding: 22px;
   padding-inline-start: 50px;
@@ -28439,20 +28443,30 @@ table tbody td.not-available::after {
   margin-bottom: 0;
   border-radius: 10px;
 }
-.step9 .inputs-wrapper .input .academic-documents-label .upload-file .attachIcon {
+.start-application-page .inputs-wrapper .input .academic-documents-label .upload-file .attachIcon {
   position: absolute;
   top: 25px;
   inset-inline-start: 26px;
 }
-.step9 .inputs-wrapper .input .academic-documents-label .upload-file .addIcon {
+.start-application-page .inputs-wrapper .input .academic-documents-label .upload-file .addIcon {
   position: absolute;
   inset-inline-end: 26px;
 }
-.step9 .inputs-wrapper .input .academic-documents-label .upload-file .placeholder-text {
+.start-application-page .inputs-wrapper .input .academic-documents-label .upload-file .placeholder-text {
   color: #76787C;
 }
-.step9 .inputs-wrapper.graduate {
+.start-application-page .inputs-wrapper.graduate {
   margin-bottom: 0;
+}
+
+.step9 .upload-file, .step9 select {
+  height: 69px;
+}
+@media (max-width: 575.98px) {
+  .step9 .upload-file, .step9 select {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
 }
 
 input[type=radio] {
@@ -29950,6 +29964,9 @@ html[dir=rtl] #phone-input, html[dir=rtl] #phone-input-sm {
   color: #fff;
   border-radius: 50px;
   padding: 12px 30px;
+}
+.action-btn .next-btn {
+  background-color: #000;
 }
 
 body, html {

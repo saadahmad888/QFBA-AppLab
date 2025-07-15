@@ -185,6 +185,20 @@
                 @include media-breakpoint-down(md){
                     padding-inline-start: 0;
                 }
+                .application-btns-wrapper{
+                    @include media-breakpoint-down(lg){
+                        flex-direction: column;
+                        .action-btn{
+                            margin-top: 20px;
+                            justify-content: space-between;
+                            width: 100%;
+                            a{
+                                text-align: center;
+                                width: 165px;
+                            }
+                        }
+                    }
+                }
                 .btns-wrapper{
                     display: flex;
                     justify-content: space-between;
@@ -300,6 +314,71 @@
             }
         }
     }
+    .inputs-wrapper{
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 32px;
+            flex-wrap: wrap;
+            @include media-breakpoint-down(sm){
+                flex-direction: column;
+            }
+            .input{
+                width: 100%;
+                flex: 1 1 calc(50% - 26px); 
+                max-width: calc(50% - 32px);
+                @include media-breakpoint-down(sm) { 
+                    flex: 1 1 100%; 
+                    max-width: 100%;
+                }
+                label{
+                    margin-bottom: 8px;
+                    display: block;
+                    font-size: 14px;
+                    font-weight: 500;
+                    color: #000000B2;
+                    span{
+                        color: $orange;
+                    }
+                    
+                }
+                .academic-documents-label{
+                    margin-bottom: 0;
+                    p{
+                        margin-bottom: 8px;
+                    }
+                    input[type="file"]{
+                        display: none;
+                    }
+                    .upload-file{
+                        cursor: pointer;
+                        padding: 22px;
+                        padding-inline-start: 50px;
+                        position:relative;
+                        border: 1px solid #ddd;
+                        background-color: #09112605;
+                        margin-bottom: 0;
+                        border-radius: 10px;
+                        .attachIcon{
+                            position: absolute;
+                            top: 25px;
+                            inset-inline-start: 26px;
+                        }
+                        .addIcon{
+                            position: absolute;
+                            inset-inline-end: 26px;
+                        }
+                        .placeholder-text{
+                            color: #76787C;
+                        }
+
+                    }
+                }
+            }
+            &.graduate{
+                margin-bottom: 0;
+            }
+        }
 }
 
 //step 9
@@ -311,71 +390,6 @@
             max-width: 100% !important;
         }
     }
-    .inputs-wrapper{
-                        display: flex;
-                        align-items: center;
-                        gap: 20px;
-                        margin-bottom: 32px;
-                        flex-wrap: wrap;
-                        @include media-breakpoint-down(sm){
-                            flex-direction: column;
-                        }
-                        .input{
-                            width: 100%;
-                            flex: 1 1 calc(50% - 26px); 
-                            max-width: calc(50% - 32px);
-                            @include media-breakpoint-down(sm) { 
-                                flex: 1 1 100%; 
-                                max-width: 100%;
-                            }
-                            label{
-                                margin-bottom: 8px;
-                                display: block;
-                                font-size: 14px;
-                                font-weight: 500;
-                                color: #000000B2;
-                                span{
-                                    color: $orange;
-                                }
-                               
-                            }
-                            .academic-documents-label{
-                                margin-bottom: 0;
-                                p{
-                                    margin-bottom: 8px;
-                                }
-                                input[type="file"]{
-                                    display: none;
-                                }
-                                .upload-file{
-                                    cursor: pointer;
-                                    padding: 22px;
-                                    padding-inline-start: 50px;
-                                    position:relative;
-                                    border: 1px solid #ddd;
-                                    background-color: #09112605;
-                                    margin-bottom: 0;
-                                    border-radius: 10px;
-                                    .attachIcon{
-                                        position: absolute;
-                                        top: 25px;
-                                        inset-inline-start: 26px;
-                                    }
-                                    .addIcon{
-                                        position: absolute;
-                                        inset-inline-end: 26px;
-                                    }
-                                    .placeholder-text{
-                                        color: #76787C;
-                                    }
-
-                                }
-                            }
-                        }
-                        &.graduate{
-                            margin-bottom: 0;
-                        }
-                    }
 }
 
 //radio button style

@@ -1,11 +1,7 @@
 //Academic Program testimonial
 const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
 $(document).ready(function () {
-    let totalSlides = $(".student-testimonial-box").length;
-    $(".student-testimonial-wrapper").on("init", function () {
-        // Append the counter inside the slick dots
-        $(".student-testimonial-wrapper").append('<div class="student-testimonial-counter"><span id="testimonialCounter">01/' + totalSlides.toString().padStart(2, "0") + '</span></div>');
-    });
+      const totalSlides = $(".student-testimonial-box").length;
 
     $(".student-testimonial-wrapper").slick({
         rtl: isRTL,
@@ -16,9 +12,14 @@ $(document).ready(function () {
         arrows: true,
         autoplay: false,
     }).on("afterChange", function (event, slick, currentSlide) {
-        let currentIndex = (currentSlide + 1).toString().padStart(2, "0");
-        $("#testimonialCounter").text(`${currentIndex}/${totalSlides.toString().padStart(2, "0")}`);
+        const currentIndex = (currentSlide + 1).toString().padStart(2, "0");
+        $("#testimonialCounter").contents().filter(function () {
+            return this.nodeType === 3; // Text node
+        })[0].nodeValue = `${currentIndex}/`;
     });
+
+    // Optional: Set total count on load
+    $("#testimonialCounter span").text(totalSlides.toString().padStart(2, "0"));
 
     
     $(".marquee").slick({

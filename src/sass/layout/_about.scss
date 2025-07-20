@@ -152,7 +152,7 @@
                     }
                 }
                 .h2{
-                    font-size: 40px;
+                    font-size: 38px;
                     font-weight: 500 !important;
                     span{
                         color: $orange;
@@ -518,7 +518,7 @@
                         color: $white;
                         .h3{
                             font-size: 56px;
-                            font-weight: 600;
+                            font-weight: 500;
                             margin-bottom: 16px;
                             @include media-breakpoint-down(xxl){
                                 font-size: 42px;

@@ -711,6 +711,9 @@
             table{
                 border-collapse: separate;
                 border-spacing: 3px;
+                td{
+                    width: 40px;
+                }
             }
         }
     }

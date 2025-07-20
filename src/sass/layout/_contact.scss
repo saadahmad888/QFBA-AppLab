@@ -10,7 +10,7 @@
     .contact-details{
         .h3{
             font-size: 24px;
-            font-weight: 600;
+            font-weight: 500;
             @include media-breakpoint-down(lg){
                 font-size: 20px;
             }
@@ -252,6 +252,15 @@
 
         //visit us
         .visit-us{
+            .h2{
+                margin-bottom: 32px;
+                @include media-breakpoint-down(xl){
+                    margin-bottom: 22px;
+                }
+                @include media-breakpoint-down(md){
+                    margin-bottom: 12px;
+                }
+            }
             .visit-us-content{
                 display: flex;
                 gap: 22px;

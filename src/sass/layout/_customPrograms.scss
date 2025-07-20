@@ -594,6 +594,43 @@
             }
         }
     }
+    .view-all {
+        color: $orange;
+        font-size: 17px;
+        font-weight: 600;
+        text-decoration: underline;
+        display: inline-block;
+        background-color: transparent;
+        border: none;
+            @include media-breakpoint-down(lg){
+                font-size: 14px;
+            }
+        }
+    .extra-item {
+        display: none;
+        transform-origin: top;
+        transform: scaleY(0);
+        transition: transform 0.5s ease-in-out;
+
+        &.show {
+            display: block;
+            transform: scaleY(1);
+        }
+
+        // Show all items on larger screens
+        @media (min-width: 576px) {
+            display: block !important;
+            transform: scaleY(1) !important;
+        }
+        }
+
+        // Toggle button hidden on large screens
+        #toggle-button {
+        @media (min-width: 576px) {
+            display: none !important;
+        }
+    }
+
 }
 
 .nav {

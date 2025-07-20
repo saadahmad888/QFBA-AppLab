@@ -86,3 +86,29 @@ $(document).ready(function () {
 
 
 })
+
+//view more and less data 
+document.addEventListener("DOMContentLoaded", function () {
+    const toggleButton = document.getElementById("toggle-button");
+    const viewAllSpan = document.getElementById("view-all");
+    const extraItems = document.querySelectorAll(".extra-item");
+
+    let isExpanded = false;
+
+    function toggleItems() {
+        isExpanded = !isExpanded;
+
+        extraItems.forEach(item => {
+            item.classList.toggle("show", isExpanded);
+        });
+
+        toggleButton.classList.toggle("open", isExpanded);
+        if (viewAllSpan) {
+            viewAllSpan.textContent = isExpanded ? "View less" : "View all";
+        }
+    }
+
+    if (toggleButton) {
+        toggleButton.addEventListener("click", toggleItems);
+    }
+});

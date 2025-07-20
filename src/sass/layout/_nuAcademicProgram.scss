@@ -647,6 +647,7 @@
     }
 
     .student-testimonial-academic{
+        position: relative;
         padding: 140px 0 350px 0;
         @include media-breakpoint-down(lg){
             padding-top: 30px;
@@ -772,6 +773,7 @@
                                 padding: 15px 0 22px 0;
                             }
                             .h3{
+                                font-size: 24px;
                                 @include media-breakpoint-down(xl){
                                     font-size: 20px;
                                 }
@@ -963,7 +965,7 @@
             }
             .student-testimonial-counter{
                 position: absolute;
-                inset-inline-start: 44%;
+                inset-inline-start: 46%;
                 @media (max-width: 1120px){
                     inset-inline-start: 48%;
                 }
@@ -975,10 +977,16 @@
                 //     inset-inline-start: 60%;
                 // }
                 
-                bottom: 5%;
-                span{
+                bottom: 19%;
+                #testimonialCounter{
                     color: $white;
-                    opacity: 80%;
+                    opacity: 90%;
+                    font-size: 17px;
+                    font-family: "Paralucent";
+                    span{
+                        color: rgba(217, 217, 217, 1);
+                        margin-inline-start: 5px;
+                    }
                 }
                 .counter{
                     opacity: 0;

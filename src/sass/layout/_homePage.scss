@@ -1,7 +1,7 @@
 .h2 {
     font-size: 36px;
-    font-weight: 600 !important;
-
+    font-weight: 500 !important;
+    font-family: "Paralucent-demibold";
     @include media-breakpoint-down(xxl) {
         font-size: 32px;
     }
@@ -64,6 +64,7 @@
 .h3 {
     font-size: 22px;
     font-weight: 500;
+    font-family: "Paralucent-demibold";
     @include media-breakpoint-down(xxl){
         font-size: 20px;
     }
@@ -160,9 +161,10 @@
 
                 h1 {
                     font-size: 72px;
-                    font-weight: 600;
+                    font-weight: 500;
                     margin-bottom: 16px;
                     text-align: center;
+                    font-family: "Paralucent-demibold";
                     @media (max-width: 1575px) {
                           font-size: 54px;
                     }
@@ -1910,6 +1912,12 @@
                 }
             }
         }
+        @include media-breakpoint-down(sm){
+            margin-inline-start: 10%;
+        }
+        @media (max-width: 440px){
+            margin-inline-start: 1%;
+        }
 
         @media (max-width: 1260px) {
             flex-wrap: wrap;
@@ -1987,6 +1995,10 @@
                     max-width: 305px;
                     max-height: 255px;
                 }
+                @include media-breakpoint-down(sm){
+                    max-width: 340px;
+                    max-height: 2850px;
+                }   
             }
             .sm-news{
                 min-width: 346px;
@@ -1994,6 +2006,10 @@
                 @media (max-width: 1420px) {
                     min-width: 305px;
                     min-height: 255px;
+                }
+                @include media-breakpoint-down(sm){
+                    min-width: 340px;
+                    min-height: 2850px;
                 }
             }
             img {
@@ -2354,7 +2370,7 @@
     h3 {
         color: $secondary;
         font-size: 26px;
-        font-weight: 600;
+        font-weight: 500;
         margin-bottom: 24px;
         @media (max-width:1440px) {
             font-size: 22px;

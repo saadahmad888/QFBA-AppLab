@@ -784,7 +784,7 @@
                     &.large{
                         .h3{
                             font-size: 36px;
-                            font-weight: 600;
+                            font-weight: 500;
                             margin-bottom: 24px;
                             @include media-breakpoint-down(xl) {
                                 font-size: 32px;
@@ -1080,7 +1080,7 @@
         color: $black;
 
         @include media-breakpoint-down(md){
-            font-weight: 600;
+            font-weight: 500;
         }
     }
     p {

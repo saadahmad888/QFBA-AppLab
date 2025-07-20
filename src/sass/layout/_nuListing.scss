@@ -187,6 +187,9 @@
         background-color: $black;
         color: $white;
         padding: 70px 0;
+        @include media-breakpoint-down(lg){
+            padding: 32px 0;
+        }
         .nu-numbers-content{
             display: flex;
             align-items: center;
@@ -197,9 +200,9 @@
             }
             .nu-numbers-heading{
                 width: 300px;
-                @include media-breakpoint-down(lg){
-                    text-align: center;
-                }
+                // @include media-breakpoint-down(lg){
+                //     text-align: center;
+                // }
                 .h2{
                     span{
                         font-weight: 400;
@@ -269,7 +272,7 @@
             align-items: center;
             justify-content: space-between;
             @include media-breakpoint-down(sm){
-                text-align: center;
+                // text-align: center;
                 flex-direction: column;
                 .view-all{
                     width: 40% !important;
@@ -291,7 +294,10 @@
             align-items: center;
             @include media-breakpoint-down(sm){
                 margin: 0 auto;
-                width: 275px;
+                // width: auto;
+            }
+            @media (max-width: 420px) {
+                width: auto;
             }
             border-radius: 24px;
             .nav-item{
@@ -309,8 +315,14 @@
                         font-size: 14px;
                     }
                     @include media-breakpoint-down(sm){
-                        width: 136px;
+                        // width: 180px;
                         font-size: 12px;
+                    }
+                    @media (max-width: 430px) {
+                        width: 180px;
+                    }
+                    @media (max-width: 390px) {
+                        width: 166px;
                     }
                     font-weight: 400;
                     &.active{
@@ -392,7 +404,7 @@
                         }
                         .h3{
                             color: $dark;
-                            font-weight: 600;
+                            font-weight: 500;
                         }
                         p{
                             margin-bottom: 0;
@@ -625,6 +637,7 @@
     //what our students say section
     .student-testimonial{
         padding: 140px 0 350px 0;
+        position: relative;
         @include media-breakpoint-down(lg){
             padding-top: 30px;
             padding-bottom: 0;
@@ -749,6 +762,7 @@
                                 padding: 15px 0 22px 0;
                             }
                             .h3{
+                                font-size: 24px;
                                 @include media-breakpoint-down(xl){
                                     font-size: 20px;
                                 }
@@ -928,14 +942,24 @@
             }
             .student-testimonial-counter{
                 position: absolute;
-                inset-inline-start: 44%;
+                inset-inline-start: 46%;
                 @media (max-width: 1120px){
                     inset-inline-start: 48%;
                 }
                 @include media-breakpoint-down(lg){
                     display: none;
                 }
-                bottom: 5%;
+                bottom: 19%;
+                #testimonialCounter{
+                    color: $white;
+                    opacity: 90%;
+                    font-size: 17px;
+                    font-family: "Paralucent";
+                    span{
+                        color: rgba(217, 217, 217, 1);
+                        margin-inline-start: 5px;
+                    }
+                }
                 span{
                     color: $white;
                     opacity: 80%;

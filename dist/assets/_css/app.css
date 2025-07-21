@@ -17359,8 +17359,8 @@ ul {
 }
 @media (max-width: 991.98px) {
   .ndp-listing .ndp-details {
-    flex-direction: column-reverse;
-    gap: 5px;
+    flex-direction: column;
+    gap: 10px;
     padding: 32px 0;
   }
 }
@@ -18400,7 +18400,7 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
 }
 @media (max-width: 991.98px) {
   .extendable__calendar .calendar-wrapper {
-    flex-direction: column-reverse !important;
+    flex-direction: column !important;
     align-items: center;
   }
   .extendable__calendar .calendar-wrapper .calendar-details {
@@ -19097,6 +19097,11 @@ table tbody td.not-available::after {
 }
 .form-step button.secondary-btn img {
   margin-inline-start: 16px;
+}
+@media (max-width: 575.98px) {
+  .form-step button {
+    width: 50%;
+  }
 }
 .form-step .lockInput-wrapper .form-control, .form-step .lockInput-wrapper .form-select {
   padding-inline-start: 50px;
@@ -21150,6 +21155,11 @@ table tbody td.not-available::after {
     margin-top: -70px;
   }
 }
+@media (max-width: 575.98px) {
+  .register .registration-form .form-container {
+    padding: 16px;
+  }
+}
 .register .registration-form .form-container .input-name-wrapper {
   display: flex;
   align-items: center;
@@ -21325,6 +21335,11 @@ table tbody td.not-available::after {
     height: 400px;
   }
 }
+@media (max-width: 575.98px) {
+  .register .registration-form .otp-verification {
+    height: 320px;
+  }
+}
 .register .registration-form .otp-verification .p span {
   font-weight: 500;
 }
@@ -21415,15 +21430,14 @@ table tbody td.not-available::after {
 }
 @media (max-width: 575.98px) {
   .register .registration-form .back-btn, .register .registration-form .next-btn {
-    width: 110px !important;
+    width: 135px !important;
     height: 40px !important;
     font-size: 14px;
+    padding: 8px 12px;
   }
-}
-@media (max-width: 575.98px) {
-  .register .registration-form.reset-password #step1 .back-btn, .register .registration-form.reset-password #step1 .next-btn {
-    width: 200px !important;
-    font-size: 14px;
+  .register .registration-form .back-btn img, .register .registration-form .next-btn img {
+    width: 15px !important;
+    height: 11px !important;
   }
 }
 .register .forgot-password {
@@ -21563,6 +21577,16 @@ table tbody td.not-available::after {
 .contact .contact-details .contact-content .contact-wrapper .contact-info {
   width: 100%;
   max-width: 608px;
+}
+.contact .contact-details .contact-content .contact-wrapper .contact-info .h6 {
+  font-size: 18px;
+  font-family: "Paralucent-medium";
+  color: #76787C;
+}
+@media (max-width: 991.98px) {
+  .contact .contact-details .contact-content .contact-wrapper .contact-info .h6 {
+    font-size: 16px;
+  }
 }
 .contact .contact-details .contact-content .contact-wrapper .contact-info .contact-info-list .info-item {
   display: flex;
@@ -21709,6 +21733,9 @@ table tbody td.not-available::after {
 }
 .contact .contact-details .contact-content .contact-wrapper .get-in-touch .policy-check {
   margin: 20px 0;
+}
+.contact .contact-details .contact-content .contact-wrapper .get-in-touch .policy-check .p {
+  font-family: "Paralucent-medium";
 }
 .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-name-wrapper {
   display: flex;
@@ -23738,7 +23765,6 @@ table tbody td.not-available::after {
 }
 .northumbria-university .nu-numbers .nu-numbers-content {
   display: flex;
-  align-items: center;
   gap: 40px;
 }
 @media (max-width: 991.98px) {
@@ -23859,7 +23885,12 @@ table tbody td.not-available::after {
 }
 @media (max-width: 420px) {
   .northumbria-university .academic-program .nav-pills {
-    width: auto;
+    width: 100%;
+  }
+}
+@media (max-width: 420px) {
+  .northumbria-university .academic-program .nav-pills .nav-item {
+    width: 50%;
   }
 }
 .northumbria-university .academic-program .nav-pills .nav-item .nav-link {
@@ -23886,14 +23917,9 @@ table tbody td.not-available::after {
     font-size: 12px;
   }
 }
-@media (max-width: 430px) {
+@media (max-width: 420px) {
   .northumbria-university .academic-program .nav-pills .nav-item .nav-link {
-    width: 180px;
-  }
-}
-@media (max-width: 390px) {
-  .northumbria-university .academic-program .nav-pills .nav-item .nav-link {
-    width: 166px;
+    width: 100%;
   }
 }
 .northumbria-university .academic-program .nav-pills .nav-item .nav-link.active {
@@ -28337,10 +28363,15 @@ table tbody td.not-available::after {
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 68.32px;
-  height: 68.64px;
+  width: 68px;
+  height: 68px;
   background-color: rgba(1, 27, 112, 0.3490196078);
   border-radius: 50%;
+  overflow: hidden;
+}
+.start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card .icon img, .start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card .icon svg {
+  width: 33px;
+  height: 33px;
 }
 .start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card .title p {
   margin-bottom: 0;

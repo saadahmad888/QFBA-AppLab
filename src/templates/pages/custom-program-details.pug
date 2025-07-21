@@ -178,27 +178,41 @@ html(lang="en")
             $(document).ready(function () {
                 function toggleReadMoreVisibility() {
                     if (window.innerWidth <= 767) {
-                    $('.more-text').hide();
-                    $('.read-more-toggle').show().text('Read More');
+                        $('.more-text').hide();
+                        $('.read-more-toggle').show().text('Read More');
                     } else {
-                    $('.more-text').show();
-                    $('.read-more-toggle').hide();
+                        $('.more-text').show();
+                        $('.read-more-toggle').hide();
                     }
                 }
+
                 toggleReadMoreVisibility();
 
                 $(window).on('resize', function () {
                     toggleReadMoreVisibility();
                 });
+
+                let isExpanded = false;
+
                 $('.read-more-toggle').on('click', function (e) {
                     e.preventDefault();
-                    if (window.innerWidth <= 767) {
-                    var $this = $(this);
-                    var $moreText = $('.read-more-text .more-text');
-                    $moreText.slideToggle(200);
-                    $this.text($this.text() === 'Read More' ? 'Read Less' : 'Read More');
-                    }
+                    e.stopPropagation(); // prevent bubbling to document
+                    const $this = $(this);
+                    const $moreText = $('.read-more-text .more-text');
+
+                    $moreText.stop().slideToggle(200);
+                    isExpanded = !isExpanded;
+                    $this.text(isExpanded ? 'Read Less' : 'Read More');
                 });
+
+                // Optional: Prevent clicks inside text from bubbling
+                $('.read-more-text .more-text').on('click', function (e) {
+                    e.stopPropagation();
+                });
+
+                // Remove global click that hides content (if any)
+                $(document).off('click.readMoreAutoHide');
             });
+
 
   

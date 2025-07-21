@@ -88,10 +88,15 @@
                             display: flex;
                             justify-content: center;
                             align-items: center;
-                            width: 68.32px;
-                            height: 68.64px;
+                            width: 68px;
+                            height: 68px;
                             background-color: #011B7059;
                             border-radius: 50%;
+                            overflow: hidden;
+                            img, svg{
+                                width: 33px;
+                                height: 33px;
+                            }
                         }
                         .title{
                             p{

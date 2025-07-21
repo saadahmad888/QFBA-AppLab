@@ -45,6 +45,14 @@
                 .contact-info{
                     width: 100%;
                     max-width: 608px;
+                    .h6{
+                        font-size: 18px;
+                        font-family: "Paralucent-medium";
+                        color: $gray;
+                        @include media-breakpoint-down(lg){
+                            font-size: 16px;
+                        }
+                    }
                     .contact-info-list{
                         .info-item{
                             display: flex;
@@ -189,6 +197,9 @@
                     max-width: 608px;
                     .policy-check{
                         margin: 20px 0;
+                        .p{
+                            font-family: "Paralucent-medium";
+                        }
                     }
                     .form-container{
                         .input-name-wrapper {

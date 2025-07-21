@@ -584,7 +584,7 @@
         width: 100%;
         transition: all 0.3s ease-in-out;
         @include media-breakpoint-down(lg){
-            flex-direction: column-reverse !important;
+            flex-direction: column !important;
             align-items: center;
             .calendar-details{
                 margin: 0 auto;
@@ -1245,6 +1245,9 @@ table{
             img{
                 margin-inline-start: 16px;
             }
+        }
+        @include media-breakpoint-down(sm){
+            width: 50%;
         }
     }
     .lockInput-wrapper{

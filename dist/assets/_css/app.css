@@ -15968,6 +15968,21 @@ ul {
   }
 }
 
+.closed-badge {
+  background-color: rgba(242, 101, 34, 0.15);
+  min-width: 54px;
+  height: 20px;
+  border-radius: 40px;
+  padding: 6px;
+  color: #F26522;
+  font-size: 13px;
+  font-weight: 400;
+  font-family: "Paralucent-medium";
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 .page-content-wrapper {
   margin-bottom: 160px;
   column-gap: 18px;
@@ -16762,6 +16777,7 @@ ul {
 }
 .other-timings.form-schedule .other-timings-content .schedule .pricing h5 span, .other-timings.form-schedule .other-timings-content .schedule .pricing .h5 span {
   font-weight: 400;
+  font-family: "Paralucent-demibold";
 }
 .other-timings .other-timings-heading {
   margin-bottom: 32px;

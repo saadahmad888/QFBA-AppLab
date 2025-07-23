@@ -10,7 +10,20 @@
         font-size: 14px;
     }
 }
-
+.closed-badge{
+    background-color: rgba(242, 101, 34, 0.15);
+    min-width: 54px;
+    height: 20px;
+    border-radius: 40px;
+    padding: 6px;
+    color: $orange;
+    font-size: 13px;
+    font-weight: 400;
+    font-family: "Paralucent-medium";
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 .page-content-wrapper{
     margin-bottom:160px;
     column-gap: 18px;
@@ -730,6 +743,7 @@
                         }
                         span{
                             font-weight: 400;
+                            font-family: "Paralucent-demibold";
                         }
                     }
                 }

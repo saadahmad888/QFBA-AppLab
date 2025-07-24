@@ -277,7 +277,7 @@ html(lang="en" dir="ltr")
                             .col-12.p-0
                                 .round-slide
                                     .container-N 
-                                        .circle-carousel-N(data-speed="2000")(data-autoplay="2500")
+                                        .circle-carousel-N(data-speed="2000" data-autoplay="2500")
                                             .slides-N
                                                 
                                                 .slide-N
@@ -511,15 +511,16 @@ html(lang="en" dir="ltr")
                                 a(href="news-listing.html")
                                     |See All 
                         .news-items.d-none.d-sm-flex
-                            .news-list 
+                            .news-list  
                                 .news-item.sm 
-                                    img.sm-news(src="assets/images/news1.png", alt="news")
+                                    a(href="news-listing.html")
+                                        img.sm-news(src="assets/images/news1.png", alt="news")
                                     .news-shared-by
                                         .nu-label 
                                             |NU
-                                        a(href="#").share-news     
+                                        button.share-news     
                                             img(src="assets/images/share-icon.svg", alt="share")
-                                    .news-detail 
+                                    a(href="news-listing.html").news-detail 
                                         h5 
                                             |Qatar’s financial wealth forecast to surge to $388bn by 2027
                                         p 
@@ -529,13 +530,14 @@ html(lang="en" dir="ltr")
                                             h6.mb-0 
                                                 | 07 Oct 2024,
                                 .news-item.mt-2.sm 
-                                    img.sm-news(src="assets/images/news2.png", alt="news")
+                                    a(href="news-listing.html")
+                                        img.sm-news(src="assets/images/news2.png", alt="news")
                                     .news-shared-by
                                         .qfba-label 
                                             |QFBA
-                                        a(href="#").share-news     
+                                        button.share-news     
                                             img(src="assets/images/share-icon.svg", alt="share")
-                                    .news-detail 
+                                    a(href="news-listing.html").news-detail 
                                         h5 
                                             |Qatar’s financial wealth forecast to surge to $388bn by 2027
                                         p 
@@ -545,14 +547,15 @@ html(lang="en" dir="ltr")
                                             h6.mb-0 
                                                 | 07 Oct 2024,
                             .news-list 
-                                .news-item.large 
-                                    img.large-news(src="assets/images/latest-news-hero.png", alt="news")
+                                .news-item.large
+                                    a(href="news-listing.html") 
+                                        img.large-news(src="assets/images/latest-news-hero.png", alt="news")
                                     .news-shared-by
                                         .nu-label 
                                             |NU
-                                        a(href="#" data-bs-toggle='modal' data-bs-target='#share').share-news     
+                                        button(data-bs-toggle='modal' data-bs-target='#share').share-news     
                                             img(src="assets/images/share-icon.svg", alt="share")
-                                    .news-detail 
+                                    a(href="news-listing.html").news-detail 
                                         h5 
                                             |Qatar’s financial wealth forecast to surge to $388bn by 2027
                                         p 
@@ -563,13 +566,14 @@ html(lang="en" dir="ltr")
                                                 | 07 Oct 2024,
                             .news-list 
                                 .news-item.sm 
-                                    img.sm-news(src="assets/images/latest-news-right-01.png", alt="news")
+                                    a(href="news-listing.html")
+                                        img.sm-news(src="assets/images/latest-news-right-01.png", alt="news")
                                     .news-shared-by
                                         .qfba-label 
                                             |QFBA
-                                        a(href="#").share-news     
+                                        button.share-news     
                                             img(src="assets/images/share-icon.svg", alt="share")
-                                    .news-detail 
+                                    a(href="news-listing.html").news-detail 
                                         h5 
                                             |Qatar’s financial wealth forecast to surge to $388bn by 2027
                                         p 
@@ -579,13 +583,14 @@ html(lang="en" dir="ltr")
                                             h6.mb-0 
                                                 | 07 Oct 2024,
                                 .news-item.mt-2.sm 
-                                    img.sm-news(src="assets/images/latest-news-right-02.png", alt="news")
+                                    a(href="news-listing.html")
+                                        img.sm-news(src="assets/images/latest-news-right-02.png", alt="news")
                                     .news-shared-by
                                         .nu-label 
                                             |NU
-                                        a(href="#").share-news     
+                                        button.share-news     
                                             img(src="assets/images/share-icon.svg", alt="share")
-                                    .news-detail 
+                                    a(href="news-listing.html").news-detail 
                                         h5 
                                             |Qatar’s financial wealth forecast to surge to $388bn by 2027
                                         p 
@@ -598,13 +603,14 @@ html(lang="en" dir="ltr")
                             .common-slider
                                 div 
                                     .news-item.sm 
-                                        img.sm-news(src="assets/images/news1.png", alt="news")
+                                        a(href="news-listing.html")
+                                            img.sm-news(src="assets/images/news1.png", alt="news")
                                         .news-shared-by
                                             .nu-label 
                                                 |NU
-                                            a(href="#").share-news     
+                                            button.share-news     
                                                 img(src="assets/images/share-icon.svg", alt="share")
-                                        .news-detail 
+                                        a(href="news-listing.html").news-detail 
                                             h5 
                                                 |Qatar’s financial wealth forecast to surge to $388bn by 2027
                                             p 
@@ -615,13 +621,14 @@ html(lang="en" dir="ltr")
                                                     | 07 Oct 2024,
                                 div 
                                     .news-item.sm 
-                                        img.sm-news(src="assets/images/news2.png", alt="news")
+                                        a(href="news-listing.html")
+                                            img.sm-news(src="assets/images/news2.png", alt="news")
                                         .news-shared-by
                                             .qfba-label 
                                                 |QFBA
-                                            a(href="#").share-news     
+                                            button.share-news     
                                                 img(src="assets/images/share-icon.svg", alt="share")
-                                        .news-detail 
+                                        a(href="news-listing.html").news-detail 
                                             h5 
                                                 |Qatar’s financial wealth forecast to surge to $388bn by 2027
                                             p 
@@ -632,13 +639,14 @@ html(lang="en" dir="ltr")
                                                     | 07 Oct 2024,
                                 div 
                                     .news-item.sm 
-                                        img.large-news(src="assets/images/latest-news-hero.png", alt="news")
+                                        a(href="news-listing.html")
+                                            img.large-news(src="assets/images/latest-news-hero.png", alt="news")
                                         .news-shared-by
                                             .nu-label 
                                                 |NU
-                                            a(href="#" data-bs-toggle='modal' data-bs-target='#share').share-news     
+                                            button(data-bs-toggle='modal' data-bs-target='#share').share-news     
                                                 img(src="assets/images/share-icon.svg", alt="share")
-                                        .news-detail 
+                                        a(href="news-listing.html").news-detail 
                                             h5 
                                                 |Qatar’s financial wealth forecast to surge to $388bn by 2027
                                             p 

@@ -1934,7 +1934,6 @@
                 }
             }
         }
-
         .large {
             max-width: 724px !important;
             max-height: 620px;
@@ -2017,15 +2016,21 @@
             }
 
             .news-shared-by {
-                padding: 24px 16px 24px;
-                position: absolute;
-                width: 100%;
-                top: 0;
-                display: flex;
-                justify-content: space-between;
-                align-items: center;
-
+                // padding: 24px 16px 24px;
+                // width: 100%;
+                // top: 0;
+                // display: flex;
+                // justify-content: space-between;
+                // align-items: center;
+                .nu-label, .qfba-label, .news-event-label{
+                    position: absolute;
+                    top: 24px;
+                    inset-inline-start: 24px;
+                }
                 .share-news {
+                    position: absolute;
+                    inset-inline-end: 24px;
+                    top: 24px;
                     width: 54px;
                     height: 37px;
                     display: flex;
@@ -2033,6 +2038,8 @@
                     align-items: center;
                     border-radius: 22px;
                     background: #FFFEFEA8;
+                    z-index: 5;
+                    border: none;
                 }
             }
 

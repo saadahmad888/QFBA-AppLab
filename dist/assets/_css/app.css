@@ -14394,16 +14394,15 @@ header .header-content .nav-toggler i {
 .latest-news .news-items .news-item img {
   border-radius: 24px;
 }
-.latest-news .news-items .news-item .news-shared-by {
-  padding: 24px 16px 24px;
+.latest-news .news-items .news-item .news-shared-by .nu-label, .latest-news .news-items .news-item .news-shared-by .qfba-label, .latest-news .news-items .news-item .news-shared-by .news-event-label {
   position: absolute;
-  width: 100%;
-  top: 0;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+  top: 24px;
+  inset-inline-start: 24px;
 }
 .latest-news .news-items .news-item .news-shared-by .share-news {
+  position: absolute;
+  inset-inline-end: 24px;
+  top: 24px;
   width: 54px;
   height: 37px;
   display: flex;
@@ -14411,6 +14410,8 @@ header .header-content .nav-toggler i {
   align-items: center;
   border-radius: 22px;
   background: rgba(255, 254, 254, 0.6588235294);
+  z-index: 5;
+  border: none;
 }
 .latest-news .news-items .news-item .news-detail {
   position: absolute;

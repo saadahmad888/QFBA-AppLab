@@ -84,9 +84,22 @@
             display:flex;
             flex-direction: column;
             align-items: center;
-            img{
-                width: 100%;
+            .img-calendar-hero{
+                border-radius: 12px;
+                max-height: 356px;
+                overflow: hidden;
                 max-width: 708px;
+                img{
+                    width: 100%;
+                    min-width: 708px;
+                    min-height: 356px;
+                    transition: transform 500ms ease;
+                    transform: translateZ(0);
+    
+                    @include media-breakpoint-down(md){
+                        min-height: 100%;
+                    }
+                }
             }
             .apply-btn{
                 margin-top: -66px;

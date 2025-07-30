@@ -447,6 +447,9 @@ ul{
                     }
                     .date{
                         margin-bottom: 14px !important;
+                        @include media-breakpoint-down(sm){
+                            margin-bottom: 8px !important;
+                        }
                         h6{
                             font-size: 17px;
                             @include media-breakpoint-down(lg){
@@ -772,7 +775,7 @@ ul{
     inset-inline-start: -160px !important;
     @include media-breakpoint-down(md){
         width: 200px !important;
-        inset-inline-start: -20px !important;
+        inset-inline-start: -30px !important;
     }
     top: 25px;
     border: none;
@@ -899,6 +902,9 @@ ul{
         padding: 0;
         position: absolute;
         z-index: 1050; 
+        top: 50% !important;
+        inset-inline-start: 50% !important;
+        transform: translate(-50%, -50%) !important;
     }
 }
 // .calendar-overlay {

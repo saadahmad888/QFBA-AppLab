@@ -15,7 +15,7 @@
             background-color: $black;
             color: $offWhite;
             @include media-breakpoint-down(md){
-                padding: 32px 0;
+                padding: 32px 0 0 0;
             }
             h2{
                 position: unset;
@@ -96,7 +96,7 @@
                 height: fit-content;
                 @include media-breakpoint-down(sm){
                     width: 80%;
-                    margin: 20px auto 30px;
+                    margin: 0;
                 }
                 img{
                     width: 100%;
@@ -162,6 +162,9 @@
         @include media-breakpoint-down(lg){
             top: 88px;
         }
+        @include media-breakpoint-down(md){
+            margin-bottom: 32px !important;
+        }
         .bof-bar-wrapper{
             display: flex;
             justify-content: space-between;
@@ -172,23 +175,23 @@
             .bof-bar-leftside{
                 display: flex;
                 column-gap: 65px;
-                // @include media-breakpoint-down(md){
-                //     flex-direction: column;
-                // }
+                @include media-breakpoint-down(md){
+                    margin-bottom: 15px;
+                }
                 .bof-text-icon{
                     display: flex;
                     column-gap: 10px;
                     align-items: center;
-                    @include media-breakpoint-down(md){
-                        align-items: normal;
-                    }
+                    // @include media-breakpoint-down(md){
+                    //     align-items: normal;
+                    // }
                      .icon-text{
                         display: flex;
                         column-gap: 10px;
                         align-items: flex-end;
                         border-inline-end: 1px solid #491e0a;
                         @include media-breakpoint-down(md){
-                            margin-bottom: 15px;
+                            // margin-bottom: 15px;
                             align-items: center;
                             border-inline-end: none;
                             column-gap: 60px;
@@ -271,6 +274,14 @@
                         }
                     }                    
                 }               
+            }
+            .secondary-btn{
+                img{
+                    margin-inline-start: 16px;
+                    html[dir="rtl"] & {
+                        rotate: 180deg;
+                    }
+                }
             }
         }
     }
@@ -513,6 +524,11 @@
                     .arf-req-item{
                         width: 33%;
                         text-align: center;
+                        img{
+                            width: 40px;
+                            height: 41px;
+                            object-fit: cover;
+                        }
                         h5{
                             font-size: 18px;
                             font-weight: 500;
@@ -556,6 +572,7 @@
                             font-size: 23px;
                             float: right;
                             font-weight: 600;
+                            font-family: "Paralucent-medium";
                             @include media-breakpoint-down(sm){
                                 font-size: 18px;
                             }
@@ -933,6 +950,9 @@
                         height: 16px;
                         transform: rotate(180deg);
                         margin-inline-end: 22px;
+                        html[dir="rtl"] & {
+                            rotate: 180deg;
+                        }
                     }
                 }
             
@@ -960,6 +980,9 @@
                         width: 20px;
                         height: 16px;
                         margin-inline-start: 22px;
+                        html[dir="rtl"] & {
+                            rotate: 180deg;
+                        }
                     }
                 }
             }

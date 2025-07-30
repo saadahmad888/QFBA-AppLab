@@ -119,6 +119,13 @@
         }
         .tab-content{
             padding: 0;
+            .card{
+                .card-content{
+                    @include media-breakpoint-down(md){
+                        background-color: $white;
+                    }
+                }
+            }
         }
     }
     .programs-details{
@@ -127,9 +134,12 @@
         position: relative;
         z-index: 333;
         .programs-heading{
-            // @include media-breakpoint-down(md){
-            //     text-align: center;
-            // }
+            @include media-breakpoint-down(md){
+                padding-top: 100px;
+            }
+            @include media-breakpoint-down(sm){
+                padding-top: 70px;
+            }
             padding-top: 110px;
             &.ms{
                 padding-top: 64px;
@@ -142,7 +152,7 @@
                 top: -2%;
                 inset-inline-start: 40%;
             }
-            @include media-breakpoint-down(md){
+            @include media-breakpoint-down(lg){
                 width: 150px;
                 height: 150px;
             }
@@ -196,7 +206,7 @@
         height: 176px;
         background-color: $white;
         border-radius: 100px;
-        @include media-breakpoint-down(md){
+        @include media-breakpoint-down(lg){
             width: 128px;
             height: 128px;
             padding: 13.662px;
@@ -204,10 +214,19 @@
         .inner-circle{
             width: 176px;
             height: 176px;
-            @include media-breakpoint-down(md){
+            @include media-breakpoint-down(lg){
                 width: 128px;
                 height: 128px;
             }
+            @include media-breakpoint-down(sm){
+                width: 100x;
+                height: 100px;
+            }
+        }
+        @include media-breakpoint-down(sm){
+            width: 100px;
+            height: 100px;
+            padding: 10px;
         }
         .orange-circle{
             width: 124px;
@@ -222,10 +241,17 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            @include media-breakpoint-down(md){
-                width: 84.59px;
-                height: 84.59px;
+            @include media-breakpoint-down(lg){
+                width: 87px;
+                height: 87px;
                 padding: 14.8px;
+                font-size: 12px;
+                font-weight: 500;
+            }
+            @include media-breakpoint-down(sm){
+                width: 67px;
+                height: 67px;
+                padding: 12px;
                 font-size: 12px;
                 font-weight: 500;
             }

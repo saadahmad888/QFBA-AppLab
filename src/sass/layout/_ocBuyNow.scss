@@ -6,6 +6,9 @@
     background-position: right top;
     .bread-crumb{
         padding: 24px 0 32px 0;
+        @include media-breakpoint-down(lg){
+            padding: 100px 0 20px 0;
+        }
     }
 }
 .oc-buy-now{
@@ -39,6 +42,11 @@
                     label{
                         margin-bottom: 6px;
                         font-size: 16px;
+                        &.custom-checkbox{
+                            @include media-breakpoint-down(md){
+                                margin-inline-end: 8px;
+                            }
+                        }
                     }
                     &.pay-by-card{
                         span{
@@ -47,15 +55,18 @@
                             font-weight: 500;
                         }
                     }
+                    @include media-breakpoint-down(md){
+                        min-height: 80px;
+                    }
                 }
                 .secondary-outline-btn{
-                    width: 168px;
+                    width: 202px;
                     height: 56px;
                     font-weight: 600;
                 }
                 .secondary-btn{
-                    width: 202px;
-                    height: 56px;
+                    width: 202px !important;
+                    height: 56px !important;
                     font-weight: 600;
                     img{
                         margin-inline-start: 16px;
@@ -86,7 +97,7 @@
                             flex-wrap: wrap;
                         }
                         @include media-breakpoint-down(sm){
-                            margin: 16px 12px;
+                            margin: 0;
                         }
                         .date-time{
                             padding: 25.2px 32px;
@@ -170,6 +181,7 @@
                             font-size: 18px;
                             margin-bottom: 4px;
                             font-weight: 500;
+                            font-family: "Paralucent-medium";
                             color: $dark;
                             @include media-breakpoint-down(lg){
                                 font-size: 16px;

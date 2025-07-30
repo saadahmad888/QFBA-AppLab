@@ -158,19 +158,19 @@
                         color: $orange;
                     }
                     @include media-breakpoint-down(xl) {
-                        font-size: 32px;
+                        font-size: 31px;
                     }
                 
                     @include media-breakpoint-down(lg) {
-                        font-size: 28px;
+                        font-size: 27px;
                     }
                 
                     @include media-breakpoint-down(md) {
-                        font-size: 24px;
+                        font-size: 23px;
                     }
                 
                     @include media-breakpoint-down(sm) {
-                        font-size: 20px;
+                        font-size: 19px;
                     }
                 }
             }
@@ -609,7 +609,7 @@
                 }
                 @include media-breakpoint-down(xl){
                     justify-content: center;
-                    display: flex;
+                    // display: flex;
                     flex-wrap: wrap;
                 }
             }
@@ -633,8 +633,8 @@
                     // flex: 1 1 calc(50% - 16px);
                 }
                 @media (max-width: 400px) {
-                    max-width: calc(100%);
-                    flex: 1 1 100%;
+                    // max-width: calc(100% / 2);
+                    // flex: 1 1 calc(50% - 16px);
                     // min-width: 100%;
                 }
                 .member-img{
@@ -741,15 +741,25 @@
             z-index: 2;
         }
         padding: 64px 0 86px;
+        @include media-breakpoint-down(lg){
+            padding: 32px 0 43px;
+        }
         .committe-wrapper{
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
             column-gap: 20px;
             row-gap: 32px;
+            @include media-breakpoint-down(sm){
+                column-gap: 20px;
+                row-gap: 20px;
+            }
             .committe-member{
                 min-height: 270px;
                 z-index: 10;
+                @include media-breakpoint-down(sm){
+                    min-height: min-content;
+                }
                 .member-img{
                     overflow: hidden;
                     max-height: 250px;
@@ -770,6 +780,9 @@
                             min-width: 100%;
                             object-fit: cover;
                         }
+                        @include media-breakpoint-down(sm){
+                            min-height: min-content;
+                        }
                     }
                     &:hover{
                         img{
@@ -786,15 +799,15 @@
                 @include media-breakpoint-down(lg){
                     display: flex;
                     flex-direction: column;
-                    justify-content: center;
-                    align-items: center;
+                    // justify-content: center;
+                    // align-items: center;
                     max-width: calc(100% / 2 - 16px);
                     flex: 1 1 calc(50% - 16px);
                 }
-                @media (max-width: 400px) {
-                    max-width: calc(100%);
-                    flex: 1 1 100%;
-                }
+                // @media (max-width: 400px) {
+                //     max-width: calc(100%);
+                //     flex: 1 1 100%;
+                // }
                 h5{
                     font-size: 18px;
                     font-weight: 500;
@@ -849,6 +862,14 @@
                 font-weight: 500;
                 img{
                     margin-inline-start: 16px;
+                }
+                @include media-breakpoint-down(lg){
+                    font-size: 16px;
+                    height: 42px;
+                    width: 180px;
+                    img{
+                        margin-inline-start: 12px;
+                    }
                 }
             }
         }

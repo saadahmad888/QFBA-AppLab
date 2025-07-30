@@ -957,8 +957,8 @@
     padding-top: 20px;
 }
 .custom-programs {
-    
-    background-image: url("../../assets/images/custom-program.png");
+    // clip-path: path("M 100 0 Q 0 0 0 100 L 0 584 L 950 584 L 950 0 Z");
+    background-image: url("../../assets/images/university-banner.png");
     background-size: 49.68% 100%;
     background-repeat: no-repeat;
     background-position: right center;
@@ -1062,6 +1062,9 @@
             // padding: 15px 23px;
             // border: 1px solid $secondary;
             flex-shrink: 0;
+            img{
+                border-radius: 12px;
+            }
         }
 
         img {
@@ -1291,6 +1294,10 @@
                     height: auto;
                     margin-top: 37px;
                     padding-bottom: 40px;
+                }
+                @include media-breakpoint-down(sm) {
+                    margin-top: 20px;
+                    padding-bottom: 20px;
                 }
             }
 
@@ -1526,7 +1533,7 @@
                     }
                 }
                 @include media-breakpoint-down(sm){
-                    top:204px;
+                    top:185px;
                 }
             }
 
@@ -1623,6 +1630,18 @@
     @include media-breakpoint-down(sm){
         .container{
             padding:0;
+        }
+    }
+
+    .uni-logo{
+        img{
+            width: 373px;
+            height: 81px;
+            object-fit: cover;
+            @include media-breakpoint-down(md){
+                width: 90%;
+                height: 60px;
+            }
         }
     }
 
@@ -1817,7 +1836,7 @@
                 background-color: white;
                 border-radius: 24px;
                 width: 100%;
-
+                max-height: 94px;
             }
 
             @media (max-width: 840px) {
@@ -1996,7 +2015,7 @@
                 }
                 @include media-breakpoint-down(sm){
                     max-width: 340px;
-                    max-height: 2850px;
+                    max-height: 280px;
                 }   
             }
             .sm-news{
@@ -2008,7 +2027,7 @@
                 }
                 @include media-breakpoint-down(sm){
                     min-width: 340px;
-                    min-height: 2850px;
+                    min-height: 280px;
                 }
             }
             img {
@@ -2141,6 +2160,9 @@
 
     @include media-breakpoint-down(md) {
         font-size: 14px;
+    }
+    @include media-breakpoint-down(sm) {
+        margin-inline-end: 7px;
     }
 }
 
@@ -2372,6 +2394,7 @@
 
     @include media-breakpoint-down(md){
         margin:0;
+        margin-bottom: 32px;
     }
 
     h3 {

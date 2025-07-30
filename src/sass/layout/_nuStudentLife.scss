@@ -196,10 +196,21 @@
                 @include media-breakpoint-down(lg){
                     margin-bottom: 15px;
                 }
-                img{
-                    width: 100%;
+                .facilities-img{
+                    max-width: 310px;
+                    max-height: 288px;
+                    border-radius: 8px;
+                    overflow: hidden;
+                    img{
+                        min-width: 310px;
+                        min-height: 288px;
+                    }
                     margin-bottom: 20px;
                 }
+                // img{
+                //     width: 100%;
+                //     margin-bottom: 20px;
+                // }
                 h4{
                     color: #fff;
                     font-size: 24px;
@@ -365,6 +376,28 @@
       }
 
       .io-rows{
+        .io-row-img{
+            border-radius: 16px;
+            overflow: hidden;
+            // max-width: 572px;
+            // max-height: 390px;
+            @include media-breakpoint-down(md){
+                margin-bottom: 10px;
+            }
+            img{
+                // min-width: 572px;
+                // min-height: 390px;
+                // object-fit: cover;
+                border-radius: 16px;
+                width: 572px;
+                height: 390px;
+                object-fit: fill;
+                @include media-breakpoint-down(md){
+                    width: 100%;
+                    height: 290px;
+                }
+            }
+        }
         .col-md-7{
             // border: 1px solid rgba(239, 242, 255, 0.5019607843);
             border: 1px solid #00000012;
@@ -431,6 +464,9 @@
                     img{
                         filter: invert(1);
                         margin-inline-start: 15px;
+                        html[dir="rtl"] & {
+                            rotate: 180deg;
+                        }
                     }
                 }
                 @include media-breakpoint-down(lg){
@@ -679,11 +715,19 @@
 
       .stay-connected-form{
         padding: 70px 0 0;
+        @include media-breakpoint-down(lg){
+            padding: 32px 0 0;
+        }
         .cp-form{
             background-color: #fff;
             border: 1px solid #BBBEC480;
+            border-radius: 12px;
             h6{
+                font-size: 22px;
                 margin-bottom: 5px;
+                @include media-breakpoint-down(xl){
+                    font-size: 20px;
+                }
             }
             .p{
                 color: #76787C;
@@ -694,6 +738,12 @@
                 font-weight: 500;
                 img{
                     margin-inline-start: 10px;
+                }
+                @include media-breakpoint-down(sm){
+                    width: 65%;
+                }
+                @media (max-width: 400px){
+                    width: 100%;
                 }
             }
         }
@@ -753,6 +803,19 @@
                         opacity: 1;
                         height: auto;
                     }
+                    max-height: 777px;
+                    border-radius: 16px;
+                    overflow: hidden;
+                    img{
+                        min-height: 777px;
+                        width: 100%;
+                        transition: transform 500ms ease;
+                        transform: translateZ(0);
+
+                        @include media-breakpoint-down(md){
+                            min-height: 100%;
+                        }
+                    }
                 }
             
                 &.sm {
@@ -762,6 +825,19 @@
                     &.hide {
                         opacity: 0;
                         height: 0;
+                    }
+                    max-height: 320px;
+                    border-radius: 16px;
+                    overflow: hidden;
+                    img{
+                        min-height: 320px;
+                        width: 100%;
+                        transition: transform 500ms ease;
+                        transform: translateZ(0);
+
+                        @include media-breakpoint-down(md){
+                            min-height: 100%;
+                        }
                     }
                 }
             }
@@ -895,6 +971,17 @@
                 }
                 .image-hover-wrapper {
                     overflow: hidden;
+                    img{
+                        border: 24px solid #000;
+                        border-radius: 8px;
+                        width: 100%;
+                        max-width: 556px;
+                        height: 310px;
+                        object-fit: cover;
+                        @include media-breakpoint-down(sm){
+                            height: auto;
+                        }
+                    }
                     .hover-img {
                         opacity: 0;
                         transition: opacity 0.4s ease-in-out;
@@ -994,8 +1081,16 @@
                     flex: 0 0 100%; // 1 card per view
                     scroll-snap-align: start;
                 }
+                max-height: 517px;
                 img.events{
+                    min-height: 517px;
                     width: 100%;
+                    transition: transform 500ms ease;
+                    transform: translateZ(0);
+
+                    @include media-breakpoint-down(md){
+                        min-height: 100%;
+                    }
                 }
                 .events-time{
                     position: absolute;

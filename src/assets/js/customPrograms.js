@@ -52,7 +52,7 @@ $(document).ready(function () {
                 },
             },
             {
-                breakpoint: 400,
+                breakpoint: 430,
                 settings: {
                     slidesToShow: 1,
                     slidesToScroll: 1,

@@ -63,14 +63,27 @@
         .inquire-card__img{
             width: 100%;
             max-width: 317.01px;
+            max-height: 312px;
             @include media-breakpoint-down(sm){
                 max-width: 217px;
+                max-height: 212px;
             }
             background-color: $white;
-            border-radius: 250.74px;
+            border-radius: 50%;
             display: flex;
             justify-content: center;
             align-items: center;
+            overflow: hidden;
+            img{
+                min-width: 297px;
+                min-height: 312px;
+                border-radius: 50%;
+                padding: 15px;
+                @include media-breakpoint-down(sm){
+                    min-width: 217px;
+                    min-height: 212px;
+                }
+            }
         }
     }
     .inquire-btn{

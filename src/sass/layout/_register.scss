@@ -21,7 +21,7 @@
         }
 
         .heading-wrapper {
-            padding: 64px 0 0 0;
+            padding: 55px 0 0 0;
 
             @include media-breakpoint-down(lg) {
                 padding: 132px 0 0 0;
@@ -38,6 +38,7 @@
             .register-heading {
                 h2 {
                     font-weight: 500 !important;
+                    font-family: "Paralucent-medium";
                 }
             }
 
@@ -81,20 +82,20 @@
             .p {
                 opacity: 90%;
                 color: $gray;
-                margin-bottom: 64px;
-
+                margin-bottom: 46px;
+                letter-spacing: -0.5px;
                 @include media-breakpoint-down(lg) {
-                    margin-bottom: 32px;
+                    margin-bottom: 23px;
                 }
             }
         }
 
         #step2 {
             .resent-otp {
-                margin-bottom: 64px;
+                margin-bottom: 46px;
 
                 @include media-breakpoint-down(lg) {
-                    margin-bottom: 32px;
+                    margin-bottom: 23px;
                 }
             }
         }
@@ -103,10 +104,10 @@
             .p {
                 font-weight: 500;
                 color: $gray;
-                margin-bottom: 64px;
+                margin-bottom: 46px;
 
                 @include media-breakpoint-down(lg) {
-                    margin-bottom: 32px;
+                    margin-bottom: 23px;
                 }
             }
 
@@ -117,10 +118,16 @@
 
         .form-container {
             background-color: #FBFBFB;
-            padding: 32px;
-            margin-top: -142px;
+            padding: 27px;
+            margin-top: -157px;
             margin-bottom: 194px;
-
+            .policy-check{
+                margin-top: 0;
+                margin-bottom: 54px;
+                @include media-breakpoint-down(md) {
+                    margin-bottom: 27px;
+                }
+            }
             @include media-breakpoint-down(lg) {
                 margin-top: -80px;
                 margin-bottom: 64px;
@@ -140,7 +147,7 @@
                 align-items: center;
                 gap: 32px;
                 position: relative;
-                min-height: 130px;
+                min-height: 120px;
 
                 .salutation {
                     width: 110px;
@@ -165,7 +172,7 @@
 
             .input-wrapper {
                 // margin-bottom: 32px;
-                min-height: 130px;
+                min-height: 120px;
 
                 @include media-breakpoint-down(xl) {
                     min-height: 110px;
@@ -221,7 +228,7 @@
                 .error {
                     position: absolute;
                     font-size: 12px;
-                    margin-top: 12px;
+                    margin-top: 8px;
                     font-weight: 500;
                     color: #F44336;
                 }
@@ -293,7 +300,7 @@
                 font-size: 12px;
                 font-weight: 500;
                 color: $gray;
-
+                margin-bottom: 24px;
                 @include media-breakpoint-down(sm) {
                     flex-wrap: wrap;
                 }

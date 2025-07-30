@@ -126,7 +126,7 @@
     background-repeat: no-repeat;
     background-size: inherit;
     @include media-breakpoint-down(lg){
-        padding: 0 0 64px 0;
+        padding: 20px 0 64px 0;
     }
     .faqs-content{
         .faqs-heading{

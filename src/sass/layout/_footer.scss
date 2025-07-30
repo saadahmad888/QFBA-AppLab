@@ -80,6 +80,9 @@ footer{
             }
         }
         .quick-links{
+            @include media-breakpoint-down(sm){
+                margin-top: 1.5rem !important;
+            }
             ul{
 
                 li{
@@ -388,8 +391,14 @@ footer{
             font-size: 24px;
             font-weight: 300;
             margin-inline-end:9px;
+            @include media-breakpoint-down(lg){
+                font-size: 20px
+            }
         }
         font-size: 18px;
         font-weight: 300;
+        @include media-breakpoint-down(lg){
+            font-size: 16px;
+        }
     }
   }

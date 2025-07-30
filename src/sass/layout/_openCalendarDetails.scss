@@ -35,6 +35,12 @@
     @include media-breakpoint-down(lg){
         margin-bottom: 64px;
     }
+    @include media-breakpoint-down(md){
+        margin-bottom: 32px;
+    }
+    @include media-breakpoint-down(sm){
+        margin-bottom: 22px;
+    }
 }
 
 .left-content{
@@ -1038,7 +1044,7 @@
     margin-bottom: 64px;
     @include media-breakpoint-down(lg){
         margin-top: 32px;
-        margin-bottom: 32px;
+        margin-bottom: 0px;
     }
     .related-courses-heading{
         margin-bottom: 32px;
@@ -1104,11 +1110,11 @@
     }
     &.cp-cards{
         .card{
-            height: 479px;
+            height: 430px;
             .card-image{
-                max-height: 327px;
+                max-height: 240px;
                 img{
-                    min-height: 327px;
+                    min-height: 240px;
                 }
             }
             .card-content{

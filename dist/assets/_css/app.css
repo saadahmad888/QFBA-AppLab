@@ -12569,6 +12569,16 @@ header .header-content .nav-toggler i {
   overflow: hidden;
 }
 
+.outerLi.has-dropdown .dropdown-menu {
+  display: none;
+  position: absolute;
+}
+
+.outerLi.has-dropdown:hover .dropdown-menu,
+.outerLi.has-dropdown.open .dropdown-menu {
+  display: block;
+}
+
 .h2 {
   font-size: 36px;
   font-weight: 500 !important;
@@ -13370,7 +13380,7 @@ header .header-content .nav-toggler i {
 }
 
 .custom-programs {
-  background-image: url("../../assets/images/university-banner.png");
+  background-image: url("../../assets/images/custom-program.png");
   background-size: 49.68% 100%;
   background-repeat: no-repeat;
   background-position: right center;

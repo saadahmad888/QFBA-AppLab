@@ -690,3 +690,14 @@ header {
 	z-index: 999;
 	overflow: hidden;
   }
+
+.outerLi.has-dropdown .dropdown-menu {
+  display: none;
+  position: absolute;
+  // add your dropdown styles
+}
+
+.outerLi.has-dropdown:hover .dropdown-menu,
+.outerLi.has-dropdown.open .dropdown-menu {
+  display: block;
+}

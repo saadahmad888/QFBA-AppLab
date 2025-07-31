@@ -49,22 +49,34 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-const dropdownButton = document.getElementById('dropdownLink');
-const dropdownMenu = dropdownButton.nextElementSibling;
+document.querySelectorAll('.outerLi.has-dropdown').forEach((item) => {
+  const link = item.querySelector('a');
 
-// Toggle on button click
-dropdownButton.addEventListener('click', function (e) {
-  e.preventDefault();
-  dropdownMenu.style.display = dropdownMenu.style.display === 'block' ? 'none' : 'block';
+  link.addEventListener('click', function (e) {
+    e.preventDefault();
+
+    // Close other dropdowns
+    document.querySelectorAll('.outerLi.has-dropdown').forEach((otherItem) => {
+      if (otherItem !== item) {
+        otherItem.classList.remove('open');
+      }
+    });
+
+    // Toggle this dropdown
+    item.classList.toggle('open');
+  });
 });
 
-// Close on outside click
+// Close dropdown on outside click
 document.addEventListener('click', function (e) {
-  // If click is NOT inside button or dropdown
-  if (!dropdownButton.contains(e.target) && !dropdownMenu.contains(e.target)) {
-    dropdownMenu.style.display = 'none';
-  }
+  document.querySelectorAll('.outerLi.has-dropdown').forEach((item) => {
+    if (!item.contains(e.target)) {
+      item.classList.remove('open');
+    }
+  });
 });
+
+
 
 
   // $(".nav-toggler").on("click", function(){

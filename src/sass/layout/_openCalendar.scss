@@ -783,7 +783,10 @@ ul{
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
 }
 [dir="rtl"] .language-wrapper .select2-dropdown{
-    inset-inline-start: -15px !important;
+    inset-inline-start: -160px !important;
+    @include media-breakpoint-down(lg){
+        inset-inline-start: 190px !important;
+    }
 }
 .certificate-wrapper .select2-dropdown, .knowledge-wrapper .select2-dropdown{
     width: 300px !important;
@@ -798,7 +801,11 @@ ul{
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
 }
 [dir="rtl"] .certificate-wrapper .select2-dropdown, .knowledge-wrapper .select2-dropdown{
-    inset-inline-start: 5px;
+    inset-inline-end: -85px;
+    inset-inline-start: unset !important;
+    @include media-breakpoint-down(lg){
+        inset-inline-end: 0;
+    }
 }
 
 .select2-container--default .select2-results__option {

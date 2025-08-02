@@ -363,4 +363,14 @@
             }
         }
     }
+
+    //for terms and condition page
+    &.terms-and-conditions{
+        ul, ol{
+            list-style: revert !important;
+            li{
+                list-style: revert;
+            }
+        }
+    }
 }

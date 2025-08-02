@@ -97,6 +97,7 @@
                     transform: translateZ(0);
     
                     @include media-breakpoint-down(md){
+                        min-width: auto;
                         min-height: 100%;
                     }
                 }

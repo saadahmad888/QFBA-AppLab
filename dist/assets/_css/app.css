@@ -15876,7 +15876,12 @@ ul {
 }
 
 [dir=rtl] .language-wrapper .select2-dropdown {
-  inset-inline-start: -15px !important;
+  inset-inline-start: -160px !important;
+}
+@media (max-width: 991.98px) {
+  [dir=rtl] .language-wrapper .select2-dropdown {
+    inset-inline-start: 190px !important;
+  }
 }
 
 .certificate-wrapper .select2-dropdown, .knowledge-wrapper .select2-dropdown {
@@ -15895,7 +15900,13 @@ ul {
 }
 
 [dir=rtl] .certificate-wrapper .select2-dropdown, .knowledge-wrapper .select2-dropdown {
-  inset-inline-start: 5px;
+  inset-inline-end: -85px;
+  inset-inline-start: unset !important;
+}
+@media (max-width: 991.98px) {
+  [dir=rtl] .certificate-wrapper .select2-dropdown, .knowledge-wrapper .select2-dropdown {
+    inset-inline-end: 0;
+  }
 }
 
 .select2-container--default .select2-results__option {
@@ -22014,6 +22025,12 @@ table tbody td.not-available::after {
   line-height: 26px;
   font-weight: 300;
   color: #091126;
+}
+.contact.terms-and-conditions ul, .contact.terms-and-conditions ol {
+  list-style: revert !important;
+}
+.contact.terms-and-conditions ul li, .contact.terms-and-conditions ol li {
+  list-style: revert;
 }
 
 .buy-now {
@@ -28223,6 +28240,7 @@ html[dir=rtl] .academic-details .student-testimonial-academic .student-testimoni
 }
 @media (max-width: 767.98px) {
   .nu-calendar-hero-section .hero-content-wrapper .hero-graphic-content .img-calendar-hero img {
+    min-width: auto;
     min-height: 100%;
   }
 }

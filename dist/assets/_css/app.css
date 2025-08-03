@@ -28399,6 +28399,14 @@ html[dir=rtl] .academic-details .student-testimonial-academic .student-testimoni
   border-radius: 50%;
   background-color: rgba(35, 64, 142, 0.0509803922);
 }
+.nu-calendar .nu-academic-calendar .h4 {
+  padding: 10px 0 0 25px;
+  margin: 0;
+  font-size: 18px;
+  color: #F26522;
+  font-weight: 500;
+  font-family: "Paralucent-medium";
+}
 
 .nu-admission-summary-accordion {
   margin-top: 50px;

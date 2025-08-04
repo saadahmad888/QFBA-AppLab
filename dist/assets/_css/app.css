@@ -25422,6 +25422,10 @@ table tbody td.not-available::after {
   inset-inline-start: 50%;
   transform: translate(-50%, -50%);
 }
+html[dir=rtl] .nu-about .about-us .about-details .apply-btn {
+  inset-inline-end: 50%;
+  inset-inline-start: unset;
+}
 .nu-about .about-us .ceo-msg {
   padding: 0 0 194px 0;
 }

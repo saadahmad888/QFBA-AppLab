@@ -25583,6 +25583,9 @@ html[dir=rtl] .nu-about .about-us .about-details .apply-btn {
   font-size: 12px;
   font-weight: 500;
   text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 .nu-apply-now.white-btn {
   width: 176px;

@@ -24905,6 +24905,10 @@ table tbody td.not-available::after {
     width: 75px;
     height: 75px;
   }
+  html[dir=rtl] .international-students .about-details .apply-btn {
+    inset-inline-start: unset !important;
+    inset-inline-end: 54% !important;
+  }
 }
 
 .why-qatar {
@@ -24914,7 +24918,7 @@ table tbody td.not-available::after {
 }
 @media (max-width: 991.98px) {
   .why-qatar {
-    margin-top: 0px;
+    margin-top: 18px;
     padding: 30px 0;
   }
 }

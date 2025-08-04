@@ -51,6 +51,10 @@
                 bottom: -12%;
                 width: 75px;
                 height: 75px;
+                html[dir="rtl"] & {
+                    inset-inline-start: unset !important;
+                    inset-inline-end: 54% !important;
+                }
             }
         }
     }
@@ -63,7 +67,7 @@
     margin-top: 64px;
 
     @include media-breakpoint-down(lg){
-        margin-top: 0px;
+        margin-top: 18px;
         padding: 30px 0;
     }
     .why-qatar-content{

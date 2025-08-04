@@ -255,7 +255,8 @@
                 opacity: 0.8;
             }
             .dark-btn{
-                width: 180px;
+                width: auto;
+                min-width: 180px;
                 img{
                     margin-inline-end: 10px;
                 }

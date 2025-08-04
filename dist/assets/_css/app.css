@@ -15874,12 +15874,11 @@ ul {
     inset-inline-start: -30px !important;
   }
 }
-
-[dir=rtl] .language-wrapper .select2-dropdown {
+html[dir=rtl] .language-wrapper .select2-dropdown {
   inset-inline-start: -160px !important;
 }
 @media (max-width: 991.98px) {
-  [dir=rtl] .language-wrapper .select2-dropdown {
+  html[dir=rtl] .language-wrapper .select2-dropdown {
     inset-inline-start: 190px !important;
   }
 }
@@ -15898,13 +15897,12 @@ ul {
     inset-inline-start: -30px !important;
   }
 }
-
-[dir=rtl] .certificate-wrapper .select2-dropdown, .knowledge-wrapper .select2-dropdown {
+html[dir=rtl] .certificate-wrapper .select2-dropdown, html[dir=rtl] .knowledge-wrapper .select2-dropdown {
   inset-inline-end: -85px;
   inset-inline-start: unset !important;
 }
 @media (max-width: 991.98px) {
-  [dir=rtl] .certificate-wrapper .select2-dropdown, .knowledge-wrapper .select2-dropdown {
+  html[dir=rtl] .certificate-wrapper .select2-dropdown, html[dir=rtl] .knowledge-wrapper .select2-dropdown {
     inset-inline-end: 0;
   }
 }
@@ -25886,7 +25884,8 @@ table tbody td.not-available::after {
   opacity: 0.8;
 }
 .student-life .internship-opportunities .heading-btn .dark-btn {
-  width: 180px;
+  width: auto;
+  min-width: 180px;
 }
 .student-life .internship-opportunities .heading-btn .dark-btn img {
   margin-inline-end: 10px;

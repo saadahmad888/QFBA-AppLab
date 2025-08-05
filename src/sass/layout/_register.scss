@@ -225,14 +225,6 @@
                     padding-inline-start: 150px !important;
                 }
 
-                .error {
-                    position: absolute;
-                    font-size: 12px;
-                    margin-top: 8px;
-                    font-weight: 500;
-                    color: #F44336;
-                }
-
                 .iti__flag-container {
                     top: 8px;
                     inset-inline-start: 8px !important;
@@ -459,6 +451,13 @@
                 }
             }
         }
+        .error {
+                position: absolute;
+                font-size: 12px;
+                margin-top: 8px;
+                font-weight: 500;
+                color: #F44336;
+            }
     }
 
     //reset password styling

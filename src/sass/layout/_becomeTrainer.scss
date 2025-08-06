@@ -93,10 +93,14 @@
             }
             .form-step{
                 .input-wrapper{
+                    label{
+                        margin-bottom: 0;
+                        min-height: 42px;
+                    }
                     @include media-breakpoint-down(md){
                         width: 100%;
                     }
-                    input, select{
+                    input, select, textarea{
                         border: 1px solid #0911264D;
                     }
                     .iti__flag-container .iti__selected-flag{

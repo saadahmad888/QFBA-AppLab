@@ -175,3 +175,21 @@ document.addEventListener('DOMContentLoaded', () => {
     utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
   });
 });
+
+//search dropdown
+document.addEventListener("DOMContentLoaded", function () {
+    const searchInput = document.getElementById("searchInput");
+    const dropdown = document.getElementById("searchDropdown");
+
+    searchInput.addEventListener("focus", function () {
+        dropdown.classList.add("show");
+    });
+
+    document.addEventListener("click", function (e) {
+        if (!searchInput.contains(e.target) && !dropdown.contains(e.target)) {
+            dropdown.classList.remove("show");
+        }
+    });
+});
+
+

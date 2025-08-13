@@ -77,10 +77,18 @@
                     margin-bottom: 10px;
                 }
                 .event-details-content{
+                    .event-item{
+                        span{
+                            img{
+                                width: 20px;
+                                height: 20px;
+                            }
+                        }
+                    }
                     .content-data{
                         background-color: $secondary;
                         border-radius: 8px;
-                        padding: 59px 86px;
+                        padding: 59px;
                         @include media-breakpoint-down(lg){
                             padding: 29px 20px;
                         }

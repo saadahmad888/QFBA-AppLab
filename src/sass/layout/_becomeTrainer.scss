@@ -102,6 +102,9 @@
                     }
                     input, select, textarea{
                         border: 1px solid #0911264D;
+                        &.select2-search__field{
+                            border: none !important;
+                        }
                     }
                     .iti__flag-container .iti__selected-flag{
                         border-radius: 32px;

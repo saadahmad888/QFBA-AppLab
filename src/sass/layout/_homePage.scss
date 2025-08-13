@@ -953,21 +953,47 @@
     }
 }
 .custom-program-wrapper{
+    
     background:url("../../assets/images/featured-training-bg.png");
+    z-index: -2;
     padding-top: 20px;
+    position: relative;
+    overflow: hidden;
+    @media (max-width: 1440px){
+        height: 486px;
+    }
+    @include media-breakpoint-down(lg){
+        height: 450px;
+        object-fit: cover;
+    }
+    &::before{
+        content: "";
+        position: absolute;
+        top: 0;
+        inset-inline-end: 0;
+        background: url("../../assets/images/custom-program.png") no-repeat right center;
+        background-size: cover;
+        z-index: -1;
+        width: 50%;
+        height: 586px;
+        border-top-left-radius: 500px;
+        @include media-breakpoint-down(sm){
+            display: none;
+        }
+    }
 }
 .custom-programs {
-
-    background-image: url("../../assets/images/custom-program.png");
-    background-size: 49.68% 100%;
-    background-repeat: no-repeat;
-    background-position: right center;
-    max-width: 1920px;
-    height: 584px;
-    margin: 0 auto;
-    @media (max-width: 1440px) {
-        height: 520px;
-    }
+    
+    // background-image: url("../../assets/images/custom-program.png");
+    // background-size: 49.68% 100%;
+    // background-repeat: no-repeat;
+    // background-position: right center;
+    // max-width: 1920px;
+    // height: 584px;
+    // margin: 0 auto;
+    // @media (max-width: 1440px) {
+    //     height: 500px;
+    // }
     @include media-breakpoint-down(sm) {
         background-image: none;
     }
@@ -1011,13 +1037,17 @@
 
     }
 
-    padding: 127px 0 20px 0;
+    padding: 127px 0 5px 0;
      @media (max-width:1440px) {
         padding: 64px 0 20px 0;
     }
 
     @include media-breakpoint-down(xl){
-        padding: 0px 0 20px 0;
+        padding: 20px 0;
+    }
+
+    @include media-breakpoint-down(lg){
+        padding: 0 0 20px 0;
     }
   
 
@@ -1041,8 +1071,9 @@
     .clients-slider {
         position: relative;
         overflow: hidden;
-        margin: 81px 0 23px 0;
-        height: 100px;
+        // margin: 81px 0 23px 0;
+        height: 127px;
+        margin-top: 50px;
         @include media-breakpoint-down(sm){
             margin: 40px 0 10px 0;
         }
@@ -1102,13 +1133,30 @@
 //national-development section
 .national-development {
     // background-image: url("../../assets/images/bg-national.png");
-    background-image: url(../../assets/images/image.png);
-    background-size: inherit;
-    background-repeat: no-repeat;
-    background-position: left center;
+    // background-image: url(../../assets/images/image.png);
+    // background-size: inherit;
+    // background-repeat: no-repeat;
+    // background-position: left center;
     max-width: 1920px;
     margin: 0 auto;
     padding: 0 15px;
+    position: relative;
+
+    &::before{
+        content: "";
+        position: absolute;
+        top: 0;
+        inset-inline-start: 0;
+        background: url("../../assets/images/image.png") no-repeat right center;
+        background-size: cover;
+        z-index: -1;
+        width: 50%;
+        height: 586px;
+        border-bottom-right-radius: 500px;
+        @include media-breakpoint-down(sm){
+            display: none;
+        }
+    }
 
     @include media-breakpoint-down(lg) {
         background: none;

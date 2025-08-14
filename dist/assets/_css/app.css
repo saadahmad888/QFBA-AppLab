@@ -19637,6 +19637,17 @@ table tbody td.not-available::after {
   position: relative;
   flex: 1;
   transition: all 0.3s ease-in-out;
+  width: 100%;
+  max-width: 456px;
+}
+.service .service-details .service-content .service-item.sm {
+  width: 100%;
+  max-width: 274px;
+}
+@media (max-width: 767.98px) {
+  .service .service-details .service-content .service-item.sm {
+    max-width: none;
+  }
 }
 @media (max-width: 575.98px) {
   .service .service-details .service-content .service-item {

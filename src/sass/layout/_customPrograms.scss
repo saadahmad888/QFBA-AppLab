@@ -107,7 +107,15 @@
                 position: relative;
                 flex: 1;
                 transition: all 0.3s ease-in-out;
-
+                width: 100%;
+                max-width: 456px;
+                &.sm{
+                    width: 100%;
+                    max-width: 274px;
+                    @include media-breakpoint-down(md){
+                        max-width: none;
+                    }
+                }
                 @include media-breakpoint-down(sm) {
                     display: flex;
                     align-items: baseline;

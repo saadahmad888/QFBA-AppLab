@@ -7,15 +7,53 @@
         height: 60px;
     }
     .hero .slider-content .slider-for .slide .hero-btn {
-        height: auto;
-        width: auto;
+        height: 52px;
+        width: 254px;
         font-size: 16px;
         padding: 10px 20px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .hero .slider-content .slider-for .slide .hero-btn::after {
+        height: 52px;
+        width: 254px;
     }
     .hero .slider-content .slider-nav .nav-item {
         font-size: 18px;
         height: 84px;
         padding-block: 30px;
+    }
+
+    // blue primary button
+    .national-development .round-slide .circle-carousel-N .circle-heading a {
+        height: auto;
+        display: inline-block;
+        text-align: center;
+        background-color: #011B70;
+        border: none;
+        padding: 8px 20px;
+        border-radius: 32px;
+        color: #fff;
+        font-size: 16px;
+    }
+
+    // button with arrow
+    .university-programs .uni-content-wrapper .uni-progrmas-content .uni-programs-btn,
+    .university-programs .together-content .get-in-touch-btn {
+        padding: 8px 20px;
+        display: inline-flex;
+        font-size: 16px;
+        width: auto;
+        height: auto;
+    }
+
+    .custom-programs p {
+        font-size: 16px;
+        line-height: 26px;
+    }
+    .h2.fs--2 {
+        font-size: 35px;
     }
 }
 
@@ -26,7 +64,17 @@
 
 // 125% scale
 @media (min-width: 1400px) and (max-width: 1599px) {
-    // body {
-    //     display: none;
-    // }
+    .container {
+        max-width: 1220px;
+    }
+    .hero .slider-content .slider-for .slide h1, .hero .slider-content .slider-for .slide .h1 {
+        font-size: 44px;
+    }
+    .custom-programs .custom-programs-content p {
+        max-width: 567px;
+    }
+    .about-qfba p {
+        font-size: 16px;
+        line-height: 26px;
+    }
 }

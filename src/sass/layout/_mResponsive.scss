@@ -1,9 +1,16 @@
-@include media-breakpoint-between(xl,xxl) {
-    // body {
-    //     display: none;
-    // }
+// common for 125% and 150% scale
+@media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+    .container {
+        max-width: 1140px;
+    }
 }
-@media (min-width: 1400px) and (max-width: 1599px){
+
+// 150% scale
+@media (min-width: 1200px) and (max-width: 1399px) {
+}
+
+// 125% scale
+@media (min-width: 1400px) and (max-width: 1599px) {
     // body {
     //     display: none;
     // }

@@ -30871,4 +30871,15 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   font-size: 20px;
 }
 
+@media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+
 /*# sourceMappingURL=app.css.map */

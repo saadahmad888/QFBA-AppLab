@@ -3,10 +3,25 @@
     .container {
         max-width: 1140px;
     }
+    header .header-content .logo img {
+        height: 60px;
+    }
+    .hero .slider-content .slider-for .slide .hero-btn {
+        height: auto;
+        width: auto;
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+    .hero .slider-content .slider-nav .nav-item {
+        font-size: 18px;
+        height: 84px;
+        padding-block: 30px;
+    }
 }
 
 // 150% scale
 @media (min-width: 1200px) and (max-width: 1399px) {
+
 }
 
 // 125% scale

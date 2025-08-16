@@ -30908,19 +30908,35 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     font-size: 16px;
   }
   .university-programs .uni-content-wrapper .uni-progrmas-content .uni-programs-btn,
-  .university-programs .together-content .get-in-touch-btn {
+  .university-programs .together-content .get-in-touch-btn,
+  footer .footer-content .news-form .footer-secondary-btn {
     padding: 8px 20px;
     display: inline-flex;
     font-size: 16px;
     width: auto;
     height: auto;
   }
-  .custom-programs p {
+  .custom-programs p,
+  .sub-footer p {
     font-size: 16px;
     line-height: 26px;
   }
   .h2.fs--2 {
     font-size: 35px;
+  }
+  .footer-logo img {
+    height: 48px;
+  }
+  footer .footer-content .social-icons .icon-style {
+    width: 35px;
+    height: 35px;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1399px) {
+  footer .footer-content .quick-links ul li a,
+  .about-qfba p {
+    font-size: 14px;
+    line-height: 24px;
   }
 }
 @media (min-width: 1400px) and (max-width: 1599px) {

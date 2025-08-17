@@ -411,6 +411,9 @@
                         flex: 1 1 calc(50% - 16px);
                     }
                     &.mp{
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
                         max-width: 249.6px;
                         max-height: 115px;
                         overflow: hidden;
@@ -450,8 +453,11 @@
                             min-width: 100%;
                         }
                         img{
-                            min-width: 405.33px;
-                            min-height: 142px;
+                            min-width: auto;
+                            min-height: auto;
+                            width: 342px;
+                            height: auto;
+                            max-width: 100%;
 
                             @include media-breakpoint-down(sm){
                                 min-width: 100%;
@@ -511,7 +517,11 @@
                     justify-content: center;
                 }
                 .qcb-logo.np{
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
                     max-width: 405px;
+                    padding: 25px;
                 
                 }
             }

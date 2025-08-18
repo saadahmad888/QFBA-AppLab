@@ -31296,6 +31296,30 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     bottom: 14px;
   }
 }
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .latest-news .latest-news-content .latest-news-heading {
+    margin-bottom: 22px;
+  }
+  .latest-news {
+    overflow: hidden;
+  }
+  .latest-news .news-items .news-item.sm {
+    max-width: 320px;
+    max-height: 295px;
+  }
+  .latest-news .news-items .news-item .sm-news {
+    min-width: 320px;
+    min-height: 295px;
+  }
+  .latest-news .news-items .news-item.large {
+    max-width: 555px !important;
+    max-height: 600px;
+  }
+  .latest-news .news-items .news-item .large-news {
+    min-width: 555px;
+    min-height: 600px;
+  }
+}
 @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
   .container {
     max-width: 1140px;

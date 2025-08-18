@@ -257,7 +257,7 @@
     &.fs--black{
         color: $black;
     }
-    @include media-breakpoint-down(lg){
+    @include media-breakpoint-down(xxl){
         font-size: 16px;
     }
     @include media-breakpoint-down(md){

@@ -11,7 +11,7 @@
             }
             .nav-pills{
                 width: 100%;
-                max-width: 478px;
+                max-width: fit-content;
                 display: flex;
                 align-items: center;
                 gap: 8px;
@@ -20,31 +20,34 @@
                     max-width: 100%;
                 }
                 .all-news-btn{
-                    width: 100%;
-                    max-width: 164px;
+                    // width: 100%;
+                    // max-width: 164px;
+                    min-width: 164px;
 
                     @include media-breakpoint-down(sm){
                         max-width: 100%;
                     }
                     button{
-                        width: 100%;
-                        max-width: 164px;
-
+                        // width: 100%;
+                        // max-width: 164px;
+                        min-width: 164px;
                         @include media-breakpoint-down(sm){
                             max-width: 100%;
                         }
                     }
                 }
                 .upcoming-btn{
-                    width: 100%;
-                    max-width: 171px;
+                    // width: 100%;
+                    // max-width: 171px;
+                    min-width: 171px;
 
                     @include media-breakpoint-down(sm){
                         max-width: 100%;
                     }
                     button{
-                        width: 100%;
-                        max-width: 171px;
+                        // width: 100%;
+                        // max-width: 171px;
+                        min-width: 171px;
 
                         @include media-breakpoint-down(sm){
                             max-width: 100%;
@@ -52,15 +55,17 @@
                     }
                 }
                 .past-btn{
-                    width: 100%;
-                    max-width: 126px;
+                    // width: 100%;
+                    // max-width: 126px;
+                    min-width: 126px;
 
                     @include media-breakpoint-down(sm){
                         max-width: 100%;
                     }
                     button{
-                        width: 100%;
-                        max-width: 126px;
+                        // width: 100%;
+                        // max-width: 126px;
+                        min-width: 126px;
 
                         @include media-breakpoint-down(sm){
                             max-width: 100%;

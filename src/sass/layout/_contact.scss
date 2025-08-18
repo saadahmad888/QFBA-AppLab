@@ -88,6 +88,10 @@
                                     @include media-breakpoint-down(lg){
                                         font-size: 16px;
                                     }
+                                    html[dir="rtl"] & {
+                                        text-align: end;
+                                        direction: ltr;
+                                    }
                                 }
                             }
                             &.location{
@@ -290,8 +294,8 @@
                             border-radius: 32px;
                         }
                         .location-box{
-                            width: 317px;
-                            height: 141px;
+                            min-width: 317px;
+                            min-height: 141px;
                             padding: 24px 32px;
                             border-radius: 16px;
                             position: absolute;
@@ -311,13 +315,16 @@
                             }
                             .secondary-btn{
                                 margin-top: 16px;
-                                width: 253px;
+                                min-width: 253px;
                                 height: 51px;
                                 font-size: 16px;
                                 font-weight: 400;
                                 border-radius: 40px;
                                 i{
                                     margin-inline-start: 16px;
+                                    html[dir="rtl"] & {
+                                        rotate: 180deg;
+                                    }
                                 }
                             }
                         }

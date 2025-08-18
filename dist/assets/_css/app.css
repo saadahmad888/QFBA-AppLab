@@ -12305,6 +12305,10 @@ header .header-content .nav-toggler i {
   justify-content: center;
   align-items: center;
 }
+html[dir=rtl] .users .unregister-user .outer-circle {
+  inset-inline-end: 50%;
+  inset-inline-start: unset;
+}
 .users .unregister-user .outer-circle::before, .users .unregister-user .outer-circle::after {
   content: "";
   width: 15px;
@@ -13730,7 +13734,7 @@ header .header-content .nav-toggler i {
   height: 586px;
   border-bottom-right-radius: 500px;
 }
-@media (max-width: 575.98px) {
+@media (max-width: 991.98px) {
   .national-development::before {
     display: none;
   }
@@ -13935,7 +13939,8 @@ header .header-content .nav-toggler i {
   opacity: 0;
 }
 .national-development .round-slide .circle-carousel-N .slide-N .slide-content {
-  width: 446px;
+  width: 100%;
+  max-width: 446px;
   height: 271px;
   padding: 40px 44px;
   box-shadow: 0 0 32px rgba(0, 0, 0, 0.05);
@@ -14721,6 +14726,7 @@ header .header-content .nav-toggler i {
   position: absolute;
   inset-inline-start: 115px;
   inset-block-start: 48%;
+  z-index: -1;
 }
 
 .see-all a {
@@ -25682,6 +25688,15 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
     margin-top: 32px;
   }
 }
+.nu-about .slider-container .slide {
+  border-radius: 10px;
+  margin: 0 10px;
+  width: 345px !important;
+  height: 195px;
+}
+.nu-about .slider-container .slide img {
+  border-radius: 10px;
+}
 .nu-about .about-us {
   padding-top: 10px;
 }
@@ -26346,13 +26361,22 @@ html[dir=rtl] .nu-about .about-us .about-details .apply-btn {
   gap: 20px;
 }
 .student-life .educate-student .donate-to-qatar-bar .dtq-images img {
-  width: 100%;
+  width: 310px;
+  height: 119px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+@media (max-width: 1399.98px) {
+  .student-life .educate-student .donate-to-qatar-bar .dtq-images img {
+    width: 260px;
+  }
 }
 @media (max-width: 991.98px) {
   .student-life .educate-student .donate-to-qatar-bar .dtq-images {
     gap: 10px;
   }
   .student-life .educate-student .donate-to-qatar-bar .dtq-images img {
+    object-fit: contain;
     width: 48%;
   }
 }
@@ -30975,6 +30999,9 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     min-height: 266px;
     min-width: inherit;
   }
+  .university-programs .together-content p {
+    font-size: 16px;
+  }
   .bread-crumb ul {
     font-size: 16px;
   }
@@ -31297,6 +31324,9 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   .sticky-menu .small-menu .menu-item a.dark-btn {
     height: 52px;
   }
+  .student-life .educate-student .donate-to-qatar-bar .dtq-cta .fs-white {
+    font-size: 26px;
+  }
   footer .footer-content .news-form {
     height: 292px;
   }
@@ -31336,6 +31366,17 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   }
 }
 @media (min-width: 1200px) and (max-width: 1399px) {
+  .national-development .round-slide .circle-carousel-N .slide-N .slide-content {
+    max-width: 420px;
+    height: auto;
+    padding: 26px 28px;
+  }
+  .national-development .round-slide .circle-carousel-N .slide-N .slide-content p {
+    margin-bottom: 8px;
+  }
+  .national-development .round-slide .circle-carousel-N .slide-N .slide-content p, .national-development .round-slide .circle-carousel-N .slide-N .slide-content a {
+    font-size: 14px;
+  }
   .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item {
     max-width: 366px;
   }
@@ -31371,6 +31412,17 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   }
 }
 @media (min-width: 1400px) and (max-width: 1599px) {
+  .national-development .round-slide .circle-carousel-N .slide-N .slide-content {
+    max-width: 420px;
+    height: auto;
+    padding: 26px 28px;
+  }
+  .national-development .round-slide .circle-carousel-N .slide-N .slide-content p {
+    font-size: 16px;
+  }
+  .university-programs .together-content p:nth-of-type(2) {
+    margin-top: 32px;
+  }
   .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item {
     max-width: 393px;
   }

@@ -19,6 +19,9 @@
             min-width: inherit;
         }
     }
+    .university-programs .together-content p {
+        font-size: 16px;
+    }
     //open calendar page
     .bread-crumb{
         ul{
@@ -371,6 +374,10 @@
     .sticky-menu .small-menu .menu-item a.dark-btn{
         height: 52px;
     }
+    //student life
+    .student-life .educate-student .donate-to-qatar-bar .dtq-cta .fs-white{
+        font-size: 26px;
+    }
     //footer    
     footer{
         .footer-content .news-form{
@@ -415,6 +422,18 @@
 
 // 150% scale
 @media (min-width: 1200px) and (max-width: 1399px) {
+    //home page
+    .national-development .round-slide .circle-carousel-N .slide-N .slide-content{
+        max-width: 420px;
+        height: auto;
+        padding: 26px 28px;
+        p{
+            margin-bottom: 8px;
+        }
+        p, a{
+            font-size: 14px;
+        }
+    }
     //events lisiting
     .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item{
         max-width: 366px;
@@ -466,7 +485,18 @@
     //     display: none;
     // }
 
-    //events page
+    //home page
+    .national-development .round-slide .circle-carousel-N .slide-N .slide-content{
+        max-width: 420px;
+        height: auto;
+        padding: 26px 28px;
+        p{
+            font-size: 16px;
+        }
+    }
+    .university-programs .together-content p:nth-of-type(2) {
+        margin-top: 32px;
+    }
     //events lisiting
     .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item{
         max-width: 393px;

@@ -363,6 +363,10 @@ header {
 			display: flex;
 			justify-content: center;
 			align-items: center;
+			html[dir="rtl"] & {
+				inset-inline-end: 50%;
+				inset-inline-start: unset;
+			}
 			&::before, &::after{
 				content: "";
 				width: 15px;

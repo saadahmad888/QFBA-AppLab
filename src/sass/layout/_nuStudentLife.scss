@@ -428,12 +428,19 @@
                 gap: 20px;
 
                 img{
-                    width: 100%;;
+                    width: 310px;
+                    height: 119px;
+                    object-fit: cover;
+                    border-radius: 12px;
+                    @include media-breakpoint-down(xxl){
+                        width: 260px;
+                    }
                 }
                 @include media-breakpoint-down(lg){
                     gap: 10px;
 
                     img{
+                        object-fit: contain;
                         width: 48%;
                     }
                 }

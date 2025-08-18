@@ -1173,7 +1173,7 @@
         width: 50%;
         height: 586px;
         border-bottom-right-radius: 500px;
-        @include media-breakpoint-down(sm){
+        @include media-breakpoint-down(lg){
             display: none;
         }
     }
@@ -1383,7 +1383,8 @@
                 opacity: 0;
 
                 .slide-content {
-                    width: 446px;
+                    width: 100%;
+                    max-width: 446px;
                     height: 271px;
                     padding: 40px 44px;
                     box-shadow: 0 0 32px rgba(0, 0, 0, 0.05);
@@ -2200,6 +2201,7 @@
     position: absolute;
     inset-inline-start: 115px;
     inset-block-start: 48%;
+    z-index: -1;
 }
 
 // .pointer {

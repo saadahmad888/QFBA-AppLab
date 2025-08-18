@@ -4,6 +4,15 @@
         @include media-breakpoint-down(lg){
             margin-top: 32px;
         }
+        .slide{
+            border-radius: 10px;
+            margin: 0 10px;
+            width: 345px !important;
+            height: 195px;
+            img{
+                border-radius: 10px;
+            }
+        }
     }
     .about-us{
         padding-top: 10px;

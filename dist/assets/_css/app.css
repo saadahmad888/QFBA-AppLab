@@ -29724,6 +29724,12 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
     padding: 16px 16px 0 16px;
   }
 }
+@media (max-width: 620px) {
+  .programCard .program-logo {
+    max-width: 100%;
+    width: 100%;
+  }
+}
 .programCard .program-details {
   padding: 24px;
 }

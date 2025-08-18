@@ -11,6 +11,14 @@
     .sub-header ul li.outerLi ul li a{
         font-size: 16px;
     }
+    //home page
+    .upcoming-events .events-list .event-item .event-img-wrapper{
+        max-height: 266px;
+        .event-img{
+            min-height: 266px;
+            min-width: inherit;
+        }
+    }
     //open calendar page
     .bread-crumb{
         ul{
@@ -294,14 +302,6 @@
         height: 52px;
         padding: 12px 14px;
     }
-    .all-news .latest-news .news-items .news-item{
-        max-width: 366px;
-        max-height: 415px;
-        .news{
-            min-width: 366px;
-            min-height: 415px;
-        }
-    }
     .all-news .latest-news .news-items .news-item .news-detail .news-heading h5, .all-news .latest-news .news-items .news-item .news-detail .news-heading .h5{
         font-size: 16px;
     }
@@ -347,17 +347,7 @@
     .qfba-label{
         min-width: 62px;
     }
-    //events lisiting
-    .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item{
-        max-width: 366px;
-        .event-detail{
-            .card-img{
-                img{
-                    min-width: inherit;
-                }
-            }
-        }
-    }
+    
     .upcoming-events .events-list .event-item .event-content{
         padding: 24px 22px;
         p{
@@ -425,6 +415,49 @@
 
 // 150% scale
 @media (min-width: 1200px) and (max-width: 1399px) {
+    //events lisiting
+    .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item{
+        max-width: 366px;
+        .event-detail{
+            .card-img{
+                img{
+                    min-width: inherit;
+                }
+            }
+        }
+    }
+    .all-news .latest-news .news-items .news-item{
+        max-width: 366px;
+        max-height: 415px;
+        .news{
+            min-width: 366px;
+            min-height: 415px;
+        }
+    }
+
+    .latest-news{
+        overflow: hidden;
+        .news-items{
+            .news-item{
+                &.sm{
+                    max-width: 300px;
+                    max-height: 280px;
+                }
+                .sm-news{
+                    min-width: 300px;
+                    min-height: 280px;
+                }
+                &.large{
+                    max-width: 515px !important;
+                    max-height: 570px;
+                }
+                .large-news{
+                    min-width: 515px;
+                    min-height: 570px;
+                }
+            }
+        }
+    }
 }
 
 // 125% scale
@@ -432,6 +465,30 @@
     // body {
     //     display: none;
     // }
+
+    //events page
+    //events lisiting
+    .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item{
+        max-width: 393px;
+        .event-detail{
+            .card-img{
+                max-height: 266px;
+                img{
+                    min-height: 266px;
+                    min-width: inherit;
+                }
+            }
+        }
+    }
+    //new listing page
+    .all-news .latest-news .news-items .news-item{
+        max-width: 393px;
+        max-height: 438px;
+        .news{
+            min-width: 393px;
+            min-height: 438px;
+        }
+    }
     .latest-news .latest-news-content .latest-news-heading{
         margin-bottom: 22px;
     }

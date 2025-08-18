@@ -41,6 +41,10 @@
             margin: auto;
             padding: 16px 16px 0 16px;
         }
+        @media (max-width: 620px) {
+            max-width: 100%;
+            width: 100%;    
+        }
     }
     .program-details{
         padding: 24px;

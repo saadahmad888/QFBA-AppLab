@@ -25425,6 +25425,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   max-width: 730px;
   max-height: 430px;
   border-radius: 20px;
+  overflow: hidden;
 }
 @media (max-width: 991.98px) {
   .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper .faculty-staff-img {
@@ -25434,7 +25435,12 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper .faculty-staff-img img {
   max-width: 100%;
   min-height: 430px;
-  min-height: 100%;
+  object-fit: cover;
+}
+@media (max-width: 991.98px) {
+  .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper .faculty-staff-img img {
+    min-height: 100%;
+  }
 }
 .faculty-and-staff .meet-faculty {
   background-image: url("../../assets/images/counting-bg.png");

@@ -79,12 +79,14 @@
                 max-width: 730px;
                 max-height: 430px;
                 border-radius: 20px;
+                overflow: hidden;
                 img{
                     max-width: 100%;
                     min-height: 430px;
-
-                    @include media-breakpoint-down(lg){}
-                    min-height: 100%;
+                    object-fit: cover;
+                    @include media-breakpoint-down(lg){
+                        min-height: 100%;
+                    }
                 }
             }
         }

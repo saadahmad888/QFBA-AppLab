@@ -18011,6 +18011,37 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   width: 139.68px;
 }
 
+@media (max-width: 767.98px) {
+  .gallery-wrapper {
+    display: grid;
+  }
+}
+@media (max-width: 767.98px) {
+  .gallery-wrapper .gallery-img {
+    grid-column: 1/2;
+    grid-row: 1/2;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-slider {
+    position: static;
+    height: auto;
+    grid-column: 1/2;
+    grid-row: 1/2;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-slider .slide .slide-img {
+    max-height: none;
+  }
+}
+
+.fv-plugins-message-container:has(.error) {
+  min-height: 15px;
+}
+
 .ndp-details .open-calendar-details {
   margin-bottom: 0;
 }

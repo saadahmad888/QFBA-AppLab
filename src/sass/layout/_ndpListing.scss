@@ -425,3 +425,30 @@
 }
 
 
+.gallery-wrapper {
+  @include media-breakpoint-down(md) {
+    display: grid;
+  }
+  .gallery-img {
+    @include media-breakpoint-down(md) {
+      grid-column: 1 / 2;
+      grid-row: 1 / 2;
+    }
+  }
+}
+.ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-slider {
+  @include media-breakpoint-down(md) {
+    position: static;
+    height: auto;
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+  }
+}
+.ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-slider .slide .slide-img {
+  @include media-breakpoint-down(md) {
+    max-height: none;
+  }
+}
+.fv-plugins-message-container:has(.error) {
+  min-height: 15px;
+}

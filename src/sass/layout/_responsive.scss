@@ -1,5 +1,16 @@
 // common for 125% and 150% scale
 @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+    //header
+    .search-bar .search-input-wrapper .search-input{
+        height: 50px;
+    }
+     //sub header
+    .sub-header ul li.outerLi a{
+        font-size: 16px;
+    }
+    .sub-header ul li.outerLi ul li a{
+        font-size: 16px;
+    }
     //open calendar page
     .bread-crumb{
         ul{
@@ -153,7 +164,7 @@
         font-size: 18px;
     }
     .secondary-outline-btn, .secondary-btn{
-        height: 50px !important;
+        height: 50px;
         font-size: 16px;
         img{
             width: 21px;
@@ -262,10 +273,118 @@
             }
         }
     }
+    //news listing
+    .name-input .name-input-wrapper .name-input{
+        height: 52px;
+        font-size: 16px;
+        padding-inline-start: 60px;
+        .name-icon{
+            padding-inline-start: 22px;
+        }
+    }
+    .name-input .name-input-wrapper{
+        .name-icon{
+            padding-inline-start: 22px;
+        }
+    }
+    .all-events .all-events-content .tab-content{
+        padding: 42px 0 194px 0;
+    }
+    .all-events .all-events-content .tabs .nav-pills .nav-item .nav-link{
+        height: 52px;
+        padding: 12px 14px;
+    }
+    .all-news .latest-news .news-items .news-item{
+        max-width: 366px;
+        max-height: 415px;
+        .news{
+            min-width: 366px;
+            min-height: 415px;
+        }
+    }
+    .all-news .latest-news .news-items .news-item .news-detail .news-heading h5, .all-news .latest-news .news-items .news-item .news-detail .news-heading .h5{
+        font-size: 16px;
+    }
+    .all-news .latest-news .news-items .news-item .news-detail p{
+        font-size: 13px;
+    }
+    .event-details-page{
+        .all-events .all-events-content .tab-content{
+            padding: 0;
+        }
+    }
+    .event-details-page .main-content .left-content .event-details .event-details-content .content-data .event-text{
+        font-size: 16px;
+    }
+    .event-details-page .fs-white{
+        font-size: 36px;
+    }
+    .event-details-page .fs-secondary{
+        font-size: 26px;
+    }
+    .see-all a{
+        font-size: 18px;
+    }
+    //about page
+    .about-us .our-mission .mission-vision .p{
+        font-size: 16px;
+    }
+    .about-us .ceo-msg .ceo-text .p{
+        font-size: 16px;
+    }
+    .about-us .qfba-numbers .qfba-numbers-details .qfba-numbers-wrapper .numbers-items .number-item .h3{
+        font-size: 36px;
+    }
+    .about-us .qfba-numbers .qfba-numbers-details .qfba-numbers-content .qfba-numbers-heading .h2{
+        margin-bottom: 10px;
+    }
+    // nu-lable & qfba-label
+    .nu-label, .qfba-label{
+        font-size: 16px;
+        height: 40px;
+        min-width: 40px;
+    }
+    .qfba-label{
+        min-width: 62px;
+    }
+    //events lisiting
+    .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item{
+        max-width: 366px;
+        .event-detail{
+            .card-img{
+                img{
+                    min-width: inherit;
+                }
+            }
+        }
+    }
+    .upcoming-events .events-list .event-item .event-content{
+        padding: 24px 22px;
+        p{
+            font-size: 16px;
+        }
+    }
+    .upcoming-events .events-list .event-item .event-content h6, .upcoming-events .events-list .event-item .event-content .h6{
+        font-size: 14px;
+    }
+    //custom programs
+    .design .design-details .design-content h4, .design .design-details .design-content .h4{
+       
+    }
+    //nu-listing page
+    .sticky-menu .menu-item.close, .sticky-menu .menu-item.hamburger{
+        height: 52px;
+    }
+    .sticky-menu .menu-item.active{
+        height: 52px;
+    }
+    .sticky-menu .small-menu .menu-item a.dark-btn{
+        height: 52px;
+    }
     //footer    
     footer{
         .footer-content .news-form{
-            height: 287px;
+            height: 292px;
         }
         .footer-content .news-form h5, footer .footer-content .news-form .h5{
             font-size: 20px;

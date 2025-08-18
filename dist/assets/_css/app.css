@@ -12799,12 +12799,12 @@ header .header-content .nav-toggler i {
 }
 @media (max-width: 1399.98px) {
   .h3 {
-    font-size: 20px;
+    font-size: 18px;
   }
 }
 @media (max-width: 991.98px) {
   .h3 {
-    font-size: 18px;
+    font-size: 16px;
   }
 }
 @media (max-width: 767.98px) {
@@ -12883,6 +12883,7 @@ header .header-content .nav-toggler i {
   position: relative;
 }
 .hero .slider-content .slider-for .slide {
+  position: relative;
   height: calc(100vh - 169px);
   display: flex;
   align-items: center;
@@ -12891,6 +12892,17 @@ header .header-content .nav-toggler i {
   text-align: center;
   background-size: cover;
   background-position: center;
+}
+.hero .slider-content .slider-for .slide::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+.hero .slider-content .slider-for .slide > * {
+  position: relative;
+  z-index: 2;
 }
 .hero .slider-content .slider-for .slide h1, .hero .slider-content .slider-for .slide .h1 {
   font-size: 72px;
@@ -13545,12 +13557,23 @@ header .header-content .nav-toggler i {
   position: absolute;
   top: 0;
   inset-inline-end: 0;
-  background: url("../../assets/images/custom-program.png") no-repeat right center;
+  background: url("../../assets/images/custom-program.jpg") no-repeat right center;
   background-size: cover;
   z-index: -1;
   width: 50%;
   height: 586px;
   border-top-left-radius: 500px;
+}
+@media (max-width: 1599px) {
+  .custom-program-wrapper::before {
+    top: 20px;
+    height: 508px;
+  }
+}
+@media (max-width: 1399.98px) {
+  .custom-program-wrapper::before {
+    height: 465px;
+  }
 }
 @media (max-width: 575.98px) {
   .custom-program-wrapper::before {
@@ -13648,11 +13671,17 @@ header .header-content .nav-toggler i {
 .custom-programs .clients-slider .client {
   display: flex;
   justify-content: center;
+  background-color: #fff;
   border-radius: 12px;
   backdrop-filter: blur(5px);
+  margin: 0 10px;
+  border: 1px solid rgba(35, 64, 142, 0.2);
   flex-shrink: 0;
 }
 .custom-programs .clients-slider .client img {
+  width: 190px;
+  height: 90px;
+  object-fit: cover;
   border-radius: 12px;
 }
 .custom-programs .clients-slider img {
@@ -13694,7 +13723,7 @@ header .header-content .nav-toggler i {
   position: absolute;
   top: 0;
   inset-inline-start: 0;
-  background: url("../../assets/images/image.png") no-repeat right center;
+  background: url("../../assets/images/ndp-section.jpg") no-repeat right center;
   background-size: cover;
   z-index: -1;
   width: 50%;
@@ -16489,7 +16518,7 @@ html[dir=rtl] .certificate-wrapper .select2-dropdown, html[dir=rtl] .knowledge-w
 .p.fs--black {
   color: #000;
 }
-@media (max-width: 991.98px) {
+@media (max-width: 1399.98px) {
   .p {
     font-size: 16px;
   }
@@ -19928,6 +19957,12 @@ table tbody td.not-available::after {
   text-align: center;
   font-size: 18px;
   margin-top: 24px;
+  font-family: "Paralucent-medium";
+}
+@media (max-width: 767.98px) {
+  .design .design-details .design-content h4, .design .design-details .design-content .h4 {
+    font-size: 14px;
+  }
 }
 .design .design-details .design-content .flip {
   rotate: 180deg;
@@ -20319,32 +20354,21 @@ table tbody td.not-available::after {
 }
 .all-news .nav-pills {
   width: 100%;
-  max-width: 639px !important;
+  max-width: fit-content;
 }
 @media (max-width: 767.98px) {
   .all-news .nav-pills {
     justify-content: center;
   }
 }
-.all-news .all-news-btn {
-  width: 100%;
-  max-width: 154px;
-}
 .all-news .all-news-btn button {
-  width: 100%;
-  max-width: 154px;
-}
-.all-news .featured-btn {
-  width: 100%;
-  max-width: 171px;
+  min-width: 154px;
 }
 .all-news .featured-btn button {
-  width: 100%;
-  max-width: 171px;
+  min-width: 171px;
 }
 .all-news .date-range {
-  width: 100%;
-  max-width: 288px;
+  min-width: 288px;
 }
 .all-news .date-range .nav-link {
   padding: 0 !important;
@@ -20819,7 +20843,7 @@ table tbody td.not-available::after {
 }
 .all-events .all-events-content .tabs .nav-pills {
   width: 100%;
-  max-width: 478px;
+  max-width: fit-content;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -20830,8 +20854,7 @@ table tbody td.not-available::after {
   }
 }
 .all-events .all-events-content .tabs .nav-pills .all-news-btn {
-  width: 100%;
-  max-width: 164px;
+  min-width: 164px;
 }
 @media (max-width: 575.98px) {
   .all-events .all-events-content .tabs .nav-pills .all-news-btn {
@@ -20839,8 +20862,7 @@ table tbody td.not-available::after {
   }
 }
 .all-events .all-events-content .tabs .nav-pills .all-news-btn button {
-  width: 100%;
-  max-width: 164px;
+  min-width: 164px;
 }
 @media (max-width: 575.98px) {
   .all-events .all-events-content .tabs .nav-pills .all-news-btn button {
@@ -20848,8 +20870,7 @@ table tbody td.not-available::after {
   }
 }
 .all-events .all-events-content .tabs .nav-pills .upcoming-btn {
-  width: 100%;
-  max-width: 171px;
+  min-width: 171px;
 }
 @media (max-width: 575.98px) {
   .all-events .all-events-content .tabs .nav-pills .upcoming-btn {
@@ -20857,8 +20878,7 @@ table tbody td.not-available::after {
   }
 }
 .all-events .all-events-content .tabs .nav-pills .upcoming-btn button {
-  width: 100%;
-  max-width: 171px;
+  min-width: 171px;
 }
 @media (max-width: 575.98px) {
   .all-events .all-events-content .tabs .nav-pills .upcoming-btn button {
@@ -20866,8 +20886,7 @@ table tbody td.not-available::after {
   }
 }
 .all-events .all-events-content .tabs .nav-pills .past-btn {
-  width: 100%;
-  max-width: 126px;
+  min-width: 126px;
 }
 @media (max-width: 575.98px) {
   .all-events .all-events-content .tabs .nav-pills .past-btn {
@@ -20875,8 +20894,7 @@ table tbody td.not-available::after {
   }
 }
 .all-events .all-events-content .tabs .nav-pills .past-btn button {
-  width: 100%;
-  max-width: 126px;
+  min-width: 126px;
 }
 @media (max-width: 575.98px) {
   .all-events .all-events-content .tabs .nav-pills .past-btn button {
@@ -21989,6 +22007,10 @@ table tbody td.not-available::after {
     font-size: 16px;
   }
 }
+html[dir=rtl] .contact .contact-details .contact-content .contact-wrapper .contact-info .contact-info-list .info-item .info-content .h6 {
+  text-align: end;
+  direction: ltr;
+}
 .contact .contact-details .contact-content .contact-wrapper .contact-info .contact-info-list .info-item.location {
   margin-bottom: 0;
 }
@@ -22191,8 +22213,8 @@ table tbody td.not-available::after {
   border-radius: 32px;
 }
 .contact .contact-details .visit-us .visit-us-content .map .iframe-map .location-box {
-  width: 317px;
-  height: 141px;
+  min-width: 317px;
+  min-height: 141px;
   padding: 24px 32px;
   border-radius: 16px;
   position: absolute;
@@ -22215,7 +22237,7 @@ table tbody td.not-available::after {
 }
 .contact .contact-details .visit-us .visit-us-content .map .iframe-map .location-box .secondary-btn {
   margin-top: 16px;
-  width: 253px;
+  min-width: 253px;
   height: 51px;
   font-size: 16px;
   font-weight: 400;
@@ -22223,6 +22245,9 @@ table tbody td.not-available::after {
 }
 .contact .contact-details .visit-us .visit-us-content .map .iframe-map .location-box .secondary-btn i {
   margin-inline-start: 16px;
+}
+html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe-map .location-box .secondary-btn i {
+  rotate: 180deg;
 }
 .contact .contact-details .visit-us .visit-us-content .address {
   height: 296px;
@@ -23201,6 +23226,9 @@ table tbody td.not-available::after {
   position: absolute;
   top: 0;
   inset-inline-start: 64px;
+  height: 260px;
+  width: 216px;
+  border-radius: 0 0 100px 100px;
 }
 @media (max-width: 991.98px) {
   .about-us .our-mission .mission-top {
@@ -23215,6 +23243,9 @@ table tbody td.not-available::after {
   position: absolute;
   bottom: 0;
   inset-inline-end: 64px;
+  height: 260px;
+  width: 216px;
+  border-radius: 100px 100px 0 0;
 }
 @media (max-width: 991.98px) {
   .about-us .our-mission .mission-bottom {
@@ -30913,6 +30944,15 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
 }
 
 @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+  .search-bar .search-input-wrapper .search-input {
+    height: 50px;
+  }
+  .sub-header ul li.outerLi a {
+    font-size: 16px;
+  }
+  .sub-header ul li.outerLi ul li a {
+    font-size: 16px;
+  }
   .bread-crumb ul {
     font-size: 16px;
   }
@@ -31054,7 +31094,7 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     font-size: 18px;
   }
   .secondary-outline-btn, .secondary-btn {
-    height: 50px !important;
+    height: 50px;
     font-size: 16px;
   }
   .secondary-outline-btn img, .secondary-btn img {
@@ -31158,8 +31198,99 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     height: 40px;
     font-size: 16px;
   }
+  .name-input .name-input-wrapper .name-input {
+    height: 52px;
+    font-size: 16px;
+    padding-inline-start: 60px;
+  }
+  .name-input .name-input-wrapper .name-input .name-icon {
+    padding-inline-start: 22px;
+  }
+  .name-input .name-input-wrapper .name-icon {
+    padding-inline-start: 22px;
+  }
+  .all-events .all-events-content .tab-content {
+    padding: 42px 0 194px 0;
+  }
+  .all-events .all-events-content .tabs .nav-pills .nav-item .nav-link {
+    height: 52px;
+    padding: 12px 14px;
+  }
+  .all-news .latest-news .news-items .news-item {
+    max-width: 366px;
+    max-height: 415px;
+  }
+  .all-news .latest-news .news-items .news-item .news {
+    min-width: 366px;
+    min-height: 415px;
+  }
+  .all-news .latest-news .news-items .news-item .news-detail .news-heading h5, .all-news .latest-news .news-items .news-item .news-detail .news-heading .h5 {
+    font-size: 16px;
+  }
+  .all-news .latest-news .news-items .news-item .news-detail p {
+    font-size: 13px;
+  }
+  .event-details-page .all-events .all-events-content .tab-content {
+    padding: 0;
+  }
+  .event-details-page .main-content .left-content .event-details .event-details-content .content-data .event-text {
+    font-size: 16px;
+  }
+  .event-details-page .fs-white {
+    font-size: 36px;
+  }
+  .event-details-page .fs-secondary {
+    font-size: 26px;
+  }
+  .see-all a {
+    font-size: 18px;
+  }
+  .about-us .our-mission .mission-vision .p {
+    font-size: 16px;
+  }
+  .about-us .ceo-msg .ceo-text .p {
+    font-size: 16px;
+  }
+  .about-us .qfba-numbers .qfba-numbers-details .qfba-numbers-wrapper .numbers-items .number-item .h3 {
+    font-size: 36px;
+  }
+  .about-us .qfba-numbers .qfba-numbers-details .qfba-numbers-content .qfba-numbers-heading .h2 {
+    margin-bottom: 10px;
+  }
+  .nu-label, .qfba-label {
+    font-size: 16px;
+    height: 40px;
+    min-width: 40px;
+  }
+  .qfba-label {
+    min-width: 62px;
+  }
+  .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item {
+    max-width: 366px;
+  }
+  .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item .event-detail .card-img img {
+    min-width: inherit;
+  }
+  .upcoming-events .events-list .event-item .event-content {
+    padding: 24px 22px;
+  }
+  .upcoming-events .events-list .event-item .event-content p {
+    font-size: 16px;
+  }
+  .upcoming-events .events-list .event-item .event-content h6, .upcoming-events .events-list .event-item .event-content .h6 {
+    font-size: 14px;
+  }
+  .sticky-menu .menu-item.close, .sticky-menu .menu-item.hamburger {
+    height: 52px;
+  }
+  .sticky-menu .menu-item.active {
+    height: 52px;
+  }
+  .sticky-menu .small-menu .menu-item a.dark-btn {
+    height: 52px;
+  }
   footer .footer-content .news-form {
-    height: 287px;
+    height: 292px;
   }
   footer .footer-content .news-form h5, footer .footer-content .news-form .h5, footer footer .footer-content .news-form .h5 {
     font-size: 20px;

@@ -66,10 +66,10 @@
     font-weight: 500;
     font-family: "Paralucent-demibold";
     @include media-breakpoint-down(xxl){
-        font-size: 20px;
+        font-size: 18px;
     }
     @include media-breakpoint-down(lg) {
-        font-size: 18px;
+        font-size: 16px;
     }
 
     @include media-breakpoint-down(md) {
@@ -148,6 +148,7 @@
     .slider-content {
         .slider-for {
             .slide {
+                position: relative;
                 height: calc(100vh - 169px);
                 display: flex;
                 align-items: center;
@@ -156,9 +157,17 @@
                 text-align: center;
                 background-size: cover;
                 background-position: center;
-
-             
-
+                &::before {
+                    content: "";
+                    position: absolute;
+                    inset: 0; 
+                    background: rgba(0, 0, 0, 0.5); 
+                    z-index: 1;
+                }
+                > * {
+                        position: relative;
+                        z-index: 2;
+                }
                 h1 {
                     font-size: 72px;
                     font-weight: 500;
@@ -971,12 +980,20 @@
         position: absolute;
         top: 0;
         inset-inline-end: 0;
-        background: url("../../assets/images/custom-program.png") no-repeat right center;
+        background: url("../../assets/images/custom-program.jpg") no-repeat right center;
         background-size: cover;
         z-index: -1;
         width: 50%;
         height: 586px;
         border-top-left-radius: 500px;
+        @media (max-width: 1599px){
+            top: 20px;
+            height: 508px;
+            // background-size: contain;
+        }
+        @include media-breakpoint-down(xxl){
+            height: 465px;
+        }
         @include media-breakpoint-down(sm){
             display: none;
         }
@@ -1087,13 +1104,16 @@
         .client {
             display: flex;
             justify-content: center;
-            // background-color: $white;
+            background-color: $white;
             border-radius: 12px;
             backdrop-filter: blur(5px);
-            // padding: 15px 23px;
-            // border: 1px solid $secondary;
+            margin: 0 10px;
+            border: 1px solid rgba(35, 64, 142, 0.2);
             flex-shrink: 0;
             img{
+                width: 190px;
+                height: 90px;
+                object-fit: cover;
                 border-radius: 12px;
             }
         }
@@ -1147,7 +1167,7 @@
         position: absolute;
         top: 0;
         inset-inline-start: 0;
-        background: url("../../assets/images/image.png") no-repeat right center;
+        background: url("../../assets/images/ndp-section.jpg") no-repeat right center;
         background-size: cover;
         z-index: -1;
         width: 50%;

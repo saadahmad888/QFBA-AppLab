@@ -21,30 +21,33 @@
     }
     .nav-pills{
         width: 100%;
-        max-width: 639px !important;
+        max-width: fit-content;
         @include media-breakpoint-down(md){
             justify-content: center;
         }
     }
     .all-news-btn{
-        width: 100%;
-        max-width: 154px;
+        // width: 100%;
+        // max-width: 154px;
         button{
-            width: 100%;
-            max-width: 154px;
+            // width: 100%;
+            // max-width: 154px;
+            min-width: 154px;
         }
     }
     .featured-btn{
-        width: 100%;
-        max-width: 171px;
+        // width: 100%;
+        // max-width: 171px;
         button{
-            width: 100%;
-            max-width: 171px;
+            // width: 100%;
+            // max-width: 171px;
+            min-width: 171px;
         }
     }
     .date-range{
-        width: 100%;
-        max-width: 288px;
+        // width: 100%;
+        // max-width: 288px;
+        min-width: 288px;
         .nav-link{
             padding: 0 !important;
             .name-icon{

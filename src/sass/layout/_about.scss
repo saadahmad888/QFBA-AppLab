@@ -9,7 +9,7 @@
     }
     .about-details{
         display: flex;
-        align-items: center;
+        // align-items: center;
         gap: 20px;
         @include media-breakpoint-down(lg){
             flex-direction: column;

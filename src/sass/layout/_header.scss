@@ -674,6 +674,9 @@ header {
 				color: $gray;
 				position: absolute;
 				inset-inline-end: 0;
+				[dir=rtl] & {
+					transform: scale(-1);
+				}
 			}
 		  }
 		}

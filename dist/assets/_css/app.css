@@ -12559,6 +12559,9 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   position: absolute;
   inset-inline-end: 0;
 }
+[dir=rtl] .sub-header ul .dropdown-menu ul li i {
+  transform: scale(-1);
+}
 .sub-header ul li:hover .dropdown-menu {
   display: block;
 }
@@ -12993,8 +12996,14 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   border-radius: 32px;
   z-index: -1;
 }
+[dir=rtl] .hero .slider-content .slider-for .slide .hero-btn::after {
+  transform: translateX(50%);
+}
 .hero .slider-content .slider-for .slide .hero-btn svg {
   margin-inline-start: 16px;
+}
+[dir=rtl] .hero .slider-content .slider-for .slide .hero-btn svg {
+  transform: scale(-1);
 }
 .hero .slider-content .slider-for .slide .hero-btn svg path {
   transition: all 500ms ease;
@@ -13010,6 +13019,9 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   background-color: white;
   transform: translateX(-150px);
   width: 264px;
+}
+[dir=rtl] .hero .slider-content .slider-for .slide .hero-btn:hover::after {
+  transform: translateX(150px);
 }
 .hero .slider-content .slider-nav {
   position: absolute;
@@ -13151,10 +13163,11 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   transition: width 2s linear;
 }
 
-[dir=rtl] .hero .slider-content .slider-nav .nav-item:nth-of-type(1) {
+[dir=rtl] .hero .slider-content .slider-nav .slick-track .slick-slide.first-visible .nav-item {
   border-radius: 0 12px 12px 0;
 }
-[dir=rtl] .hero .slider-content .slider-nav .nav-item:nth-of-type(4) {
+
+[dir=rtl] .hero .slider-content .slider-nav .slick-track .slick-slide.last-visible .nav-item {
   border-radius: 12px 0 0 12px;
 }
 
@@ -14296,6 +14309,9 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 .university-programs .uni-content-wrapper .uni-progrmas-content .uni-programs-btn img {
   margin-inline-start: 16px;
 }
+[dir=rtl] .university-programs .uni-content-wrapper .uni-progrmas-content .uni-programs-btn img {
+  transform: scale(-1);
+}
 .university-programs ul {
   display: flex;
   column-gap: 18px;
@@ -14381,6 +14397,9 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 }
 .university-programs .together-content .get-in-touch-btn img {
   margin-inline-start: 16px;
+}
+[dir=rtl] .university-programs .together-content .get-in-touch-btn img {
+  transform: scale(-1);
 }
 .university-programs .awards {
   display: flex;
@@ -22973,7 +22992,6 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 }
 .about-us .about-details {
   display: flex;
-  align-items: center;
   gap: 20px;
 }
 @media (max-width: 991.98px) {
@@ -30980,6 +30998,10 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
 }
 .about p {
   font-size: 20px;
+}
+
+.dropdown-menu {
+  text-align: start;
 }
 
 @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {

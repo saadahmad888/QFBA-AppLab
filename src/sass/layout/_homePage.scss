@@ -244,12 +244,16 @@
                         top: 0;
                         border-radius: 32px;
                         z-index: -1;
-
+                        [dir=rtl] & {
+                            transform: translateX(50%);
+                        }
                     }
 
                     svg {
                         margin-inline-start: 16px;
-
+                        [dir=rtl] & {
+                            transform: scale(-1);
+                        }
                         path {
                             transition: all 500ms ease;
                         }
@@ -273,7 +277,9 @@
                             background-color: white;
                             transform: translateX(-150px);
                             width: 264px;
-
+                            [dir=rtl] & {
+                                transform: translateX(150px);
+                            }
                         }
                     }
                 }
@@ -502,14 +508,22 @@
 }
 
 [dir="rtl"] .hero .slider-content .slider-nav .nav-item{
-        &:nth-of-type(1) {
-            border-radius: 0 12px 12px 0;
-        }
+        // &:nth-of-type(1) {
+        //     border-radius: 0 12px 12px 0;
+        // }
 
-        &:nth-of-type(4) {
-            border-radius: 12px 0 0 12px;
-        }
+        // &:nth-of-type(4) {
+        //     border-radius: 12px 0 0 12px;
+        // }
 }
+
+[dir="rtl"] .hero .slider-content .slider-nav .slick-track .slick-slide.first-visible .nav-item {
+    border-radius: 0 12px 12px 0;
+}
+[dir="rtl"] .hero .slider-content .slider-nav .slick-track .slick-slide.last-visible .nav-item {
+    border-radius: 12px 0 0 12px;
+}
+
 .hero{
 
     .slick-next:before {
@@ -1761,6 +1775,9 @@
 
                 img {
                     margin-inline-start: 16px;
+                    [dir=rtl] & {
+                        transform: scale(-1);
+                    }
                 }
             }
         }
@@ -1858,6 +1875,9 @@
             height: 59px;
             img {
                 margin-inline-start: 16px;
+                [dir=rtl] & {
+                    transform: scale(-1);
+                }
             }
         }
     }

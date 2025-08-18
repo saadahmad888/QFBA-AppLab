@@ -23252,7 +23252,6 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 .about-us .ceo-msg .ceo-content-wrapper {
   display: flex;
   justify-content: space-between;
-  align-items: center;
   width: 100%;
 }
 .about-us .ceo-msg .ceo-content-wrapper .ceo-img-wrapper {

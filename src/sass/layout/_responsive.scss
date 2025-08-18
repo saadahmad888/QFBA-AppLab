@@ -432,4 +432,30 @@
     // body {
     //     display: none;
     // }
+    .latest-news .latest-news-content .latest-news-heading{
+        margin-bottom: 22px;
+    }
+    .latest-news{
+        overflow: hidden;
+        .news-items{
+            .news-item{
+                &.sm{
+                    max-width: 320px;
+                    max-height: 295px;
+                }
+                .sm-news{
+                    min-width: 320px;
+                    min-height: 295px;
+                }
+                &.large{
+                    max-width: 555px !important;
+                    max-height: 600px;
+                }
+                .large-news{
+                    min-width: 555px;
+                    min-height: 600px;
+                }
+            }
+        }
+    }
 }

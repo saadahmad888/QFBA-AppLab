@@ -20100,6 +20100,22 @@ table tbody td.not-available::after {
     padding: 32px 0 0 0;
   }
 }
+.our-clients .clients-slider .client {
+  display: flex;
+  justify-content: center;
+  background-color: #fff;
+  border-radius: 12px;
+  backdrop-filter: blur(5px);
+  margin: 0 10px;
+  border: 1px solid rgba(35, 64, 142, 0.2);
+  flex-shrink: 0;
+}
+.our-clients .clients-slider .client img {
+  width: 190px;
+  height: 90px;
+  object-fit: contain;
+  border-radius: 12px;
+}
 .our-clients .our-clients-content .our-clients-heading p {
   font-weight: 300;
 }

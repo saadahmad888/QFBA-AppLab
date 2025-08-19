@@ -25559,6 +25559,8 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   transform: translateZ(0);
   min-height: 314px;
   border-radius: 16px;
+  aspect-ratio: 291/370;
+  object-fit: cover;
 }
 @media (max-width: 1440px) {
   .faculty-and-staff .meet-faculty .meet-faculty-content .faculty-wrapper .faculty-item .faculty-img img {

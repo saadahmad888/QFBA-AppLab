@@ -18609,6 +18609,9 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
 .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.sp img {
   min-width: 249.6px;
   min-height: 92px;
+  object-fit: contain;
+  height: 100%;
+  width: 100%;
 }
 .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.np {
   max-width: 405.33px;

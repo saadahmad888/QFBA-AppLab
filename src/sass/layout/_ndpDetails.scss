@@ -441,6 +441,9 @@
                         img{
                             min-width: 249.6px;
                             min-height: 92px;
+                                object-fit: contain;
+                                height: 100%;
+                                width: 100%;
                         }
                     }
                     &.np{

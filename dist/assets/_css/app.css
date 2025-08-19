@@ -31023,6 +31023,10 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   text-align: start;
 }
 
+.share-news.open-share-modal {
+  z-index: 9;
+}
+
 @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
   .search-bar .search-input-wrapper .search-input {
     height: 50px;

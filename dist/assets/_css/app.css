@@ -16415,6 +16415,12 @@ html[dir=rtl] .certificate-wrapper .select2-dropdown, html[dir=rtl] .knowledge-w
   border-radius: 8px;
   margin-bottom: 16px;
 }
+.right-content .buy-now-form .form-img :has(video) {
+  max-height: 300px;
+}
+.right-content .buy-now-form .form-img video {
+  object-fit: cover;
+}
 @media (max-width: 1399.98px) {
   .right-content .buy-now-form .form-img {
     max-height: 150px;

@@ -2791,3 +2791,6 @@
 [dir="rtl"] .custom-programs .clients-slider .client img {
     transform: scaleX(-1);
 }
+[dir="rtl"] .national-development .round-slide .circle-carousel-N .pagination-N .dot-N img {
+    transform: rotate(90deg) scaleX(-1);
+}

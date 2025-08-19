@@ -13553,7 +13553,6 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 
 .custom-program-wrapper {
   background: url("../../assets/images/featured-training-bg.png");
-  z-index: -2;
   padding-top: 20px;
   position: relative;
   overflow: hidden;
@@ -13576,10 +13575,12 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   inset-inline-end: 0;
   background: url("../../assets/images/custom-program.jpg") no-repeat right center;
   background-size: cover;
-  z-index: -1;
   width: 50%;
   height: 586px;
   border-top-left-radius: 500px;
+}
+[dir=rtl] .custom-program-wrapper::before {
+  border-radius: 0 500px 0 0;
 }
 @media (max-width: 1599px) {
   .custom-program-wrapper::before {
@@ -13704,7 +13705,7 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 .custom-programs .clients-slider .client img {
   width: 190px;
   height: 90px;
-  object-fit: cover;
+  object-fit: contain;
   border-radius: 12px;
 }
 .custom-programs .clients-slider img {
@@ -13740,11 +13741,12 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   margin: 0 auto;
   padding: 0 15px;
   position: relative;
+  overflow: hidden;
 }
 .national-development::before {
   content: "";
   position: absolute;
-  top: 0;
+  bottom: 0;
   inset-inline-start: 0;
   background: url("../../assets/images/ndp-section.jpg") no-repeat right center;
   background-size: cover;

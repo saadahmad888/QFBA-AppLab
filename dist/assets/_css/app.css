@@ -13597,6 +13597,12 @@ html[dir=rtl] .users .unregister-user .outer-circle {
     display: none;
   }
 }
+@media (min-width: 992px) {
+  .custom-program-wrapper::before {
+    top: auto;
+    bottom: 0;
+  }
+}
 
 .custom-programs {
   padding: 127px 0 5px 0;
@@ -15289,6 +15295,10 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 .share-modal .modal-content .modal-body .social-icons a i {
   color: #fff;
   font-size: 18px;
+}
+
+[dir=rtl] .custom-programs .clients-slider .client img {
+  transform: scaleX(-1);
 }
 
 ul {

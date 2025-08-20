@@ -92,6 +92,7 @@
 
         #step2 {
             .resent-otp {
+                margin-top: 12px;
                 margin-bottom: 46px;
 
                 @include media-breakpoint-down(lg) {

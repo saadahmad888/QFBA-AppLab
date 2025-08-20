@@ -21549,6 +21549,7 @@ table tbody td.not-available::after {
   }
 }
 .register .registration-form #step2 .resent-otp {
+  margin-top: 12px;
   margin-bottom: 46px;
 }
 @media (max-width: 991.98px) {
@@ -24287,7 +24288,8 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   }
 }
 .northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-heading {
-  width: 300px;
+  width: 100%;
+  max-width: 300px;
 }
 .northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-heading .h2 span {
   font-weight: 400;
@@ -24297,6 +24299,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   font-weight: 300;
 }
 .northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-wrapper {
+  width: 100%;
   display: flex;
   gap: 40px;
 }
@@ -24320,7 +24323,8 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   border-left: 5px solid #B9B9B9;
   padding-inline-start: 28px;
   border-radius: 6px;
-  width: 242.25px;
+  width: 100%;
+  max-width: 242.25px;
   height: 126px;
   transition: all 0.5s ease;
 }
@@ -24413,6 +24417,11 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   opacity: 0.9;
   font-weight: 400;
 }
+@media (max-width: 1599px) {
+  .northumbria-university .academic-program .nav-pills .nav-item .nav-link {
+    font-size: 16px;
+  }
+}
 @media (max-width: 991.98px) {
   .northumbria-university .academic-program .nav-pills .nav-item .nav-link {
     width: 300px;
@@ -24461,15 +24470,15 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 }
 .northumbria-university .academic-program .tab-content .card-wrapper .card {
   border-radius: 6px;
-  height: 492px;
-  width: 455.33px;
+  height: auto;
+  width: 100%;
+  max-width: 455.33px;
   margin: 0;
   box-shadow: none;
 }
-@media (max-width: 1440px) {
+@media (max-width: 1199.98px) {
   .northumbria-university .academic-program .tab-content .card-wrapper .card {
-    height: 460px;
-    width: 385.33px;
+    max-width: 370px;
   }
 }
 @media (max-width: 767.98px) {
@@ -24514,6 +24523,11 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 }
 .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content {
   background-color: #FBFBF8;
+}
+@media (max-width: 1199.98px) {
+  .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content {
+    height: 205px;
+  }
 }
 @media (max-width: 767.98px) {
   .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content {
@@ -25204,6 +25218,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 
 .international-students {
   padding-top: 40px;
+  padding-bottom: 22px;
   position: relative;
   z-index: 1;
 }
@@ -26210,8 +26225,9 @@ html[dir=rtl] .nu-about .about-us .about-details .apply-btn {
   margin-bottom: 20px;
 }
 .student-life .facilities-grid .facilities-grid-item .facilities-img img {
-  min-width: 310px;
-  min-height: 288px;
+  width: 310px;
+  height: 288px;
+  aspect-ratio: 310/288;
 }
 .student-life .facilities-grid .facilities-grid-item h4, .student-life .facilities-grid .facilities-grid-item .h4 {
   color: #fff;
@@ -26418,7 +26434,7 @@ html[dir=rtl] .nu-about .about-us .about-details .apply-btn {
 .student-life .educate-student .donate-to-qatar-bar .dtq-images img {
   width: 310px;
   height: 119px;
-  object-fit: cover;
+  aspect-ratio: 310/119;
   border-radius: 12px;
 }
 @media (max-width: 1399.98px) {
@@ -29923,6 +29939,8 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
 
 .inquire-card {
   margin: 64px 0;
+  position: relative;
+  z-index: 333;
   background: #011B70 url("../../assets/images/counting-bg.png") no-repeat right/contain;
   border-radius: 12px;
   display: flex;
@@ -30117,11 +30135,6 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
   transition: opacity 0.5s ease-in-out;
   gap: 10px;
   display: none;
-}
-@media (min-width: 1100px) and (max-width: 1400px) {
-  .sticky-menu .menu-wrapper {
-    gap: 6px;
-  }
 }
 .sticky-menu .menu-item a {
   color: #fff;
@@ -30895,7 +30908,7 @@ html[dir=rtl] #phone-input, html[dir=rtl] #phone-input-sm {
   line-height: 21.6px;
   width: 142px;
   height: 46px;
-  display: flex;
+  display: flex !important;
   justify-content: center;
   align-items: center;
   cursor: pointer;
@@ -31390,6 +31403,154 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   .student-life .educate-student .donate-to-qatar-bar .dtq-cta .fs-white {
     font-size: 26px;
   }
+  .northumbria-university .nu-about-us {
+    padding: 64px 0;
+  }
+  .dark-btn {
+    font-size: 16px;
+    height: 42px;
+  }
+  .northumbria-university .nu-about-us .nu-about-details .nu-about-content .p {
+    margin-bottom: 20px;
+  }
+  .northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-heading {
+    max-width: 232px;
+  }
+  .northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-wrapper {
+    gap: 20px;
+  }
+  .northumbria-university .academic-program {
+    padding: 64px 0;
+  }
+  .nu-academic-program .academic-program {
+    padding: 0 0 140px 0;
+  }
+  .h3 {
+    font-size: 18px;
+  }
+  .northumbria-university .academic-program .tab-content {
+    padding: 40px 0;
+  }
+  .northumbria-university .ranking {
+    padding: 64px 0;
+  }
+  .northumbria-university .ranking .ranking-content .ranking-slider {
+    padding-top: 32px;
+  }
+  .northumbria-university .ranking .ranking-content .ranking-slider .ranking-box {
+    margin: 0 10px;
+  }
+  .northumbria-university .why-northumbria {
+    padding: 20px 0;
+  }
+  .northumbria-university .why-northumbria .why-nu-wrapper {
+    row-gap: 42px;
+    padding: 20px 0;
+  }
+  .northumbria-university .student-testimonial {
+    padding: 70px 0 275px 0;
+  }
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper {
+    margin-top: 36px;
+  }
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-testimonial-name {
+    padding: 32px 0 44px 0;
+  }
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-testimonial-name .h3 {
+    font-size: 22px;
+  }
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-comment .h4 {
+    font-size: 18px;
+  }
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev, .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next {
+    font-size: 16px;
+  }
+  .latest-news .latest-news-content .latest-news-heading {
+    margin-bottom: 22px;
+  }
+  .latest-news .latest-news-content .latest-news-heading p {
+    font-size: 16px;
+  }
+  .northumbria-university .nu-hero .nu-hero-img .apply-btn {
+    width: 155px;
+    height: 155px;
+  }
+  .nu-academic-program .programs-details .programs-heading.ms {
+    padding-top: 32px;
+  }
+  .student-life .sl-tabs-wrap .nav-link {
+    font-size: 18px;
+  }
+  .student-life .sl-tabs-wrap .tab-content {
+    padding-top: 32px;
+  }
+  .student-life .facilities-grid .facilities-grid-item h4, .student-life .facilities-grid .facilities-grid-item .h4 {
+    font-size: 22px;
+  }
+  .sub-header ul .dropdown-menu ul li a {
+    margin-inline-end: 16px;
+  }
+  .student-life .internship-opportunities .filters .search .name-input {
+    height: 52px;
+    font-size: 16px;
+    padding-inline-start: 60px;
+  }
+  .student-life .internship-opportunities .filters .search .name-input::placeholder {
+    font-size: 14px;
+  }
+  .student-life .internship-opportunities .filters .name-input .name-input-wrapper .filters-icon {
+    top: 42% !important;
+  }
+  .student-life .internship-opportunities .filters .name-input .name-content {
+    height: 52px;
+    font-size: 16px;
+  }
+  .student-life .internship-opportunities .filters .name-input .name-content::placeholder {
+    font-size: 14px;
+  }
+  .student-life .stay-connected-form .cp-form h6, .student-life .stay-connected-form .cp-form .h6 {
+    font-size: 20px;
+  }
+  .form-step .input-wrapper input, .form-step .input-wrapper select, .form-step .input-wrapper textarea {
+    height: 52px;
+  }
+  .student-life .student-club .pedal-club .col-md-6.p-custom .sc-row-content.large .h3 {
+    font-size: 32px;
+    margin-bottom: 12px;
+  }
+  .student-life .student-club .pedal-club .col-md-6.p-custom .sc-row-content.large .p {
+    font-size: 18px;
+  }
+  .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item {
+    max-height: 475px;
+  }
+  .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item img.events {
+    min-height: 475px;
+  }
+  .student-life .sl-tabs-wrap .tab-content h3, .student-life .sl-tabs-wrap .tab-content .h3 {
+    font-size: 20px;
+  }
+  .register .register-content .heading-wrapper .login-btn .secondary-btn {
+    height: 42px;
+  }
+  .register .registration-form .form-container a, .register .registration-form .form-container button {
+    height: 52px;
+  }
+  .register .forgot-password {
+    margin: 16px 0;
+  }
+  .register .registration-form #step2 .resent-otp {
+    margin-top: 12px;
+  }
+  .nu-international-stds .why-northumbria {
+    padding: 64px 0;
+  }
+  .faqs .faqs-content .faqs-accordion .accordion .accordion-item .accordion-body {
+    font-size: 16px;
+  }
+  .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .p {
+    font-size: 15px;
+  }
   footer .footer-content .news-form {
     height: 292px;
   }
@@ -31440,6 +31601,9 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   .national-development .round-slide .circle-carousel-N .slide-N .slide-content p, .national-development .round-slide .circle-carousel-N .slide-N .slide-content a {
     font-size: 14px;
   }
+  .sticky-menu .menu-item a {
+    font-size: 14px;
+  }
   .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item {
     max-width: 366px;
   }
@@ -31473,6 +31637,70 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     min-width: 515px;
     min-height: 570px;
   }
+  .northumbria-university .academic-program .tab-content .card-wrapper .card {
+    max-width: 365px;
+    height: 470px;
+  }
+  .northumbria-university .academic-program .tab-content .card-wrapper .card .card-image {
+    max-width: 365px;
+    max-height: 260px;
+  }
+  .northumbria-university .academic-program .tab-content .card-wrapper .card .card-image img {
+    min-width: 365px;
+    min-height: 260px;
+  }
+  .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content .card-description {
+    font-size: 16px;
+  }
+  .northumbria-university .latest-news {
+    overflow: hidden;
+  }
+  .northumbria-university .latest-news .news-items .news-item.sm {
+    max-width: 300px;
+    max-height: 280px;
+  }
+  .northumbria-university .latest-news .news-items .news-item .sm-news {
+    min-width: 300px;
+    min-height: 280px;
+  }
+  .northumbria-university .latest-news .news-items .news-item.large {
+    max-width: 515px !important;
+    max-height: 542px;
+  }
+  .northumbria-university .latest-news .news-items .news-item .large-news {
+    min-width: 515px;
+    min-height: 542px;
+  }
+  .northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-wrapper .nu-numbers-box {
+    max-width: 201px;
+  }
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-counter {
+    bottom: 20.9%;
+    inset-inline-start: 45.5%;
+    margin-inline-end: 10px;
+  }
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-counter #testimonialCounter {
+    font-size: 13px;
+  }
+  .northumbria-university .nu-hero .nu-hero-img .img-wrapper img {
+    min-height: 530px;
+  }
+  .student-life .our-alumni .ag-scores .ag-scorebox {
+    width: 194px;
+  }
+  .student-life .our-alumni .ag-scores .ag-scorebox p strong {
+    font-size: 26px;
+  }
+  .student-life .our-alumni .ag-scores .ag-scorebox p strong small, .student-life .our-alumni .ag-scores .ag-scorebox p strong .small {
+    font-size: 14px;
+    margin-top: 2px;
+  }
+  .student-life .our-alumni .alumni-gallary .board .boar-wrapper .main-member {
+    min-height: unset;
+  }
+  .student-life .our-alumni .alumni-gallary .board {
+    padding: 64px 0;
+  }
 }
 @media (min-width: 1400px) and (max-width: 1599px) {
   .national-development .round-slide .circle-carousel-N .slide-N .slide-content {
@@ -31481,6 +31709,9 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     padding: 26px 28px;
   }
   .national-development .round-slide .circle-carousel-N .slide-N .slide-content p {
+    font-size: 16px;
+  }
+  .sticky-menu .menu-item a {
     font-size: 16px;
   }
   .university-programs .together-content p:nth-of-type(2) {
@@ -31525,6 +31756,80 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   .latest-news .news-items .news-item .large-news {
     min-width: 555px;
     min-height: 600px;
+  }
+  .northumbria-university .latest-news {
+    overflow: hidden;
+  }
+  .northumbria-university .latest-news .news-items .news-item.sm {
+    max-width: 320px;
+    max-height: 295px;
+  }
+  .northumbria-university .latest-news .news-items .news-item .sm-news {
+    min-width: 320px;
+    min-height: 295px;
+  }
+  .northumbria-university .latest-news .news-items .news-item.large {
+    max-width: 555px !important;
+    max-height: 580px;
+  }
+  .northumbria-university .latest-news .news-items .news-item .large-news {
+    min-width: 555px;
+    min-height: 580px;
+  }
+  .northumbria-university .nu-hero .nu-content .h2 {
+    font-size: 46px;
+  }
+  .northumbria-university .academic-program .tab-content .card-wrapper .card {
+    max-width: 391px;
+    height: 470px;
+  }
+  .northumbria-university .academic-program .tab-content .card-wrapper .card .card-image {
+    max-width: 391px;
+    max-height: 260px;
+  }
+  .northumbria-university .academic-program .tab-content .card-wrapper .card .card-image img {
+    min-width: 391px;
+    min-height: 260px;
+  }
+  .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content .card-description {
+    font-size: 16px;
+  }
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-counter {
+    bottom: 20.7%;
+    inset-inline-start: 45.5%;
+    margin-inline-end: 10px;
+  }
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-counter #testimonialCounter {
+    font-size: 15px;
+  }
+  .northumbria-university .nu-hero .nu-hero-img .img-wrapper img {
+    min-height: 580px;
+  }
+  .student-life .our-alumni .ag-scores .ag-scorebox {
+    width: 211px;
+  }
+  .student-life .our-alumni .ag-scores .ag-scorebox p strong {
+    font-size: 26px;
+  }
+  .student-life .our-alumni .ag-scores .ag-scorebox p strong small, .student-life .our-alumni .ag-scores .ag-scorebox p strong .small {
+    font-size: 16px;
+    margin-top: 2px;
+  }
+  .student-life .our-alumni .alumni-gallary .board .boar-wrapper .member {
+    max-width: 179px;
+  }
+  .student-life .our-alumni .alumni-gallary .board .boar-wrapper .member .member-img {
+    max-height: 204px;
+  }
+  .student-life .our-alumni .alumni-gallary .board .boar-wrapper .main-member {
+    max-width: 426px;
+  }
+  .student-life .our-alumni .alumni-gallary .board .boar-wrapper .main-member .main-member-img {
+    max-width: 426px;
+    max-height: 515px;
+  }
+  .student-life .our-alumni .alumni-gallary .board {
+    padding: 90px 0 32px 0;
   }
 }
 @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
@@ -31762,9 +32067,6 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   }
   .cp-request-course .cp-form {
     margin-top: 31px;
-  }
-  .cp-request-course .cp-form .inputs-wrapper .input-wrapper {
-    min-height: 100px;
   }
   .become-trainer .cp-request-course .cp-form .form-step .input-wrapper label {
     min-height: 24px;

@@ -202,8 +202,11 @@
                     border-radius: 8px;
                     overflow: hidden;
                     img{
-                        min-width: 310px;
-                        min-height: 288px;
+                        // min-width: 310px;
+                        // min-height: 288px;
+                        width: 310px;
+                        height: 288px;
+                        aspect-ratio: 310 / 288;
                     }
                     margin-bottom: 20px;
                 }
@@ -430,7 +433,8 @@
                 img{
                     width: 310px;
                     height: 119px;
-                    object-fit: cover;
+                    aspect-ratio: 310 / 119;
+                    // object-fit: cover;
                     border-radius: 12px;
                     @include media-breakpoint-down(xxl){
                         width: 260px;

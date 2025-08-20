@@ -212,7 +212,8 @@
                 gap: 10px;
             }
             .nu-numbers-heading{
-                width: 300px;
+                width: 100%;
+                max-width: 300px;
                 // @include media-breakpoint-down(lg){
                 //     text-align: center;
                 // }
@@ -227,6 +228,7 @@
                 }
             }
             .nu-numbers-wrapper{
+                width: 100%;
                 display: flex;
                 gap: 40px;
                 @include media-breakpoint-down(xxl){
@@ -245,7 +247,8 @@
                     border-left: 5px solid #B9B9B9;
                     padding-inline-start: 28px;
                     border-radius: 6px;
-                    width: 242.25px;
+                    width: 100%;
+                    max-width: 242.25px;
                     @include media-breakpoint-down(xxl){
                         width: calc(100% / 2 - 16px);
                         flex: 1 1 calc(48% - 16px);
@@ -322,6 +325,9 @@
                     color: $dark;
                     font-size: 18px;
                     opacity: 0.9;
+                    @media (max-width: 1599px){
+                        font-size: 16px;
+                    }
                     @include media-breakpoint-down(lg){
                         width: 300px;
                         font-size: 16px;
@@ -361,14 +367,18 @@
                 gap: 22px;
                 .card{
                     border-radius: 6px;
-                    height: 492px;
-                    width: 455.33px;
+                    height: auto;
+                    width: 100%;
+                    max-width: 455.33px;
                     margin: 0;
                     box-shadow: none;
-                    @media (max-width: 1440px){
-                        height: 460px;
-                        width: 385.33px;
+                    @include media-breakpoint-down(xl){
+                        max-width: 370px;
                     }
+                    // @media (max-width: 1440px){
+                    //     height: 460px;
+                    //     width: 385.33px;
+                    // }
                     @include media-breakpoint-down(md){
                         height: 100%;
                     }
@@ -404,7 +414,9 @@
                     }
                     .card-content{
                         background-color: #FBFBF8 ;
-
+                        @include media-breakpoint-down(xl){
+                            height: 205px;
+                        }
                         @include media-breakpoint-down(md){
                             transform: none;
                             height: 100%;

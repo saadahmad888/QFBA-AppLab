@@ -378,6 +378,168 @@
     .student-life .educate-student .donate-to-qatar-bar .dtq-cta .fs-white{
         font-size: 26px;
     }
+    .northumbria-university .nu-about-us{
+        padding: 64px 0;
+    }
+    .dark-btn{
+        font-size: 16px;
+        height: 42px;
+    }
+    .northumbria-university .nu-about-us .nu-about-details .nu-about-content .p{
+        margin-bottom: 20px;
+    }
+    .northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-heading{
+        max-width: 232px;
+    }
+    .northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-wrapper{
+        gap: 20px;
+    }
+    .northumbria-university .academic-program{
+        padding: 64px 0;
+    }
+    .nu-academic-program .academic-program{
+        padding: 0 0 140px 0;
+    }
+    .h3{
+        font-size: 18px;
+    }
+    .northumbria-university .academic-program .tab-content{
+        padding: 40px 0;
+    }
+    .northumbria-university .ranking{
+        padding: 64px 0;
+        .ranking-content .ranking-slider{
+            padding-top: 32px;
+            .ranking-box{
+                margin: 0 10px;
+            }
+        }
+    }
+    .northumbria-university .why-northumbria{
+        padding: 20px 0;
+        .why-nu-wrapper{
+            row-gap: 42px;
+            padding: 20px 0;
+        }
+    }
+    .northumbria-university .student-testimonial{
+        padding: 70px 0 275px 0;
+        .student-testimonial-details .student-testimonial-wrapper{
+            margin-top: 36px;
+            .student-testimonial-box .student-testimonial-content{
+                .student-testimonial-name{
+                    padding: 32px 0 44px 0;
+                    .h3{
+                        font-size: 22px;
+                    }
+                }
+                .student-comment .h4{
+                    font-size: 18px;
+                }
+            }
+        }
+    }
+    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev, .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next{
+        font-size: 16px;
+    }
+    .latest-news .latest-news-content .latest-news-heading{
+        margin-bottom: 22px;
+        p{
+            font-size: 16px;
+        }
+    }
+    .northumbria-university .nu-hero .nu-hero-img .apply-btn{
+        width: 155px;
+        height: 155px;
+    }
+    .nu-academic-program .programs-details .programs-heading.ms{
+        padding-top: 32px;
+    }
+
+    //nu student life
+    .student-life .sl-tabs-wrap{
+        .nav-link{
+            font-size: 18px;
+        }
+        .tab-content{
+            padding-top: 32px;
+        }
+    }
+    .student-life .facilities-grid .facilities-grid-item h4, .student-life .facilities-grid .facilities-grid-item .h4{
+        font-size: 22px;
+    }
+    .sub-header ul .dropdown-menu ul li a{
+        margin-inline-end: 16px;
+    }
+    .student-life .internship-opportunities .filters .search .name-input{
+        height: 52px;
+        font-size: 16px;
+        padding-inline-start: 60px;
+        &::placeholder{
+            font-size: 14px;
+        }
+    }
+    .student-life .internship-opportunities .filters .name-input .name-input-wrapper .filters-icon{
+        top: 42% !important;
+    }
+    .student-life .internship-opportunities .filters .name-input .name-content{
+        height: 52px;
+        font-size: 16px;
+        &::placeholder{
+            font-size: 14px;
+        }
+    }
+    .student-life .stay-connected-form .cp-form h6, .student-life .stay-connected-form .cp-form .h6{
+        font-size: 20px;
+    }
+    .form-step .input-wrapper input, .form-step .input-wrapper select, .form-step .input-wrapper textarea{
+        height: 52px;
+    }
+    .student-life .student-club .pedal-club .col-md-6.p-custom .sc-row-content.large{
+        .h3{
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+        .p{
+            font-size: 18px;
+        }
+    }
+    .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item{
+        max-height: 475px;
+        img.events{
+            min-height: 475px;
+        }
+    }
+    .student-life .sl-tabs-wrap .tab-content{
+        h3{
+            font-size: 20px;
+        }
+    }
+    //login and register
+    .register .register-content .heading-wrapper .login-btn .secondary-btn{
+        height: 42px;
+    }
+    .register .registration-form .form-container a, .register .registration-form .form-container button{
+        height: 52px;
+    }
+    .register .forgot-password{
+        margin: 16px 0;
+    }
+    .register .registration-form #step2 .resent-otp{
+        margin-top: 12px;
+    }
+    //nu international std
+    .nu-international-stds{ 
+        .why-northumbria{
+            padding: 64px 0;
+        }
+    }
+    .faqs .faqs-content .faqs-accordion .accordion .accordion-item .accordion-body{
+        font-size: 16px;
+    }
+    .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .p{
+        font-size: 15px;
+    }
     //footer    
     footer{
         .footer-content .news-form{
@@ -434,6 +596,9 @@
             font-size: 14px;
         }
     }
+    .sticky-menu .menu-item a{
+        font-size: 14px;
+    }
     //events lisiting
     .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item{
         max-width: 366px;
@@ -477,6 +642,81 @@
             }
         }
     }
+    //nu listing page
+    .northumbria-university .academic-program .tab-content .card-wrapper .card{
+        max-width: 365px;
+        height: 470px;
+        .card-image{
+            max-width: 365px;
+            max-height: 260px;
+            img{
+                min-width: 365px;
+                min-height: 260px;
+            }
+        }
+        .card-content .card-description{
+            font-size: 16px;
+        }
+    }
+    .northumbria-university{
+        .latest-news{
+            overflow: hidden;
+            .news-items{
+                .news-item{
+                    &.sm{
+                        max-width: 300px;
+                        max-height: 280px;
+                    }
+                    .sm-news{
+                        min-width: 300px;
+                        min-height: 280px;
+                    }
+                    &.large{
+                        max-width: 515px !important;
+                        max-height: 542px;
+                    }
+                    .large-news{
+                        min-width: 515px;
+                        min-height: 542px;
+                    }
+                }
+            }
+        }
+    }
+    .northumbria-university .nu-numbers .nu-numbers-content .nu-numbers-wrapper .nu-numbers-box{
+        max-width: 201px;
+    }
+    .northumbria-university .student-testimonial{
+        .student-testimonial-details .student-testimonial-counter {
+            bottom: 20.9%;
+            inset-inline-start: 45.5%;
+            margin-inline-end: 10px;
+            #testimonialCounter{
+                font-size: 13px;
+            }
+        }
+    }
+    .northumbria-university .nu-hero .nu-hero-img .img-wrapper img{
+        min-height: 530px;
+    }
+    .student-life .our-alumni .ag-scores .ag-scorebox{
+        width: 194px;
+        p{
+            strong{
+                font-size: 26px;
+                small{
+                    font-size: 14px;
+                    margin-top: 2px;
+                }
+            }
+        }
+    }
+    .student-life .our-alumni .alumni-gallary .board .boar-wrapper .main-member{
+        min-height: unset;
+    }
+    .student-life .our-alumni .alumni-gallary .board{
+        padding: 64px 0;
+    }
 }
 
 // 125% scale
@@ -493,6 +733,9 @@
         p{
             font-size: 16px;
         }
+    }
+    .sticky-menu .menu-item a{
+        font-size: 16px;
     }
     .university-programs .together-content p:nth-of-type(2) {
         margin-top: 32px;
@@ -544,5 +787,91 @@
                 }
             }
         }
+    }
+    // nu listing page
+    .northumbria-university{
+        .latest-news{
+            overflow: hidden;
+            .news-items{
+                .news-item{
+                    &.sm{
+                        max-width: 320px;
+                        max-height: 295px;
+                    }
+                    .sm-news{
+                        min-width: 320px;
+                        min-height: 295px;
+                    }
+                    &.large{
+                        max-width: 555px !important;
+                        max-height: 580px;
+                    }
+                    .large-news{
+                        min-width: 555px;
+                        min-height: 580px;
+                    }
+                }
+            }
+        }
+    }
+    .northumbria-university .nu-hero .nu-content .h2{
+        font-size: 46px;
+    }
+    .northumbria-university .academic-program .tab-content .card-wrapper .card{
+        max-width: 391px;
+        height: 470px;
+        .card-image{
+            max-width: 391px;
+            max-height: 260px;
+            img{
+                min-width: 391px;
+                min-height: 260px;
+            }
+        }
+        .card-content .card-description{
+            font-size: 16px;
+        }
+    }
+    .northumbria-university .student-testimonial{
+        .student-testimonial-details .student-testimonial-counter {
+            bottom: 20.7%;
+            inset-inline-start: 45.5%;
+            margin-inline-end: 10px;
+            #testimonialCounter{
+                font-size: 15px;
+            }
+        }
+    }
+    .northumbria-university .nu-hero .nu-hero-img .img-wrapper img{
+        min-height: 580px;
+    }
+    //nu student life
+    .student-life .our-alumni .ag-scores .ag-scorebox{
+        width: 211px;
+        p{
+            strong{
+                font-size: 26px;
+                small{
+                    font-size: 16px;
+                    margin-top: 2px;
+                }
+            }
+        }
+    }
+    .student-life .our-alumni .alumni-gallary .board .boar-wrapper .member{
+        max-width: 179px;
+        .member-img{
+            max-height: 204px;
+        }
+    }
+    .student-life .our-alumni .alumni-gallary .board .boar-wrapper .main-member{
+        max-width: 426px;
+        .main-member-img{
+            max-width: 426px;
+            max-height: 515px;
+        }
+    }
+    .student-life .our-alumni .alumni-gallary .board{
+        padding: 90px 0 32px 0;
     }
 }

@@ -8,6 +8,18 @@ $(document).ready(function () {
   const sliderNav = $(".slider-nav");
 
   // Initialize the main slider
+
+  // Progress bar
+  const progressBar = $('<div class="progress"></div>');
+  $(".progress-bar").append(progressBar);
+
+  const autoplaySpeed = 3000;
+
+  sliderFor.on("init", function () {
+    startProgress();
+    console.log("init")
+  });
+
   sliderFor.slick({
     rtl: isRTL,  
     slidesToShow: 1,
@@ -16,9 +28,11 @@ $(document).ready(function () {
     fade: true,
     autoplay: true,
     autoplaySpeed: 3000,
-    speed: 2000,
+    speed: 1000,
     infinite: true,
-    asNavFor: null, // manual control below
+    pauseOnHover: false,
+    //asNavFor: null, // manual control below
+    asNavFor: sliderNav,
   });
 
   // Initialize the navigation slider (without asNavFor)
@@ -29,24 +43,24 @@ $(document).ready(function () {
     arrows: true,
     dots: false,
     infinite: true,
+    pauseOnHover: false,
     focusOnSelect: true,
     responsive: [
       { breakpoint: 1512, settings: { slidesToShow: 3 } },
       { breakpoint: 1100, settings: { slidesToShow: 2 } },
       { breakpoint: 745, settings: { slidesToShow: 1 } }
-    ]
+    ],
+    asNavFor: sliderFor,
   });
 
-  // Progress bar
-  const progressBar = $('<div class="progress"></div>');
-  $(".progress-bar").append(progressBar);
 
   sliderFor.on("beforeChange", function () {
-    progressBar.css("width", "0%");
+    // progressBar.css("width", "0%");
   });
 
+/*
   sliderFor.on("beforeChange", function (e, slick, currentSlide, nextSlide) {
-    progressBar.css("width", "0%");
+    // progressBar.css("width", "0%");
   
     const navSlide = sliderNav.find(`[data-slick-index="${nextSlide}"]`);
     const visibleSlides = sliderNav.find(".slick-slide.slick-active");
@@ -82,10 +96,34 @@ $(document).ready(function () {
   sliderNav.on("click", ".slick-slide", function () {
     const index = $(this).data("slick-index");
     sliderFor.slick("slickGoTo", index);
+    progressBar.css({ transition: "none", width: "0%" });
+  });
+*/
+
+  
+  // run on every slide change
+  sliderFor.on("afterChange", function () {
+    startProgress();
+    console.log("afterChange")
   });
 
+  function startProgress() {
+    // reset instantly
+    console.log("first")
+    progressBar.css({ transition: "none", width: "0%" });
+
+    // force reflow (so 0% applies before transition)
+    void progressBar[0].offsetWidth;
+
+    // animate over autoplay speed
+    progressBar.css({
+      transition: `width ${autoplaySpeed}ms linear`,
+      width: "100%"
+    });
+  }
+
    sliderFor.on("afterChange", function () {
-    progressBar.css("width", "100%");
+    // progressBar.css("width", "100%");
   });
 
   function updateNavVisibleClasses() {

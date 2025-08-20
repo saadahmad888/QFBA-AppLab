@@ -502,7 +502,10 @@
             height: 100%;
             width: 0;
             background-color: $orange; // Your primary color
-            transition: width 2s linear;
+            // transition: width 2s linear;
+            &[style="width: 0px;"] {
+                // transition: none;
+            }
         }
     }
 }

@@ -13160,9 +13160,7 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   height: 100%;
   width: 0;
   background-color: #F26522;
-  transition: width 2s linear;
 }
-
 [dir=rtl] .hero .slider-content .slider-nav .slick-track .slick-slide.first-visible .nav-item {
   border-radius: 0 12px 12px 0;
 }

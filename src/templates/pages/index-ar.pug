@@ -1,0 +1,931 @@
+doctype html
+html(lang="en" dir="rtl")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        link(rel="preconnect", href="https://fonts.googleapis.com")
+        link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin)
+        link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        //- link(rel="preload", href="https://cdn.jsdelivr.net/foundation/5.5.0/css/foundation.css")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+        link(rel="stylesheet", href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.1/css/swiper.min.css")
+        
+
+        noscript
+            link(rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap")
+
+        link(rel="stylesheet", href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        //- link(rel="stylesheet", href="assets/css/app.min.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+        noscript
+            link(rel="stylesheet", href="assets/_css/app.css")
+            //- link(rel="stylesheet", href="assets/css/app.min.css")
+        title Qatar Finance and Business Academy
+    body
+        include ../partials/_header
+        .main 
+            section 
+                .hero 
+                    .slider-content
+                        .slider-for
+                            div
+                                .slide(style="background:url('assets/images/hero-img.jpg');background-size:cover;")
+                                    .container
+                                        h1.text-center Empowering Qatar's Financial Leaders
+                                        p.text-center 
+                                            | We offer top certified credentials and specialized training
+                                            br
+                                            | programs in the financial sector.
+                                        div
+                                            a(href="nu-listing.html").primary-btn.hero-btn
+                                                .d-flex.justify-content-center.align-items-center
+                                                    | Start your journey
+                                                    svg(xmlns="http://www.w3.org/2000/svg" width="21" height="16" viewBox="0 0 21 16" fill="none")
+                                                        g(clip-path="url(#clip0_8366_11674)")
+                                                            path(d="M12.5 16C12.5 13.8783 13.3428 11.8434 14.8431 10.3431C16.3434 8.84281 18.3783 8 20.5 8C18.3783 8 16.3434 7.15711 14.8431 5.65682C13.3428 4.15653 12.5 2.12173 12.5 0" stroke="white" stroke-width="2" stroke-miterlimit="10")
+                                                            path(d="M20.4987 8L0.5 8" stroke="white" stroke-width="2" stroke-miterlimit="10")
+                                                            defs
+                                                                clipPath id="clip0_8366_11674">
+                                                                    rect(width="20" height="16" fill="white" transform="translate(0.5)")
+                                                    //- img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                            div
+                                .slide(style="background:url('assets/images/hero-img.jpg');background-size:cover;")
+                                    .container
+                                        h1.text-center Training Programs
+                                        p.text-center 
+                                            | Enhance your skills with specialized programs for the financial sector.
+                                        div
+                                            a(href="become-trainer.html").primary-btn.hero-btn
+                                                .d-flex.justify-content-center.align-items-center
+                                                    | Start your journey
+                                                    svg(xmlns="http://www.w3.org/2000/svg" width="21" height="16" viewBox="0 0 21 16" fill="none")
+                                                        g(clip-path="url(#clip0_8366_11674)")
+                                                            path(d="M12.5 16C12.5 13.8783 13.3428 11.8434 14.8431 10.3431C16.3434 8.84281 18.3783 8 20.5 8C18.3783 8 16.3434 7.15711 14.8431 5.65682C13.3428 4.15653 12.5 2.12173 12.5 0" stroke="white" stroke-width="2" stroke-miterlimit="10")
+                                                            path(d="M20.4987 8L0.5 8" stroke="white" stroke-width="2" stroke-miterlimit="10")
+                                                            defs
+                                                                clipPath id="clip0_8366_11674">
+                                                                    rect(width="20" height="16" fill="white" transform="translate(0.5)")
+                            div
+                                .slide(style="background:url('assets/images/hero-img.jpg');background-size:cover;")
+                                    .container
+                                        h1.text-center National Development Programs
+                                        p.text-center 
+                                            | Join national-level training initiatives tailored for growth.
+                                        div
+                                            a(href="ndp-listing.html").primary-btn.hero-btn
+                                                .d-flex.justify-content-center.align-items-center
+                                                    | Start your journey
+                                                    svg(xmlns="http://www.w3.org/2000/svg" width="21" height="16" viewBox="0 0 21 16" fill="none")
+                                                        g(clip-path="url(#clip0_8366_11674)")
+                                                            path(d="M12.5 16C12.5 13.8783 13.3428 11.8434 14.8431 10.3431C16.3434 8.84281 18.3783 8 20.5 8C18.3783 8 16.3434 7.15711 14.8431 5.65682C13.3428 4.15653 12.5 2.12173 12.5 0" stroke="white" stroke-width="2" stroke-miterlimit="10")
+                                                            path(d="M20.4987 8L0.5 8" stroke="white" stroke-width="2" stroke-miterlimit="10")
+                                                            defs
+                                                                clipPath id="clip0_8366_11674">
+                                                                    rect(width="20" height="16" fill="white" transform="translate(0.5)")
+                            div
+                                .slide(style="background:url('assets/images/hero-img.jpg');background-size:cover;")
+                                    .container
+                                        h1.text-center Custom Programs
+                                        p.text-center 
+                                            | Tailored training solutions designed for your unique needs.
+                                        div
+                                            a(href="custom-programs.html").primary-btn.hero-btn
+                                                .d-flex.justify-content-center.align-items-center
+                                                    | Start your journey
+                                                    svg(xmlns="http://www.w3.org/2000/svg" width="21" height="16" viewBox="0 0 21 16" fill="none")
+                                                        g(clip-path="url(#clip0_8366_11674)")
+                                                            path(d="M12.5 16C12.5 13.8783 13.3428 11.8434 14.8431 10.3431C16.3434 8.84281 18.3783 8 20.5 8C18.3783 8 16.3434 7.15711 14.8431 5.65682C13.3428 4.15653 12.5 2.12173 12.5 0" stroke="white" stroke-width="2" stroke-miterlimit="10")
+                                                            path(d="M20.4987 8L0.5 8" stroke="white" stroke-width="2" stroke-miterlimit="10")
+                                                            defs
+                                                                clipPath id="clip0_8366_11674">
+                                                                    rect(width="20" height="16" fill="white" transform="translate(0.5)")
+                            div
+                                .slide(style="background:url('assets/images/hero-img.jpg');background-size:cover;")
+                                    .container
+                                        h1.text-center New Slide
+                                        p.text-center 
+                                            | Tailored training solutions designed for your unique needs.
+                                        div
+                                            a(href="#").primary-btn.hero-btn
+                                                .d-flex.justify-content-center.align-items-center
+                                                    | Start your journey
+                                                    svg(xmlns="http://www.w3.org/2000/svg" width="21" height="16" viewBox="0 0 21 16" fill="none")
+                                                        g(clip-path="url(#clip0_8366_11674)")
+                                                            path(d="M12.5 16C12.5 13.8783 13.3428 11.8434 14.8431 10.3431C16.3434 8.84281 18.3783 8 20.5 8C18.3783 8 16.3434 7.15711 14.8431 5.65682C13.3428 4.15653 12.5 2.12173 12.5 0" stroke="white" stroke-width="2" stroke-miterlimit="10")
+                                                            path(d="M20.4987 8L0.5 8" stroke="white" stroke-width="2" stroke-miterlimit="10")
+                                                            defs
+                                                                clipPath id="clip0_8366_11674">
+                                                                    rect(width="20" height="16" fill="white" transform="translate(0.5)")
+                        .container
+                            
+                            .slider-nav
+                                div
+                                    .nav-item Northumbria University
+                                div
+                                    .nav-item Training Programs
+                                div
+                                    .nav-item National Development Programs
+                                div
+                                    .nav-item Custom Programs
+                                div
+                                    .nav-item New Slide
+                    .progress-bar
+            section 
+                .explore-courses 
+                    .container
+                        .courses-wrapper  
+                            .row    
+                                .col-md-5   
+                                    h2.h2.fs-white 
+                                        |Transform Your 
+                                        span.h2.fs-orange|Future 
+                                        br
+                                        |Explore Courses 
+                                .col-md-7 
+                                    p.notice 
+                                        |Join a student body shaping tomorrow by enrolling in one of our innovative degree programs.
+                            .counting-wrapper    
+                                .counting-content   
+                                    h3.h3.fs--1.fs-white(data-count="1042")  
+                                        |0
+                                    p 
+                                        |Social Proof Lorem Ipsum Dolar sit amen lit Lorem ipsum sit.
+                                .counting-content   
+                                    h3.h3.fs--1.fs-white(data-count="962") 
+                                        |0
+                                    p 
+                                        |Social Proof Lorem Ipsum Dolar sit amen lit Lorem ipsum sit.
+                                .counting-content   
+                                    h3.h3.fs--1.fs-white(data-count="32")  
+                                        |0
+                                    p 
+                                        |Social Proof Lorem Ipsum Dolar sit amen lit Lorem ipsum sit.
+                                .counting-content   
+                                    h3.h3.fs--1.fs-white(data-count="50")  
+                                        |0
+                                    p 
+                                        |Social Proof Lorem Ipsum Dolar sit amen lit Lorem ipsum sit.
+            section 
+                .featured-training
+                    
+                    .training-content.d-flex.justify-content-between.align-items-center.container 
+                        .training-heading
+                            h2.h2.fs-secondary  
+                                |Featured Training Courses
+                        .viewMore.d-none.d-sm-block
+                            a(href="open-calendar.html").primary-btn  View more
+                    include ../mixins/_card
+                   
+
+                    section.freature-training
+                            .content
+                                .swiper-container
+                                    .swiper-wrapper
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide 
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                        .swiper-slide
+                                             +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
+                                    // Add Scrollbar
+                                    .swiper-scrollbar
+                            .viewMore.d-flex.d-sm-none.justify-content-start.mt-4.px-3
+                                a(href="#").primary-btn  View more
+            section.custom-program-wrapper 
+                .custom-programs
+                     .container
+                        .custom-programs-content    
+                            h2.h2.fs-dark 
+                                |Custom programs
+                            p 
+                                |At QFBA, we believe that our work goes well beyond training. Therefore, in the design and delivery of QFBA educational programs, we focus on both education and training. Through in-depth research in education and a vast experience in training, we can deliver quality programs and excellent techniques in both public and professional training.
+                            a(href="custom-programs.html").primary-btn  View more
+                        figure.d-sm-none.d-block.mt-3
+                            img.img-fluid.w-100.rounded(src="assets/images/home-custom-program-mb.png", alt="bank")
+                        .clients-slider 
+                            .client 
+                                img(src="assets/images/dukhan-bank.png", alt="bank")
+                            .client 
+                                img(src="assets/images/qfc-qatar.png", alt="bank")
+                            .client 
+                                img(src="assets/images/dukhan-bank.png", alt="bank")
+                            .client 
+                                img(src="assets/images/qfc-qatar.png", alt="bank")
+                            .client 
+                                img(src="assets/images/qatar-financial-center.png", alt="bank")
+                            .client 
+                                img(src="assets/images/dukhan-bank.png", alt="bank")
+                            .client 
+                                img(src="assets/images/qfc-qatar.png", alt="bank")
+                            .client 
+                                img(src="assets/images/qatar-financial-center.png", alt="bank")
+                            .client 
+                                img(src="assets/images/dukhan-bank.png", alt="bank")
+                            .client 
+                                img(src="assets/images/qfc-qatar.png", alt="bank")
+                            .client 
+                                img(src="assets/images/dukhan-bank.png", alt="bank")
+                            .client 
+                                img(src="assets/images/qfc-qatar.png", alt="bank")
+                            .client 
+                                img(src="assets/images/qatar-financial-center.png", alt="bank")
+                            .client 
+                                img(src="assets/images/dukhan-bank.png", alt="bank")
+                            .client 
+                                img(src="assets/images/qfc-qatar.png", alt="bank")
+                              
+            //- section 
+            //-     .national-development
+            //-         .slider-part 
+                        
+            //-         .content-part 
+                        
+            
+
+            section 
+                .national-development 
+                    .container 
+                        .row 
+                            .col-12.p-0
+                                .d-block.d-lg-none.mt-3.mb-1
+                                    h2.h2.fs-primary National Development Programs
+                                    p.p At QFBA, we believe that our work goes well beyond training. Therefore, in the design and delivery of QFBA educational programs
+                                    a(href="ndp-details.html").primary-btn  View more
+                                .round-slide
+                                    .container-N 
+                                        .circle-carousel-N(data-speed="2000" data-autoplay="2500")
+                                            .slides-N
+                                                
+                                                .slide-N
+                                                    .pointer.d-none.d-lg-block
+                                                        img(src="assets/images/arrow-tip-02.png", alt="", srcset="")
+                                                    .slide-content
+                                                        h5 Tawjeeh 
+                                                        p The Certified Career Counselor Program "Tawjeeh" is an initiative launched by the Civil Service and Government Development Bureau in an academic partnership with Qatar 
+                                                        a(href="#") View more 
+                                                .slide-N
+                                                    .pointer.d-none.d-lg-block
+                                                        img(src="assets/images/arrow-tip-02.png", alt="", srcset="")
+                                                    .slide-content
+                                                        h5 Train the Trainer 
+                                                        p The TOT National Development Program aims at cultivating a new genration of trainers within the financial sector. This intiative specifically targets Qatari nationals who hav... 
+                                                        a(href="#") View more
+                                                .slide-N
+                                                    .pointer.d-none.d-lg-block
+                                                        img(src="assets/images/arrow-tip-02.png", alt="", srcset="")
+                                                    .slide-content
+                                                        h5 Kawader Malia 
+                                                        p Kawader Malia Program is a three month long development program designed for Qatari fresh graduates, within the spectrum of the financial industry. The program equips recent... 
+                                                        a(href="#") View more
+                                                .slide-N
+                                                    .pointer.d-none.d-lg-block
+                                                        img(src="assets/images/arrow-tip-02.png", alt="", srcset="")
+                                                    .slide-content
+                                                        h5 Future Assets 
+                                                        p Future Assests program is a summer enrichment program designed by QFBA for high school students and recent high school graduates who are Qataries and children of Q...
+                                                        a(href="#") View more
+                                                .slide-N
+                                                    .pointer.d-none.d-lg-block
+                                                        img(src="assets/images/arrow-tip-02.png", alt="", srcset="")
+                                                    .slide-content
+                                                        h5 Tawjeeh 
+                                                        p The Certified Career Counselor Program "Tawjeeh" is an initiative launched by the Civil Service and Government Development Bureau in an academic partnership with Qatar 
+                                                        a(href="#") View more
+                                                .slide-N
+                                                    .pointer.d-none.d-lg-block
+                                                        img(src="assets/images/arrow-tip-02.png", alt="", srcset="")
+                                                    .slide-content
+                                                        h5 Train the Trainer 
+                                                        p The TOT National Development Program aims at cultivating a new genration of trainers within the financial sector. This intiative specifically targets Qatari nationals who hav... 
+                                                        a(href="#") View more
+                                                .slide-N
+                                                    .pointer.d-none.d-lg-block
+                                                        img(src="assets/images/arrow-tip-02.png", alt="", srcset="")
+                                                    .slide-content
+                                                        h5 Kawader Malia 
+                                                        p Kawader Malia Program is a three month long development program designed for Qatari fresh graduates, within the spectrum of the financial industry. The program equips recent... 
+                                                        a(href="#") View more
+                                                .slide-N
+                                                    .pointer.d-none.d-lg-block
+                                                        img(src="assets/images/arrow-tip-02.png", alt="", srcset="")
+                                                    .slide-content
+                                                        h5 Future Assets 
+                                                        p Future Assests program is a summer enrichment program designed by QFBA for high school students and recent high school graduates who are Qataries and children of Q...
+                                                        a(href="#") View more
+                                                .slide-N
+                                                    .pointer.d-none.d-lg-block
+                                                        img(src="assets/images/arrow-tip-02.png", alt="", srcset="")
+                                                    .slide-content
+                                                        h5 Tawjeeh 
+                                                        p The Certified Career Counselor Program "Tawjeeh" is an initiative launched by the Civil Service and Government Development Bureau in an academic partnership with Qatar 
+                                                        a(href="#") View more 
+                                                .slide-N
+                                                    .pointer.d-none.d-lg-block
+                                                        img(src="assets/images/arrow-tip-02.png", alt="", srcset="")
+                                                    .slide-content
+                                                        h5 Future Assets 
+                                                        p Future Assests program is a summer enrichment program designed by QFBA for high school students and recent high school graduates who are Qataries and children of Q...
+                                                        a(href="#") View more
+                                                        
+                                            .pagination-N-holder
+                                                
+                                                .circle-heading
+                                                    
+                                                    svg.position-absolute.progress-circle(viewBox="0 0 640 640" width="640" height="640")
+                                                        circle.progress-background(cx="320" cy="320" r="310")
+                                                        circle.progress-circle-bar(cx="320" cy="320" r="310" transform="rotate(-90)")
+                                                    p National Development 
+                                                    h6 Programs
+                                                    a(href="ndp-listing.html").primary-btn  View more
+                                                .pagination-N 
+                                                    .item-N
+                                                        .dot-N(id="1")
+                                                            span 
+                                                                img(src="assets/images/taubia-logo.png", alt="taubia")
+                                                    .item-N
+                                                        .dot-N(id="2")
+                                                            span
+                                                                img(src="assets/images/masraf-logo.png", alt="masraf")
+                                                    .item-N
+                                                        .dot-N(id="3")
+                                                            span
+                                                                img(src="assets/images/kawader-logo.png", alt="kawader")
+                                                    .item-N
+                                                        .dot-N(id="4")
+                                                            span
+                                                                img(src="assets/images/osolLogo.png", alt="asol")
+                                                    .item-N
+                                                        .dot-N(id="5")
+                                                            span
+                                                                img(src="assets/images/taubia-logo.png", alt="taubia")
+                                                    .item-N
+                                                        .dot-N(id="6")
+                                                            span
+                                                                img(src="assets/images/masraf-logo.png", alt="masraf")
+                                                    .item-N
+                                                        .dot-N(id="7")
+                                                            span
+                                                                img(src="assets/images/kawader-logo.png", alt="kawader")
+                                                    .item-N
+                                                        .dot-N(id="8")
+                                                            span
+                                                                img(src="assets/images/osolLogo.png", alt="asol")
+                                                    .item-N
+                                                        .dot-N(id="9")
+                                                            span
+                                                                img(src="assets/images/taubia-logo.png", alt="asol")
+                                                    .item-N
+                                                        .dot-N(id="10")
+                                                            span
+                                                                img(src="assets/images/osolLogo.png", alt="asol")
+                                            .circle-btn
+                                                a.next-N.disabled(href='javascript:void(0);' tabindex='-1' aria-label='Statistics Next')
+                                                    i.fas.fa-angle-up
+                                                    span.visually-hidden Next
+                                                .counter.d-flex.flex-column 
+                                                    span.text-white 00
+                                                    hr.text-black.mt-1.mb-1
+                                                    span.text-white 10
+                                                a.prev-N(href='javascript:void(0);' tabindex='-1' aria-label='Statistics Previous')
+                                                    i.fas.fa-angle-down
+                                                    span.visually-hidden Previous 
+                                    //- .see-all.d-sm-none.justify-content-start.d-flex.mt-3
+                                    //-     a(href="news-listing.html")
+                                    //-         |See All
+                                
+                .university-programs
+                    .container
+                        .uni-logo 
+                            img(src="assets/images/logo-uni.svg", alt="logo-uni")
+                        .uni-content-wrapper  
+                            .uni-progrmas-content    
+                                    .uni-slider 
+                                        .uni-content
+                                            img(src="assets/images/std-life.png", alt="life")
+                                            p.d-block   
+                                                strong 
+                                                    |QFBA 
+                                                | - NU 
+                                                br
+                                                |Stduent Life
+                                        .uni-content 
+                                            img(src="assets/images/uni-campus.png", alt="campus")
+                                            p   
+                                                strong 
+                                                    |QFBA 
+                                                | - NU 
+                                                br
+                                                |Campus
+                                        
+                                        .uni-content 
+                                            img(src="assets/images/std-life.png", alt="life")
+                                            p   
+                                                strong 
+                                                    |QFBA 
+                                                | - NU 
+                                                br
+                                                |Stduent Life
+                                        .uni-content 
+                                            img(src="assets/images/uni-campus.png", alt="campus")
+                                            p   
+                                                strong 
+                                                    |QFBA 
+                                                | - NU 
+                                                br
+                                                |Campus
+                                        .uni-content 
+                                            img(src="assets/images/std-careers.png", alt="careers")
+                                            p   
+                                                strong 
+                                                    |QFBA 
+                                                | - NU 
+                                                br
+                                                |Stduent Careers
+                                        .uni-content 
+                                            img(src="assets/images/std-careers.png", alt="careers")
+                                            p   
+                                                strong 
+                                                    |QFBA 
+                                                | - NU 
+                                                br
+                                                |Stduent Careers
+                                    a(href="nu-academic-program.html").uni-programs-btn
+                                        |University Programmes 
+                                        img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                            .together-content 
+                                h2.h2.fs-white.fs--2  
+                                    | Together We Can Take On Tomorrow!
+                                p 
+                                    |With more than 135 years of educational excellence, Northumbria University is one of the largest and oldest public universities in the UK with a student strength of over 35,000. Its programmes are internationally recognized and accredited by some of th... 
+                                p 
+                                    |For queries, feedback or assistance Contact QFBA-NU Support
+                                a(href="contact.html").get-in-touch-btn 
+                                    |Get in touch 
+                                    img(src="assets/images/arrow-right-blue.svg", alt="right-arrow")
+                        .awards 
+                            h5
+                                |Awards
+                            .awards-content
+                                .awards-item 
+                                    img(src="assets/images/awards-the.png", alt="the")
+                            
+                                .awards-item
+                                    img(src="assets/images/awards-qs.png", alt="qs")
+                        
+                                .awards-item 
+                                    img(src="assets/images/award-2023.png", alt="award-2023")
+                            
+                                .awards-item 
+                                    img(src="assets/images/awards-the.png", alt="the")
+            section.latest-news-section.home-latest-news
+                .container 
+                    .latest-news
+                        .latest-news-content
+                            .latest-news-heading 
+                                h2.h2.fs-primary 
+                                    |Latest News 
+                                p 
+                                    |Stay tuned for comprehensive coverage and balanced reporting.
+                            .see-all.w-25.d-sm-flex.justify-content-end.d-none
+                                a(href="news-listing.html")
+                                    |See All 
+                        .news-items.d-none.d-sm-flex
+                            .news-list  
+                                .news-item.sm 
+                                    a(href="news-listing.html")
+                                        img.sm-news(src="assets/images/news1.png", alt="news")
+                                    .news-shared-by
+                                        .nu-label 
+                                            |NU
+                                        button.share-news     
+                                            img(src="assets/images/share-icon.svg", alt="share")
+                                    a(href="news-listing.html").news-detail 
+                                        h5 
+                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                                        p 
+                                            |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                                        .news-time 
+                                            img(src="assets/images/news-time.svg", alt="news-time")
+                                            h6.mb-0 
+                                                | 07 Oct 2024,
+                                .news-item.mt-2.sm 
+                                    a(href="news-listing.html")
+                                        img.sm-news(src="assets/images/news2.png", alt="news")
+                                    .news-shared-by
+                                        .qfba-label 
+                                            |QFBA
+                                        button.share-news     
+                                            img(src="assets/images/share-icon.svg", alt="share")
+                                    a(href="news-listing.html").news-detail 
+                                        h5 
+                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                                        p 
+                                            |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                                        .news-time 
+                                            img(src="assets/images/news-time.svg", alt="news-time")
+                                            h6.mb-0 
+                                                | 07 Oct 2024,
+                            .news-list 
+                                .news-item.large
+                                    a(href="news-listing.html") 
+                                        img.large-news(src="assets/images/latest-news-hero.png", alt="news")
+                                    .news-shared-by
+                                        .nu-label 
+                                            |NU
+                                        button(data-bs-toggle='modal' data-bs-target='#share').share-news     
+                                            img(src="assets/images/share-icon.svg", alt="share")
+                                    a(href="news-listing.html").news-detail 
+                                        h5 
+                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                                        p 
+                                            |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                                        .news-time 
+                                            img(src="assets/images/news-time.svg", alt="news-time")
+                                            h6.mb-0 
+                                                | 07 Oct 2024,
+                            .news-list 
+                                .news-item.sm 
+                                    a(href="news-listing.html")
+                                        img.sm-news(src="assets/images/latest-news-right-01.png", alt="news")
+                                    .news-shared-by
+                                        .qfba-label 
+                                            |QFBA
+                                        button.share-news     
+                                            img(src="assets/images/share-icon.svg", alt="share")
+                                    a(href="news-listing.html").news-detail 
+                                        h5 
+                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                                        p 
+                                            |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                                        .news-time 
+                                            img(src="assets/images/news-time.svg", alt="news-time")
+                                            h6.mb-0 
+                                                | 07 Oct 2024,
+                                .news-item.mt-2.sm 
+                                    a(href="news-listing.html")
+                                        img.sm-news(src="assets/images/latest-news-right-02.png", alt="news")
+                                    .news-shared-by
+                                        .nu-label 
+                                            |NU
+                                        button.share-news     
+                                            img(src="assets/images/share-icon.svg", alt="share")
+                                    a(href="news-listing.html").news-detail 
+                                        h5 
+                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                                        p 
+                                            |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                                        .news-time 
+                                            img(src="assets/images/news-time.svg", alt="news-time")
+                                            h6.mb-0 
+                                                | 07 Oct 2024,
+                        .news-items.mt-3.d-block.d-sm-none
+                            .common-slider
+                                div 
+                                    .news-item.sm 
+                                        a(href="news-listing.html")
+                                            img.sm-news(src="assets/images/news1.png", alt="news")
+                                        .news-shared-by
+                                            .nu-label 
+                                                |NU
+                                            button.share-news     
+                                                img(src="assets/images/share-icon.svg", alt="share")
+                                        a(href="news-listing.html").news-detail 
+                                            h5 
+                                                |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                                            p 
+                                                |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                                            .news-time 
+                                                img(src="assets/images/news-time.svg", alt="news-time")
+                                                h6.mb-0 
+                                                    | 07 Oct 2024,
+                                div 
+                                    .news-item.sm 
+                                        a(href="news-listing.html")
+                                            img.sm-news(src="assets/images/news2.png", alt="news")
+                                        .news-shared-by
+                                            .qfba-label 
+                                                |QFBA
+                                            button.share-news     
+                                                img(src="assets/images/share-icon.svg", alt="share")
+                                        a(href="news-listing.html").news-detail 
+                                            h5 
+                                                |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                                            p 
+                                                |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                                            .news-time 
+                                                img(src="assets/images/news-time.svg", alt="news-time")
+                                                h6.mb-0 
+                                                    | 07 Oct 2024,
+                                div 
+                                    .news-item.sm 
+                                        a(href="news-listing.html")
+                                            img.large-news(src="assets/images/latest-news-hero.png", alt="news")
+                                        .news-shared-by
+                                            .nu-label 
+                                                |NU
+                                            button(data-bs-toggle='modal' data-bs-target='#share').share-news     
+                                                img(src="assets/images/share-icon.svg", alt="share")
+                                        a(href="news-listing.html").news-detail 
+                                            h5 
+                                                |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                                            p 
+                                                |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                                            .news-time 
+                                                img(src="assets/images/news-time.svg", alt="news-time")
+                                                h6.mb-0 
+                                                    | 07 Oct 2024,
+
+                        .see-all.d-sm-none.justify-content-end.d-flex.mt-3
+                                a(href="news-listing.html")
+                                    |See All     
+            section 
+                .upcoming-events
+                    .container
+                        .upcoming-events-content
+                                .upcoming-events-heading 
+                                    h2.h2.fs-white  
+                                        |Upcoming Events 
+                                    p 
+                                        |Latest headlines, trending stories, and important events from around the university. 
+                                .see-all.w-25.d-sm-flex.justify-content-end.d-none
+                                    a(href="events-listing.html")
+                                        | See All
+                        .events-list.d-none.d-sm-flex 
+                            .event-item
+                                 .event-img-wrapper 
+                                    img.event-img(src="assets/images/event1.png", alt="events")
+                                 .label 
+                                    .nu-label 
+                                        |NU
+                                 .event-content     
+                                    h3.h3.fs-dark1  
+                                        | IF Qatar Dialogues 2023 Review 
+                                    p.mb-0 
+                                        |Doha, Qatar 
+                                    .date-and-time.d-flex.align-items-center
+                                        .date.d-flex.align-items-center  
+                                            img(src="assets/images/calendar.svg", alt="calendar")
+                                            h6.mb-0  
+                                                |02/11/2024
+                                        .time.d-flex.align-items-center  
+                                            img(src="assets/images/time.svg", alt="time")
+                                            h6.mb-0  
+                                                |09:00 - 16:00
+                                    .event-btns
+                                        a(href="#").primary-btn View more
+                                        a(href="#").secondary-btn
+                                            |Attend 
+                            .event-item 
+                                 .event-img-wrapper
+                                    img.event-img(src="assets/images/event2.png", alt="events")
+                                 .label 
+                                    .qfba-label 
+                                        |QFBA
+                                 .event-content     
+                                    h3.h3.fs-dark1  
+                                        | Qatar Tourism hosts massive Indian!
+                                    p.mb-0 
+                                        |Doha, Qatar 
+                                    .date-and-time.d-flex.align-items-center
+                                        .date.d-flex.align-items-center  
+                                            img(src="assets/images/calendar.svg", alt="calendar")
+                                            h6.mb-0  
+                                                |03/11/2024
+                                        .time.d-flex.align-items-center  
+                                            img(src="assets/images/time.svg", alt="time")
+                                            h6.mb-0  
+                                                |09:00 - 16:00
+                                    .event-btns
+                                        a(href="#").primary-btn View more
+                                        a(href="#").secondary-btn
+                                            |Attend 
+                            .event-item 
+                                 .event-img-wrapper
+                                    img.event-img(src="assets/images/event2.png", alt="events")
+                                 .label 
+                                    .nu-label 
+                                        |NU
+                                 .event-content     
+                                    h3.h3.fs-dark1  
+                                        | Essex experts secure £500,000 grant 
+                                    p.mb-0 
+                                        |Doha, Qatar 
+                                    .date-and-time.d-flex.align-items-center
+                                        .date.d-flex.align-items-center  
+                                            img(src="assets/images/calendar.svg", alt="calendar")
+                                            h6.mb-0  
+                                                |04/11/2024
+                                        .time.d-flex.align-items-center  
+                                            img(src="assets/images/time.svg", alt="time")
+                                            h6.mb-0  
+                                                |09:00 - 16:00
+                                    .event-btns
+                                        a(href="#").primary-btn View more
+                                        a(href="#").secondary-btn
+                                            |Attend 
+                        .common-slider.mt-3.d-block.d-sm-none.events-list
+                            div     
+                                .event-item
+                                    .event-img-wrapper 
+                                        img.event-img(src="assets/images/event1.png", alt="events")
+                                    .label 
+                                        .nu-label 
+                                            |NU
+                                    .event-content     
+                                        h3.h3.fs-dark1  
+                                            | IF Qatar Dialogues 2023 Review 
+                                        p.mb-0 
+                                            |Doha, Qatar 
+                                        .date-and-time.d-flex.align-items-center
+                                            .date.d-flex.align-items-center  
+                                                img(src="assets/images/calendar.svg", alt="calendar")
+                                                h6.mb-0  
+                                                    |02/11/2024
+                                            .time.d-flex.align-items-center  
+                                                img(src="assets/images/time.svg", alt="time")
+                                                h6.mb-0  
+                                                    |09:00 - 16:00
+                                        .event-btns
+                                            a(href="#").primary-btn View more
+                                            a(href="#").secondary-btn
+                                                    |Attend 
+                            div 
+                                .event-item 
+                                    .event-img-wrapper
+                                        img.event-img(src="assets/images/event2.png", alt="events")
+                                    .label 
+                                        .qfba-label 
+                                            |QFBA
+                                    .event-content     
+                                        h3.h3.fs-dark1  
+                                            | Qatar Tourism hosts massive Indian!
+                                        p.mb-0 
+                                            |Doha, Qatar 
+                                        .date-and-time.d-flex.align-items-center
+                                            .date.d-flex.align-items-center  
+                                                img(src="assets/images/calendar.svg", alt="calendar")
+                                                h6.mb-0  
+                                                    |03/11/2024
+                                            .time.d-flex.align-items-center  
+                                                img(src="assets/images/time.svg", alt="time")
+                                                h6.mb-0  
+                                                    |09:00 - 16:00
+                                        .event-btns
+                                            a(href="#").primary-btn View more
+                                            a(href="#").secondary-btn
+                                                    |Attend 
+                        .see-all.d-sm-none.justify-content-end.d-flex.mt-3
+                                a(href="news-listing.html")
+                                    |See All     
+            section 
+                .container 
+                    .about-qfba 
+                        .sponsers
+                            h3.h3.fs--2.fs-secondary 
+                                |Sponser's & Partnership
+                            .sponser-logo-wrapper 
+                                .myPartnerabout
+                                    .partner-slide
+                                        img(src='assets/images/sponser1.png' alt='Slide 1')
+                                    .partner-slide
+                                        img(src='assets/images/sponser2.png' alt='Slide 2')
+                                    .partner-slide
+                                        img(src='assets/images/sponser3.png' alt='Slide 3')
+                                    .partner-slide
+                                        img(src='assets/images/sponser1.png' alt='Slide 1')
+                                    .partner-slide
+                                        img(src='assets/images/sponser2.png' alt='Slide 2')
+                                    .partner-slide
+                                        img(src='assets/images/sponser3.png' alt='Slide 3')
+                                    .partner-slide
+                                        img(src='assets/images/sponser1.png' alt='Slide 1')
+                                    .partner-slide
+                                        img(src='assets/images/sponser2.png' alt='Slide 2')
+                                    .partner-slide
+                                        img(src='assets/images/sponser3.png' alt='Slide 3')
+                                    
+                        .about-content 
+                            h3.h3.fs--2.fs-secondary 
+                                |About QFBA 
+                            p 
+                                |Qatar Finance and Business Academy, founded in 2009, specializes in offering training and professional development programs for the Qatari financial sector. It also offers its students a set of the top certified worldwide credentials in the financial and banking sectors, and it excels at offering four types of programs: certification programs, national development programs, tailor-made programs, and Degree programs in collaboration with Northumbria University. 
+                            p
+                                |The Academy aims to support the process of localization in Qatar through its programs by providing the labor market with competencies and professional leaders equipped with the most up-to- date theoretical and applied knowledge and skills in the financial and banking fields, working alongside with its partners from government and private entities.
+                            a(href="about.html").mt-2.primary-btn View more
+                        .about-img
+                            .small-img-wrapper
+                                img.small-img(src="assets/images/about-02.png", alt="about-1")
+                            .large-img-wrapper
+                                img.large-img(src="assets/images/about2.png", alt="about-2")
+                        .sponsers
+                            h3.h3.fs--2.fs-secondary 
+                                |Academic Partner's
+                            
+                            .sponser-logo-wrapper
+                                .academicabout
+                                    .academic-slide
+                                        img(src='assets/images/Doha-bank.png' alt='Slide 1')
+                                    .academic-slide
+                                        img(src='assets/images/sponser2.png' alt='Slide 2')
+                                    .academic-slide
+                                        img(src='assets/images/sponser3.png' alt='Slide 3')
+                                    .academic-slide
+                                        img(src='assets/images/Doha-bank.png' alt='Slide 1')
+                                    .academic-slide
+                                        img(src='assets/images/sponser2.png' alt='Slide 2')
+                                    .academic-slide
+                                        img(src='assets/images/sponser3.png' alt='Slide 3')
+                                    .academic-slide
+                                        img(src='assets/images/Doha-bank.png' alt='Slide 1')
+                                    .academic-slide
+                                        img(src='assets/images/sponser2.png' alt='Slide 2')
+                                    .academic-slide
+                                        img(src='assets/images/sponser3.png' alt='Slide 3')
+                                        
+
+           
+            .modal.share-modal.fade(id="share" tabindex="-1" aria-labelledby="shareLabel" aria-hidden="true")
+                .modal-dialog.modal-lg
+                    .modal-content
+                        .modal-header-wrapper
+                            .modal-header
+                                h3.h3.mb-0 Share 
+                                button.btn-close(data-bs-dismiss="modal" aria-label="Close")
+                            //- .header-content 
+                            //-     h3.h3 Register an Inquiry
+                        .modal-body
+                            p.p.fs--gray.my-3 This qualification includes a single course, Foundations of Responsible Banking, designed to enhance learners' knowledge and skills in banking. 
+                            .input-wrapper.copy
+                                .password-wrapper.position-relative
+                                    input.form-control(type="text" id="url" value="www.qfba.com/qfba-course")
+                                    a(href="#").copy-link-btn
+                                        svg(xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewbox='0 0 24 24' fill='none')
+                                            path(d='M6.00156 14.4016L3.60156 14.4016C2.93882 14.4016 2.40156 13.8643 2.40156 13.2016L2.40156 4.40156C2.40157 3.29699 3.297 2.40156 4.40157 2.40156L13.2016 2.40156C13.8643 2.40156 14.4016 2.93882 14.4016 3.60156L14.4016 6.00156M12.0016 21.6016L19.2016 21.6016C20.527 21.6016 21.6016 20.527 21.6016 19.2016L21.6016 12.0016C21.6016 10.6761 20.527 9.60156 19.2016 9.60156L12.0016 9.60156C10.6761 9.60156 9.60156 10.6761 9.60156 12.0016L9.60156 19.2016C9.60156 20.527 10.6761 21.6016 12.0016 21.6016Z' stroke='white' stroke-width='1.2' stroke-linecap='round')
+                                        |Copy Link
+                            p.p.fs--black.my-3 Share Via
+                            .social-icons 
+                                a(href="#").facebook.icon-style 
+                                    i.fa-brands.fa-facebook
+                                a(href="#").twitter.icon-style 
+                                    i.fa-brands.fa-x-twitter
+                                a(href="#").instagram.icon-style 
+                                    i.fa-brands.fa-instagram
+                                a(href="#").send.icon-style
+                                    i.fa-solid.fa-paper-plane 
+                                a(href="#").whatsapp.icon-style 
+                                    i.fa-brands.fa-whatsapp
+                
+        include ../partials/_footer
+        script(src='assets/js/vendor/jquery-3.6.3.min.js')
+        script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js')
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js')
+        script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
+        script(src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.1/js/swiper.min.js")
+        script(src='assets/js/header.js')
+        script(src='assets/js/home.js')
+        script(src='assets/js/share.js')
+        script(type="importmap" defer).
+            {
+                "imports": {
+                    "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+                    "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+                }
+            }
+        script(type="module" defer).
+            import * as bootstrap from 'bootstrap'
+            new bootstrap.Popover(document.getElementById('popoverButton'))
+
+        script.
+            $(function(){
+                $('[data-bs-toggle="tooltip"]').tooltip();
+            })
+

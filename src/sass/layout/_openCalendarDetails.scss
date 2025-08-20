@@ -121,6 +121,12 @@
             overflow: hidden;
             border-radius: 8px;
             margin-bottom: 16px;
+            :has(video) {
+                max-height: 300px;
+            }
+            video {
+                object-fit: cover;
+            }
             @include media-breakpoint-down(xxl){
                 max-height: 150px;
                 margin-bottom: 12px;

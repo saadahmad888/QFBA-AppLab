@@ -13160,9 +13160,7 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   height: 100%;
   width: 0;
   background-color: #F26522;
-  transition: width 2s linear;
 }
-
 [dir=rtl] .hero .slider-content .slider-nav .slick-track .slick-slide.first-visible .nav-item {
   border-radius: 0 12px 12px 0;
 }
@@ -16414,6 +16412,12 @@ html[dir=rtl] .certificate-wrapper .select2-dropdown, html[dir=rtl] .knowledge-w
   overflow: hidden;
   border-radius: 8px;
   margin-bottom: 16px;
+}
+.right-content .buy-now-form .form-img :has(video) {
+  max-height: 300px;
+}
+.right-content .buy-now-form .form-img video {
+  object-fit: cover;
 }
 @media (max-width: 1399.98px) {
   .right-content .buy-now-form .form-img {

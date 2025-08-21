@@ -493,7 +493,10 @@
         font-size: 20px;
     }
     .form-step .input-wrapper input, .form-step .input-wrapper select, .form-step .input-wrapper textarea{
-        height: 52px;
+        height: 56px;
+    }
+    .form-info .p{
+        margin-bottom: 32px;
     }
     .student-life .student-club .pedal-club .col-md-6.p-custom .sc-row-content.large{
         .h3{
@@ -514,6 +517,58 @@
         h3{
             font-size: 20px;
         }
+    }
+    .register .registration-form .form-container .input-wrapper label{
+        font-size: 14px !important;
+    }
+    //start application
+    .start-application-page .start-application{
+        padding: 32px 0 164px 0;
+    }
+    .start-application-page .start-application .application-details .application-content.content-box .disable-input.light{
+        height: 56px;
+        &::placeholder{
+            font-size: 14px;
+        }
+    }
+    .start-application-page .start-application .application-details .application-content.content-box .disable-input{
+        height: 56px;
+        &::placeholder{
+            font-size: 14px;
+        }
+    }
+    .start-application-page .start-application .application-details .content-box-wrapper .btns-wrapper .prev-btn, .start-application-page .start-application .application-details .content-box-wrapper .btns-wrapper .next-btn{
+        font-size: 18px;
+    }
+    .start-application-page .start-application .application-details .application-content .subheading .h3{
+        font-size: 18px;
+        margin-top: 22px;
+        margin-bottom: 24px;
+    }
+    .start-application-page .inputs-wrapper .input .academic-documents-label p{
+        font-size: 14px;
+    }
+    .start-application-page .inputs-wrapper .input .academic-documents-label .upload-file{
+        height: 64px;
+    }
+    .nu-admission-summary-accordion{
+        margin-top: 24px;
+    }
+    .nu-admission-summary-accordion .courses-wrapper .course{
+        margin-bottom: 22px;
+    }
+    .nu-admission-summary-accordion .accordion-item .accordion-header .accordion-button{
+        font-size: 20px;
+    }
+    .nu-admission-summary-accordion .payment-section h2, .nu-admission-summary-accordion .payment-section .h2{
+        font-size: 26px;
+        margin-bottom: 4px;
+    }
+    .nu-admission-summary-accordion .payment-section > p{
+        font-size: 18px;
+    }
+    .nu-admission-summary-accordion .accordion-item .accordion-header .accordion-button{
+        font-size: 18px;
     }
     //login and register
     .register .register-content .heading-wrapper .login-btn .secondary-btn{
@@ -537,17 +592,57 @@
     .faqs .faqs-content .faqs-accordion .accordion .accordion-item .accordion-body{
         font-size: 16px;
     }
+    .faqs .faqs-content .faqs-heading{
+        margin-bottom: 32px;
+    }
     .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .p{
         font-size: 15px;
     }
+    // nu faculty
+    .faculty-and-staff .faculty-hero, .faculty-and-staff .faculty-staff-hero{
+        padding: 90px 0;
+    }
+    // nu admission
+    .academic-details .arf-main .arf-heading{
+        .h3{
+            font-size: 26px;
+            img{
+                width: 35px;
+                height: 35px;
+            }
+        }
+    }
+    .academic-details .arf-main .arf-cols h4, .academic-details .arf-main .arf-cols .h4{
+        font-size: 20px;
+    }
+    .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper .arf-req-item h5, .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper .arf-req-item .h5{
+        font-size: 16px;
+    }
+    .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper li strong{
+        font-size: 21px;
+    }
+    
     //footer    
     footer{
         .footer-content .news-form{
-            height: 292px;
+            height: 295px;
+        }
+        .footer-content .map-content .map .iframe-map .qfba{
+            font-size: 16px;
+        }
+        .footer-content .map-content .map .iframe-map .po-box{
+            font-size: 16px;
+            height: 46px;
+        }
+        .footer-content .quick-links ul li a{
+            font-size: 16px;
         }
         .footer-content .news-form h5, footer .footer-content .news-form .h5{
             font-size: 20px;
             margin-bottom: 14px;
+        }
+        .footer-content .social-icons .icon-style{
+            margin-top: 32px;
         }
         .footer-content .map-content h6, footer .footer-content .map-content .h6{
             font-size: 18px;
@@ -598,6 +693,9 @@
     }
     .sticky-menu .menu-item a{
         font-size: 14px;
+    }
+    .university-programs .together-content .together-para {
+        min-height: 202px;
     }
     //events lisiting
     .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item{
@@ -716,6 +814,30 @@
     }
     .student-life .our-alumni .alumni-gallary .board{
         padding: 64px 0;
+    }
+    //nu calendar page
+    .nu-calendar-hero-section .hero-content-wrapper .hero-graphic-content .img-calendar-hero{
+        max-width: 600px;
+        img{
+            min-width: 600px;
+
+        }
+    }
+    .nu-calendar .ndp-details .ndp-content .buttons-labels .nav .nav-item .nav-link{
+        width: 239px;
+    }
+    .extendable__calendar .month-btn{
+        height: 70px;
+    }
+    .nu-calendar .ndp-details .ndp-content .ndp-content__details .tab-content{
+        padding: 0 0 64px 0;
+    }
+    .nu-calendar .nu-academic-calendar .schedule-title h3, .nu-calendar .nu-academic-calendar .schedule-title .h3{
+        font-size: 18px;
+    }
+    // nu admission
+    .academic-details .bof-bar .bof-bar-wrapper .bof-bar-rightside .bof-text-icon .icon-text h3, .academic-details .bof-bar .bof-bar-wrapper .bof-bar-rightside .bof-text-icon .icon-text .h3{
+        font-size: 16px;
     }
 }
 
@@ -873,5 +995,31 @@
     }
     .student-life .our-alumni .alumni-gallary .board{
         padding: 90px 0 32px 0;
+    }
+
+    //nu calendar page
+    .nu-calendar-hero-section .hero-content-wrapper .hero-graphic-content .img-calendar-hero{
+        max-width: 600px;
+        img{
+            min-width: 600px;
+
+        }
+    }
+    .nu-calendar .ndp-details .ndp-content .buttons-labels .nav .nav-item .nav-link {
+        width: 229px;
+    }
+    .extendable__calendar .month-btn{
+        height: 75px;
+    }
+    .nu-calendar .ndp-details .ndp-content .ndp-content__details .tab-content{
+        padding: 0 0 64px 0;
+    }
+    .nu-calendar .nu-academic-calendar .schedule-title h3, .nu-calendar .nu-academic-calendar .schedule-title .h3{
+        font-size: 20px;
+    }
+
+    //nu faculty
+    .faculty-and-staff .meet-faculty .meet-faculty-content .faculty-wrapper .faculty-item .faculty-img{
+        max-height: 300px;
     }
 }

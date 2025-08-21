@@ -371,6 +371,11 @@
         }
     }
 
+    .iti__flag-container{
+        top: 8px;
+        inset-inline-start: 8px !important;
+    }
+
     //for terms and condition page
     &.terms-and-conditions{
         ul, ol{

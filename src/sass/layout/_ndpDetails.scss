@@ -74,9 +74,9 @@
                     position: relative;
                     width: 360px;
                     height: 250px;
-                    @include media-breakpoint-down(xxl){
-                        height: 280px;
-                    }
+                    // @include media-breakpoint-down(xxl){
+                    //     height: 280px;
+                    // }
                     @media (max-width: 522px) {
                         width: 100%;
                         height: auto;

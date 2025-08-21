@@ -479,6 +479,8 @@
                     font-size: 18px;
                 }
                 img{
+                    width: 45px;
+                    height: 45px;
                     margin-inline-end:15px;
                     @include media-breakpoint-down(sm){
                         margin-inline-end:10px;

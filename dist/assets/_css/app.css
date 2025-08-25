@@ -12829,7 +12829,7 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   color: #fff;
 }
 .h3.fs-dark1 {
-  color: #1D1D1D;
+  color: #1d1d1d;
 }
 .h3.fs--1 {
   font-size: 52px;
@@ -13009,7 +13009,7 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   transition: all 500ms ease;
 }
 .hero .slider-content .slider-for .slide .hero-btn:hover {
-  color: #011B70;
+  color: #011b70;
   font-weight: 500;
 }
 .hero .slider-content .slider-for .slide .hero-btn:hover svg path {
@@ -13338,6 +13338,11 @@ html[dir=rtl] .users .unregister-user .outer-circle {
     font-size: 14px;
   }
 }
+@media only screen and (max-width: 992px) {
+  .explore-courses .counting-wrapper .counting-content p {
+    margin-bottom: 20px;
+  }
+}
 @media (max-width: 575.98px) {
   .explore-courses .counting-wrapper .counting-content p {
     margin-bottom: 15px;
@@ -13570,6 +13575,16 @@ html[dir=rtl] .users .unregister-user .outer-circle {
     object-fit: cover;
   }
 }
+@media only screen and (max-width: 992px) {
+  .custom-program-wrapper {
+    padding-top: 60px;
+  }
+}
+@media only screen and (max-width: 576px) {
+  .custom-program-wrapper {
+    padding-top: 20px;
+  }
+}
 .custom-program-wrapper::before {
   content: "";
   position: absolute;
@@ -13604,6 +13619,11 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   .custom-program-wrapper::before {
     top: auto;
     bottom: 0;
+  }
+}
+@media only screen and (max-width: 840px) {
+  .custom-program-wrapper::before {
+    display: none;
   }
 }
 
@@ -14464,6 +14484,11 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 }
 @media (max-width: 840px) {
   .university-programs .awards .awards-content {
+    column-gap: 10px;
+  }
+}
+@media (max-width: 767.98px) {
+  .university-programs .awards .awards-content {
     flex-direction: column;
     row-gap: 15px;
   }
@@ -14678,7 +14703,9 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 .latest-news .news-items .news-item img {
   border-radius: 24px;
 }
-.latest-news .news-items .news-item .news-shared-by .nu-label, .latest-news .news-items .news-item .news-shared-by .qfba-label, .latest-news .news-items .news-item .news-shared-by .news-event-label {
+.latest-news .news-items .news-item .news-shared-by .nu-label,
+.latest-news .news-items .news-item .news-shared-by .qfba-label,
+.latest-news .news-items .news-item .news-shared-by .news-event-label {
   position: absolute;
   top: 24px;
   inset-inline-start: 24px;
@@ -14963,7 +14990,7 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 .about-qfba {
   display: flex;
   column-gap: 16px;
-  background-color: #FBFCFF;
+  background-color: #fbfcff;
   border-radius: 32px;
   margin: 64px 0;
   padding-bottom: 64px;
@@ -15217,12 +15244,14 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   }
 }
 
-.sponser-logo-wrapper .myPartnerabout, .sponser-logo-wrapper .academicabout {
+.sponser-logo-wrapper .myPartnerabout,
+.sponser-logo-wrapper .academicabout {
   width: 100%;
   height: auto;
 }
 
-.sponser-logo-wrapper .myPartnerabout .partner-slide, .sponser-logo-wrapper .academicabout .academic-slide {
+.sponser-logo-wrapper .myPartnerabout .partner-slide,
+.sponser-logo-wrapper .academicabout .academic-slide {
   text-align: center;
   font-size: 18px;
   background: #fff;
@@ -15236,12 +15265,14 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   margin-inline-end: 10px;
 }
 @media (max-width: 767.98px) {
-  .sponser-logo-wrapper .myPartnerabout .partner-slide, .sponser-logo-wrapper .academicabout .academic-slide {
+  .sponser-logo-wrapper .myPartnerabout .partner-slide,
+  .sponser-logo-wrapper .academicabout .academic-slide {
     height: 60px !important;
   }
 }
 
-.sponser-logo-wrapper .myPartnerabout .partner-slide img, .sponser-logo-wrapper .academicabout .academic-slide img {
+.sponser-logo-wrapper .myPartnerabout .partner-slide img,
+.sponser-logo-wrapper .academicabout .academic-slide img {
   display: block;
   width: 85%;
   height: 180px;
@@ -23516,7 +23547,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 }
 @media (max-width: 991.98px) {
   .about-us .qfba-numbers {
-    padding: 32px 0;
+    padding: 50px 0 32px 0;
   }
 }
 .about-us .qfba-numbers .qfba-numbers-details {
@@ -23556,7 +23587,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 }
 @media (max-width: 991.98px) {
   .about-us .qfba-numbers .qfba-numbers-details .qfba-numbers-content .qfba-numbers-heading .h2 {
-    font-size: 22px;
+    font-size: 28px;
     margin-bottom: 16px;
   }
 }
@@ -23729,7 +23760,20 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 @media (max-width: 1199.98px) {
   .about-us .board .boar-wrapper .member-wrapper {
     justify-content: center;
+  }
+}
+@media (max-width: 1199.98px) {
+  .about-us .board .boar-wrapper .member-wrapper {
+    order: 1;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+  }
+}
+@media only screen and (max-width: 767.98px) {
+  .about-us .board .boar-wrapper .member-wrapper {
     flex-wrap: wrap;
+    display: grid;
   }
 }
 @media (max-width: 991.98px) {
@@ -23748,6 +23792,20 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 @media (max-width: 1440px) {
   .about-us .board .boar-wrapper .member {
     max-width: 215px;
+  }
+}
+@media (max-width: 1199.98px) {
+  .about-us .board .boar-wrapper .member {
+    width: calc(25% - 30px);
+    max-width: unset;
+    min-width: unset;
+  }
+}
+@media only screen and (max-width: 767.98px) {
+  .about-us .board .boar-wrapper .member {
+    width: auto;
+    max-width: 215px;
+    min-width: 40%;
   }
 }
 .about-us .board .boar-wrapper .member .member-img {
@@ -30099,6 +30157,8 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
 }
 .bread-crumb ul .enable a {
   color: #011B70;
+  display: flex;
+  align-items: start;
 }
 .bread-crumb ul .disable {
   font-weight: 400;
@@ -30267,6 +30327,11 @@ footer {
 footer .footer-content {
   color: #fff;
   padding: 74px 0;
+}
+@media only screen and (max-width: 992px) {
+  footer .footer-content {
+    margin-top: 30px;
+  }
 }
 @media (max-width: 575.98px) {
   footer .footer-content {

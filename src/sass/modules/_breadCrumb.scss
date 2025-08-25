@@ -19,6 +19,8 @@
             }
             a{
                 color: $primary;
+                display: flex;
+                align-items: start;
             }
         }
         .disable{

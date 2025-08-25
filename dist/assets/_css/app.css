@@ -13709,6 +13709,7 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   height: 90px;
   object-fit: contain;
   border-radius: 12px;
+  max-width: 100%;
 }
 .custom-programs .clients-slider img {
   width: auto;

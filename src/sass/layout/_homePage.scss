@@ -374,19 +374,19 @@
                 transition: all 0.3s ease;
                 font-size: 22px;
                 //   font-weight: 500;
-                @include media-breakpoint-down(xxl){
-                    height: 80px;
-                    font-size: 18px;
+                @include media-breakpoint-down(xl){
+                    height: 78px;
+                    font-size: 16px;
                 }
                 @media(max-width:745px) {
                     padding: 13px 7px;
-                    font-size: 18px;
+                    font-size: 14px;
                 }
 
                 @media(max-width:575px) {
                     width: 250px !important;
                     padding: 13px 7px;
-                    font-size: 16px;
+                    font-size: 14px;
                     height: 70px;
                 }
 
@@ -979,7 +979,10 @@
     }
 }
 .custom-program-wrapper{
-    
+    .custom-programs-content{
+        position: relative;
+        z-index: 2;
+    }
     background:url("../../assets/images/featured-training-bg.png");
     // z-index: -2;
     padding-top: 20px;
@@ -2722,6 +2725,8 @@
     height: 180px !important;
     border-radius: 20px;
     margin-bottom: 16px;
+    margin-inline-start: 10px;
+    margin-inline-end: 10px;
     @include media-breakpoint-down(md){
         height:60px !important;
     }

@@ -17824,7 +17824,7 @@ html[dir=rtl] .certificate-wrapper .select2-dropdown, html[dir=rtl] .knowledge-w
   }
 }
 .inquire-modal .modal-dialog.modal-lg .modal-content .modal-body .register .registration-form .form-container .input-wrapper .iti__flag-container .iti__selected-flag {
-  border-radius: 6px;
+  border-radius: 32px;
 }
 .inquire-modal .modal-dialog.modal-lg .modal-content .modal-body .register .registration-form .form-container .input-wrapper.preferred {
   width: 49% !important;
@@ -19691,7 +19691,7 @@ table tbody td.not-available::after {
   inset-inline-start: 8px !important;
 }
 .form-step .input-wrapper .iti__flag-container .iti__selected-flag {
-  border-radius: 6px;
+  border-radius: 32px;
 }
 .form-step .input-wrapper .upload-input {
   display: flex;

@@ -1287,6 +1287,13 @@ table{
         }
     }
   }
+.step2 .form-step .input-wrapper .upload-input {
+    min-height: 56px;
+  }
+.step2 .form-step .input-wrapper .upload-input p{
+    margin: 0;
+    font-size: 13px;
+  }
   .dropzone{
     background-color: transparent;
     border: none;

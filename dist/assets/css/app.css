@@ -1795,6 +1795,12 @@ textarea.form-control {
   .d-md-block {
     display: block !important;
   }
+  .d-md-flex {
+    display: flex !important;
+  }
+  .d-md-none {
+    display: none !important;
+  }
 }
 @media (min-width: 992px) {
   .d-lg-block {
@@ -4359,6 +4365,14 @@ html[dir=rtl] .users .unregister-user .outer-circle {
     max-width: 635px !important;
   }
 }
+@media only screen and (max-width: 997.98px) {
+  .latest-news .news-items .large {
+    display: block;
+    min-width: 100%;
+    max-width: 100% !important;
+    margin: 0 auto;
+  }
+}
 .latest-news .news-items .large .news-detail {
   padding: 24px 36px !important;
 }
@@ -4411,6 +4425,11 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   .latest-news .news-items .news-item.sm {
     max-width: 305px;
     max-height: 255px;
+  }
+}
+@media only screen and (max-width: 991.98px) {
+  .latest-news .news-items .news-item.sm {
+    max-width: 50%;
   }
 }
 @media (max-width: 575.98px) {
@@ -11172,6 +11191,11 @@ table tbody td.secondary {
   rotate: 180deg;
 }
 
+[dir=rtl] .register .registration-form .form-container .input-wrapper #phoneNum-input {
+  padding-inline-end: 150px !important;
+  padding-inline-start: 10px !important;
+}
+
 .password-wrapper input[type=password]::-ms-reveal,
 .password-wrapper input[type=password]::-ms-clear {
   display: none;
@@ -13271,33 +13295,31 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 }
 .northumbria-university .nu-hero .nu-hero-img .apply-btn {
   position: absolute;
-  top: 4%;
-  inset-inline-start: 45%;
+  top: 115px;
+  inset-inline-start: 50%;
+  transform: translate(-50%, -50%);
   z-index: 5;
 }
 @media (max-width: 1199.98px) {
   .northumbria-university .nu-hero .nu-hero-img .apply-btn {
-    top: 6%;
+    top: 115px;
   }
 }
 @media (max-width: 991.98px) {
   .northumbria-university .nu-hero .nu-hero-img .apply-btn {
-    top: 8%;
-    inset-inline-start: 43%;
+    top: 115px;
   }
 }
 @media (max-width: 767.98px) {
   .northumbria-university .nu-hero .nu-hero-img .apply-btn {
-    top: 4%;
-    inset-inline-start: 41%;
+    top: 73px;
     width: 135px;
     height: 135px;
   }
 }
 @media (max-width: 575.98px) {
   .northumbria-university .nu-hero .nu-hero-img .apply-btn {
-    top: 0;
-    inset-inline-start: 38%;
+    top: 52px;
     width: 115px;
     height: 115px;
   }

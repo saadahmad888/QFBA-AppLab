@@ -1278,6 +1278,15 @@ table{
         }
     }
   }
+  .step2 {
+    .upload-input {
+        ~ div {
+            .error {
+                margin-top: 0;
+            }
+        }
+    }
+  }
   .dropzone{
     background-color: transparent;
     border: none;

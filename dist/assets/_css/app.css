@@ -19533,6 +19533,10 @@ table tbody td.not-available::after {
   transform: translateY(-50%);
 }
 
+.step2 .upload-input ~ div .error {
+  margin-top: 0;
+}
+
 .dropzone {
   background-color: transparent;
   border: none;

@@ -1,15 +1,24 @@
 // common for 125% and 150% scale
 @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
     //header
+    .container-header{
+        padding: 14px;
+        .toggle-icon{
+            font-size: 15px;
+        }
+        .toggle-icon::before{
+            font-size: 20px;
+        }
+    }
+    .round-blue-btn{
+        width: 40px;
+        height: 40px;
+    }
     .search-bar .search-input-wrapper .search-input{
         height: 50px;
-    }
-     //sub header
-    .sub-header ul li.outerLi a{
-        font-size: 16px;
-    }
-    .sub-header ul li.outerLi ul li a{
-        font-size: 16px;
+        &::placeholder{
+            font-size: 15px;
+        }
     }
     //home page
     .upcoming-events .events-list .event-item .event-img-wrapper{
@@ -621,7 +630,36 @@
     .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper li strong{
         font-size: 21px;
     }
-    
+    //home page issue
+    .explore-courses .courses-wrapper{
+        padding: 40px 0;
+    }
+    .explore-courses .courses-wrapper h2, .explore-courses .courses-wrapper .h2{
+        line-height: 40px;
+    }
+    .explore-courses p{
+        font-size: 20px;
+    }
+    .explore-courses .counting-wrapper{
+        padding-top: 32px;
+    }
+    .explore-courses .counting-wrapper .counting-content h3.h3, .explore-courses .counting-wrapper .counting-content .h3{
+        height: 56px;
+        &:hover{
+            font-size: 46px;
+        }
+    }
+    .explore-courses .counting-wrapper .counting-content p{
+        font-size: 16px;
+        margin-bottom: 32px;
+    }
+    .service .service-details .service-content .service-item .item-content h4, .service .service-details .service-content .service-item .item-content .h4{
+        font-size: 17px;
+        margin-bottom: 2px;
+    }
+    .service .service-details .service-content .service-item:hover .item-content p{
+        margin-top: 8px;
+    }
     //footer    
     footer{
         .footer-content .news-form{
@@ -679,6 +717,16 @@
 
 // 150% scale
 @media (min-width: 1200px) and (max-width: 1399px) {
+    //sub header
+    .sub-header ul li.outerLi a{
+        font-size: 14px;
+    }
+    .sub-header ul li.outerLi{
+        padding: 12px 0;
+    }
+    .sub-header ul li.outerLi ul li a{
+        font-size: 14px;
+    }
     //home page
     .national-development .round-slide .circle-carousel-N .slide-N .slide-content{
         max-width: 420px;
@@ -696,6 +744,29 @@
     }
     .university-programs .together-content .together-para {
         min-height: 202px;
+    }
+    .featured-training{
+        padding: 32px 0 10px 0;
+        .content{
+            padding: 52px 0 20px;
+        }
+    }
+    .university-programs{
+        padding: 32px 0;
+    }
+    .latest-news{
+        padding: 32px 0;
+    }
+    .upcoming-events{
+        padding: 32px 0 46px 0;
+    }
+    .upcoming-events .upcoming-events-content .upcoming-events-heading p{
+        font-size: 16px;
+    }
+    .service .service-details .service-content .service-item .item-content{
+        p{
+           font-size: 15px; 
+        }
     }
     //events lisiting
     .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item{
@@ -847,6 +918,13 @@
     //     display: none;
     // }
 
+    //sub header
+    .sub-header ul li.outerLi a{
+        font-size: 16px;
+    }
+    .sub-header ul li.outerLi ul li a{
+        font-size: 16px;
+    }
     //home page
     .national-development .round-slide .circle-carousel-N .slide-N .slide-content{
         max-width: 420px;

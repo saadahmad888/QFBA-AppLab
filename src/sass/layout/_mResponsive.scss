@@ -26,11 +26,6 @@
         height: 52px;
         width: 254px;
     }
-    .hero .slider-content .slider-nav .nav-item {
-        font-size: 18px;
-        height: 84px;
-        padding-block: 30px;
-    }
 
     // blue primary button
     .national-development .round-slide .circle-carousel-N .circle-heading a {
@@ -281,6 +276,11 @@
 
 // 150% scale
 @media (min-width: 1200px) and (max-width: 1399px) {
+    .hero .slider-content .slider-nav .nav-item {
+        font-size: 16px;
+        height: 78px;
+        padding-block: 30px;
+    }
     footer .footer-content .quick-links ul li a,
     .about-qfba p {
         font-size: 14px;
@@ -292,6 +292,11 @@
 @media (min-width: 1400px) and (max-width: 1599px) {
     .container {
         max-width: 1220px;
+    }
+    .hero .slider-content .slider-nav .nav-item {
+        font-size: 16px;
+        height: 78px;
+        padding-block: 30px;
     }
     .hero .slider-content .slider-for .slide h1, .hero .slider-content .slider-for .slide .h1 {
         font-size: 44px;

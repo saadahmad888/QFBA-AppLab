@@ -87,12 +87,12 @@
             margin-top: 88px;
 
             @include media-breakpoint-down(xxl) {
-                margin-top: 60px;
+                margin-top: 48px;
             }
 
-            @include media-breakpoint-down(xl) {
-                margin-top: 50px;
-            }
+            // @include media-breakpoint-down(xl) {
+            //     margin-top: 50px;
+            // }
 
             @include media-breakpoint-down(md) {
                 flex-direction: column;
@@ -285,6 +285,9 @@
     position: relative;
     background: transparent;
     height: 625px;
+    @include media-breakpoint-down(xxl){
+        height: 510px;
+    }
     @include media-breakpoint-down(sm){
         height: 510px;
     }

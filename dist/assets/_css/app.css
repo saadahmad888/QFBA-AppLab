@@ -25933,6 +25933,12 @@ html[dir=rtl] .nu-about .about-us .about-details .apply-btn {
 .nu-about .about-us .why-northumbria-content .why-nu-wrapper {
   padding-bottom: 0;
 }
+@media (min-width: 992px) {
+  .nu-about .about-us .why-northumbria-content .why-nu-wrapper {
+    padding-inline: 40px;
+    max-width: 1344px;
+  }
+}
 @media (max-width: 991.98px) {
   .nu-about .about-us .why-northumbria-content {
     padding: 30px 0;

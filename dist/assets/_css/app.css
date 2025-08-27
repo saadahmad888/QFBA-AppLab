@@ -19550,11 +19550,11 @@ table tbody td.not-available::after {
   margin-top: 0;
 }
 
-.step2 .form-step .input-wrapper .upload-input {
+.step2.form-step .input-wrapper .upload-input {
   min-height: 56px;
 }
 
-.step2 .form-step .input-wrapper .upload-input p {
+.step2.form-step .input-wrapper .upload-input p {
   margin: 0;
   font-size: 13px;
 }

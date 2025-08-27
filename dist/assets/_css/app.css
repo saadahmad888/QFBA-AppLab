@@ -25340,12 +25340,14 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   top: 0;
   inset-inline-start: 0;
   z-index: 2;
+  pointer-events: none;
 }
 .international-students .right-bg {
   position: absolute;
   bottom: -50px;
   inset-inline-end: 0;
   z-index: 2;
+  pointer-events: none;
 }
 .international-students .about-details .about-img {
   position: relative;

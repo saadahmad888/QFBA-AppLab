@@ -40,6 +40,9 @@
       @include media-breakpoint-down(sm){
         padding-top: 0;
       }
+      @media only screen and (max-width: 991.98px){
+        margin-bottom: 60px;
+      }
       .p{
         line-height: 32px;
         opacity: 90%;

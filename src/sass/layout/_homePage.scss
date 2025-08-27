@@ -2055,6 +2055,13 @@
                 max-width: 635px !important;
             }
 
+            @media only screen and (max-width: 997.98px) {
+                display: block;
+                min-width: 100%;
+                max-width: 100% !important;
+                margin: 0 auto;
+            }
+
             .news-detail {
                 padding: 24px 36px !important;
             }
@@ -2102,6 +2109,9 @@
                 @media (max-width: 1420px) {
                     max-width: 305px;
                     max-height: 255px;
+                }
+                @media only screen and (max-width: 991.98px) {
+                    max-width: 50%;
                 }
                 @include media-breakpoint-down(sm) {
                     max-width: 340px;

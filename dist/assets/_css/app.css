@@ -25340,12 +25340,14 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   top: 0;
   inset-inline-start: 0;
   z-index: 2;
+  pointer-events: none;
 }
 .international-students .right-bg {
   position: absolute;
   bottom: -50px;
   inset-inline-end: 0;
   z-index: 2;
+  pointer-events: none;
 }
 .international-students .about-details .about-img {
   position: relative;
@@ -25948,6 +25950,12 @@ html[dir=rtl] .nu-about .about-us .about-details .apply-btn {
 }
 .nu-about .about-us .why-northumbria-content .why-nu-wrapper {
   padding-bottom: 0;
+}
+@media (min-width: 992px) {
+  .nu-about .about-us .why-northumbria-content .why-nu-wrapper {
+    padding-inline: 40px;
+    max-width: 1344px;
+  }
 }
 @media (max-width: 991.98px) {
   .nu-about .about-us .why-northumbria-content {

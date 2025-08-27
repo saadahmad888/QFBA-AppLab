@@ -109,6 +109,10 @@
         .why-northumbria-content {
             .why-nu-wrapper{
                 padding-bottom: 0;
+                @include media-breakpoint-up(lg) {
+                    padding-inline: 40px;
+                    max-width: 1344px;
+                }
             }
             @include media-breakpoint-down(lg){
                 padding: 30px 0;

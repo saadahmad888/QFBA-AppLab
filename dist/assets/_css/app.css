@@ -13555,6 +13555,8 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 }
 
 .custom-program-wrapper {
+  max-width: 1920px;
+  margin: 0 auto;
   background: url("../../assets/images/featured-training-bg.png");
   padding-top: 20px;
   position: relative;
@@ -13619,6 +13621,11 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   .custom-program-wrapper::before {
     top: auto;
     bottom: 0;
+  }
+}
+@media (min-width: 1600px) {
+  .custom-program-wrapper::before {
+    top: 0;
   }
 }
 @media only screen and (max-width: 840px) {
@@ -32594,6 +32601,15 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
   .about-qfba p {
     font-size: 14px;
     line-height: 24px;
+  }
+  .freature-training .content .swiper-container {
+    max-height: 540px;
+  }
+  .freature-training .card .card-image {
+    max-height: 240px;
+  }
+  .about-img .large-img-wrapper {
+    max-height: 400px;
   }
 }
 @media (min-width: 1400px) and (max-width: 1599px) {

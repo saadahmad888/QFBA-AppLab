@@ -958,6 +958,8 @@
     }
 }
 .custom-program-wrapper {
+    max-width: 1920px;
+    margin: 0 auto;
     .custom-programs-content {
         position: relative;
         z-index: 2;
@@ -1008,6 +1010,9 @@
         @include media-breakpoint-up(lg) {
             top: auto;
             bottom: 0;
+        }
+        @media (min-width: 1600px) {
+            top: 0;
         }
         @media only screen and (max-width: 840px) {
             display: none;

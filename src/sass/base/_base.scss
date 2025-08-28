@@ -64,3 +64,12 @@ body {
 .share-news.open-share-modal {
 	z-index: 9;
 }
+.iti__flag-container + input[type="tel"] {
+	padding-left: 150px !important;
+}
+
+html[dir="rtl"] .iti__flag-container + input[type="tel"] {
+	padding-left: 10px !important;
+	padding-right: 150px !important;
+	text-align: right;
+}

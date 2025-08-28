@@ -338,7 +338,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const uploadBtn = wrapper.querySelector(".upload-btn");
         const uploadMessage = wrapper.querySelector(".upload-text h6");
         const uploadInput = wrapper.querySelector(".upload-input");
-        const uploadIcon = wrapper.querySelector(".upload-icon img");
+        const uploadIcon = wrapper.querySelector(".upload-icon");
         const fileIcon = wrapper.querySelector(".file-icon");
 
         if (!(fileInput && uploadBtn && uploadMessage && uploadInput && uploadIcon && fileIcon)) {

@@ -8930,6 +8930,22 @@ table tbody td.secondary {
   font-weight: 500;
   background-color: #fff;
 }
+.form-step .input-wrapper .upload-input.forED {
+  border: 1px dashed rgba(0, 0, 0, 0.2509803922);
+  min-height: 56px;
+  max-height: 56px;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+.form-step .input-wrapper .upload-input.forED .upload-content .upload-text .h6 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #76787c;
+  opacity: 65%;
+}
+.form-step .input-wrapper .upload-input.forED .upload-content .file-icon {
+  font-size: 31px;
+}
 .form-step .input-wrapper .file-icon {
   font-size: 50px;
   display: none;
@@ -16639,7 +16655,7 @@ html[dir=rtl] .student-life .educate-student .donate-to-qatar-bar .dtq-cta a img
   padding: 30px 0;
   position: sticky;
   top: 0;
-  z-index: 32;
+  z-index: 334;
 }
 @media (max-width: 991.98px) {
   .academic-details .bof-bar {

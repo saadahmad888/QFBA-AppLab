@@ -225,6 +225,24 @@ html(lang="en")
                                                         option(value='qatar') Qatar
                                                         option(value='dubai') Dubai
                                                         option(value='saudi') Saudi Arabia
+
+                                                .input-wrapper
+                                                    label(for="fileInput1") Other supporting documents (Optional)  
+                                                    .upload-input.forED#uploadInput1
+                                                        .upload-content 
+                                                            .upload-icon#uploadIcon 
+                                                                img(src="assets/images/upload-icon.svg", alt="upload-icon")
+                                                            .file-icon#fileIcon1
+                                                                i.fa-regular.fa-file
+                                                            .upload-text#uploadText
+                                                                h6.h6.mb-0#uploadMessage1 Please upload your recent updated CV here 
+                                                                    span *
+                                                        .upload-container
+                                                            input#fileInput1(type='file' style='display: none;')
+                                                            button#uploadBtn1.upload-btn(type='button') Select File
+
+
+
                                                 .input-wrapper
                                                     label(for="Other") Other international professional organizations (Optional) 
                                                     input.form-control(type="text" id="Other" placeholder="Enter here")
@@ -378,6 +396,7 @@ html(lang="en")
         script(src='https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js')
         script(src='assets/js/header.js')
         script(src='assets/js/becomTrainer.js')
+        script(src='assets/js/ndpDetails.js')
         script(type="importmap" defer).
             {
                 "imports": {

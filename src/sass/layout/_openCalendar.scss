@@ -1,65 +1,67 @@
-
-
 //open calendar section
-ul{
+ul {
     list-style: none !important;
 }
-.open-calendar-courses{
-    p{
+.open-calendar-courses {
+    p {
         color: $gray;
         font-size: 18px;
         opacity: 90%;
         font-weight: 300;
         line-height: 32px;
         margin-bottom: 32px;
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             font-size: 16px;
             margin-bottom: 22px;
         }
-        @include media-breakpoint-down(md){
+        @include media-breakpoint-down(md) {
             font-size: 14px;
             line-height: 28px;
             margin-bottom: 16px;
         }
     }
-    .oc-wrapper{
+    .oc-wrapper {
         display: flex;
         column-gap: 24px;
         overflow: hidden;
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             flex-wrap: wrap;
         }
-        @include media-breakpoint-down(xl) { 
+        @include media-breakpoint-down(xl) {
             row-gap: 16px;
         }
-        .oc-content{
+        .oc-content {
             flex: 1 1 50%;
             max-width: calc(50% - 12px);
-            @include media-breakpoint-down(xl) { 
-                flex: 1 1 100%; 
+            @include media-breakpoint-down(xl) {
+                flex: 1 1 100%;
                 max-width: 100%;
             }
         }
-        .oc-slider{
+        .oc-slider {
             flex: 1 1 50%;
             max-width: calc(50% - 12px);
-            @include media-breakpoint-down(lg) { 
-                flex: 1 1 100%; 
+            @include media-breakpoint-down(lg) {
+                flex: 1 1 100%;
                 max-width: 100%;
             }
             padding-inline-end: 0;
             .slider-container {
                 width: 100%;
-                .slick-list{
+                .slick-list {
                     border-radius: 16px;
                 }
-                .slide{
+                .slide {
                     position: relative;
-                    .bulb-icon{
+                    .bulb-icon {
                         position: absolute;
                         top: 20px;
                         inset-inline-start: 20px;
-                        background: linear-gradient(180deg, rgba(229.49, 229.49, 229.49, 0.32) 0%, rgba(189.96, 189.96, 189.96, 0.32) 100%);
+                        background: linear-gradient(
+                            180deg,
+                            rgba(229.49, 229.49, 229.49, 0.32) 0%,
+                            rgba(189.96, 189.96, 189.96, 0.32) 100%
+                        );
 
                         border: 1px solid #fff;
                         border-radius: 50px;
@@ -71,14 +73,14 @@ ul{
                         z-index: 11;
                     }
                     min-height: 458px;
-                    @include media-breakpoint-down(md){
+                    @include media-breakpoint-down(md) {
                         min-height: auto;
                     }
-                    .slide-img{
+                    .slide-img {
                         max-height: 240px;
                         max-width: 100%;
                         overflow: hidden;
-                        img{
+                        img {
                             min-height: 240px;
                             width: 100%;
                         }
@@ -86,10 +88,10 @@ ul{
                         //     height: auto;
                         // }
                     }
-                    img{
+                    img {
                         border-radius: 16px 16px 0 0 !important;
                     }
-                    .slide-content{
+                    .slide-content {
                         background-color: $secondary;
                         padding: 22px;
                         border-radius: 0 0 16px 16px;
@@ -97,97 +99,97 @@ ul{
                         display: flex;
                         justify-content: center;
                         align-items: center;
-                        @include media-breakpoint-down(lg){
+                        @include media-breakpoint-down(lg) {
                             padding: 16px;
                         }
-                        @include media-breakpoint-down(sm){
+                        @include media-breakpoint-down(sm) {
                             min-height: 235px;
                         }
-                        .content-wrapper{
+                        .content-wrapper {
                             width: 645px;
                             min-height: 155px;
-                            @include media-breakpoint-down(md){
+                            @include media-breakpoint-down(md) {
                                 width: auto;
                             }
-                            @media(max-width:430px){
+                            @media (max-width: 430px) {
                                 min-height: 195px;
                             }
-                            h5{
+                            h5 {
                                 font-size: 21px;
                                 font-weight: 600;
                                 margin-bottom: 0;
                                 // line-height: 7px;
                                 color: $white;
                                 opacity: 90%;
-                                @include media-breakpoint-down(xxl){
+                                @include media-breakpoint-down(xxl) {
                                     line-height: 18px;
                                     font-size: 20px;
                                 }
-                                @include media-breakpoint-down(md){
+                                @include media-breakpoint-down(md) {
                                     font-size: 18px;
                                     line-height: 17px;
                                 }
                             }
-                            .discription{
+                            .discription {
                                 min-height: 96px;
                             }
-                            p{
+                            p {
                                 font-size: 16px;
                                 font-weight: 300;
                                 color: $offWhite;
                                 padding: 14px 0 20px 0;
                                 line-height: 23px;
                                 margin-bottom: 0;
-                                @include media-breakpoint-down(lg){
+                                @include media-breakpoint-down(lg) {
                                     padding: 12px 0;
                                 }
-                                @include media-breakpoint-down(md){
+                                @include media-breakpoint-down(md) {
                                     font-size: 14px;
                                 }
                             }
-                            .date-and-time{
+                            .date-and-time {
                                 display: flex;
                                 align-items: center;
                                 justify-content: space-between;
-                                .secondary-btn{
+                                .secondary-btn {
                                     font-weight: 400;
                                 }
-                                @include media-breakpoint-down(xxl){
+                                @include media-breakpoint-down(xxl) {
                                     margin-top: 12px;
-                                    .secondary-btn-large{
+                                    .secondary-btn-large {
                                         width: 222px !important;
                                     }
                                 }
-                                @include media-breakpoint-down(lg){
+                                @include media-breakpoint-down(lg) {
                                     margin-top: 16px;
                                 }
-                                @include media-breakpoint-down(md){
-                                    .secondary-btn-large{
+                                @include media-breakpoint-down(md) {
+                                    .secondary-btn-large {
                                         width: 222px !important;
                                     }
                                 }
-                                @include media-breakpoint-down(sm){
+                                @include media-breakpoint-down(sm) {
                                     // flex-direction: column;
                                     padding: 10px 0;
-                                    .secondary-btn-large{
+                                    .secondary-btn-large {
                                         width: 160px !important;
                                     }
                                 }
-                                @media(max-width:430px){
+                                @media (max-width: 430px) {
                                     flex-direction: column;
                                     align-items: start;
                                     margin-top: 0;
-                                    .secondary-btn-large{
+                                    .secondary-btn-large {
                                         margin-top: 10px;
                                         width: 200px !important;
                                     }
                                 }
 
-                                img{
+                                img {
                                     margin-inline-end: 8px;
                                     width: auto;
                                 }
-                                h6{
+                                h6 {
                                     font-size: 14px;
                                     font-weight: 400;
                                     color: $white;
@@ -209,131 +211,148 @@ ul{
                     list-style: none !important;
                     li {
                         margin: 0;
-            
+
                         button {
                             display: inline-block;
                             width: 14px;
                             height: 14px;
                             border-radius: 50%;
                             border: 1px solid $orange;
-                            background-color: #FCECE5;
-                            &::before{
+                            background-color: #fcece5;
+                            &::before {
                                 content: "";
                             }
                         }
                     }
-            
+
                     .slick-active button {
                         width: 16px;
                         height: 16px;
                         background-color: $orange;
                     }
                 }
-            }    
+            }
         }
     }
 }
 //reset btn
-.reset-btn{
-    a{
+.reset-btn {
+    a {
         color: $secondary;
         font-size: 16px;
         font-weight: 500;
         text-decoration: underline !important;
-        img{
+        img {
             margin-inline-end: 8px;
         }
     }
 }
 //training programs section
-.select2-checkbox{
+.select2-checkbox {
     position: relative;
     accent-color: $gray;
 }
-.training-section{
+.training-section {
     background-image: url("../../assets/images/counting-bg.png");
     background-repeat: no-repeat;
     background-size: inherit;
 }
-.training-programs{
+.training-programs {
     padding: 64px 0;
-    @include media-breakpoint-down(lg){
-        padding: 32px 0; 
+    @include media-breakpoint-down(lg) {
+        padding: 32px 0;
     }
-    .training-heading{
+    .training-heading {
         display: flex;
         justify-content: space-between;
         align-items: center;
         margin-bottom: 22px;
-        @include media-breakpoint-down(md){
-            margin-bottom: 16px; 
+        @include media-breakpoint-down(md) {
+            margin-bottom: 16px;
         }
     }
-    .filters{
+    .filters {
         display: flex;
         column-gap: 8px;
         row-gap: 8px;
         margin-bottom: 32px;
-        
+
+        @media (min-width: 575.98px) and (max-width: 991.98px) {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
         .name-input {
             // font-size: 16px !important;
             // font-weight: 500;
-            .name-content{
+            @media (min-width: 575.98px) and (max-width: 991.98px) {
+                flex: 1 1 calc(50% - 16px);
+                min-width: 0;
+            }
+            .name-content {
                 height: 60px;
                 display: flex;
                 // justify-content: center;
                 // align-items: center;
             }
-            &::placeholder{
+            &::placeholder {
                 font-size: 16px;
                 font-weight: 500;
                 color: $gray;
             }
-            &:focus-visible{
+            &:focus-visible {
                 outline: none;
             }
             border: transparent !important;
-            .name-input-wrapper{
-                .filters-icon{
+            .name-input-wrapper {
+                .filters-icon {
                     top: 52% !important;
                     padding-inline-start: 20px;
                 }
             }
-            select option{
+            select option {
                 border-bottom: 1px solid white !important;
                 // background-color: red !important;
                 text-align: start !important;
                 direction: ltr;
             }
         }
-        @include media-breakpoint-down(xxl){
+        @include media-breakpoint-down(xxl) {
             flex-wrap: wrap;
-            .name-input{
+            .name-input {
                 margin-bottom: 10px;
             }
         }
-        .name-input, .certificate-wrapper .select2, .select2-arrow, .select2-search--inline,
-        .language .select2  {
-            @include media-breakpoint-down(lg){
+        .name-input,
+        .certificate-wrapper .select2,
+        .select2-arrow,
+        .select2-search--inline,
+        .language .select2 {
+            @include media-breakpoint-down(lg) {
                 width: 100% !important;
             }
         }
-        i{
+        i {
             width: 23px;
             height: 23px;
         }
-        .search{
+        .search {
             width: 456px;
             height: 60px;
 
             @media (min-width: 1300px) and (max-width: 1400px) {
                 width: 300px;
             }
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 width: 100%;
             }
 
-            .name-input{
+            @media (min-width: 575.98px) and (max-width: 991.98px){
+                flex: 1 1 100%;
+            }
+
+            .name-input {
                 // padding: 10px 15px 10px 54px;
                 height: 60px;
                 padding-top: 10px;
@@ -341,8 +360,8 @@ ul{
                 padding-inline-start: 54px;
                 padding-inline-end: 15px;
                 background: rgba(239, 242, 255, 0.5);
-                border: 0.5px solid #011B701A !important;
-                &::placeholder{
+                border: 0.5px solid #011b701a !important;
+                &::placeholder {
                     font-size: 16px;
                     font-weight: 500;
                     color: $gray;
@@ -350,22 +369,22 @@ ul{
                 }
             }
         }
-        .calendar{
+        .calendar {
             width: 288px;
             @media (min-width: 1300px) and (max-width: 1400px) {
                 width: 230px;
             }
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 width: 100%;
             }
-            .name-input{
+            .name-input {
                 height: 60px;
                 padding-top: 10px;
                 padding-bottom: 10px;
                 padding-inline-start: 54px;
                 padding-inline-end: 15px;
                 background: rgba(239, 242, 255, 0.5);
-                &::placeholder{
+                &::placeholder {
                     font-size: 16px;
                     font-weight: 500;
                     color: $gray;
@@ -373,131 +392,132 @@ ul{
                 }
             }
         }
-        .frame{
+        .frame {
             width: 233px;
             height: 60px;
-            .name-input{
+            .name-input {
                 appearance: none;
                 color: #888;
-                background-color: rgba(239, 242, 255, 0.50) !important;
-                background: url('../../assets/images/arrow-down.svg') no-repeat right 24px center;
+                background-color: rgba(239, 242, 255, 0.5) !important;
+                background: url("../../assets/images/arrow-down.svg") no-repeat right 24px center;
             }
         }
-        .knowledge{
+        .knowledge {
             height: 60px;
             width: 241px;
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 width: 100%;
             }
-            .name-input{
+            .name-input {
                 appearance: none;
                 color: #888;
-                background-color: rgba(239, 242, 255, 0.50) !important;
-                background: url('../../assets/images/arrow-down.svg') no-repeat right 24px center;
+                background-color: rgba(239, 242, 255, 0.5) !important;
+                background: url("../../assets/images/arrow-down.svg") no-repeat right 24px center;
             }
-            
         }
-        .input-select2 , .knowledge-wrapper .select2{
-            @include media-breakpoint-down(lg){
+        .input-select2,
+        .knowledge-wrapper .select2 {
+            @include media-breakpoint-down(lg) {
                 width: 100% !important;
             }
         }
-        .language{
+        .language {
             height: 60px;
             width: 189px;
 
             @media (min-width: 1300px) and (max-width: 1400px) {
                 width: 160px;
             }
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 width: 100%;
             }
-            .name-input{
+            .name-input {
                 appearance: none;
                 color: #888;
-                background-color: rgba(239, 242, 255, 0.50) !important;
-                background: url('../../assets/images/arrow-down.svg') no-repeat right 24px center;
+                background-color: rgba(239, 242, 255, 0.5) !important;
+                background: url("../../assets/images/arrow-down.svg") no-repeat right 24px center;
             }
         }
     }
     .all-trainings {
         .cards-wrapper {
             display: flex;
-            flex-wrap: wrap; 
+            flex-wrap: wrap;
             // justify-content: space-between;
             column-gap: 26.17px;
-            row-gap: 32px; 
+            row-gap: 32px;
             .card {
-                flex: 1 1 calc(33.33% - 26px); 
+                flex: 1 1 calc(33.33% - 26px);
                 max-width: calc(34.33% - 32px);
                 margin: 0;
                 height: 522.36px;
-                @include media-breakpoint-down(md){
+                @include media-breakpoint-down(md) {
                     height: auto;
                 }
-                .h3{
+                .h3 {
                     font-weight: 500;
                 }
-                .card-content{
-                    .card-title{
+                .card-content {
+                    .card-title {
                         min-height: 60px;
-                        @include media-breakpoint-down(lg){
+                        @include media-breakpoint-down(lg) {
                             min-height: auto;
                         }
                     }
-                    .date{
+                    .date {
                         margin-bottom: 14px !important;
-                        @include media-breakpoint-down(sm){
+                        @include media-breakpoint-down(sm) {
                             margin-bottom: 8px !important;
                         }
-                        h6{
+                        h6 {
                             font-size: 17px;
-                            @include media-breakpoint-down(lg){
+                            @include media-breakpoint-down(lg) {
                                 font-size: 16px;
                             }
-                            @include media-breakpoint-down(sm){
+                            @include media-breakpoint-down(sm) {
                                 font-size: 14px;
                             }
                         }
                     }
-                    .time h6{
+                    .time h6 {
                         font-size: 17px;
-                        @include media-breakpoint-down(lg){
+                        @include media-breakpoint-down(lg) {
                             font-size: 16px;
                         }
-                        @include media-breakpoint-down(sm){
+                        @include media-breakpoint-down(sm) {
                             font-size: 14px;
                         }
                     }
                 }
-                .card-description{
+                .card-description {
                     line-height: 28.35px;
                 }
-    
+
                 @include media-breakpoint-down(xl) {
-                    flex: 1 1 calc(50% - 26px); 
+                    flex: 1 1 calc(50% - 26px);
                     max-width: calc(50% - 26px);
                 }
-    
-                @include media-breakpoint-down(md) { 
-                    flex: 1 1 100%; 
+
+                @include media-breakpoint-down(md) {
+                    flex: 1 1 100%;
                     max-width: 100%;
                 }
                 .card-image {
                     max-height: 290px;
                     img {
                         min-height: 290px;
-                        @media (max-width:530px) {
+                        @media (max-width: 530px) {
                             width: 100%;
                             min-height: 246px;
                         }
                     }
                 }
-                .primary-btn{
+                .primary-btn {
                     width: 144px;
                     height: 44px;
                 }
-                .share-btn, .secondary-btn{
+                .share-btn,
+                .secondary-btn {
                     display: none;
                 }
             }
@@ -509,13 +529,13 @@ ul{
         inset-inline-start: 0;
         width: 100%;
         height: 100%;
-        background: rgba(0, 0, 0, 0.3); 
-        backdrop-filter: blur(5px); 
+        background: rgba(0, 0, 0, 0.3);
+        backdrop-filter: blur(5px);
         z-index: 1040;
-        display: none; 
+        display: none;
     }
-    
-    .calendar-wrapper{
+
+    .calendar-wrapper {
         background: white;
         border-radius: 8px;
         // box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
@@ -535,16 +555,16 @@ ul{
             background: transparent;
         }
         &::-webkit-scrollbar-thumb {
-            background-color: $primary; 
+            background-color: $primary;
             border-radius: 18px;
             margin-inline-end: 10px;
-            min-height: 56px; 
+            min-height: 56px;
             margin-top: 20px;
             margin-bottom: 20px;
         }
-    
+
         &::-webkit-scrollbar-button {
-            display: none; 
+            display: none;
         }
     }
     .calendar-header {
@@ -553,7 +573,7 @@ ul{
         align-items: center;
         padding: 0 16px;
     }
-    .calendar-body{
+    .calendar-body {
         padding: 0 8px 16px 8px;
     }
     #current-year-month {
@@ -568,7 +588,7 @@ ul{
         padding: 6px 28px;
         font-size: 15px;
         font-weight: 500;
-        background-color: #011B701A;
+        background-color: #011b701a;
         border: 1px solid $grayLight;
         color: $primary;
         border-radius: 8px;
@@ -590,25 +610,25 @@ ul{
         padding: 5px 8px;
         cursor: pointer;
         position: relative;
-        background-color: #BBBEC41A;
-        border-bottom: 1px solid #BBBEC433;
-        &:last-child{
+        background-color: #bbbec41a;
+        border-bottom: 1px solid #bbbec433;
+        &:last-child {
             border-bottom: none;
         }
-        &.active{
+        &.active {
             display: block;
             height: auto;
             padding: 0;
-            span{
+            span {
                 padding: 0 8px;
                 display: flex;
                 align-items: center;
                 height: 42px;
                 width: 100%;
-                border-bottom: 1px solid #BBBEC433;
+                border-bottom: 1px solid #bbbec433;
             }
         }
-        span{
+        span {
             font-size: 15px;
             font-weight: 500;
             color: $dark;
@@ -652,45 +672,45 @@ ul{
 }
 
 //transforming futures section
-.transforming-section{
+.transforming-section {
     background-image: url("../../assets/images/counting-bg.png");
     background-repeat: no-repeat;
     background-size: inherit;
 }
-.transforming-futures{
-    .transforming-heading{
-        .h2{
+.transforming-futures {
+    .transforming-heading {
+        .h2 {
             margin-bottom: 5px;
         }
-        p{
+        p {
             color: $gray;
             opacity: 90%;
         }
     }
     margin: 32px 0 205px 0;
-    @include media-breakpoint-down(lg){
+    @include media-breakpoint-down(lg) {
         margin: 32px 0 64px 0;
     }
-    .transforming-lists{
+    .transforming-lists {
         margin-top: 36px;
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             margin-top: 22px;
         }
-        .transforming-item-wrapper{
+        .transforming-item-wrapper {
             display: flex;
             flex-wrap: wrap;
             gap: 16px;
-            .transforming-item{
+            .transforming-item {
                 flex: 1 1 calc(33.33% - 11px);
                 max-width: calc(33.33% - 11px);
 
                 @include media-breakpoint-down(xl) {
-                    flex: 1 1 calc(50% - 16px); 
+                    flex: 1 1 calc(50% - 16px);
                     max-width: calc(50% - 16px);
                 }
-    
-                @include media-breakpoint-down(md) { 
-                    flex: 1 1 100%; 
+
+                @include media-breakpoint-down(md) {
+                    flex: 1 1 100%;
                     max-width: 100%;
                 }
                 display: flex;
@@ -701,33 +721,33 @@ ul{
                 border-radius: 100px;
                 width: 470px;
                 height: 72px;
-                .transforming-icon{
+                .transforming-icon {
                     display: flex;
                     padding: 8px;
                     align-items: center;
                     border-radius: 46px;
                     background-color: $secondary;
-                    img{
+                    img {
                         width: 25px;
                         height: 25px;
                     }
                 }
-                .transforming-content{
-                    h6{
+                .transforming-content {
+                    h6 {
                         font-size: 18px;
                         color: $white;
                         font-weight: 500;
                         opacity: 90%;
-                        @include media-breakpoint-down(md){
+                        @include media-breakpoint-down(md) {
                             font-size: 16px;
                         }
                     }
-                    p{
+                    p {
                         font-size: 16px;
                         color: $white;
                         font-weight: 300;
                         opacity: 90%;
-                        @include media-breakpoint-down(md){
+                        @include media-breakpoint-down(md) {
                             font-size: 14px;
                         }
                     }
@@ -744,7 +764,7 @@ ul{
     margin-inline-end: 8px;
     vertical-align: middle;
 }
-.select2-selection{
+.select2-selection {
     display: flex !important;
     justify-content: space-between;
     align-items: center;
@@ -761,7 +781,7 @@ ul{
     background: transparent;
 }
 
-.select2-container--default .select2-selection--multiple .select2-selection__choice{
+.select2-container--default .select2-selection--multiple .select2-selection__choice {
     background-color: transparent;
     font-size: 14px;
 }
@@ -770,20 +790,22 @@ ul{
     display: flex;
     align-items: center;
 }
-.language-wrapper .select2-dropdown{
+.language-wrapper .select2-dropdown {
     width: 300px !important;
     inset-inline-start: -160px !important;
-    @include media-breakpoint-down(md){
+    @include media-breakpoint-down(md) {
         width: 200px !important;
         inset-inline-start: -30px !important;
     }
     top: 25px;
     border: none;
     border-radius: 12px;
-    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    box-shadow:
+        0 4px 8px 0 rgba(0, 0, 0, 0.2),
+        0 6px 20px 0 rgba(0, 0, 0, 0.19);
     html[dir="rtl"] & {
         inset-inline-start: -160px !important;
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             inset-inline-start: 190px !important;
         }
     }
@@ -794,21 +816,27 @@ ul{
 //         inset-inline-start: 190px !important;
 //     }
 // }
-.certificate-wrapper .select2-dropdown, .knowledge-wrapper .select2-dropdown{
+.certificate-wrapper .select2-dropdown,
+.knowledge-wrapper .select2-dropdown {
     width: 300px !important;
     inset-inline-start: -108px !important;
-    @include media-breakpoint-down(md){
+    @include media-breakpoint-down(md) {
         width: 200px !important;
         inset-inline-start: -30px !important;
     }
     top: 25px;
     border: none;
     border-radius: 12px;
-    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    box-shadow:
+        0 4px 8px 0 rgba(0, 0, 0, 0.2),
+        0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    @media (min-width: 575.98px) and (max-width: 991.98px){
+        inset-inline-start: -30px !important;
+    }
     html[dir="rtl"] & {
         inset-inline-end: -85px;
         inset-inline-start: unset !important;
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             inset-inline-end: 0;
         }
     }
@@ -826,85 +854,85 @@ ul{
     align-items: center;
     padding: 8px 12px;
     font-weight: 400;
-    border-bottom: 1px solid #E9E9E9;
-    &:last-child{
+    border-bottom: 1px solid #e9e9e9;
+    &:last-child {
         border-bottom: none;
     }
 }
-.select2-container--default .select2-results__option--highlighted.select2-results__option--selectable{
+.select2-container--default .select2-results__option--highlighted.select2-results__option--selectable {
     background-color: transparent;
     color: $dark;
     font-size: 17px;
     transition: transform 0.3s ease;
-    &:first-child{
+    &:first-child {
         border-radius: 12px 12px 0 0;
     }
-    &:last-child{
+    &:last-child {
         border-radius: 0 0 12px 12px;
     }
 }
-.select2-container--default .select2-results__option--selected{
+.select2-container--default .select2-results__option--selected {
     background-color: transparent;
     color: $gray;
-    &:first-child{
+    &:first-child {
         border-radius: 12px 12px 0 0;
     }
-    &:last-child{
+    &:last-child {
         border-radius: 0 0 12px 12px;
     }
 }
-.select2-container--open .select2-dropdown--below{
+.select2-container--open .select2-dropdown--below {
     border-radius: 12px;
 }
 
-.input-select2{
+.input-select2 {
     background: rgba(239, 242, 255, 0.5);
     padding: 18px 24px;
     border-radius: 42px;
     width: 189px;
-    &.md{
+    &.md {
         width: 233px;
     }
-    &.lg{
+    &.lg {
         width: 241px;
     }
 }
-  
-.language{
-    .select2{
+
+.language {
+    .select2 {
         width: 120px !important;
     }
 }
-.knowledge-wrapper{
-    .select2{
+.knowledge-wrapper {
+    .select2 {
         width: 170px !important;
     }
 }
-.certificate-wrapper{
-    .select2{
+.certificate-wrapper {
+    .select2 {
         width: 165px !important;
     }
 }
 
 .select2-container--default .select2-selection--single .select2-selection__placeholder {
-    font-family: 'Paralucent';
+    font-family: "Paralucent";
     font-size: 17px;
     font-weight: 400;
     color: #666666;
 }
 
 // multi select style
-.knowledge-wrapper .select2-container--default .select2-selection--multiple{
+.knowledge-wrapper .select2-container--default .select2-selection--multiple {
     background-color: transparent;
     border: none !important;
     // class="select2-search "
-    .select2-search--inline{
-        font-family: 'Paralucent';
+    .select2-search--inline {
+        font-family: "Paralucent";
         display: flex;
         font-size: 17px;
         font-weight: 600;
         color: #666666;
-        .select2-search__field{
+        .select2-search__field {
             margin-top: 0;
             height: 20px;
         }
@@ -917,11 +945,11 @@ ul{
 }
 
 //custom date picker
-.calendar{
-    .dropdown-menu{
+.calendar {
+    .dropdown-menu {
         padding: 0;
         position: absolute;
-        z-index: 1050; 
+        z-index: 1050;
         top: 50% !important;
         inset-inline-start: 50% !important;
         transform: translate(-50%, -50%) !important;
@@ -933,10 +961,10 @@ ul{
 //     inset-inline-start: 0;
 //     width: 100%;
 //     height: 100%;
-//     background: rgba(0, 0, 0, 0.3); 
-//     backdrop-filter: blur(5px); 
+//     background: rgba(0, 0, 0, 0.3);
+//     backdrop-filter: blur(5px);
 //     z-index: 1040;
-//     display: none; 
+//     display: none;
 // }
 
 // .calendar-wrapper{
@@ -959,16 +987,16 @@ ul{
 //         background: transparent;
 //     }
 //     &::-webkit-scrollbar-thumb {
-//         background-color: $primary; 
+//         background-color: $primary;
 //         border-radius: 18px;
 //         margin-inline-end: 10px;
-//         min-height: 56px; 
+//         min-height: 56px;
 //         margin-top: 20px;
 //         margin-bottom: 20px;
 //     }
 
 //     &::-webkit-scrollbar-button {
-//         display: none; 
+//         display: none;
 //     }
 // }
 // .calendar-header {

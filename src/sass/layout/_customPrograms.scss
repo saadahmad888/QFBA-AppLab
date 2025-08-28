@@ -109,10 +109,10 @@
                 transition: all 0.3s ease-in-out;
                 width: 100%;
                 max-width: 456px;
-                &.sm{
+                &.sm {
                     width: 100%;
                     max-width: 274px;
-                    @include media-breakpoint-down(md){
+                    @include media-breakpoint-down(md) {
                         max-width: none;
                     }
                 }
@@ -153,7 +153,9 @@
                     width: 100%;
                     height: 2.24px;
                     background: $grayLight;
-                    transition: background-color 0.5s linear, width 0.5s ease-in-out;
+                    transition:
+                        background-color 0.5s linear,
+                        width 0.5s ease-in-out;
                     transform: translateY(-50%);
 
                     @include media-breakpoint-down(sm) {
@@ -244,7 +246,6 @@
                         @include media-breakpoint-down(sm) {
                             display: none;
                         }
-                        
                     }
                     &::after {
                         @include media-breakpoint-down(sm) {
@@ -285,11 +286,14 @@
     position: relative;
     background: transparent;
     height: 625px;
-    @include media-breakpoint-down(xxl){
+    @include media-breakpoint-down(xxl) {
         height: 510px;
     }
-    @include media-breakpoint-down(sm){
+    @include media-breakpoint-down(sm) {
         height: 510px;
+    }
+    @media only screen and (max-width: 991.98px) {
+        height: auto;
     }
     .left-bg {
         position: absolute;
@@ -388,7 +392,7 @@
                 font-size: 18px;
                 margin-top: 24px;
                 font-family: "Paralucent-medium";
-                 @include media-breakpoint-down(md){
+                @include media-breakpoint-down(md) {
                     font-size: 14px;
                 }
             }
@@ -460,7 +464,8 @@
                         justify-content: center;
                         align-items: center;
 
-                        img, svg {
+                        img,
+                        svg {
                             width: 36px;
                             height: 36px;
                             object-fit: cover;
@@ -469,7 +474,6 @@
                             }
                         }
                     }
-
                 }
 
                 &:hover {
@@ -496,14 +500,14 @@
     }
 }
 
-//our clients 
+//our clients
 .our-clients {
     padding: 64px 0;
 
     @include media-breakpoint-down(md) {
         padding: 32px 0 0 0;
     }
-    .clients-slider{
+    .clients-slider {
         .client {
             display: flex;
             justify-content: center;
@@ -513,7 +517,7 @@
             margin: 0 10px;
             border: 1px solid rgba(35, 64, 142, 0.2);
             flex-shrink: 0;
-            img{
+            img {
                 width: 190px;
                 height: 90px;
                 object-fit: contain;
@@ -568,7 +572,27 @@
                 gap: 16px;
 
                 .nav-item {
+                    @media only screen and (min-width: 991.98px) and (max-width: 1198.98px) {
+                        width: calc(33.3% - 11px);
+                    }
+                    @media only screen and (min-width: 767.98px) and (max-width: 991.98px) {
+                        width: calc(50% - 8px);
+                    }
+                    .nav-link {
+                        @media only screen and (min-width: 991.98px) and (max-width: 1198.98px) {
+                            width: 100%;
+                        }
+                        @media only screen and (min-width: 767.98px) and (max-width: 991.98px) {
+                            width: 100%;
+                        }
+                    }
                     .success-item {
+                        @media only screen and (min-width: 991.98px) and (max-width: 1198.98px) {
+                            width: 100%;
+                        }
+                        @media only screen and (min-width: 767.98px) and (max-width: 991.98px) {
+                            width: 100%;
+                        }
                         .success-content {
                             h6 {
                                 opacity: 90%;
@@ -579,7 +603,7 @@
                     .active {
                         .success-item {
                             background-color: $orange;
-                            border: 1px solid #F265220D;
+                            border: 1px solid #f265220d;
 
                             .success-icon {
                                 svg {
@@ -622,12 +646,10 @@
                                 border-radius: 8px;
                             }
                         }
-
                     }
                     @media (max-width: 460px) {
                         width: 100%;
                     }
-
                 }
             }
         }
@@ -640,10 +662,10 @@
         display: inline-block;
         background-color: transparent;
         border: none;
-            @include media-breakpoint-down(lg){
-                font-size: 14px;
-            }
+        @include media-breakpoint-down(lg) {
+            font-size: 14px;
         }
+    }
     .extra-item {
         display: none;
         transform-origin: top;
@@ -660,15 +682,14 @@
             display: block !important;
             transform: scaleY(1) !important;
         }
-        }
+    }
 
-        // Toggle button hidden on large screens
-        #toggle-button {
+    // Toggle button hidden on large screens
+    #toggle-button {
         @media (min-width: 576px) {
             display: none !important;
         }
     }
-
 }
 
 .nav {
@@ -685,7 +706,7 @@
 }
 
 .nav-pills .nav-link.active,
-.nav-pills .show>.nav-link {
+.nav-pills .show > .nav-link {
     background-color: transparent !important;
     color: inherit !important;
     border: none !important;
@@ -758,8 +779,10 @@
 
                 img {
                     min-height: 236px;
-                    transition: transform 0.3s ease, height 0.3s ease;
-                    @include media-breakpoint-down(sm){
+                    transition:
+                        transform 0.3s ease,
+                        height 0.3s ease;
+                    @include media-breakpoint-down(sm) {
                         width: 100%;
                     }
                 }
@@ -792,7 +815,6 @@
                 }
 
                 .sci {
-
                     .secondary-btn,
                     .share-btn {
                         display: none;
@@ -812,7 +834,7 @@
 
                 .card-image {
                     img {
-                        transform: scale(1.0);
+                        transform: scale(1);
                     }
                 }
             }
@@ -848,14 +870,13 @@
             .sci {
                 transform: translateY(0px);
             }
-
         }
     }
 }
 .open-calendar-details {
     .cp-content {
         @include media-breakpoint-down(md) {
-            min-height: auto  !important;
+            min-height: auto !important;
         }
     }
 }

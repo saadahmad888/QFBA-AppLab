@@ -545,7 +545,8 @@
     }
 }
 
-[dir="rtl"] .register .registration-form .form-container .input-wrapper #phoneNum-input, .register .registration-form .form-container .input-wrapper .phone_number{
+[dir="rtl"] .register .registration-form .form-container .input-wrapper #phoneNum-input, 
+[dir="rtl"] .register .registration-form .form-container .input-wrapper .phone_number{
     padding-inline-end: 150px !important;
     padding-inline-start: 10px !important;
 }

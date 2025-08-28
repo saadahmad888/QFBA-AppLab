@@ -439,6 +439,22 @@
                           </select>
                         </div>
                         <div class="input-wrapper">
+                          <label for="fileInput1">Other supporting documents (Optional)  </label>
+                          <div class="upload-input forED" id="uploadInput1">
+                            <div class="upload-content"> 
+                              <div class="upload-icon" id="uploadIcon"> <img src="assets/images/upload-icon.svg" alt="upload-icon"></div>
+                              <div class="file-icon" id="fileIcon1"><i class="fa-regular fa-file"></i></div>
+                              <div class="upload-text" id="uploadText">
+                                <h6 class="h6 mb-0" id="uploadMessage1">Please upload your recent updated CV here <span>*</span></h6>
+                              </div>
+                            </div>
+                            <div class="upload-container">
+                              <input id="fileInput1" type="file" style="display: none;">
+                              <button class="upload-btn" id="uploadBtn1" type="button">Select File</button>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="input-wrapper">
                           <label for="Other">Other international professional organizations (Optional) </label>
                           <input class="form-control" type="text" id="Other" placeholder="Enter here">
                         </div>
@@ -741,6 +757,7 @@
     <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
     <script src="assets/js/header.js"></script>
     <script src="assets/js/becomTrainer.js"></script>
+    <script src="assets/js/ndpDetails.js"></script>
     <script type="importmap" defer>
       {
           "imports": {

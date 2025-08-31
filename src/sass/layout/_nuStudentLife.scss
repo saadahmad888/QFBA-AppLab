@@ -137,9 +137,8 @@
 
             @include media-breakpoint-down(xl) {
                 border-bottom-width: 3px;
-                border-bottom-color: $orange;
-                color: $orange;
-              
+                border-bottom-color: #000;
+                color: #000;
             }
         }
     }
@@ -157,6 +156,10 @@
         grid-template-columns: repeat(10, 1fr);
         gap: 15px;
         margin:50px 0;
+
+        @media only screen and (min-width: 767.98px) and (max-width: 991.98px){
+            margin: 15px 0;
+        }
 
         .campus-ex-grid-item {
             flex: 1;
@@ -196,19 +199,27 @@
                 @include media-breakpoint-down(lg){
                     margin-bottom: 15px;
                 }
+                @media only screen and (min-width: 767.98px) and (max-width: 991.98px){
+                    height: 93%;
+                    border-radius: 15px;
+                }
                 .facilities-img{
                     max-width: 310px;
                     max-height: 288px;
                     border-radius: 8px;
                     overflow: hidden;
+                    margin-bottom: 20px;
                     img{
                         // min-width: 310px;
                         // min-height: 288px;
                         width: 310px;
                         height: 288px;
                         aspect-ratio: 310 / 288;
+                        @media only screen and (min-width: 767.98px) and (max-width: 991.98px){
+                            height: 150px;
+                        }
                     }
-                    margin-bottom: 20px;
+                    
                 }
                 // img{
                 //     width: 100%;

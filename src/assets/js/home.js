@@ -836,6 +836,6 @@ $(document).ready(function () {
         slidesToScroll: 1,
         dots: false,
         infinite: true,
-        arrows: false,
+        arrows: true,
     });
 });

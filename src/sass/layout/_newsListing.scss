@@ -15,6 +15,11 @@
         @media (max-width: 1440px){
             width: 550px !important;
         }
+        @media only screen and (min-width: 767.98px) and (max-width: 1199.98px){
+            width: 100% !important;
+            max-width: 100% !important;
+            margin-bottom: 10px;
+        }
         // @include media-breakpoint-down(xl){
         //     width: 400px !important;
         // }

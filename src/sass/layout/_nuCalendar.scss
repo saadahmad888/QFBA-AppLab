@@ -27,6 +27,9 @@
         }
         .hero-textual-content{
             max-width: 581px;
+            @media only screen and (min-width: 767.98px) and (max-width: 991.98px){
+                max-width: 100%;
+            }
             h1{
                 font-size: 36px;
                 color: white;
@@ -51,9 +54,10 @@
                 max-width: 579px;
                 border-radius: 16px;
                 align-items: center;
-
                 margin-bottom: 16px;
-                
+                @media only screen and (min-width: 767.98px) and (max-width: 991.98px){
+                    max-width: 100%;
+                }
                 
                 .badge-textual-content{
                     .p{

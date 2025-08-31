@@ -108,6 +108,9 @@
                 margin-top: 16px;
                 .faculty-item{
                     border-radius: 22px;
+                    background-color: $black;
+                    flex: 1 1 calc(25% - 14px); 
+                    max-width: calc(25% - 14px);
                     .faculty-img{
                         border-radius: 16px;
                         overflow: hidden;
@@ -146,9 +149,7 @@
                         height: 50px;
                         border-radius: 50%;
                     }
-                    background-color: $black;
-                    flex: 1 1 calc(25% - 14px); 
-                    max-width: calc(25% - 14px);
+                    
                     @include media-breakpoint-down(xl) {
                         flex: 1 1 calc(33% - 14px); 
                         max-width: calc(33% - 14px);
@@ -164,6 +165,10 @@
                     @media (max-width: 400px) {
                         flex: 1 1 100%; 
                         max-width: 100%;
+                    }
+                    @media only screen and (min-width: 767.98px) and (max-width: 991.98px) {
+                        flex: 1 1 calc(33% - 14px); 
+                        max-width: calc(33% - 14px);
                     }
                     &:hover{
                         .faculty-img{

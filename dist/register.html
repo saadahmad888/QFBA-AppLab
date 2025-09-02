@@ -208,10 +208,20 @@
                   <div class="step" id="step1">
                     <p class="p">Join today to access a wide range of professional development opportunities, cuttin-edge training programs, and a community of industry leaders.</p>
                     <form>
+                      <div class="input-wrapper mail">
+                        <label for="last-name">Email <span>*</span></label>
+                        <input class="form-control" type="text" id="last-name" placeholder="Enter here">
+                        <div class="verified">
+                          <svg width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="24" height="24" rx="12" fill="#07B450"></rect>
+                            <path d="M17.6667 8L10.3333 15.3333L7 12" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                          </svg>
+                        </div>
+                      </div>
                       <div class="input-name-wrapper"> 
                         <div class="salutation"> 
                           <div class="input-wrapper">
-                            <label for="Salutation">Salutation <span>*</span></label>
+                            <label for="Salutation" style="white-space: nowrap;">Salutation <span>*</span></label>
                             <select class="form-select" aria-label="Default select example">
                               <option selected="Mr">Mr</option>
                               <option value="Mrs">Mrs</option>
@@ -222,28 +232,14 @@
                           <div class="input-wrapper">
                             <label for="first-name">First name <span>*</span></label>
                             <input class="form-control" type="text" id="first-name" placeholder="Enter your first name">
-                            <div class="error">
-                               Please provide a proper first name </div>
                           </div>
                         </div>
-                      </div>
-                      <div class="input-wrapper">
-                        <label for="last-name">Last name <span>*</span></label>
-                        <input class="form-control" type="text" id="last-name" placeholder="Enter your last name">
-                        <div class="error">
-                           Please provide a proper last name </div>
-                      </div>
-                      <div class="input-wrapper">
-                        <label for="last-name">Email <span>*</span></label>
-                        <input class="form-control" type="text" id="last-name" placeholder="Enter here">
-                      </div>
-                      <div class="input-wrapper">
-                        <label for="hearing">How did you hear about us? <span>*</span></label>
-                        <select class="form-select" aria-label="Default select example">
-                          <option selected="">Select option</option>
-                          <option value="linkedin">LinkedIn</option>
-                          <option value="website">Website</option>
-                        </select>
+                        <div class="last-name">
+                          <div class="input-wrapper">
+                            <label for="last-name">Last name <span>*</span></label>
+                            <input class="form-control" type="text" id="last-name" placeholder="Enter your last name">
+                          </div>
+                        </div>
                       </div>
                       <div class="row justify-content-between"> 
                         <div class="col-lg-6"> 

@@ -118,11 +118,11 @@
         }
 
         .form-container {
-            background-color: #FBFBFB;
+            background-color: #fbfbfb;
             padding: 27px;
             margin-top: -157px;
             margin-bottom: 194px;
-            .policy-check{
+            .policy-check {
                 margin-top: 0;
                 margin-bottom: 54px;
                 @include media-breakpoint-down(md) {
@@ -138,17 +138,22 @@
                 margin-top: -70px;
             }
 
-            @include media-breakpoint-down(sm){
+            @include media-breakpoint-down(sm) {
                 padding: 16px;
             }
             border-radius: 12px;
 
             .input-name-wrapper {
                 display: flex;
-                align-items: center;
+                align-items: start;
                 gap: 32px;
                 position: relative;
                 min-height: 120px;
+
+                @media only screen and (max-width: 575.98px) {
+                    flex-wrap: wrap;
+                    gap: 0;
+                }
 
                 .salutation {
                     width: 110px;
@@ -159,6 +164,22 @@
                 }
 
                 .first-name {
+                    width: 536px;
+
+                    @include media-breakpoint-down(xl) {
+                        width: 526px;
+                    }
+
+                    @include media-breakpoint-down(lg) {
+                        width: 100%;
+                    }
+
+                    @media only screen and (max-width: 575.98px) {
+                        width: calc(100% - 152px);
+                        margin-inline-start: 32px;
+                    }
+                }
+                .last-name {
                     width: 536px;
 
                     @include media-breakpoint-down(xl) {
@@ -179,12 +200,21 @@
                     min-height: 110px;
                 }
 
+                &.mail{
+                    position: relative;
+                    .verified{
+                        position: absolute;
+                        inset-inline-end: 15px;
+                        top: 50px;
+                    }
+                }
+
                 label {
                     font-size: 14px;
                     font-weight: 500;
                     color: $gray;
                     margin-bottom: 12px;
-                    color: #000000B2;
+                    color: #000000b2;
 
                     span {
                         color: $orange;
@@ -241,7 +271,7 @@
                     font-weight: 500;
                     opacity: 90%;
                     margin-inline-start: 8px;
-                    @include media-breakpoint-down(lg){
+                    @include media-breakpoint-down(lg) {
                         font-size: 12px;
                     }
                 }
@@ -275,7 +305,7 @@
                 &.secondary-btn {
                     img {
                         margin-inline-start: 16px;
-                        @include media-breakpoint-down(sm){
+                        @include media-breakpoint-down(sm) {
                             margin-inline-start: 12px;
                         }
                     }
@@ -306,11 +336,11 @@
                     margin: 0 6.6px 0 10px;
 
                     &.red-check {
-                        color: #F4433699;
+                        color: #f4433699;
                     }
 
                     &.green-check {
-                        color: #07B450;
+                        color: #07b450;
                     }
                 }
             }
@@ -322,7 +352,7 @@
             @include media-breakpoint-down(lg) {
                 height: 400px;
             }
-            @include media-breakpoint-down(sm){
+            @include media-breakpoint-down(sm) {
                 height: 320px;
             }
             .p {
@@ -440,25 +470,26 @@
                 }
             }
         }
-        .back-btn , .next-btn{
+        .back-btn,
+        .next-btn {
             @include media-breakpoint-down(sm) {
                 width: 135px !important;
                 height: 40px !important;
                 font-size: 14px;
                 padding: 8px 12px;
-                img{
-                    width: 15px!important;
+                img {
+                    width: 15px !important;
                     height: 11px !important;
                 }
             }
         }
         .error {
-                position: absolute;
-                font-size: 12px;
-                margin-top: 8px;
-                font-weight: 500;
-                color: #F44336;
-            }
+            position: absolute;
+            font-size: 12px;
+            margin-top: 8px;
+            font-weight: 500;
+            color: #f44336;
+        }
     }
 
     //reset password styling
@@ -514,7 +545,7 @@
             }
         }
 
-        input:checked+.checkmark {
+        input:checked + .checkmark {
             background: $white;
 
             &::after {
@@ -537,7 +568,6 @@
     }
 }
 
-
 //arabic style
 [dir="rtl"] .register .registration-form .form-container button.secondary-btn {
     img {
@@ -545,8 +575,8 @@
     }
 }
 
-[dir="rtl"] .register .registration-form .form-container .input-wrapper #phoneNum-input, 
-[dir="rtl"] .register .registration-form .form-container .input-wrapper .phone_number{
+[dir="rtl"] .register .registration-form .form-container .input-wrapper #phoneNum-input,
+[dir="rtl"] .register .registration-form .form-container .input-wrapper .phone_number {
     padding-inline-end: 150px !important;
     padding-inline-start: 10px !important;
 }

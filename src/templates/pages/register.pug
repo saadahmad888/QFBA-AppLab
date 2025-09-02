@@ -46,10 +46,19 @@ html(lang="en")
                                     #step1.step
                                         p.p Join today to access a wide range of professional development opportunities, cuttin-edge training programs, and a community of industry leaders.
                                         form
+                                            .input-wrapper.mail
+                                                label(for="last-name") Email 
+                                                    span *
+                                                input.form-control(type="text" id="last-name" placeholder="Enter here")
+                                                .verified
+                                                    svg(width='24' height='24' viewbox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg')
+                                                        rect(width='24' height='24' rx='12' fill='#07B450')
+                                                        path(d='M17.6667 8L10.3333 15.3333L7 12' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+
                                             .input-name-wrapper 
                                                 .salutation 
                                                     .input-wrapper
-                                                        label(for="Salutation") Salutation 
+                                                        label(for="Salutation" style="white-space: nowrap;") Salutation 
                                                             span *
                                                         select.form-select(aria-label='Default select example')
                                                             option(selected='Mr') Mr
@@ -59,25 +68,23 @@ html(lang="en")
                                                         label(for="first-name") First name 
                                                             span *
                                                         input.form-control(type="text" id="first-name" placeholder="Enter your first name")
-                                                        .error 
-                                                            |Please provide a proper first name 
-                                            .input-wrapper
-                                                label(for="last-name") Last name 
-                                                    span *
-                                                input.form-control(type="text" id="last-name" placeholder="Enter your last name")
-                                                .error 
-                                                    |Please provide a proper last name 
-                                            .input-wrapper
-                                                label(for="last-name") Email 
-                                                    span *
-                                                input.form-control(type="text" id="last-name" placeholder="Enter here")
-                                            .input-wrapper
-                                                label(for="hearing") How did you hear about us? 
-                                                    span *
-                                                select.form-select(aria-label='Default select example')
-                                                    option(selected='') Select option
-                                                    option(value='linkedin') LinkedIn
-                                                    option(value='website') Website
+                                                        //- .error 
+                                                        //-     |Please provide a proper first name 
+                                                .last-name
+                                                    .input-wrapper
+                                                        label(for="last-name") Last name 
+                                                            span *
+                                                        input.form-control(type="text" id="last-name" placeholder="Enter your last name")
+                                                        //- .error 
+                                                        //-     |Please provide a proper last name 
+                                            
+                                            //- .input-wrapper
+                                            //-     label(for="hearing") How did you hear about us? 
+                                            //-         span *
+                                            //-     select.form-select(aria-label='Default select example')
+                                            //-         option(selected='') Select option
+                                            //-         option(value='linkedin') LinkedIn
+                                            //-         option(value='website') Website
                                             .row.justify-content-between 
                                                 .col-lg-6 
                                                     .input-wrapper

@@ -200,12 +200,63 @@
                     min-height: 110px;
                 }
 
-                &.mail{
+                &.mail {
                     position: relative;
-                    .verified{
-                        position: absolute;
-                        inset-inline-end: 15px;
-                        top: 50px;
+                    display: flex;
+                    align-items: start;
+                    justify-content: space-between;
+                    gap: 15px;
+                    .extraDiv {
+                        position: relative;
+                        width: 100%;
+                        .verified {
+                            position: absolute;
+                            inset-inline-end: 15px;
+                            top: 50px;
+                        }
+                    }
+                    .sendCode {
+                        border: 1px solid #23408e;
+                        font-weight: 400;
+                        font-size: 16px;
+                        padding: 10px 30px;
+                        border-radius: 50rem;
+                        background-color: #fff;
+                        color: #23408e;
+                        width: fit-content;
+                        white-space: nowrap;
+                        transition: 0.3s all ease;
+                        margin-top: 37.5px;
+                        &:hover {
+                            background-color: #23408e;
+                            color: #fff;
+                        }
+                    }
+                }
+
+                &.verifiedButtons {
+                    display: flex;
+                    align-items: start;
+                    justify-content: start;
+                    gap: 15px;
+                    flex-wrap: wrap;
+                    min-height: fit-content;
+                    margin-bottom: 30px;
+                    .sendCode {
+                        border: 1px solid #23408e;
+                        font-weight: 400;
+                        font-size: 16px;
+                        padding: 10px 30px;
+                        border-radius: 50rem;
+                        background-color: #fff;
+                        color: #23408e;
+                        width: fit-content;
+                        white-space: nowrap;
+                        transition: 0.3s all ease;
+                        &:hover {
+                            background-color: #23408e;
+                            color: #fff;
+                        }
                     }
                 }
 

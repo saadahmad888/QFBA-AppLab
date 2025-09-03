@@ -47,14 +47,26 @@ html(lang="en")
                                         p.p Join today to access a wide range of professional development opportunities, cuttin-edge training programs, and a community of industry leaders.
                                         form
                                             .input-wrapper.mail
-                                                label(for="last-name") Email 
-                                                    span *
-                                                input.form-control(type="text" id="last-name" placeholder="Enter here")
-                                                .verified
-                                                    svg(width='24' height='24' viewbox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg')
-                                                        rect(width='24' height='24' rx='12' fill='#07B450')
-                                                        path(d='M17.6667 8L10.3333 15.3333L7 12' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-
+                                                .extraDiv
+                                                    label(for="email") Email 
+                                                        span *
+                                                    input.form-control(type="text" id="email" placeholder="Enter here")
+                                                    .verified
+                                                        svg(width='24' height='24' viewbox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg')
+                                                            rect(width='24' height='24' rx='12' fill='#07B450')
+                                                            path(d='M17.6667 8L10.3333 15.3333L7 12' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                                                button.sendCode
+                                                    | Send Code
+                                            .input-wrapper.mail
+                                                .extraDiv
+                                                    label(for="verification-code") Verification Code 
+                                                        span *
+                                                    input.form-control(type="text" id="verification-code" placeholder="Verification code")
+                                            .input-wrapper.verifiedButtons
+                                                button.sendCode
+                                                    | Verify Code
+                                                button.sendCode
+                                                    | Resend
                                             .input-name-wrapper 
                                                 .salutation 
                                                     .input-wrapper

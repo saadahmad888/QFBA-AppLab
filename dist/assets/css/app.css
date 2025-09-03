@@ -3633,6 +3633,8 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   align-items: center;
   flex-direction: column;
   box-shadow: 0 0 32px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  text-align: center;
 }
 .national-development .round-slide .circle-carousel-N .circle-heading p {
   margin-bottom: 0;
@@ -4162,7 +4164,7 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   line-height: 32px;
   font-weight: 400;
   display: -webkit-box;
-  -webkit-line-clamp: 3;
+  -webkit-line-clamp: 6;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
@@ -11158,11 +11160,64 @@ table tbody td.secondary {
 }
 .register .registration-form .form-container .input-wrapper.mail {
   position: relative;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 15px;
 }
-.register .registration-form .form-container .input-wrapper.mail .verified {
+.register .registration-form .form-container .input-wrapper.mail .extraDiv {
+  position: relative;
+  width: 100%;
+}
+.register .registration-form .form-container .input-wrapper.mail .extraDiv .verified {
   position: absolute;
   inset-inline-end: 15px;
   top: 50px;
+}
+.register .registration-form .form-container .input-wrapper.mail .sendCode {
+  border: 1px solid #23408e;
+  font-weight: 400;
+  font-size: 16px;
+  padding: 10px 30px;
+  border-radius: 50rem;
+  background-color: #fff;
+  color: #23408e;
+  width: -moz-fit-content;
+  width: fit-content;
+  white-space: nowrap;
+  transition: 0.3s all ease;
+  margin-top: 37.5px;
+}
+.register .registration-form .form-container .input-wrapper.mail .sendCode:hover {
+  background-color: #23408e;
+  color: #fff;
+}
+.register .registration-form .form-container .input-wrapper.verifiedButtons {
+  display: flex;
+  align-items: start;
+  justify-content: start;
+  gap: 15px;
+  flex-wrap: wrap;
+  min-height: -moz-fit-content;
+  min-height: fit-content;
+  margin-bottom: 30px;
+}
+.register .registration-form .form-container .input-wrapper.verifiedButtons .sendCode {
+  border: 1px solid #23408e;
+  font-weight: 400;
+  font-size: 16px;
+  padding: 10px 30px;
+  border-radius: 50rem;
+  background-color: #fff;
+  color: #23408e;
+  width: -moz-fit-content;
+  width: fit-content;
+  white-space: nowrap;
+  transition: 0.3s all ease;
+}
+.register .registration-form .form-container .input-wrapper.verifiedButtons .sendCode:hover {
+  background-color: #23408e;
+  color: #fff;
 }
 .register .registration-form .form-container .input-wrapper label {
   font-size: 14px;

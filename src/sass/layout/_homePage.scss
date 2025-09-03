@@ -1285,10 +1285,20 @@
 
             .circle-heading {
                 background-color: $white;
-
                 position: absolute;
                 top: 20%;
                 inset-inline-start: 78%;
+                z-index: 11;
+                height: 313px;
+                width: 313px;
+                border-radius: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+                box-shadow: 0 0 32px rgba(0, 0, 0, 0.05);
+                overflow: hidden;
+                text-align: center;
 
                 p {
                     margin-bottom: 0;
@@ -1323,15 +1333,7 @@
                     display: none;
                 }
 
-                z-index: 11;
-                height: 313px;
-                width: 313px;
-                border-radius: 50%;
-                display: flex;
-                justify-content: center;
-                align-items: center;
-                flex-direction: column;
-                box-shadow: 0 0 32px rgba(0, 0, 0, 0.05);
+                
 
                 p {
                     font-size: 18px;
@@ -1855,7 +1857,7 @@
             line-height: 32px;
             font-weight: 400;
             display: -webkit-box;
-            -webkit-line-clamp: 3;
+            -webkit-line-clamp: 6;
             -webkit-box-orient: vertical;
             overflow: hidden;
             &:nth-of-type(2) {

@@ -13213,6 +13213,7 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   color: #011B70;
   font-size: 22px;
   font-weight: 500;
+  min-width: 100%;
 }
 @media (max-width: 1399.98px) {
   .hero .slider-content .slider-nav .slick-track .slick-slide.slick-current .nav-item {
@@ -13236,6 +13237,7 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   -webkit-backdrop-filter: blur(5px);
           backdrop-filter: blur(5px);
   color: white;
+  min-width: 100%;
 }
 .hero .slider-content .slider-nav .slick-track .slick-slide.first-visible .nav-item {
   border-radius: 12px 0 0 12px;

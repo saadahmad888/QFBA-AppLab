@@ -38,7 +38,7 @@ $(document).ready(function () {
   // Initialize the navigation slider (without asNavFor)
   sliderNav.slick({
     rtl: isRTL,  
-    slidesToShow: 4,
+    slidesToShow: 3,
     slidesToScroll: 1,
     arrows: true,
     dots: false,
@@ -57,48 +57,6 @@ $(document).ready(function () {
   sliderFor.on("beforeChange", function () {
     // progressBar.css("width", "0%");
   });
-
-/*
-  sliderFor.on("beforeChange", function (e, slick, currentSlide, nextSlide) {
-    // progressBar.css("width", "0%");
-  
-    const navSlide = sliderNav.find(`[data-slick-index="${nextSlide}"]`);
-    const visibleSlides = sliderNav.find(".slick-slide.slick-active");
-  
-    let goToIndex = null;
-  
-    if (!visibleSlides.is(navSlide)) {
-      const firstVisibleIndex = parseInt(visibleSlides.first().attr("data-slick-index"));
-      const lastVisibleIndex = parseInt(visibleSlides.last().attr("data-slick-index"));
-  
-      if (nextSlide > lastVisibleIndex) {
-        goToIndex = nextSlide - visibleSlides.length + 1;
-      } else if (nextSlide < firstVisibleIndex) {
-        goToIndex = nextSlide;
-      }
-  
-      if (goToIndex !== null) {
-        sliderNav.slick("slickGoTo", goToIndex);
-      }
-    }
-  
-    // Wait a moment to ensure nav has scrolled, then apply slick-current
-    setTimeout(function () {
-      sliderNav.find(".slick-slide").removeClass("slick-current");
-      sliderNav.find(`[data-slick-index="${nextSlide}"]`).addClass("slick-current");
-      updateNavVisibleClasses();
-    }, 50); // slight delay (enough for DOM update)
-  });
-  
-  
-
-  // Handle clicking nav items
-  sliderNav.on("click", ".slick-slide", function () {
-    const index = $(this).data("slick-index");
-    sliderFor.slick("slickGoTo", index);
-    progressBar.css({ transition: "none", width: "0%" });
-  });
-*/
 
   
   // run on every slide change

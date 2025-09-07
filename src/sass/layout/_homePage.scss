@@ -312,6 +312,7 @@
                             color: $primary;
                             font-size: 22px;
                             font-weight: 500;
+                            min-width: 100%;
                             @include media-breakpoint-down(xxl) {
                                 font-size: 18px;
                             }
@@ -336,6 +337,7 @@
                             );
                             backdrop-filter: blur(5px);
                             color: white;
+                            min-width: 100%;
                         }
                     }
                     &.first-visible .nav-item {
@@ -663,12 +665,12 @@
                     font-size: 60px;
                     color: rgba(242, 101, 34, 1);
                 }
-                @media only screen and (min-width: 575.98px) and (max-width: 991.98px){
+                @media only screen and (min-width: 575.98px) and (max-width: 991.98px) {
                     font-size: 40px;
                     color: rgba(242, 101, 34, 1);
                     height: 45px;
                 }
-                @media only screen and (max-width: 575.98px){
+                @media only screen and (max-width: 575.98px) {
                     font-size: 30px;
                     color: rgba(242, 101, 34, 1);
                     height: 35px;
@@ -1332,8 +1334,6 @@
                 @include media-breakpoint-down(lg) {
                     display: none;
                 }
-
-                
 
                 p {
                     font-size: 18px;

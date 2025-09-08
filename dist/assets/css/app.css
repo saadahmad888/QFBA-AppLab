@@ -1982,30 +1982,6 @@ header .header-content {
          column-gap: 20px;
   }
 }
-header .header-content .logo img {
-  width: 422px;
-  height: 91px;
-}
-@media (max-width: 1399.98px) {
-  header .header-content .logo img {
-    height: 75px;
-  }
-}
-@media (max-width: 1199.98px) {
-  header .header-content .logo img {
-    width: 310px;
-  }
-}
-@media (max-width: 991.98px) {
-  header .header-content .logo img {
-    height: auto;
-  }
-}
-@media (max-width: 767.98px) {
-  header .header-content .logo img {
-    width: 200px;
-  }
-}
 header .header-content .nav-toggler {
   background: #23408E;
   border: 1px solid black;
@@ -21296,9 +21272,6 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   .container {
     max-width: 1140px;
   }
-  header .header-content .logo img {
-    height: 60px;
-  }
   .h2 {
     font-size: 26px;
   }
@@ -21547,7 +21520,7 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     margin: 20px 0;
   }
   .hero .slider-content .slider-for .slide {
-    padding-top: 90px;
+    padding-top: 75px;
   }
   .round-blue-btn {
     width: 30px;
@@ -21605,13 +21578,9 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     height: 15px;
   }
   header .header-content {
-    -moz-column-gap: 15vw;
-         column-gap: 15vw;
+    -moz-column-gap: 10vw;
+         column-gap: 10vw;
     justify-content: space-between !important;
-  }
-  header .header-content .logo img {
-    height: 50px;
-    width: 100%;
   }
   .search-user {
     justify-content: space-between;
@@ -21624,6 +21593,145 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   }
   .users .unregister-user {
     transform: translate(-245px, 10px) scale(0.8) !important;
+  }
+  .container-header {
+    padding: 10px 14px;
+  }
+  .explore-courses .counting-wrapper .counting-content h3.h3,
+  .explore-courses .counting-wrapper .counting-content .h3 {
+    height: 45px;
+  }
+  .explore-courses .counting-wrapper .counting-content h3.h3:hover,
+  .explore-courses .counting-wrapper .counting-content .h3:hover {
+    font-size: 45px;
+  }
+  .freature-training .card .card-details .card-content .card-title {
+    min-height: 38px;
+  }
+  .card .card-content .card-title {
+    line-height: normal;
+  }
+  .freature-training .card .card-details .card-content {
+    padding: 15px;
+    height: -moz-fit-content;
+    height: fit-content;
+  }
+  .freature-training .card .card-details .card-content .h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  .freature-training .card .card-details .card-content .card-description {
+    font-size: 14px;
+    line-height: normal;
+  }
+  .card .card-content .date h6,
+  .card .card-content .date .h6,
+  .card .card-content .time h6,
+  .card .card-content .time .h6 {
+    font-size: 14px;
+  }
+  .freature-training .card {
+    height: auto;
+    max-height: 330px;
+  }
+  .freature-training .card .card-image {
+    max-height: 150px;
+  }
+  .card .card-image img {
+    min-height: 150px;
+  }
+  .freature-training .card .bulb-icon {
+    transform: scale(0.8);
+  }
+  .freature-training .content .swiper-container {
+    height: 400px;
+  }
+  .freature-training .content {
+    height: auto;
+  }
+  .university-programs .together-content .h2 {
+    font-size: 30px;
+  }
+  .university-programs .together-content .together-para {
+    min-height: 150px;
+  }
+  .university-programs .together-content p {
+    font-size: 14px;
+    line-height: 24px;
+  }
+  .university-programs .uni-content p {
+    padding: 15px;
+    font-size: 16px;
+    margin-bottom: 0;
+  }
+  .university-programs .uni-content-wrapper {
+    height: auto;
+  }
+  .university-programs {
+    height: auto;
+    padding-bottom: 50px;
+  }
+  .university-programs .uni-content-wrapper .uni-progrmas-content .uni-programs-btn {
+    white-space: nowrap;
+  }
+  .upcoming-events .events-list .event-item {
+    width: 100%;
+  }
+  .upcoming-events .events-list .event-item .event-img-wrapper .event-img {
+    min-height: 175px;
+    height: 175px;
+    min-width: inherit;
+    width: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+    -o-object-position: center;
+       object-position: center;
+  }
+  .upcoming-events .events-list .event-item .event-content {
+    padding: 15px;
+  }
+  .upcoming-events .events-list .event-item .event-content .h3 {
+    font-size: 16px;
+  }
+  .upcoming-events .events-list .event-item .event-content p {
+    font-size: 14px;
+  }
+  .latest-news .news-items .news-item.large {
+    max-height: 470px;
+  }
+  .latest-news .news-items .news-item .large-news {
+    min-height: 470px;
+  }
+  .latest-news .news-items .news-item.sm {
+    max-height: 230px;
+  }
+  .latest-news .news-items .news-item .sm-news {
+    min-height: 230px;
+  }
+  .latest-news .news-items .news-item .news-detail {
+    padding: 16px;
+  }
+  .latest-news .news-items .news-item .news-detail h5, .latest-news .news-items .news-item .news-detail .h5 {
+    font-size: 14px;
+  }
+  .latest-news .news-items .news-item .news-detail p {
+    font-size: 12px;
+  }
+  .news-shared-by .nu-label,
+  .news-shared-by .share-news,
+  .news-shared-by .qfba-label {
+    transform: scale(0.8);
+  }
+  footer .footer-content .quick-links ul li a, .about-qfba p {
+    font-size: 12px;
+    line-height: 22px;
+  }
+  .about-img .small-img-wrapper,
+  .about-img .large-img-wrapper {
+    max-height: 280px;
+  }
+  .about-qfba .sponsers .sponser-logo-wrapper {
+    max-height: 440px;
   }
 }
 @media (min-width: 1200px) and (max-width: 1399px) {
@@ -21650,19 +21758,8 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   .hero .slider-content .slider-nav {
     bottom: 50px;
   }
-  footer .footer-content .quick-links ul li a,
-  .about-qfba p {
-    font-size: 14px;
-    line-height: 24px;
-  }
   .freature-training .content .swiper-container {
     max-height: 540px;
-  }
-  .freature-training .card .card-image {
-    max-height: 240px;
-  }
-  .about-img .large-img-wrapper {
-    max-height: 400px;
   }
 }
 @media (min-width: 1400px) and (max-width: 1599px) {
@@ -21698,9 +21795,5 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   }
   .custom-programs .custom-programs-content p {
     max-width: 567px;
-  }
-  .about-qfba p {
-    font-size: 16px;
-    line-height: 26px;
   }
 }

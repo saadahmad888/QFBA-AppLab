@@ -584,7 +584,7 @@ $(document).ready(function () {
         slidesPerView: 3.5,
       },
       1451: {
-        slidesPerView: 3,
+        slidesPerView: 4,
       },
       1200: {
         slidesPerView: 2.5,

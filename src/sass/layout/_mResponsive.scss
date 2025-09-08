@@ -3,9 +3,9 @@
     .container {
         max-width: 1140px;
     }
-    header .header-content .logo img {
-        height: 60px;
-    }
+    // header .header-content .logo img {
+    //     height: 60px;
+    // }
     .h2 {
         font-size: 26px;
     }
@@ -278,7 +278,7 @@
 
     // Hero Banner Slider
     .hero .slider-content .slider-for .slide {
-        padding-top: 90px;
+        padding-top: 75px;
     }
 
     // Navbar CSS
@@ -289,10 +289,10 @@
     .round-blue-btn img {
         width: 20px;
     }
-    .round-blue-btn:first-child img{
+    .round-blue-btn:first-child img {
         width: 10px;
     }
-    .round-blue-btn.accessibility img{
+    .round-blue-btn.accessibility img {
         width: 35px;
         position: relative;
         inset-inline-start: -1px;
@@ -300,7 +300,7 @@
     .users ul li {
         margin-inline-end: 8px;
     }
-    .font-sizing .font-sizes a{
+    .font-sizing .font-sizes a {
         width: 30px;
         height: 30px;
         display: flex;
@@ -308,55 +308,218 @@
         justify-content: center;
         margin-inline-end: 10px;
     }
-    .font-sizing .font-sizes{
+    .font-sizing .font-sizes {
         inset: 0px -70px auto auto !important;
     }
     .font-sizing .font-sizes .font-minus {
         margin-inline-end: 10px;
     }
-    .font-sizing .font-sizes a img{
+    .font-sizing .font-sizes a img {
         width: 25px;
     }
 
-    .search-bar .search-input-wrapper .search-input{
+    .search-bar .search-input-wrapper .search-input {
         height: 40px;
         padding-inline-start: 50px;
     }
-    .search-bar .search-input-wrapper .search-input::placeholder{
+    .search-bar .search-input-wrapper .search-input::placeholder {
         font-size: 14px;
         font-weight: 500;
     }
-    .search-bar .search-input-wrapper .search-icon{
+    .search-bar .search-input-wrapper .search-icon {
         width: 34px;
         height: 34px;
     }
-    .search-bar .search-input-wrapper .search-icon img{
+    .search-bar .search-input-wrapper .search-icon img {
         width: 15px;
         height: 15px;
     }
 
-    header .header-content{
-        column-gap: 15vw;
+    header .header-content {
+        column-gap: 10vw;
         justify-content: space-between !important;
     }
 
-    header .header-content .logo img{
-        height: 50px;
-        width: 100%;
-    }
-    
-    .search-user{
+    // header .header-content .logo img {
+    //     height: 50px;
+    //     width: 100%;
+    // }
+
+    .search-user {
         justify-content: space-between;
     }
-    .search-bar{
+    .search-bar {
         width: 60%;
     }
 
-    .sub-header ul .dropdown-menu ul li{
+    .sub-header ul .dropdown-menu ul li {
         padding: 10px 16px;
     }
-    .users .unregister-user{
+    .users .unregister-user {
         transform: translate(-245px, 10px) scale(0.8) !important;
+    }
+
+    .container-header {
+        padding: 10px 14px;
+    }
+
+    .explore-courses .counting-wrapper .counting-content h3.h3,
+    .explore-courses .counting-wrapper .counting-content .h3 {
+        height: 45px;
+    }
+    .explore-courses .counting-wrapper .counting-content h3.h3:hover,
+    .explore-courses .counting-wrapper .counting-content .h3:hover {
+        font-size: 45px;
+    }
+
+    .freature-training .card .card-details .card-content .card-title {
+        min-height: 38px;
+    }
+    .card .card-content .card-title {
+        line-height: normal;
+    }
+    .freature-training .card .card-details .card-content {
+        padding: 15px;
+        height: fit-content;
+    }
+    .freature-training .card .card-details .card-content .h3 {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+    .freature-training .card .card-details .card-content .card-description {
+        font-size: 14px;
+        line-height: normal;
+    }
+    .card .card-content .date h6,
+    .card .card-content .date .h6,
+    .card .card-content .time h6,
+    .card .card-content .time .h6 {
+        font-size: 14px;
+    }
+    .freature-training .card {
+        height: auto;
+        max-height: 330px;
+    }
+
+    .freature-training .card .card-image {
+        max-height: 150px;
+    }
+
+    .card .card-image img {
+        min-height: 150px;
+    }
+
+    .freature-training .card .bulb-icon {
+        transform: scale(0.8);
+    }
+    .freature-training .content .swiper-container {
+        height: 400px;
+    }
+
+    .freature-training .content {
+        height: auto;
+    }
+
+    // Nu University Section
+    .university-programs .together-content .h2 {
+        font-size: 30px;
+    }
+
+    .university-programs .together-content .together-para {
+        min-height: 150px;
+    }
+
+    .university-programs .together-content p {
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    .university-programs .uni-content p {
+        padding: 15px;
+        font-size: 16px;
+        margin-bottom: 0;
+    }
+
+    .university-programs .uni-content-wrapper {
+        height: auto;
+    }
+
+    .university-programs {
+        height: auto;
+        padding-bottom: 50px;
+    }
+
+    .university-programs .uni-content-wrapper .uni-progrmas-content .uni-programs-btn{
+        white-space: nowrap;
+    }
+
+    // Upcoming Event
+    .upcoming-events .events-list .event-item{
+        width: 100%;
+    }
+    .upcoming-events .events-list .event-item .event-img-wrapper .event-img {
+        min-height: 175px;
+        height: 175px;
+        min-width: inherit;
+        width: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+    .upcoming-events .events-list .event-item .event-content{
+        padding: 15px;
+    }
+    .upcoming-events .events-list .event-item .event-content .h3{
+        font-size: 16px;
+    }
+    .upcoming-events .events-list .event-item .event-content p{
+        font-size: 14px;
+    }
+
+
+    // Latest News Section
+    .latest-news .news-items .news-item.large{
+        max-height: 470px;
+    }
+    .latest-news .news-items .news-item .large-news{
+        min-height: 470px;
+    }
+    .latest-news .news-items .news-item.sm{
+        max-height: 230px;
+    }
+    .latest-news .news-items .news-item .sm-news{
+        min-height: 230px;
+    }
+
+    .latest-news .news-items .news-item .news-detail{
+        padding: 16px;
+
+    }
+    .latest-news .news-items .news-item .news-detail h5{
+        font-size: 14px;
+        
+    }
+    .latest-news .news-items .news-item .news-detail p{
+        font-size: 12px;
+        
+    }
+
+    .news-shared-by .nu-label,
+    .news-shared-by .share-news,
+    .news-shared-by .qfba-label{
+        transform: scale(0.8);
+    }
+
+    footer .footer-content .quick-links ul li a, .about-qfba p{
+        font-size: 12px;
+        line-height: 22px;
+    }
+    .about-img .small-img-wrapper,
+    .about-img .large-img-wrapper{
+        max-height: 280px;
+    }
+
+    .about-qfba .sponsers .sponser-logo-wrapper{
+        max-height: 440px;
     }
 }
 
@@ -386,20 +549,20 @@
     .hero .slider-content .slider-nav {
         bottom: 50px;
     }
-    footer .footer-content .quick-links ul li a,
-    .about-qfba p {
-        font-size: 14px;
-        line-height: 24px;
-    }
+    // footer .footer-content .quick-links ul li a,
+    // .about-qfba p {
+    //     font-size: 14px;
+    //     line-height: 24px;
+    // }
     .freature-training .content .swiper-container {
         max-height: 540px;
     }
-    .freature-training .card .card-image {
-        max-height: 240px;
-    }
-    .about-img .large-img-wrapper {
-        max-height: 400px;
-    }
+    // .freature-training .card .card-image {
+    //     max-height: 240px;
+    // }
+    // .about-img .large-img-wrapper {
+    //     max-height: 400px;
+    // }
 }
 
 // 125% scale
@@ -438,8 +601,8 @@
     .custom-programs .custom-programs-content p {
         max-width: 567px;
     }
-    .about-qfba p {
-        font-size: 16px;
-        line-height: 26px;
-    }
+    // .about-qfba p {
+    //     font-size: 16px;
+    //     line-height: 26px;
+    // }
 }

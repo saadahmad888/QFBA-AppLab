@@ -6,10 +6,10 @@
     header .header-content .logo img {
         height: 60px;
     }
-    .h2{
+    .h2 {
         font-size: 26px;
     }
-    .p{
+    .p {
         font-size: 16px;
         line-height: 27px;
     }
@@ -32,7 +32,7 @@
         height: auto;
         display: inline-block;
         text-align: center;
-        background-color: #011B70;
+        background-color: #011b70;
         border: none;
         padding: 8px 20px;
         border-radius: 32px;
@@ -59,7 +59,7 @@
     .h2.fs--2 {
         font-size: 35px;
     }
-    
+
     .footer-logo img {
         height: 48px;
     }
@@ -67,23 +67,23 @@
         width: 35px;
         height: 35px;
     }
-    .secondary-btn{
+    .secondary-btn {
         font-size: 16px;
     }
 
-    .ndp-details .open-calendar-details .professional-banker{
-            display: flex;
-            column-gap: 34px;
-            padding: 34px 42px 23px;
+    .ndp-details .open-calendar-details .professional-banker {
+        display: flex;
+        column-gap: 34px;
+        padding: 34px 42px 23px;
     }
 
-    .ndp-details .open-calendar-details .professional-banker .p{
+    .ndp-details .open-calendar-details .professional-banker .p {
         font-size: 16px;
     }
-    .banker-details h2{
-        font-size:26px;
+    .banker-details h2 {
+        font-size: 26px;
     }
-    .ndp-details .ndp-content .ndp-content__details .tabs .nav-pills .nav-item .nav-link{
+    .ndp-details .ndp-content .ndp-content__details .tabs .nav-pills .nav-item .nav-link {
         width: 212px;
     }
     .objective-gain .objective-content .p {
@@ -92,19 +92,18 @@
     .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.mp img {
         width: 146px;
         height: 42px;
-        min-width:auto;
+        min-width: auto;
         min-height: 85px;
         object-fit: cover;
-       
     }
-    .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.mp{
+    .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.mp {
         min-width: 159.6px;
-        border: 1px solid #BBBEC433;
+        border: 1px solid #bbbec433;
         background-color: #fff;
         border-radius: 16px;
     }
     .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.np {
-        border: 1px solid #BBBEC433;
+        border: 1px solid #bbbec433;
         background-color: #fff;
         border-radius: 16px;
     }
@@ -119,159 +118,246 @@
     .ndp-details .ndp-content .main-partner .logos-wrapper {
         column-gap: 19px;
     }
-    .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.sp{
+    .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.sp {
         max-width: 144.6px;
         min-width: 188.6px;
     }
 
-    .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.sp img{
+    .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.sp img {
         min-width: 164.6px;
         min-height: 71px;
     }
-    .ndp-details .ndp-content .partners .sponsors .qcb-logo.sponsor img{
+    .ndp-details .ndp-content .partners .sponsors .qcb-logo.sponsor img {
         min-width: 126px;
         min-height: 59px;
         border-radius: 16px;
     }
-    .ndp-details .ndp-content .partners .sponsors .qcb-logo.sponsor{
+    .ndp-details .ndp-content .partners .sponsors .qcb-logo.sponsor {
         max-width: 154px;
         min-width: 154px;
         border: 1px solid rgba(187, 190, 196, 1);
-
     }
-    .ndp-details .ndp-content .main-partner .logos-wrapper{
+    .ndp-details .ndp-content .main-partner .logos-wrapper {
         column-gap: 10px;
     }
-    .ndp-details .ndp-content .main-partner{
+    .ndp-details .ndp-content .main-partner {
         padding: 16px 32px;
     }
-    .ndp-details .ndp-content .eligibility .accordion{
+    .ndp-details .ndp-content .eligibility .accordion {
         margin: 0 0 25px 0;
     }
-    .ndp-details .ndp-content .main-partner .logos-wrapper{
+    .ndp-details .ndp-content .main-partner .logos-wrapper {
         row-gap: 12px;
     }
     .ndp-details .ndp-content .gallery-imges {
         margin-top: 30px;
     }
-    .ndp-details .ndp-content .ndp-content__details .tab-content{
+    .ndp-details .ndp-content .ndp-content__details .tab-content {
         padding: 0 0 135px 0;
     }
-    .course-pre-requisite{
+    .course-pre-requisite {
         padding-top: 26px;
     }
     .course-pre-requisite .accordion {
         margin: 30px 0;
     }
-    .ndp-details .ndp-content .ndp-content__details .tabs{
+    .ndp-details .ndp-content .ndp-content__details .tabs {
         margin: 30px 0;
     }
-    .target-audience{
+    .target-audience {
         margin-top: 30px;
     }
-    .our-programs{
+    .our-programs {
         padding-top: 30px;
         margin-top: 30px;
         padding-bottom: 115px;
     }
 
-    .programCard{
+    .programCard {
         margin: 30px 0;
     }
-    .inquire-card{
+    .inquire-card {
         margin: 30px 0;
     }
     .ndp-listing .ndp-details {
         padding-top: 0;
     }
-    .our-programs .our-programs-heading{
+    .our-programs .our-programs-heading {
         margin-bottom: 12px;
     }
-    .ndp-listing{
+    .ndp-listing {
         min-height: 635px;
     }
-    .news-detail-page .news-banner .news-content .h2{
+    .news-detail-page .news-banner .news-content .h2 {
         font-size: 30px;
     }
-     .news-detail-page .news-banner .news-content .h2{
+    .news-detail-page .news-banner .news-content .h2 {
         font-size: 30px;
-     }
-     .news-detail-page .more-news .news-items .news-item{
+    }
+    .news-detail-page .more-news .news-items .news-item {
         max-width: 370px;
-     }
-     .news-detail-page .more-news .news-items{
+    }
+    .news-detail-page .more-news .news-items {
         gap: 15px;
-     }
-     .news-detail-page .more-news{
+    }
+    .news-detail-page .more-news {
         padding: 50px 0 155px 0;
-     }
-    .news-detail-page .news-content .p{
+    }
+    .news-detail-page .news-content .p {
         font-size: 16px;
     }
-    .left-side__label{
+    .left-side__label {
         margin-bottom: 15px;
     }
-    .news-detail-page .more-news .more-news-heading{
+    .news-detail-page .more-news .more-news-heading {
         margin-bottom: 30px;
     }
-    .news-detail-page .more-news{
+    .news-detail-page .more-news {
         padding-top: 30px;
     }
-    .news-detail-page .news-content .p{
+    .news-detail-page .news-content .p {
         line-height: 27px;
     }
-    .about-us{
-        padding-top:20px;
-
+    .about-us {
+        padding-top: 20px;
     }
-   .about-us .our-mission{
+    .about-us .our-mission {
         margin-top: 30px;
-   }
-   .about-us .board .board-heading{
-        margin-bottom:30px
-   }
+    }
+    .about-us .board .board-heading {
+        margin-bottom: 30px;
+    }
 
-   .about-us .explore-qfba{
+    .about-us .explore-qfba {
         padding-bottom: 166px;
-   }
-   .become-trainer .become-trainer-details{
-    padding: 60px 0 87px 0;
-   }
-   .become-trainer-content p{
-    max-width: 948px;
-   }
-   .become-trainer .responsibilities-requirements{
-    padding-top: 40px;
-   }
-   .cp-request-course .cp-form {
-    margin-top: 31px;
-   }
-//    .cp-request-course .cp-form .inputs-wrapper .input-wrapper{
-//         min-height: 100px;
-//    }
-//    .become-trainer .cp-request-course .cp-form .form-step .input-wrapper label{
-//         min-height: 24px;
-//    }
-   .cp-request-course .cp-form{
-    margin-bottom: 166px;
-   }
-   .contact .contact-details .contact-content{
-    padding: 40px;
-   }
-   .contact .contact-details .contact-content .contact-wrapper .contact-info .follow-us .social-icons-list .social-icon{
+    }
+    .become-trainer .become-trainer-details {
+        padding: 60px 0 87px 0;
+    }
+    .become-trainer-content p {
+        max-width: 948px;
+    }
+    .become-trainer .responsibilities-requirements {
+        padding-top: 40px;
+    }
+    .cp-request-course .cp-form {
+        margin-top: 31px;
+    }
+    //    .cp-request-course .cp-form .inputs-wrapper .input-wrapper{
+    //         min-height: 100px;
+    //    }
+    //    .become-trainer .cp-request-course .cp-form .form-step .input-wrapper label{
+    //         min-height: 24px;
+    //    }
+    .cp-request-course .cp-form {
+        margin-bottom: 166px;
+    }
+    .contact .contact-details .contact-content {
+        padding: 40px;
+    }
+    .contact
+        .contact-details
+        .contact-content
+        .contact-wrapper
+        .contact-info
+        .follow-us
+        .social-icons-list
+        .social-icon {
         width: 42px;
         height: 42px;
-   }
-   .contact{
-    padding: 0 0 150px 0;
-   }
-   .contact .contact-details .contact-content{
-    margin: 30px 0;
-   }
-   .contact .contact-details .contact-content .contact-wrapper .contact-info .follow-us{
-    margin: 20px 0;
-   }
+    }
+    .contact {
+        padding: 0 0 150px 0;
+    }
+    .contact .contact-details .contact-content {
+        margin: 30px 0;
+    }
+    .contact .contact-details .contact-content .contact-wrapper .contact-info .follow-us {
+        margin: 20px 0;
+    }
 
+    // Hero Banner Slider
+    .hero .slider-content .slider-for .slide {
+        padding-top: 90px;
+    }
+
+    // Navbar CSS
+    .round-blue-btn {
+        width: 30px;
+        height: 30px;
+    }
+    .round-blue-btn img {
+        width: 20px;
+    }
+    .round-blue-btn:first-child img{
+        width: 10px;
+    }
+    .round-blue-btn.accessibility img{
+        width: 35px;
+        position: relative;
+        inset-inline-start: -1px;
+    }
+    .users ul li {
+        margin-inline-end: 8px;
+    }
+    .font-sizing .font-sizes a{
+        width: 30px;
+        height: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-inline-end: 10px;
+    }
+    .font-sizing .font-sizes{
+        inset: 0px -70px auto auto !important;
+    }
+    .font-sizing .font-sizes .font-minus {
+        margin-inline-end: 10px;
+    }
+    .font-sizing .font-sizes a img{
+        width: 25px;
+    }
+
+    .search-bar .search-input-wrapper .search-input{
+        height: 40px;
+        padding-inline-start: 50px;
+    }
+    .search-bar .search-input-wrapper .search-input::placeholder{
+        font-size: 14px;
+        font-weight: 500;
+    }
+    .search-bar .search-input-wrapper .search-icon{
+        width: 34px;
+        height: 34px;
+    }
+    .search-bar .search-input-wrapper .search-icon img{
+        width: 15px;
+        height: 15px;
+    }
+
+    header .header-content{
+        column-gap: 15vw;
+        justify-content: space-between !important;
+    }
+
+    header .header-content .logo img{
+        height: 50px;
+        width: 100%;
+    }
+    
+    .search-user{
+        justify-content: space-between;
+    }
+    .search-bar{
+        width: 60%;
+    }
+
+    .sub-header ul .dropdown-menu ul li{
+        padding: 10px 16px;
+    }
+    .users .unregister-user{
+        transform: translate(-245px, 10px) scale(0.8) !important;
+    }
 }
 
 // 150% scale
@@ -280,6 +366,25 @@
         font-size: 16px;
         height: 78px;
         padding-block: 30px;
+    }
+    .hero .slider-content .slider-nav .nav-item,
+    .hero .slider-content .slider-nav .slick-track .slick-slide.slick-current .nav-item {
+        font-size: 14px;
+        height: 50px;
+        padding: 15px;
+    }
+    .hero .slider-content .slider-for .slide h1,
+    .hero .slider-content .slider-for .slide .h1 {
+        font-size: 38px;
+    }
+    .hero .slider-content .slider-for .slide p {
+        font-size: 16px;
+    }
+    .hero .slider-content .slider-for .slide .hero-btn {
+        font-size: 14px;
+    }
+    .hero .slider-content .slider-nav {
+        bottom: 50px;
     }
     footer .footer-content .quick-links ul li a,
     .about-qfba p {
@@ -307,7 +412,27 @@
         height: 78px;
         padding-block: 30px;
     }
-    .hero .slider-content .slider-for .slide h1, .hero .slider-content .slider-for .slide .h1 {
+    .hero .slider-content .slider-nav .nav-item,
+    .hero .slider-content .slider-nav .slick-track .slick-slide.slick-current .nav-item {
+        font-size: 14px;
+        height: 50px;
+        padding: 15px;
+    }
+    .hero .slider-content .slider-for .slide h1,
+    .hero .slider-content .slider-for .slide .h1 {
+        font-size: 38px;
+    }
+    .hero .slider-content .slider-for .slide p {
+        font-size: 16px;
+    }
+    .hero .slider-content .slider-for .slide .hero-btn {
+        font-size: 14px;
+    }
+    .hero .slider-content .slider-nav {
+        bottom: 50px;
+    }
+    .hero .slider-content .slider-for .slide h1,
+    .hero .slider-content .slider-for .slide .h1 {
         font-size: 44px;
     }
     .custom-programs .custom-programs-content p {

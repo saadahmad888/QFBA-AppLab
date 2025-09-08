@@ -671,9 +671,9 @@
                     height: 45px;
                 }
                 @media only screen and (max-width: 575.98px) {
-                    font-size: 30px;
-                    color: rgba(242, 101, 34, 1);
-                    height: 35px;
+                    font-size: 30px !important;
+                    color: rgba(242, 101, 34, 1) !important;
+                    height: 35px !important;
                 }
             }
 

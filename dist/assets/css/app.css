@@ -3135,9 +3135,9 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 }
 @media only screen and (max-width: 575.98px) {
   .explore-courses .counting-wrapper .counting-content h3.h3, .explore-courses .counting-wrapper .counting-content .h3 {
-    font-size: 30px;
-    color: rgb(242, 101, 34);
-    height: 35px;
+    font-size: 30px !important;
+    color: rgb(242, 101, 34) !important;
+    height: 35px !important;
   }
 }
 .explore-courses .counting-wrapper .counting-content p {
@@ -21323,7 +21323,7 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     height: auto;
     display: inline-block;
     text-align: center;
-    background-color: #011B70;
+    background-color: #011b70;
     border: none;
     padding: 8px 20px;
     border-radius: 32px;
@@ -21546,12 +21546,109 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   .contact .contact-details .contact-content .contact-wrapper .contact-info .follow-us {
     margin: 20px 0;
   }
+  .hero .slider-content .slider-for .slide {
+    padding-top: 90px;
+  }
+  .round-blue-btn {
+    width: 30px;
+    height: 30px;
+  }
+  .round-blue-btn img {
+    width: 20px;
+  }
+  .round-blue-btn:first-child img {
+    width: 10px;
+  }
+  .round-blue-btn.accessibility img {
+    width: 35px;
+    position: relative;
+    inset-inline-start: -1px;
+  }
+  .users ul li {
+    margin-inline-end: 8px;
+  }
+  .font-sizing .font-sizes a {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-inline-end: 10px;
+  }
+  .font-sizing .font-sizes {
+    inset: 0px -70px auto auto !important;
+  }
+  .font-sizing .font-sizes .font-minus {
+    margin-inline-end: 10px;
+  }
+  .font-sizing .font-sizes a img {
+    width: 25px;
+  }
+  .search-bar .search-input-wrapper .search-input {
+    height: 40px;
+    padding-inline-start: 50px;
+  }
+  .search-bar .search-input-wrapper .search-input::-moz-placeholder {
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .search-bar .search-input-wrapper .search-input::placeholder {
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .search-bar .search-input-wrapper .search-icon {
+    width: 34px;
+    height: 34px;
+  }
+  .search-bar .search-input-wrapper .search-icon img {
+    width: 15px;
+    height: 15px;
+  }
+  header .header-content {
+    -moz-column-gap: 15vw;
+         column-gap: 15vw;
+    justify-content: space-between !important;
+  }
+  header .header-content .logo img {
+    height: 50px;
+    width: 100%;
+  }
+  .search-user {
+    justify-content: space-between;
+  }
+  .search-bar {
+    width: 60%;
+  }
+  .sub-header ul .dropdown-menu ul li {
+    padding: 10px 16px;
+  }
+  .users .unregister-user {
+    transform: translate(-245px, 10px) scale(0.8) !important;
+  }
 }
 @media (min-width: 1200px) and (max-width: 1399px) {
   .hero .slider-content .slider-nav .nav-item {
     font-size: 16px;
     height: 78px;
     padding-block: 30px;
+  }
+  .hero .slider-content .slider-nav .nav-item {
+    font-size: 14px;
+    height: 50px;
+    padding: 15px;
+  }
+  .hero .slider-content .slider-for .slide h1,
+  .hero .slider-content .slider-for .slide .h1 {
+    font-size: 38px;
+  }
+  .hero .slider-content .slider-for .slide p {
+    font-size: 16px;
+  }
+  .hero .slider-content .slider-for .slide .hero-btn {
+    font-size: 14px;
+  }
+  .hero .slider-content .slider-nav {
+    bottom: 50px;
   }
   footer .footer-content .quick-links ul li a,
   .about-qfba p {
@@ -21577,7 +21674,26 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     height: 78px;
     padding-block: 30px;
   }
-  .hero .slider-content .slider-for .slide h1, .hero .slider-content .slider-for .slide .h1 {
+  .hero .slider-content .slider-nav .nav-item {
+    font-size: 14px;
+    height: 50px;
+    padding: 15px;
+  }
+  .hero .slider-content .slider-for .slide h1,
+  .hero .slider-content .slider-for .slide .h1 {
+    font-size: 38px;
+  }
+  .hero .slider-content .slider-for .slide p {
+    font-size: 16px;
+  }
+  .hero .slider-content .slider-for .slide .hero-btn {
+    font-size: 14px;
+  }
+  .hero .slider-content .slider-nav {
+    bottom: 50px;
+  }
+  .hero .slider-content .slider-for .slide h1,
+  .hero .slider-content .slider-for .slide .h1 {
     font-size: 44px;
   }
   .custom-programs .custom-programs-content p {

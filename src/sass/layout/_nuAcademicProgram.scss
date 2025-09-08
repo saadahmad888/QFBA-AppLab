@@ -161,7 +161,10 @@
         padding: 30px 0;
         position: sticky;
         top: 0;
-        z-index: 334;
+        z-index: 31;
+        @include media-breakpoint-down(xxl){
+            padding: 20px 0;
+        }
         @include media-breakpoint-down(lg) {
             top: 88px;
         }
@@ -208,9 +211,10 @@
                             margin: 0;
                             @include media-breakpoint-down(xxl) {
                                 width: 100%;
+                                font-size: 14px;
                             }
                             @include media-breakpoint-down(lg) {
-                                font-size: 15px;
+                                font-size: 13px;
                                 span {
                                     display: block;
                                 }
@@ -221,6 +225,7 @@
                             margin-inline-end: 20px;
                             @include media-breakpoint-down(xxl) {
                                 min-width: 90px;
+                                font-size: 14px;
                             }
                         }
                     }
@@ -350,11 +355,17 @@
                     h3 {
                         margin: 0;
                         font-size: 36px;
+                        img{
+                            @include media-breakpoint-down(xxl){
+                                width: 34px;
+                                height: 34px;
+                            }
+                        }
                         @include media-breakpoint-down(xxl) {
-                            font-size: 30px;
+                            font-size: 25px;
                         }
                         @include media-breakpoint-down(xl) {
-                            font-size: 25px;
+                            font-size: 20px;
                         }
                         @include media-breakpoint-down(lg) {
                             font-size: 18px;

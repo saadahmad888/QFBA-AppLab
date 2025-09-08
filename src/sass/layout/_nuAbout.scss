@@ -226,6 +226,10 @@
         height: 176px;
         background-color: $white;
         border-radius: 100px;
+        @include media-breakpoint-down(xxl){
+            width: 156px;
+            height: 156px;
+        }
         @include media-breakpoint-down(lg){
             width: 128px;
             height: 128px;
@@ -234,6 +238,10 @@
         .inner-circle{
             width: 176px;
             height: 176px;
+            @include media-breakpoint-down(xxl){
+                width: 156px;
+                height: 156px;
+            }
             @include media-breakpoint-down(lg){
                 width: 128px;
                 height: 128px;
@@ -261,6 +269,10 @@
             display: flex;
             justify-content: center;
             align-items: center;
+            @include media-breakpoint-down(xxl){
+                width: 111px;
+                height: 111px;
+            }
             @include media-breakpoint-down(lg){
                 width: 87px;
                 height: 87px;

@@ -38,6 +38,9 @@
             margin-bottom: 22px;
             opacity: 90%;
             letter-spacing: 0;
+            @include media-breakpoint-down(xxl){
+                font-size: 14px;
+            }
         }
         @include media-breakpoint-down(sm){
             padding: 24px;

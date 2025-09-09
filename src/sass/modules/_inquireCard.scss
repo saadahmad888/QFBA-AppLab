@@ -1,7 +1,7 @@
 .inquire-card {
     margin: 64px 0;
     position: relative;
-    z-index: 333;
+    z-index: 313;
     background: $primary url("../../assets/images/counting-bg.png") no-repeat right / contain;
     @include media-breakpoint-down(md) {
         margin: 32px 0;

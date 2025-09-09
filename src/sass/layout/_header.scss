@@ -69,22 +69,22 @@ header {
 		}
 		
 		.logo{
-			img{
-				width: 422px;
-				height: 91px;
-				@include media-breakpoint-down(xxl){
-					height: 75px;
-				}
-				@include media-breakpoint-down(xl){
-					width: 310px;
-				}
-				@include media-breakpoint-down(lg){
-					height: auto;
-				}
-				@include media-breakpoint-down(md){
-					width:200px
-				}
-			}
+			// img{
+			// 	width: 422px;
+			// 	height: 91px;
+			// 	@include media-breakpoint-down(xxl){
+			// 		height: 75px;
+			// 	}
+			// 	@include media-breakpoint-down(xl){
+			// 		width: 310px;
+			// 	}
+			// 	@include media-breakpoint-down(lg){
+			// 		height: auto;
+			// 	}
+			// 	@include media-breakpoint-down(md){
+			// 		width:200px
+			// 	}
+			// }
 		}
 	  .nav-toggler {
 		background: #23408E;

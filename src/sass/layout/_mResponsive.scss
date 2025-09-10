@@ -1,1102 +1,3 @@
-// // common for 125% and 150% scale
-// @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
-//     .container {
-//         max-width: 1140px;
-//     }
-//     // header .header-content .logo img {
-//     //     height: 60px;
-//     // }
-//     .h2 {
-//         font-size: 26px;
-//     }
-//     .p {
-//         font-size: 16px;
-//         line-height: 27px;
-//     }
-//     .hero .slider-content .slider-for .slide .hero-btn {
-//         height: 52px;
-//         width: 254px;
-//         font-size: 16px;
-//         padding: 10px 20px;
-//         display: inline-flex;
-//         align-items: center;
-//         justify-content: center;
-//     }
-//     .hero .slider-content .slider-for .slide .hero-btn::after {
-//         height: 52px;
-//         width: 254px;
-//     }
-
-//     // blue primary button
-//     .national-development .round-slide .circle-carousel-N .circle-heading a {
-//         height: auto;
-//         display: inline-block;
-//         text-align: center;
-//         background-color: #011b70;
-//         border: none;
-//         padding: 8px 20px;
-//         border-radius: 32px;
-//         color: #fff;
-//         font-size: 16px;
-//     }
-
-//     // button with arrow
-//     .university-programs .uni-content-wrapper .uni-progrmas-content .uni-programs-btn,
-//     .university-programs .together-content .get-in-touch-btn,
-//     footer .footer-content .news-form .footer-secondary-btn {
-//         padding: 8px 20px;
-//         display: inline-flex;
-//         font-size: 16px;
-//         width: auto;
-//         height: auto;
-//     }
-
-//     .custom-programs p,
-//     .sub-footer p {
-//         font-size: 16px;
-//         line-height: 26px;
-//     }
-//     .h2.fs--2 {
-//         font-size: 35px;
-//     }
-
-//     .footer-logo img {
-//         height: 48px;
-//     }
-//     footer .footer-content .social-icons .icon-style {
-//         width: 35px;
-//         height: 35px;
-//     }
-//     .secondary-btn {
-//         font-size: 16px;
-//     }
-
-//     .ndp-details .open-calendar-details .professional-banker {
-//         display: flex;
-//         column-gap: 34px;
-//         padding: 34px 42px 23px;
-//     }
-
-//     .ndp-details .open-calendar-details .professional-banker .p {
-//         font-size: 16px;
-//     }
-//     .banker-details h2 {
-//         font-size: 26px;
-//     }
-//     .ndp-details .ndp-content .ndp-content__details .tabs .nav-pills .nav-item .nav-link {
-//         width: 212px;
-//     }
-//     .objective-gain .objective-content .p {
-//         font-size: 16px;
-//     }
-//     .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.mp img {
-//         width: 146px;
-//         height: 42px;
-//         min-width: auto;
-//         min-height: 85px;
-//         object-fit: cover;
-//     }
-//     .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.mp {
-//         min-width: 159.6px;
-//         border: 1px solid #bbbec433;
-//         background-color: #fff;
-//         border-radius: 16px;
-//     }
-//     .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.np {
-//         border: 1px solid #bbbec433;
-//         background-color: #fff;
-//         border-radius: 16px;
-//     }
-
-//     .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.np {
-//         min-width: 290px;
-//     }
-
-//     .ndp-details .ndp-content .main-partner .national-partners .qcb-logo.np {
-//         max-width: 325px;
-//     }
-//     .ndp-details .ndp-content .main-partner .logos-wrapper {
-//         column-gap: 19px;
-//     }
-//     .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.sp {
-//         max-width: 144.6px;
-//         min-width: 188.6px;
-//     }
-
-//     .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.sp img {
-//         min-width: 164.6px;
-//         min-height: 71px;
-//     }
-//     .ndp-details .ndp-content .partners .sponsors .qcb-logo.sponsor img {
-//         min-width: 126px;
-//         min-height: 59px;
-//         border-radius: 16px;
-//     }
-//     .ndp-details .ndp-content .partners .sponsors .qcb-logo.sponsor {
-//         max-width: 154px;
-//         min-width: 154px;
-//         border: 1px solid rgba(187, 190, 196, 1);
-//     }
-//     .ndp-details .ndp-content .main-partner .logos-wrapper {
-//         column-gap: 10px;
-//     }
-//     .ndp-details .ndp-content .main-partner {
-//         padding: 16px 32px;
-//     }
-//     .ndp-details .ndp-content .eligibility .accordion {
-//         margin: 0 0 25px 0;
-//     }
-//     .ndp-details .ndp-content .main-partner .logos-wrapper {
-//         row-gap: 12px;
-//     }
-//     .ndp-details .ndp-content .gallery-imges {
-//         margin-top: 30px;
-//     }
-//     .ndp-details .ndp-content .ndp-content__details .tab-content {
-//         padding: 0 0 135px 0;
-//     }
-//     .course-pre-requisite {
-//         padding-top: 26px;
-//     }
-//     .course-pre-requisite .accordion {
-//         margin: 30px 0;
-//     }
-//     .ndp-details .ndp-content .ndp-content__details .tabs {
-//         margin: 30px 0;
-//     }
-//     .target-audience {
-//         margin-top: 30px;
-//     }
-//     .our-programs {
-//         padding-top: 30px;
-//         margin-top: 30px;
-//         padding-bottom: 115px;
-//     }
-
-//     .programCard {
-//         margin: 30px 0;
-//     }
-//     .inquire-card {
-//         margin: 30px 0;
-//     }
-//     .ndp-listing .ndp-details {
-//         padding-top: 0;
-//     }
-//     .our-programs .our-programs-heading {
-//         margin-bottom: 12px;
-//     }
-//     .ndp-listing {
-//         min-height: 635px;
-//     }
-//     .news-detail-page .news-banner .news-content .h2 {
-//         font-size: 30px;
-//     }
-//     .news-detail-page .news-banner .news-content .h2 {
-//         font-size: 30px;
-//     }
-//     .news-detail-page .more-news .news-items .news-item {
-//         max-width: 370px;
-//     }
-//     .news-detail-page .more-news .news-items {
-//         gap: 15px;
-//     }
-//     .news-detail-page .more-news {
-//         padding: 50px 0 155px 0;
-//     }
-//     .news-detail-page .news-content .p {
-//         font-size: 16px;
-//     }
-//     .left-side__label {
-//         margin-bottom: 15px;
-//     }
-//     .news-detail-page .more-news .more-news-heading {
-//         margin-bottom: 30px;
-//     }
-//     .news-detail-page .more-news {
-//         padding-top: 30px;
-//     }
-//     .news-detail-page .news-content .p {
-//         line-height: 27px;
-//     }
-//     .about-us {
-//         padding-top: 20px;
-//     }
-//     .about-us .our-mission {
-//         margin-top: 30px;
-//     }
-//     .about-us .board .board-heading {
-//         margin-bottom: 30px;
-//     }
-
-//     .about-us .explore-qfba {
-//         padding-bottom: 166px;
-//     }
-//     .become-trainer .become-trainer-details {
-//         padding: 60px 0 87px 0;
-//     }
-//     .become-trainer-content p {
-//         max-width: 948px;
-//     }
-//     .become-trainer .responsibilities-requirements {
-//         padding-top: 40px;
-//     }
-//     .cp-request-course .cp-form {
-//         margin-top: 31px;
-//     }
-//     //    .cp-request-course .cp-form .inputs-wrapper .input-wrapper{
-//     //         min-height: 100px;
-//     //    }
-//     //    .become-trainer .cp-request-course .cp-form .form-step .input-wrapper label{
-//     //         min-height: 24px;
-//     //    }
-//     .cp-request-course .cp-form {
-//         margin-bottom: 166px;
-//     }
-//     .contact .contact-details .contact-content {
-//         padding: 40px;
-//     }
-//     .contact
-//         .contact-details
-//         .contact-content
-//         .contact-wrapper
-//         .contact-info
-//         .follow-us
-//         .social-icons-list
-//         .social-icon {
-//         width: 42px;
-//         height: 42px;
-//     }
-//     .contact {
-//         padding: 0 0 150px 0;
-//     }
-//     .contact .contact-details .contact-content {
-//         margin: 30px 0;
-//     }
-//     .contact .contact-details .contact-content .contact-wrapper .contact-info .follow-us {
-//         margin: 20px 0;
-//     }
-
-//     // Hero Banner Slider
-//     .hero .slider-content .slider-for .slide {
-//         padding-top: 75px;
-//     }
-
-//     // Navbar CSS
-//     .round-blue-btn {
-//         width: 30px;
-//         height: 30px;
-//     }
-//     .round-blue-btn img {
-//         width: 20px;
-//     }
-//     .round-blue-btn:first-child img {
-//         width: 10px;
-//     }
-//     .round-blue-btn.accessibility img {
-//         width: 35px;
-//         position: relative;
-//         inset-inline-start: -1px;
-//     }
-//     .users ul li {
-//         margin-inline-end: 8px;
-//     }
-//     .font-sizing .font-sizes a {
-//         width: 30px;
-//         height: 30px;
-//         display: flex;
-//         align-items: center;
-//         justify-content: center;
-//         margin-inline-end: 10px;
-//     }
-//     .font-sizing .font-sizes {
-//         inset: 0px -70px auto auto !important;
-//     }
-//     .font-sizing .font-sizes .font-minus {
-//         margin-inline-end: 10px;
-//     }
-//     .font-sizing .font-sizes a img {
-//         width: 25px;
-//     }
-
-//     .search-bar .search-input-wrapper .search-input {
-//         height: 40px;
-//         padding-inline-start: 50px;
-//     }
-//     .search-bar .search-input-wrapper .search-input::placeholder {
-//         font-size: 14px;
-//         font-weight: 500;
-//     }
-//     .search-bar .search-input-wrapper .search-icon {
-//         width: 34px;
-//         height: 34px;
-//     }
-//     .search-bar .search-input-wrapper .search-icon img {
-//         width: 15px;
-//         height: 15px;
-//     }
-
-//     header .header-content {
-//         column-gap: 10vw;
-//         justify-content: space-between !important;
-//     }
-
-//     // header .header-content .logo img {
-//     //     height: 50px;
-//     //     width: 100%;
-//     // }
-
-//     .search-user {
-//         justify-content: space-between;
-//     }
-//     .search-bar {
-//         width: 60%;
-//     }
-
-//     .sub-header ul .dropdown-menu ul li {
-//         padding: 10px 16px;
-//     }
-//     .users .unregister-user {
-//         transform: translate(-245px, 10px) scale(0.8) !important;
-//     }
-
-//     .container-header {
-//         padding: 10px 14px;
-//     }
-
-//     .explore-courses .counting-wrapper .counting-content h3.h3,
-//     .explore-courses .counting-wrapper .counting-content .h3 {
-//         height: 45px;
-//     }
-//     .explore-courses .counting-wrapper .counting-content h3.h3:hover,
-//     .explore-courses .counting-wrapper .counting-content .h3:hover {
-//         font-size: 45px;
-//     }
-
-//     .freature-training .card .card-details .card-content .card-title {
-//         min-height: 38px;
-//     }
-//     .card .card-content .card-title {
-//         line-height: normal;
-//     }
-//     .freature-training .card .card-details .card-content {
-//         padding: 15px;
-//         height: fit-content;
-//     }
-//     .freature-training .card .card-details .card-content .h3 {
-//         font-size: 16px;
-//         margin-bottom: 10px;
-//     }
-//     .freature-training .card .card-details .card-content .card-description {
-//         font-size: 14px;
-//         line-height: normal;
-//     }
-//     .card .card-content .date h6,
-//     .card .card-content .date .h6,
-//     .card .card-content .time h6,
-//     .card .card-content .time .h6 {
-//         font-size: 14px;
-//     }
-//     .freature-training .card {
-//         height: auto;
-//         max-height: 380px;
-//     }
-
-//     .freature-training .card .card-image {
-//         max-height: 200px;
-//     }
-
-//     .card .card-image img {
-//         min-height: 200px;
-//     }
-
-//     .freature-training .card .bulb-icon {
-//         transform: scale(0.8);
-//     }
-//     .freature-training .content .swiper-container {
-//         height: 450px;
-//     }
-
-//     .freature-training .content {
-//         height: auto;
-//     }
-
-//     .freature-training .card:hover .card-details .card-content {
-//         transform: translateY(-15px);
-//     }
-
-//     .card:hover .sci {
-//         transform: translateY(15px);
-//     }
-
-//     .card .sci .primary-btn {
-//         font-size: 14px;
-//         padding: 5px 15px;
-//     }
-
-//     // Nu University Section
-//     .university-programs .together-content .h2 {
-//         font-size: 30px;
-//     }
-
-//     .university-programs .together-content .together-para {
-//         min-height: 150px;
-//     }
-
-//     .university-programs .together-content p {
-//         font-size: 14px;
-//         line-height: 24px;
-//     }
-
-//     .university-programs .uni-content p {
-//         padding: 15px;
-//         font-size: 16px;
-//         margin-bottom: 0;
-//     }
-
-//     .university-programs .uni-content-wrapper {
-//         height: auto;
-//     }
-
-//     .university-programs {
-//         height: auto;
-//         padding-bottom: 50px;
-//     }
-
-//     .university-programs .uni-content-wrapper .uni-progrmas-content .uni-programs-btn {
-//         white-space: nowrap;
-//     }
-
-//     .university-programs {
-//         background-size: cover;
-//     }
-
-//     // Upcoming Event
-//     .upcoming-events .events-list .event-item {
-//         width: 100%;
-//     }
-//     .upcoming-events .events-list .event-item .event-img-wrapper .event-img {
-//         min-height: 175px;
-//         height: 175px;
-//         min-width: inherit;
-//         width: 100%;
-//         object-fit: cover;
-//         object-position: center;
-//     }
-//     .upcoming-events .events-list .event-item .event-content {
-//         padding: 15px;
-//     }
-//     .upcoming-events .events-list .event-item .event-content .h3 {
-//         font-size: 16px;
-//     }
-//     .upcoming-events .events-list .event-item .event-content p {
-//         font-size: 14px;
-//     }
-
-//     .nu-label,
-//     .qfba-label {
-//         transform: scale(0.8);
-//     }
-//     .upcoming-events .events-list .event-item .event-content .event-btns {
-//         gap: 0;
-//     }
-//     .upcoming-events .events-list .event-item .event-content .event-btns a {
-//         font-size: 14px;
-//         padding: 6px 15px;
-//         height: auto;
-//     }
-
-//     // Latest News Section
-//     .latest-news .news-items .news-item.large {
-//         max-height: 470px;
-//     }
-//     .latest-news .news-items .news-item .large-news {
-//         min-height: 470px;
-//     }
-//     .latest-news .news-items .news-item.sm {
-//         max-height: 230px;
-//     }
-//     .latest-news .news-items .news-item .sm-news {
-//         min-height: 230px;
-//     }
-
-//     .latest-news .news-items .news-item .news-detail {
-//         padding: 16px;
-//     }
-//     .latest-news .news-items .news-item .news-detail h5 {
-//         font-size: 14px;
-//     }
-//     .latest-news .news-items .news-item .news-detail p {
-//         font-size: 12px;
-//     }
-
-//     .news-shared-by .nu-label,
-//     .news-shared-by .share-news,
-//     .news-shared-by .qfba-label {
-//         transform: scale(0.8);
-//     }
-
-//     footer .footer-content .quick-links ul li a,
-//     .about-qfba p {
-//         font-size: 12px;
-//         line-height: 22px;
-//     }
-//     .about-img .small-img-wrapper,
-//     .about-img .large-img-wrapper {
-//         max-height: 280px;
-//     }
-
-//     .about-qfba .sponsers .sponser-logo-wrapper {
-//         max-height: 440px;
-//     }
-
-//     // Open Calendar Page
-//     .open-calendar-courses p {
-//         font-size: 15px;
-//         line-height: 30px;
-//     }
-//     .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-img {
-//         max-height: 170px;
-//     }
-//     .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-img img {
-//         min-height: 170px;
-//     }
-//     .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .bulb-icon {
-//         transform: scale(0.8);
-//     }
-//     .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper h5,
-//     .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper .h5 {
-//         font-size: 16px;
-//     }
-//     .open-calendar-courses
-//         .oc-wrapper
-//         .oc-slider
-//         .slider-container
-//         .slide
-//         .slide-content
-//         .content-wrapper
-//         .discription
-//         p {
-//         font-size: 12px;
-//         line-height: 22px;
-//     }
-//     .open-calendar-courses
-//         .oc-wrapper
-//         .oc-slider
-//         .slider-container
-//         .slide
-//         .slide-content
-//         .content-wrapper
-//         .secondary-btn {
-//         height: 40px;
-//         width: 200px;
-//     }
-//     .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide {
-//         min-height: 410px;
-//     }
-//     .bread-crumb {
-//         padding: 16px;
-//     }
-//     .bread-crumb ul {
-//         font-size: 12px;
-//     }
-
-//     .training-programs .all-trainings .cards-wrapper .card .card-image {
-//         max-height: 180px;
-//     }
-//     .training-programs .all-trainings .cards-wrapper .card .card-image img {
-//         min-height: 180px;
-//     }
-//     .card .card-details .card-content {
-//         padding: 15px;
-//     }
-
-//     .training-programs .all-trainings .cards-wrapper .card .card-content .card-title {
-//         font-size: 16px;
-//         line-height: 22px;
-//         min-height: 44px;
-//         margin-bottom: 8px;
-//     }
-//     .training-programs .all-trainings .cards-wrapper .card .card-content .card-description {
-//         font-size: 13px;
-//         line-height: 20px;
-//     }
-//     .training-programs .all-trainings .cards-wrapper .card .primary-btn,
-//     .training-programs .all-trainings .cards-wrapper .card:hover .primary-btn {
-//         font-size: 14px;
-//         padding: 6px 10px;
-//         height: auto;
-//         width: 110px;
-//     }
-//     .training-programs .all-trainings .cards-wrapper .card {
-//         height: 368px;
-//     }
-//     .card:hover .card-details .card-content {
-//         transform: translateY(-15px);
-//     }
-//     .training-programs .all-trainings .cards-wrapper .card .bulb-icon {
-//         transform: scale(0.8);
-//     }
-
-//     .training-programs .filters .search {
-//         width: 230px;
-//         height: 40px;
-//     }
-//     .training-programs .filters .calendar {
-//         width: 230px;
-//     }
-//     .training-programs .filters .name-input .name-content {
-//         height: 40px;
-//     }
-//     .training-programs .filters .search .name-input,
-//     .training-programs .filters .calendar .name-input {
-//         height: 40px;
-//         padding-inline-start: 40px;
-//         font-size: 12px;
-//     }
-
-//     .training-programs .filters .search .name-input::placeholder,
-//     .training-programs .filters .calendar .name-input::placeholder {
-//         font-size: 12px;
-//     }
-//     .training-programs .filters .name-input .name-input-wrapper .filters-icon {
-//         padding-inline-start: 15px;
-//     }
-//     .training-programs .filters .name-input .name-input-wrapper .filters-icon img {
-//         height: 16px;
-//     }
-
-//     .training-programs .filters .name-input .name-content .select2-arrow img {
-//         height: 16px;
-//     }
-//     .training-programs .filters .name-input .name-content.input-select2 {
-//         padding: 18px;
-//         width: 100%;
-//     }
-//     .select2-container--default .select2-selection--single .select2-selection__placeholder,
-//     .knowledge-wrapper .select2-container--default .select2-selection--multiple .select2-search--inline {
-//         font-size: 12px;
-//     }
-//     .knowledge-wrapper
-//         .select2-container--default
-//         .select2-selection--multiple
-//         .select2-search--inline
-//         .select2-search__field {
-//         height: 13px;
-//     }
-
-//     .training-programs .filters .name-input .name-content .select2-arrow .select2-container img {
-//         height: 8px;
-//     }
-
-//     .training-programs .filters .name-input .name-content.input-select2 .logo-switcher {
-//         width: 100%;
-//     }
-//     .language .select2 {
-//         width: 100% !important;
-//     }
-//     .reset-btn a {
-//         font-size: 14px;
-//     }
-//     .reset-btn a img {
-//         height: 14px;
-//         margin-inline-end: 5px;
-//     }
-
-//     // Open Calendar Details Page
-//     .banker-details h2,
-//     .banker-details .h2 {
-//         font-size: 20px;
-//     }
-//     .professional-banker .banker-details .para-content .p {
-//         font-size: 12px;
-//         line-height: 22px;
-//     }
-//     .professional-banker .banker-details .para-content {
-//         min-height: 130px;
-//     }
-//     .professional-banker {
-//         min-height: 275px;
-//     }
-//     .blue-muted-badge {
-//         font-size: 12px;
-//     }
-//     .right-content {
-//         top: 13rem;
-//     }
-//     .right-content .buy-now-form .form-img {
-//         max-height: 100px;
-//     }
-//     .right-content .buy-now-form .form-img img {
-//         height: 100px;
-//         width: 100%;
-//         margin-bottom: 12px;
-//         object-position: center;
-//         object-fit: cover;
-//     }
-//     .gray-label {
-//         font-size: 12px;
-//     }
-//     .right-content .buy-now-form .form-content h5,
-//     .right-content .buy-now-form .form-content .h5 {
-//         font-size: 12px;
-//     }
-//     .right-content .buy-now-form .form-content .date-time img,
-//     .other-timings.form-schedule .other-timings-content .schedule .date-time img {
-//         width: 14px;
-//         height: 14px;
-//         margin-inline-end: 8px;
-//     }
-//     .gray-label.sm {
-//         font-size: 11px;
-//     }
-//     .closed-badge {
-//         font-size: 12px;
-//         height: 17px;
-//     }
-//     .other-timings.form-schedule .other-timings-content .schedule .pricing h5,
-//     .other-timings.form-schedule .other-timings-content .schedule .pricing .h5 {
-//         font-size: 16px;
-//     }
-//     .other-timings .other-timings-content .divider {
-//         margin: 5px 0;
-//     }
-//     .other-timings .other-timings-content.bg-light-dark {
-//         padding: 10px;
-//     }
-//     .right-content .buy-now-form {
-//         padding: 16px;
-//     }
-//     .right-content .buy-now-form .form-content .appointment-btns .outline-btns .secondary-outline-btn {
-//         font-size: 14px;
-//         padding: 10px;
-//         height: 35px;
-//     }
-//     .right-content .buy-now-form .form-content .appointment-btns .outline-btns .secondary-outline-btn img {
-//         width: 14px;
-//         height: 14px;
-//         margin-inline-end: 5px;
-//     }
-//     .right-content .buy-now-form .form-content .appointment-btns .secondary-btn {
-//         font-size: 14px;
-//         padding: 10px;
-//         height: 35px;
-//     }
-//     .right-content .buy-now-form .form-content .appointment-btns .secondary-btn.mt-3 {
-//         margin-top: 0.5rem !important;
-//     }
-//     .right-content .buy-now-form .form-content .appointment-btns .secondary-btn img {
-//         width: 14px;
-//         height: 14px;
-//         margin-inline-end: 5px;
-//     }
-//     .left-content .course-info .course-heading .h2,
-//     .left-content .target-audience .target-heading .h2,
-//     .left-content .objective-gain .objective-heading .h2,
-//     .left-content .examination .examination-heading .h2,
-//     .left-content .course-pre-requisite .course-pre-requisite-heading .h2,
-//     .left-content .other-timings .other-timings-heading .h2,
-//     .left-content .client-testimonials .client-testimonials-heading .h2,
-//     .left-content .related-courses .related-courses-heading .h2
-//      {
-//         font-size: 20px;
-//         margin-bottom: 0;
-//     }
-//     .left-content .course-info .course-heading .heading-icon,
-//     .left-content .target-audience .target-heading .heading-icon,
-//     .left-content .objective-gain .objective-heading .heading-icon,
-//     .left-content .examination .examination-heading .heading-icon,
-//     .left-content .course-pre-requisite .course-pre-requisite-heading .heading-icon,
-//     .left-content .other-timings .other-timings-heading .heading-icon,
-//     .left-content .client-testimonials .client-testimonials-heading .heading-icon,
-//     .left-content .related-courses .related-courses-heading .heading-icon {
-//         width: 30px;
-//         height: 30px;
-//         padding: 7px;
-//         margin-inline-end: 10px;
-//     }
-//     .left-content .course-info .course-heading,
-//     .left-content .target-audience .target-heading,
-//     .left-content .objective-gain .objective-heading,
-//     .left-content .examination .examination-heading,
-//     .left-content .course-pre-requisite .course-pre-requisite-heading,
-//     .left-content .other-timings .other-timings-heading,
-//     .left-content .client-testimonials .client-testimonials-heading,
-//     .left-content .related-courses .related-courses-heading {
-//         margin-bottom: 20px;
-//     }
-//     .course-info p,
-//     .objective-gain .objective-content .p,
-//     .examination .examintaion-content h6,
-//     .examination .examintaion-content .h6,
-//     .examination .examintaion-content .p,
-//     .course-pre-requisite .course-pre-requisite-content .p {
-//         font-size: 12px;
-//         line-height: 20px;
-//         margin-bottom: 10px;
-//     }
-
-//     .target-audience .target-content .accounts ul li,
-//     .target-audience .target-content .finance ul li {
-//         font-size: 12px;
-//     }
-//     .target-audience .member ul li {
-//         font-size: 12px;
-//     }
-//     .objective-gain .objective-content ul li {
-//         margin-bottom: 10px;
-//     }
-//     .examination .examintaion-content .language-badge p {
-//         font-size: 12px;
-//     }
-//     .examination .examintaion-content .duration p {
-//         font-size: 12px;
-//     }
-//     .examination .examintaion-content .duration .payment h3,
-//     .examination .examintaion-content .duration .payment .h3,
-//     .examination .examintaion-content .examination .examintaion-content .duration .payment .h3 {
-//         font-size: 16px;
-//     }
-//     .course-pre-requisite .accordion {
-//         margin: 20px 0;
-//     }
-//     .course-pre-requisite .accordion ul li,
-//     .course-pre-requisite .accordion ol li {
-//         font-size: 12px;
-//         line-height: 22px;
-//     }
-//     .course-pre-requisite .accordion .view-all {
-//         font-size: 14px;
-//     }
-//     .other-timings .other-timings-content .schedule .date-time img{
-//         width: 14px;
-//         height: 14px;
-//         margin-inline-end: 5px;
-//     }
-//     .other-timings .other-timings-content .schedule .pricing h5, .other-timings .other-timings-content .schedule .pricing .h5{
-//         font-size: 16px;
-//     }
-//     .client-testimonials .video-slider .video-slide .video-title{
-//         font-size: 14px;
-//     }
-//     .related-courses .card .card-content .card-title{
-//         font-size: 16px;
-//         min-height: 40px;
-//     }
-//     .related-courses .card .card-content .card-description{
-//         font-size: 12px;
-//         line-height: 18px
-//     }
-//     .related-courses .card .card-content .date{
-//         margin-bottom: 8px !important;
-//     }
-//     .related-courses .courses-slider .card-content .date h6, .courses-slider .card-content .date .h6, .courses-slider .card-content .time h6, .courses-slider .card-content .time .h6{
-//         font-size: 12px !important;
-//     }
-//     .related-courses .card .card-content{
-//         height: 175px;
-//     }
-
-//     // Custom Program Page CSS
-//     .cp-content .h2,
-//     .service-details .h2,
-//     .design-details .h2,
-//     .our-clients-content .h2{
-//         font-size: 20px;
-//     }
-//     .cp-content .p,
-//     .service-details .p,
-//     .design-details .p,
-//     .our-clients-content .p{
-//         font-size: 14px;
-//         line-height: 24px;
-//         letter-spacing: 0.5px;
-//     }
-//     .service{
-//         margin: 30px 0;
-//         padding: 40px 0;
-//     }
-//     .service .service-details .service-content .service-item .item-content h4, .service .service-details .service-content .service-item .item-content .h4{
-//         font-size: 15px;
-//     }
-//     .service .service-details .service-content .service-item .item-content p{
-//         font-size: 13px;
-//     }
-//     .service .service-details{
-//         height: 350px;
-//     }
-//     .design .design-details .design-content{
-//         margin-top: 50px;
-//     }
-//     .design {
-//         height: 400px;
-//     }
-//     .design .design-details .design-content .design-item .outer-circle{
-//         width: 130px;
-//         height: 130px;
-//     }
-//     .design .design-details .design-content h4, .design .design-details .design-content .h4{
-//         font-size: 14px;
-//         margin-top: 12px;
-//     }
-//     .our-clients .clients-slider .client{
-//         overflow: hidden;
-//     }
-//     .our-clients .clients-slider .client img{
-//         width: 100%;
-//         height: 100%;
-//         object-fit: cover;
-//         object-position: center center;
-//     }
-//     .inquire-card .inquire-card__content .h2{
-//         font-size: 20px;
-//     }
-//     .inquire-card .inquire-card__content .p{
-//         font-size: 14px;
-//         line-height: 24px;
-//         letter-spacing: 0.5px;
-//         margin-bottom: 18px;
-//     }
-//     .area-of-focus .area-of-focus-details .area-of-focus-heading h2, .area-of-focus .area-of-focus-details .area-of-focus-heading .h2{
-//         font-size: 20px;
-//     }
-//     .area-of-focus .area-of-focus-details .area-of-focus-heading p{
-//         font-size: 14px;
-//         line-height: 24px;
-//         letter-spacing: 0.5px;
-//     }
-//     .success-item .success-content h6, .success-item .success-content .h6{
-//         font-size: 14px;
-//     }
-//     .tab-content{
-//         padding-top: 80px;
-//     }
-//     .tab-content .tab-heading h2, .tab-content .tab-heading .h2{
-//         font-size: 20px;
-//     }
-//     .tab-content .cards-wrapper{
-//         padding-block-start: 20px;
-//     }
-//     .tab-content .cards-wrapper .card .card-content .h3{
-//         font-size: 16px;
-//     }
-//     .tab-content .cards-wrapper .card .card-content .card-description{
-//         font-size: 12px;
-//     }
-//     .tab-content .cards-wrapper .card {
-//         height: 360px;
-//     }
-//     .tab-content .cards-wrapper .card:hover .sci{
-//         transform: translateY(7px);
-//     }
-//     .cp-details{
-//         padding-block-start: 0;
-//     }
-//     .cp-details .professional-banker{
-//         padding: 35px;
-//     }
-//     .professional-banker .banker-details .para-content.cp-content{
-//         min-height: 173px;
-//     }
-//     .right-content .buy-now-form.small-form .form-img{
-//         max-height: 250px;
-//     }
-//     .right-content .buy-now-form.small-form{
-//         min-height: 375px;
-//     }
-//     .related-courses.cp-cards .card{
-//         height: 370px;
-//     }
-//     .related-courses .courses-slider:hover .primary-btn{
-//         height: auto;
-//     }
-//     .right-content .buy-now-form .share-news{
-//         transform: scale(0.8);
-//     }
-// }
-
-// // 150% scale
-// @media (min-width: 1200px) and (max-width: 1399px) {
-//     .hero .slider-content .slider-nav .nav-item {
-//         font-size: 16px;
-//         height: 78px;
-//         padding-block: 30px;
-//     }
-//     .hero .slider-content .slider-nav .nav-item,
-//     .hero .slider-content .slider-nav .slick-track .slick-slide.slick-current .nav-item {
-//         font-size: 14px;
-//         height: 60px;
-//         padding: 15px;
-//     }
-//     .hero .slider-content .slider-for .slide h1,
-//     .hero .slider-content .slider-for .slide .h1 {
-//         font-size: 38px;
-//     }
-//     .hero .slider-content .slider-for .slide p {
-//         font-size: 16px;
-//     }
-//     .hero .slider-content .slider-for .slide .hero-btn {
-//         font-size: 14px;
-//     }
-//     .hero .slider-content .slider-nav {
-//         bottom: 50px;
-//     }
-//     // footer .footer-content .quick-links ul li a,
-//     // .about-qfba p {
-//     //     font-size: 14px;
-//     //     line-height: 24px;
-//     // }
-//     .freature-training .content .swiper-container {
-//         max-height: 540px;
-//     }
-//     // .freature-training .card .card-image {
-//     //     max-height: 240px;
-//     // }
-//     // .about-img .large-img-wrapper {
-//     //     max-height: 400px;
-//     // }
-// }
-
-// // 125% scale
-// @media (min-width: 1400px) and (max-width: 1599px) {
-//     .container {
-//         max-width: 1220px;
-//     }
-//     .hero .slider-content .slider-nav .nav-item {
-//         font-size: 16px;
-//         height: 78px;
-//         padding-block: 30px;
-//     }
-//     .hero .slider-content .slider-nav .nav-item,
-//     .hero .slider-content .slider-nav .slick-track .slick-slide.slick-current .nav-item {
-//         font-size: 14px;
-//         height: 60px;
-//         padding: 15px;
-//     }
-//     .hero .slider-content .slider-for .slide h1,
-//     .hero .slider-content .slider-for .slide .h1 {
-//         font-size: 38px;
-//     }
-//     .hero .slider-content .slider-for .slide p {
-//         font-size: 16px;
-//     }
-//     .hero .slider-content .slider-for .slide .hero-btn {
-//         font-size: 14px;
-//     }
-//     .hero .slider-content .slider-nav {
-//         bottom: 50px;
-//     }
-//     .hero .slider-content .slider-for .slide h1,
-//     .hero .slider-content .slider-for .slide .h1 {
-//         font-size: 44px;
-//     }
-//     .custom-programs .custom-programs-content p {
-//         max-width: 567px;
-//     }
-//     // .about-qfba p {
-//     //     font-size: 16px;
-//     //     line-height: 26px;
-//     // }
-// }
 // common for 125% and 150% scale
 @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
     .container {
@@ -1348,7 +249,9 @@
     //    .become-trainer .cp-request-course .cp-form .form-step .input-wrapper label{
     //         min-height: 24px;
     //    }
-    
+    .university-programs {
+        background-size: cover;
+    }
 }
 
 // 150% scale
@@ -1391,9 +294,6 @@
     // .about-img .large-img-wrapper {
     //     max-height: 400px;
     // }
-
-
-
 
     .cp-request-course .cp-form {
         margin-bottom: 166px;
@@ -1579,6 +479,10 @@
         padding: 5px 15px;
     }
 
+    .national-development .round-slide .circle-carousel-N .circle-heading{
+        top: 26%;
+    }
+
     // Nu University Section
     .university-programs .together-content .h2 {
         font-size: 30px;
@@ -1681,6 +585,15 @@
         transform: scale(0.8);
     }
 
+    .latest-news .news-items .news-item .news-shared-by .share-news{
+        height: 40px !important;
+        width: 60px !important;
+    }
+    .latest-news .news-items .large .news-shared-by .share-news img{
+        width: 20px;
+        height: 20px;
+    }
+
     footer .footer-content .quick-links ul li a,
     .about-qfba p {
         font-size: 12px;
@@ -1692,7 +605,12 @@
     }
 
     .about-qfba .sponsers .sponser-logo-wrapper {
-        max-height: 440px;
+        max-height: 450px;
+        height: 450px;
+    }
+
+    .sponser-logo-wrapper .myPartnerabout .partner-slide, .sponser-logo-wrapper .academicabout .academic-slide{
+        height: 100px !important;
     }
 
     // Open Calendar Page
@@ -1740,7 +658,7 @@
         min-height: 410px;
     }
     .bread-crumb {
-        padding: 16px;
+        padding: 16px 0;
     }
     .bread-crumb ul {
         font-size: 12px;
@@ -1781,6 +699,11 @@
     }
     .training-programs .all-trainings .cards-wrapper .card .bulb-icon {
         transform: scale(0.8);
+    }
+
+    .training-programs .filters {
+        margin-bottom: 0;
+        justify-content: space-between;
     }
 
     .training-programs .filters .search {
@@ -1867,7 +790,9 @@
         font-size: 12px;
     }
     .right-content {
-        top: 13rem;
+        top: 2rem;
+        margin-top: -16rem;
+        height: 540px;
     }
     .right-content .buy-now-form .form-img {
         max-height: 100px;
@@ -1942,8 +867,7 @@
     .left-content .course-pre-requisite .course-pre-requisite-heading .h2,
     .left-content .other-timings .other-timings-heading .h2,
     .left-content .client-testimonials .client-testimonials-heading .h2,
-    .left-content .related-courses .related-courses-heading .h2
-     {
+    .left-content .related-courses .related-courses-heading .h2 {
         font-size: 20px;
         margin-bottom: 0;
     }
@@ -2013,32 +937,36 @@
     .course-pre-requisite .accordion .view-all {
         font-size: 14px;
     }
-    .other-timings .other-timings-content .schedule .date-time img{
+    .other-timings .other-timings-content .schedule .date-time img {
         width: 14px;
         height: 14px;
         margin-inline-end: 5px;
     }
-    .other-timings .other-timings-content .schedule .pricing h5, .other-timings .other-timings-content .schedule .pricing .h5{
+    .other-timings .other-timings-content .schedule .pricing h5,
+    .other-timings .other-timings-content .schedule .pricing .h5 {
         font-size: 16px;
     }
-    .client-testimonials .video-slider .video-slide .video-title{
+    .client-testimonials .video-slider .video-slide .video-title {
         font-size: 14px;
     }
-    .related-courses .card .card-content .card-title{
+    .related-courses .card .card-content .card-title {
         font-size: 16px;
         min-height: 40px;
     }
-    .related-courses .card .card-content .card-description{
+    .related-courses .card .card-content .card-description {
         font-size: 12px;
-        line-height: 18px
+        line-height: 18px;
     }
-    .related-courses .card .card-content .date{
+    .related-courses .card .card-content .date {
         margin-bottom: 8px !important;
     }
-    .related-courses .courses-slider .card-content .date h6, .courses-slider .card-content .date .h6, .courses-slider .card-content .time h6, .courses-slider .card-content .time .h6{
+    .related-courses .courses-slider .card-content .date h6,
+    .courses-slider .card-content .date .h6,
+    .courses-slider .card-content .time h6,
+    .courses-slider .card-content .time .h6 {
         font-size: 12px !important;
     }
-    .related-courses .card .card-content{
+    .related-courses .card .card-content {
         height: 175px;
     }
 
@@ -2046,121 +974,599 @@
     .cp-content .h2,
     .service-details .h2,
     .design-details .h2,
-    .our-clients-content .h2{
+    .our-clients-content .h2 {
         font-size: 20px;
     }
     .cp-content .p,
     .service-details .p,
     .design-details .p,
-    .our-clients-content .p{
+    .our-clients-content .p {
         font-size: 14px;
         line-height: 24px;
         letter-spacing: 0.5px;
     }
-    .service{
+    .service {
         margin: 30px 0;
         padding: 40px 0;
     }
-    .service .service-details .service-content .service-item .item-content h4, .service .service-details .service-content .service-item .item-content .h4{
+    .service .service-details .service-content .service-item .item-content h4,
+    .service .service-details .service-content .service-item .item-content .h4 {
         font-size: 15px;
     }
-    .service .service-details .service-content .service-item .item-content p{
+    .service .service-details .service-content .service-item .item-content p {
         font-size: 13px;
     }
-    .service .service-details{
+    .service .service-details {
         height: 350px;
     }
-    .design .design-details .design-content{
+    .design .design-details .design-content {
         margin-top: 50px;
     }
     .design {
         height: 400px;
     }
-    .design .design-details .design-content .design-item .outer-circle{
+    .design .design-details .design-content {
+        width: 88%;
+        margin: 50px auto 0 auto;
+    }
+    .design .design-details .design-content .design-item .outer-circle {
         width: 130px;
         height: 130px;
     }
-    .design .design-details .design-content h4, .design .design-details .design-content .h4{
+    .design .design-details .design-content .design-item .outer-circle .inner-circle {
+        width: 75px;
+        height: 75px;
+    }
+    .design .design-details .design-content .design-item .outer-circle .inner-circle img,
+    .design .design-details .design-content .design-item .outer-circle .inner-circle svg {
+        width: 25px;
+        height: 25px;
+    }
+    .tab-content .cards-wrapper .card .card-image {
+        max-height: 190px;
+    }
+    .tab-content .cards-wrapper .card .card-image img {
+        min-height: 190px;
+    }
+    .design .design-details .design-content h4,
+    .design .design-details .design-content .h4 {
         font-size: 14px;
         margin-top: 12px;
     }
-    .our-clients .clients-slider .client{
+    .our-clients .clients-slider .client {
         overflow: hidden;
     }
-    .our-clients .clients-slider .client img{
+    .our-clients .clients-slider .client img {
         width: 100%;
         height: 100%;
         object-fit: cover;
         object-position: center center;
     }
-    .inquire-card .inquire-card__content .h2{
+    .inquire-card .inquire-card__content .h2 {
         font-size: 20px;
     }
-    .inquire-card .inquire-card__content .p{
+    .inquire-card .inquire-card__content .p {
         font-size: 14px;
         line-height: 24px;
         letter-spacing: 0.5px;
         margin-bottom: 18px;
     }
-    .area-of-focus .area-of-focus-details .area-of-focus-heading h2, .area-of-focus .area-of-focus-details .area-of-focus-heading .h2{
+    .area-of-focus .area-of-focus-details .area-of-focus-heading h2,
+    .area-of-focus .area-of-focus-details .area-of-focus-heading .h2 {
         font-size: 20px;
     }
-    .area-of-focus .area-of-focus-details .area-of-focus-heading p{
+    .area-of-focus .area-of-focus-details .area-of-focus-heading p {
         font-size: 14px;
         line-height: 24px;
         letter-spacing: 0.5px;
     }
-    .success-item .success-content h6, .success-item .success-content .h6{
+    .success-item .success-content h6,
+    .success-item .success-content .h6 {
         font-size: 14px;
     }
-    .tab-content{
+    .tab-content {
         padding-top: 80px;
     }
-    .tab-content .tab-heading h2, .tab-content .tab-heading .h2{
+    .tab-content .tab-heading h2,
+    .tab-content .tab-heading .h2 {
         font-size: 20px;
     }
-    .tab-content .cards-wrapper{
+    .tab-content .cards-wrapper {
         padding-block-start: 20px;
     }
-    .tab-content .cards-wrapper .card .card-content .h3{
+    .tab-content .cards-wrapper .card .card-content .h3 {
         font-size: 16px;
     }
-    .tab-content .cards-wrapper .card .card-content .card-description{
+    .tab-content .cards-wrapper .card .card-content .card-description {
         font-size: 12px;
     }
     .tab-content .cards-wrapper .card {
-        height: 360px;
+        height: 315px;
     }
-    .tab-content .cards-wrapper .card:hover .sci{
+    .inquire-card .inquire-card__image .inquire-card__img {
+        max-width: 257px;
+        max-height: 252px;
+    }
+    .tab-content .cards-wrapper .card:hover .sci {
         transform: translateY(7px);
     }
-    .cp-details{
+    .cp-details {
         padding-block-start: 0;
     }
-    .cp-details .professional-banker{
+    .cp-details .professional-banker {
         padding: 35px;
     }
-    .professional-banker .banker-details .para-content.cp-content{
+    .professional-banker .banker-details .para-content.cp-content {
         min-height: 173px;
     }
-    .right-content .buy-now-form.small-form .form-img{
+    .right-content .buy-now-form.small-form .form-img {
         max-height: 250px;
     }
-    .right-content .buy-now-form.small-form{
+    .right-content .buy-now-form.small-form {
         min-height: 375px;
     }
-    .related-courses.cp-cards .card{
+    .related-courses.cp-cards .card {
         height: 370px;
     }
-    .related-courses .courses-slider:hover .primary-btn{
+    .related-courses .courses-slider:hover .primary-btn {
         height: auto;
     }
-    .right-content .buy-now-form .share-news{
+    .right-content .buy-now-form .share-news {
         transform: scale(0.8);
+        inset-inline-end: 20px;
+        top: 20px;
     }
 
+    // NDP Listing Page
+    .ndp-listing .ndp-content .h2,
+    .our-programs .our-programs-heading .h2 {
+        font-size: 20px;
+    }
+    .ndp-listing .ndp-details .ndp-content .p {
+        font-size: 12px;
+        line-height: 22px;
+    }
 
+    .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-img .image-container {
+        min-height: 245px;
+    }
 
+    .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-img .image-container img {
+        width: 200.51px;
+        height: 257.49px;
+        min-width: 200.51px;
+        min-height: 257.49px;
+        inset-inline-start: 0 !important;
+    }
+
+    .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-img .image-container .orange-cirlce {
+        width: 40px;
+        height: 40px;
+        inset-inline-end: -8%;
+    }
+
+    .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-slider {
+        height: 350px;
+    }
+
+    .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-slider .slide .slide-img {
+        max-height: 280px;
+    }
+    .ndp-listing .ndp-details .ndp-gallery .slick-dots {
+        bottom: 7px;
+    }
+    .ndp-listing {
+        min-height: 400px;
+    }
+    .our-programs .our-programs-text .p {
+        font-size: 12px;
+        line-height: 22px;
+    }
+    .programCard .program-details h3,
+    .programCard .program-details .h3 {
+        font-size: 18px;
+    }
+    .programCard .program-details .card-description {
+        font-size: 12px;
+        line-height: 22px;
+    }
+    .programCard .pg-gallery .pg-item img {
+        width: 120px;
+        height: 90px;
+    }
+    .programCard .pg-gallery .view-all {
+        height: 90px;
+    }
+    .programCard .primary-btn {
+        padding: 6px 15px;
+        font-size: 12px;
+    }
+    .register-badge .badge-content {
+        font-size: 12px;
+    }
+    .register-badge {
+        width: 193px;
+        background-size: contain;
+        height: 36px;
+    }
+
+    // NDP Details
+    .ndp-details .secondary-btn {
+        font-size: 12px;
+        height: 40px;
+    }
+    .ndp-details .open-calendar-details .professional-banker .organizer__logo {
+        max-height: 240px;
+    }
+    .ndp-details .open-calendar-details .professional-banker .organizer__logo .logo__img {
+        height: 183px;
+    }
+    .ndp-details .open-calendar-details .professional-banker {
+        padding: 34px 42px;
+    }
+    .ndp-details .ndp-content .ndp-content__details .tabs .nav-pills .nav-item .nav-link {
+        padding: 14px 24px;
+        font-size: 14px;
+    }
+    .objective-gain .h2,
+    .course-pre-requisite .h2,
+    .extendable__calendar .h2,
+    .target-audience .h2 {
+        font-size: 20px;
+    }
+    .objective-gain .heading-icon,
+    .course-pre-requisite .heading-icon,
+    .extendable__calendar .heading-icon,
+    .target-audience .heading-icon {
+        width: 30px;
+        height: 30px;
+        padding: 8px;
+    }
+    .ndp-details .ndp-content .ndp-content__details .tab-content .structure .accordion .accordion-header h6,
+    .ndp-details .ndp-content .ndp-content__details .tab-content .structure .accordion .accordion-header .h6 {
+        font-size: 18px;
+    }
+    .extendable__calendar .month-btn {
+        height: 55px;
+        font-size: 14px;
+    }
+    .extendable__calendar .calendar-table th,
+    .extendable__calendar .mini-calendar th {
+        font-size: 12px;
+    }
+    .extendable__calendar .calendar-table td,
+    .extendable__calendar .mini-calendar td {
+        font-size: 12px;
+    }
+    .extendable__calendar .calendar-header h6,
+    .extendable__calendar .calendar-header .h6 {
+        font-size: 14px;
+    }
+    .ndp-details .ndp-content .target-audience .target-content .p {
+        font-size: 12px;
+    }
+    .ndp-details .ndp-content .eligibility .accordion .accordion-img {
+        height: 223px;
+    }
+    .partners .h2,
+    .ndp-details .ndp-content .main-partner.gallery-imges .h2 {
+        font-size: 20px;
+    }
+    .partners .heading-icon,
+    .ndp-details .ndp-content .main-partner.gallery-imges .heading-icon {
+        width: 30px;
+        height: 30px;
+        padding: 8px;
+    }
+    .ndp-details .ndp-content .main-partner {
+        padding: 16px 0;
+    }
+    .ndp-details .ndp-content .partners .p {
+        font-size: 12px;
+        margin-top: 5px;
+    }
+    .ndp-details .ndp-content .main-partner.gallery-imges {
+        padding: 32px;
+    }
+    .ndp-details .ndp-content .gallery-imges .logos-wrapper {
+        padding-top: 16px;
+    }
+    // Event Listing Page CSS
+    .name-input .name-input-wrapper .name-input {
+        height: 40px;
+        padding-inline-start: 40px;
+        font-size: 12px;
+    }
+    .name-input .name-input-wrapper .name-input::placeholder {
+        font-size: 12px;
+    }
+    .name-input .name-input-wrapper .name-icon {
+        padding-inline-start: 12px;
+    }
+    .all-events .all-events-content .tabs .search .name-icon img,
+    .all-events .all-events-content .tabs .search .name-icon svg {
+        height: 16px;
+    }
+    .all-events .all-events-content .tabs .nav-pills .nav-item .nav-link {
+        height: 40px;
+        font-size: 12px;
+    }
+    .all-events .all-events-content .tabs .nav-pills .nav-item .nav-link svg,
+    .all-events .all-events-content .tabs .nav-pills .nav-item .nav-link img {
+        height: 16px;
+        width: 16px;
+        margin-inline-end: 8px;
+    }
+    .all-events .all-events-content .tab-content {
+        padding-top: 30px;
+    }
+    .all-events .h2 {
+        font-size: 20px;
+    }
+    .all-events .all-events-content {
+        margin-top: 16px;
+    }
+
+    // Events Details Page CSS
+    .event-details-page .fs-white {
+        font-size: 28px;
+    }
+    .event-details-page .main-content .right-content {
+        margin-top: -150px;
+    }
+    .event-details-page .main-content .right-content .buy-now-form .share-news {
+        inset-inline-end: 20px;
+        top: 20px;
+    }
+    .event-details-page
+        .main-content
+        .right-content
+        .buy-now-form
+        .form-content
+        .other-timings.form-schedule
+        .other-timings-content.bg-light-dark {
+        padding: 16px 14px;
+    }
+    .event-details-page
+        .main-content
+        .right-content
+        .buy-now-form
+        .form-content
+        .other-timings.form-schedule
+        .other-timings-content.bg-light-dark
+        .schedule
+        .date-time
+        .form-text {
+        font-size: 14px;
+    }
+    .event-details-page
+        .main-content
+        .right-content
+        .buy-now-form
+        .form-content
+        .other-timings.form-schedule
+        .other-timings-content.bg-light-dark
+        .schedule
+        .date-time
+        svg {
+        height: 18px;
+        margin-inline-start: 10px;
+    }
+    .event-details-page .main-content .right-content .buy-now-form .form-content .other-timings.form-schedule {
+        margin-bottom: 16px;
+    }
+    .event-details-page .fs-secondary {
+        font-size: 20px;
+    }
+    .event-details-page .p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+    .event-details-page .main-content .left-content .event-details .event-details-content .content-data .event-text {
+        font-size: 14px;
+    }
+    .event-details-page .main-content .left-content .event-details {
+        margin-bottom: 0;
+    }
+
+    // News Page CSS
+    #course_dates,
+    #course_dates::placeholder {
+        font-size: 12px !important;
+    }
+    .all-news .date-range .nav-link .name-input {
+        padding-inline-start: 57px;
+    }
+    .all-news .latest-news .news-items .news-item .news {
+        min-height: 375px;
+    }
+    .all-news .latest-news .news-items .news-item .news-detail p {
+        font-size: 12px;
+    }
+
+    // News Details Page
+    .news-detail-page .news-banner {
+        max-height: 430px;
+    }
+    .news-detail-page .news-banner .news-content {
+        padding: 26px 65px;
+    }
+    .date-time__label {
+        min-width: 190px;
+        margin-bottom: 12px;
+    }
+    .news-detail-page .news-content .p {
+        font-size: 14px !important;
+    }
+    .news-detail-page .news-banner .news-content .h2 {
+        font-size: 28px;
+    }
+    .left-side__label span i {
+        font-size: 14px;
+    }
+    .news-detail-page .news-content .p {
+        font-size: 12px;
+        line-height: 22px;
+    }
+    .news-detail-page .news-content .inner-content .football {
+        max-height: 250px;
+    }
+    .more-news.latest-news .h2 {
+        font-size: 20px;
+    }
+    .news-detail-page .more-news .see-all a {
+        font-size: 14px;
+        margin-inline-end: 10px;
+    }
+
+    // About Page CSS
+    .about-details .h2,
+    .ceo-msg .h2,
+    .board-heading .h2,
+    .committee .h2,
+    .explore-qfba .h2 {
+        font-size: 20px;
+    }
+    .about-us .about-details .about-content .p {
+        line-height: 22px;
+        font-size: 13px;
+    }
+    .about-us .our-mission {
+        height: 525px;
+    }
+    .about-us .our-mission .mission-vision .mission-heading .h2 {
+        font-size: 30px;
+    }
+    .about-us .our-mission .mission-vision .p {
+        font-size: 14px;
+    }
+    .about-us .our-mission .eye-icon,
+    .about-us .our-mission .aim-icon {
+        width: 200px;
+    }
+    .about-us .our-mission .eye-icon {
+        bottom: -125px;
+    }
+    .about-us .our-mission .eye-icon.aiming,
+    .about-us .our-mission .aim-icon.aiming {
+        top: -125px;
+    }
+    .about-us .our-mission .eye-icon img,
+    .about-us .our-mission .aim-icon img {
+        height: 150px;
+    }
+    .about-us .our-mission .mission-vision {
+        height: 335px;
+    }
+
+    .about-us .ceo-msg {
+        padding-bottom: 0;
+    }
+
+    .about-us .qfba-numbers .qfba-numbers-details .qfba-numbers-content .qfba-numbers-heading .h2 {
+        font-size: 28px;
+    }
+    .about-us .qfba-numbers .qfba-numbers-details .qfba-numbers-content .p {
+        font-size: 12px;
+        line-height: 22px;
+    }
+
+    .about-us .qfba-numbers .qfba-numbers-details .qfba-numbers-wrapper .numbers-items .number-item {
+        height: 145px;
+    }
+
+    .about-us .board .boar-wrapper .member .member-img {
+        max-height: 185px;
+    }
+    .about-us .board .boar-wrapper .main-member .main-member-img {
+        max-height: 450px;
+    }
+    .about-us .board .boar-wrapper h5,
+    .about-us .board .boar-wrapper .h5 {
+        font-size: 14px;
+    }
+    .about-us .board .boar-wrapper p {
+        font-size: 12px;
+    }
+    .about-us .board .board-heading{
+        margin-bottom: 0;
+    }
+    .about-us .committee .committe-wrapper .committe-member h5, .about-us .committee .committe-wrapper .committe-member .h5{
+        font-size: 16px;
+    }
+    .about-us .committee .committe-wrapper .committe-member p{
+        font-size: 14px;
+    }
+    .about-us .explore-qfba .explore-qfba-content .p{
+        font-size: 14px;
+        line-height: 22px;
+    }
+    .about-us .explore-qfba .explore-qfba-content .secondary-btn{
+        font-size: 14px;
+        height: 40px;
+        width: 200px;
+    }
+    .about-us .explore-qfba .explore-qfba-content .secondary-btn img{
+        height: 16px;
+        width: 16px;
+        margin-inline-start: 10px;
+    }
+
+    // Contact Page CSS
+    .contact-details .h2{
+        font-size: 20px;
+    }
+    .contact .contact-details .contact-content{
+        margin-top: 16px;
+    }
+    .contact .contact-details .h3{
+        font-size: 18px;
+    }
+    .contact .contact-details .contact-content .contact-wrapper .contact-info .h6{
+        font-size: 12px;
+    }
+    .contact .contact-details .contact-content .contact-wrapper .contact-info .contact-info-list .info-item .info-content .p{
+        font-size: 14px;
+    }
+    .contact .contact-details .contact-content .contact-wrapper .contact-info .contact-info-list .info-item .info-content .h6{
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+    .contact .contact-details .p{
+        font-size: 12px;
+    }
+    .contact .contact-details .contact-content .contact-wrapper .contact-info .contact-info-list .info-item .info-icon{
+        width: 35px;
+        height: 35px;
+
+    }
+    .contact .contact-details .contact-content .contact-wrapper .contact-info .follow-us .social-icons-list .social-icon{
+        width: 35px;
+        height: 35px;
+    }
+    .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper label{
+        font-size: 12px;
+        margin-bottom: 8px;
+    }
+    .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper input, .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper select, .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper textarea{
+        height: 40px;
+    }
+    #rc-anchor-container{
+        transform: scale(0.8) translateX(-36px);
+    }
+    .contact .contact-details .contact-content .contact-wrapper .get-in-touch .secondary-btn{
+        font-size: 14px;
+        height: 40px;
+    }
+    .contact .contact-details .contact-content{
+        padding: 30px;
+    }
+    .contact .contact-details .visit-us .h2{
+        margin-bottom: 16px;
+    }
+    .contact .contact-details .visit-us .visit-us-content .address .location .h6, .contact .contact-details .visit-us .visit-us-content .address .working-hours .h6{
+        font-size: 18px;
+    }
 }
 
 // 125% scale
@@ -2199,12 +1605,9 @@
     .custom-programs .custom-programs-content p {
         max-width: 567px;
     }
-    footer .footer-content .quick-links ul li a, .about-qfba p {
+    footer .footer-content .quick-links ul li a,
+    .about-qfba p {
         font-size: 14px;
         line-height: 22px;
     }
-    // .about-qfba p {
-    //     font-size: 16px;
-    //     line-height: 26px;
-    // }
 }

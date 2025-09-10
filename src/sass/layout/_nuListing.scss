@@ -550,7 +550,7 @@
             padding: 32px 0;
         }
         .why-northumbria-content{
-            padding: 64px 0;
+            padding: 64px 0 !important;
             @include media-breakpoint-down(lg){
                 padding: 0px;
             }

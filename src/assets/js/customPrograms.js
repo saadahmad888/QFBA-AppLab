@@ -31,6 +31,14 @@ $(document).ready(function () {
             },
 
             {
+                breakpoint: 1500,
+                settings: {
+                    slidesToShow: 6,
+                    slidesToScroll: 5,
+                },
+            },
+
+            {
                 breakpoint: 1100,
                 settings: {
                     slidesToShow: 4,

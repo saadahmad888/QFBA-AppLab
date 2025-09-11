@@ -947,6 +947,7 @@
     }
     .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper li{
         font-size: 14px;
+        margin: 30px 0;
     }
     .academic-details .entry-reqs .er-tabs-wrapper .tab-content p{
         font-size: 14px;
@@ -954,6 +955,20 @@
     .northumbria-university .latest-news .news-item .dark-btn{
         font-size: 12px;
         height: 32px;
+    }
+    .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper{
+        min-height: 340px;
+    }
+    .academic-details .ac-top-sec.dark-bg{
+        padding: 32px 0;
+    }
+    .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper{
+        min-height: 340px;
+        padding: 43px 0;
+        row-gap: 50px;
+    }
+    .available-courses{
+        padding: 32px 0 174px 0;
     }
     .latest-news .latest-news-content .latest-news-heading p{
         font-size: 14px;
@@ -1220,6 +1235,7 @@
     }
     .start-application-page .start-application .application-details .application-content.content-box .disable-input, .start-application-page .start-application .application-details .application-content.content-box .disable-input.light{
         height: 46px;
+        font-size: 10px;
         &::placeholder{
             font-size: 12px;
         }
@@ -1236,7 +1252,156 @@
         width: 144px;
     }
     .start-application-page .start-application .application-details .content-box-wrapper .btns-wrapper{
-        padding-top: 16px;
+        padding-top: 0;
+    }
+    .badge-container .custom-badge .badge-label{
+        font-size: 12px;
+    }
+    .start-application-page .inputs-wrapper .input .academic-documents-label{
+        p{
+            font-size: 12px;
+        }
+        .upload-file{
+            height: 50px;
+            padding: 12px;
+            padding-inline-start: 50px;
+            .attachIcon{
+                top: 17px;
+            }
+        }
+        span{
+            font-size: 12px;
+        }
+    }
+    .badge-container{
+        height: 61px;
+        max-width: 235px;
+        .custom-badge{
+            height: 30px;
+            max-width: 200px;
+            .badge-number{
+                width: 30px;
+                height: 30px;
+                font-size: 13px;
+            }
+        }
+        &.completed{
+            margin-bottom: 14px;
+        }
+    }
+    .start-application-page .start-application .application-details .content-box-wrapper{
+        .action-btn{
+            margin-top: 20px;
+        }
+    }
+    .nu-admission-summary-accordion .courses-wrapper{
+        padding: 22px;
+        .course{    
+            margin-bottom: 18px;
+            .course-name{
+                .program-title{
+                    font-size: 14px;
+                    margin-bottom: 0;
+                }
+                .program-name{
+                    font-size: 12px;
+                }
+            }
+            .edit-btn{
+                font-size: 14px;
+            }
+        }
+    }
+    .nu-admission-summary-accordion .accordion-item .accordion-header .accordion-button{
+        font-size: 16px;
+        padding: 22px
+    }
+    .nu-admission-summary-accordion .payment-section .application-fee{
+        margin-top: 18px;
+        padding: 32px 48px;
+        .app-fee-content{
+            font-size: 14px;
+        }
+    }
+    .nu-admission-summary-accordion .payment-section .terms-and-condition{
+        margin-top: 18px;
+        p{
+            font-size: 12px;
+        }
+    }
+    .nu-admission-summary-accordion .payment-section .pay-btn{
+        margin-top: 16px;
+        font-size: 14px;
+        max-width: 230px;
+        padding: 14px;
+    }
+    .nu-admission-summary-accordion .payment-section > p, .nu-admission-summary-accordion .accordion-item .accordion-body{
+        font-size: 14px;
+    }
+    .nu-admission-summary-accordion .accordion-item .accordion-body .academic-form-grid{
+        label{
+            font-size: 12px;
+        }
+        input{
+            font-size: 12px;
+        }
+    }
+    #cvUploadModal .acf_ModalBody{
+        .acf_header{
+            .title{
+                font-size: 16px;
+            }
+            .desc{
+                font-size: 12px;
+                margin-bottom: 6px;
+            }
+        }
+        .UploadCvBox{
+            label{
+                font-size: 12px;
+                margin-bottom: 6px;
+            }
+            .upload-input.forED{
+                max-height: 52px;
+                min-height: 52px;
+            }
+            .inputdesc{
+                font-size: 12px;
+                margin-bottom: 14px;
+            }
+        }
+        .buttonBox{
+            .discard, .submit{
+                font-size: 14px;
+            }
+        }
+    }
+    //search dropdwon
+    #searchDropdown{
+        padding: 8px;
+        .main-header{
+            font-size: 14px;
+        }
+        .searchLi{
+            padding: 6px 8px;
+            a{
+                .h5{
+                    font-size: 14px;
+                }
+                .p{
+                    font-size: 12px;
+                    button{
+                        font-size: 12px;
+                    }
+                }
+                i{
+                    font-size: 12px;
+                }
+            }
+        }
+    }
+    .start-application-page .start-application .progress-bar .progress-bar2{
+        height: 10px;
     }
     // nu admission
     .academic-details .bof-bar .bof-bar-wrapper .bof-bar-rightside .bof-text-icon .icon-text h3, .academic-details .bof-bar .bof-bar-wrapper .bof-bar-rightside .bof-text-icon .icon-text .h3{
@@ -1331,6 +1496,63 @@
                 font-size: 12px;
             }
         }
+        .form-step{
+            button{
+                width: 220px;
+                height: 46px;
+            }
+        }
+    }
+    .student-life .student-club .pedal-club .col-md-6.p-custom .dark-btn{
+        margin-top: 6px;
+    }
+    .student-life .sl-tabs-wrap .tab-content{
+        padding-top: 22px;
+        .h2{
+            margin-bottom: 5px;
+        }
+        p{
+            margin-bottom: 5px;
+        }
+    }
+    .student-life .student-club .pedal-club .col-md-6.p-custom .sc-row-content.large{
+        .h3{
+            font-size: 24px;
+            margin-bottom: 6px;
+        }
+        .p{
+            font-size: 14px;
+        }
+        .h4{
+            font-size: 20px;
+        }
+        .h5{
+            font-size: 18px;
+            margin-top: 6px;
+        }
+    }
+    .student-life .campus-ex-grid .campus-ex-grid-item{
+        height: 370px;
+    }
+    .student-life .our-alumni .alumni-gallary .board .boar-wrapper .main-member{
+        max-width: 380px;
+        .main-member-img{
+            max-height: 450px;
+            max-width: 380px;
+            img{
+                min-width: 380px;
+                min-height: 450px;
+            }
+        }
+    }
+    .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item{
+        max-height: 435px;
+        img.events{
+            min-height: 435px;
+        }
+    }
+    .student-life .sa-upcoming-events{
+        margin-top: 40px;
     }
     //nu international students
     .international-students{

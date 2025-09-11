@@ -598,6 +598,9 @@
 
             .board {
                 padding: 120px 0 64px 0;
+                @include media-breakpoint-down(xl) {
+                    padding: 60px 0;
+                }
                 @include media-breakpoint-down(lg) {
                     padding: 60px 0 32px 0;
                 }
@@ -611,7 +614,7 @@
                     gap: 19px;
                     align-items: flex-start;
                     @media (max-width: 1440px) {
-                        flex-direction: column;
+                        // flex-direction: column;
                         align-items: center;
                     }
                     h5 {
@@ -625,6 +628,7 @@
                         font-weight: 500;
                     }
                     @include media-breakpoint-down(xl) {
+                        flex-direction: column;
                         flex-wrap: wrap;
                         justify-content: space-between;
                     }
@@ -652,7 +656,8 @@
                             flex-direction: column;
                         }
                         @media (max-width: 1440px) {
-                            max-width: 215px;
+                            // max-width: 215px;
+                            max-width: 170px;
                         }
                         @include media-breakpoint-down(lg) {
                             max-width: calc(100% / 2 - 16px);
@@ -666,11 +671,16 @@
                             max-height: 223px;
                             border-radius: 8px;
                             overflow: hidden;
+                            @include media-breakpoint-down(xxl){
+                                max-height: 170px;
+                            }
                             img {
                                 min-height: 223px;
                                 transition: transform 500ms ease;
                                 transform: translateZ(0);
-
+                                @include media-breakpoint-down(xxl){
+                                    min-height: 170px;
+                                }
                                 @include media-breakpoint-down(md) {
                                     min-height: 100%;
                                 }
@@ -692,6 +702,9 @@
                         width: 100%;
                         max-width: 440px;
                         min-height: 593px;
+                        @include media-breakpoint-down(xl){
+                            min-height: auto;
+                        }
                         @include media-breakpoint-down(md) {
                             order: 1;
                             min-height: 100%;
@@ -831,12 +844,17 @@
                     max-height: 777px;
                     border-radius: 16px;
                     overflow: hidden;
+                    @include media-breakpoint-down(xxl){
+                        max-height: 577px;
+                    }
                     img {
                         min-height: 777px;
                         width: 100%;
                         transition: transform 500ms ease;
                         transform: translateZ(0);
-
+                        @include media-breakpoint-down(xxl){
+                            min-height: 577px;
+                        }
                         @include media-breakpoint-down(md) {
                             min-height: 100%;
                         }
@@ -856,12 +874,17 @@
                     max-height: 320px;
                     border-radius: 16px;
                     overflow: hidden;
+                    @include media-breakpoint-down(xxl){
+                        max-height: 285px;
+                    }
                     img {
                         min-height: 320px;
                         width: 100%;
                         transition: transform 500ms ease;
                         transform: translateZ(0);
-
+                        @include media-breakpoint-down(xxl){
+                            min-height: 285px;
+                        }
                         @include media-breakpoint-down(md) {
                             min-height: 100%;
                         }
@@ -874,7 +897,7 @@
                 padding: 0px 50px;
                 padding-inline-end: 12%;
                 @include media-breakpoint-down(xxl) {
-                    padding: 15px 50px;
+                    padding: 10px 30px;
                     padding-inline-end: 10%;
                 }
                 @include media-breakpoint-down(lg) {
@@ -1055,6 +1078,7 @@
                 }
             }
             .img-cs-right {
+                margin-top: 36px;
                 &:after {
                     inset-inline-end: 0;
                     inset-inline-start: -110px;

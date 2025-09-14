@@ -1,21 +1,21 @@
-.all-news{
-    .all-events-content{
-        .tabs{
-            @include media-breakpoint-down(xl){
+.all-news {
+    .all-events-content {
+        .tabs {
+            @include media-breakpoint-down(xl) {
                 flex-direction: column;
             }
         }
     }
-    .search{
+    .search {
         width: 100%;
         max-width: 798px !important;
-        @media (max-width: 1599px){
+        @media (max-width: 1599px) {
             width: 572px !important;
         }
-        @media (max-width: 1440px){
+        @media (max-width: 1440px) {
             width: 550px !important;
         }
-        @media only screen and (min-width: 767.98px) and (max-width: 1199.98px){
+        @media only screen and (min-width: 767.98px) and (max-width: 1199.98px) {
             width: 100% !important;
             max-width: 100% !important;
             margin-bottom: 10px;
@@ -27,52 +27,52 @@
         //     width: 100% !important;
         // }
     }
-    .nav-pills{
+    .nav-pills {
         width: 100%;
         // max-width: fit-content;
-        @include media-breakpoint-down(md){
+        @include media-breakpoint-down(md) {
             justify-content: center;
         }
     }
-    .all-news-btn{
+    .all-news-btn {
         // width: 100%;
         // max-width: 154px;
-        button{
+        button {
             // width: 100%;
             // max-width: 154px;
             min-width: 154px;
         }
     }
-    .featured-btn{
+    .featured-btn {
         // width: 100%;
         // max-width: 171px;
-        button{
+        button {
             // width: 100%;
             // max-width: 171px;
             min-width: 171px;
         }
     }
-    .date-range{
+    .date-range {
         // width: 100%;
         // max-width: 288px;
         min-width: 288px;
-        .nav-link{
+        .nav-link {
             padding: 0 !important;
-            .name-icon{
+            .name-icon {
                 top: 49%;
                 padding-inline-start: 30px;
             }
-            .name-input{
+            .name-input {
                 padding-inline-start: 66px;
-                background-color: #EFF2FF80;
+                background-color: #eff2ff80;
             }
             input[name="date_range"] {
                 font-size: 16px;
                 font-weight: 500;
                 color: $gray;
-            }              
-            input{
-                &::placeholder{
+            }
+            input {
+                &::placeholder {
                     font-size: 16px;
                     font-weight: 500;
                     color: $gray;
@@ -81,54 +81,67 @@
             }
         }
     }
-    .latest-news{
-        .news-items{
+    .latest-news {
+        .news-items {
             display: flex;
             flex-wrap: wrap;
             column-gap: 20px;
             row-gap: 36px;
-            .news-item{
+            @media only screen and (max-width: 575.98px) {
+                margin-inline-start: 0;
+            }
+            .news-item {
                 max-width: 465px;
                 max-height: 500px;
                 overflow: hidden;
                 border-radius: 24px;
-                @media (max-width: 1440px){
+                @media (max-width: 1440px) {
                     max-width: 385px;
                     max-height: 450px;
                 }
-                .news{
+                @media only screen and (max-width: 640px) {
+                    max-width: 100%;
+                    width: 100%;
+                }
+
+                .news {
                     min-width: 465px;
                     min-height: 500px;
-                    @media (max-width: 1440px){
+                    @media (max-width: 1440px) {
                         min-width: 385px;
                         min-height: 450px;
                     }
+                    @media only screen and (max-width: 640px) {
+                        max-width: 100%;
+                        width: 100%;
+                    }
                 }
                 cursor: pointer;
-                .news-shared-by{
-                    .nu-label, .qfba-label{
+                .news-shared-by {
+                    .nu-label,
+                    .qfba-label {
                         font-weight: 400;
                     }
                     width: auto;
                     inset-inline-end: 0;
                 }
-                .news-detail{
+                .news-detail {
                     width: 100%;
                     border-radius: 24px;
                     border: 1px solid rgba(255, 255, 255, 0.16);
-                    background: linear-gradient(184deg, rgba(255, 255, 255, 0.00) -1.35%, rgba(9, 17, 38, 0.32) 49.01%);
+                    background: linear-gradient(184deg, rgba(255, 255, 255, 0) -1.35%, rgba(9, 17, 38, 0.32) 49.01%);
                     backdrop-filter: blur(4px);
-                    .news-heading{
-                        h5{
+                    .news-heading {
+                        h5 {
                             font-size: 18px;
                             font-weight: 500;
                         }
                     }
-                    p{
+                    p {
                         font-size: 15px;
                         font-weight: 400;
                     }
-                    .share-news{
+                    .share-news {
                         background-color: #2e2c2f;
                         width: 30px;
                         height: 30px;
@@ -139,27 +152,27 @@
                         padding: 7px;
                     }
                 }
-                .sci{
+                .sci {
                     transform: translateY(40px);
                     opacity: 0;
                     transition: 0.5s;
                     display: none;
-                    ul{
-                       .read-attend{
-                            .read-more{
+                    ul {
+                        .read-attend {
+                            .read-more {
                                 color: $white;
                                 font-size: 14px;
                                 font-weight: 500;
-                                img{
+                                img {
                                     width: 14px;
                                     height: 14px;
                                     margin-inline-start: 7px;
                                 }
                             }
-                       }
+                        }
                     }
                 }
-                &:hover .sci{
+                &:hover .sci {
                     display: block;
                     transform: translateY(5px);
                     opacity: 1;
@@ -168,34 +181,34 @@
         }
     }
 
-    //date range 
+    //date range
     .flatpickr-calendar {
         position: absolute;
         z-index: 9999;
         top: 430px !important;
         inset-inline-start: 1340px !important;
-        @media (max-width: 1866px){
+        @media (max-width: 1866px) {
             inset-inline-start: 1200px !important;
         }
-        @media (max-width: 1578px){
+        @media (max-width: 1578px) {
             inset-inline-start: 1100px !important;
         }
-        @include media-breakpoint-down(xxl){
+        @include media-breakpoint-down(xxl) {
             inset-inline-start: 900px !important;
         }
-        @include media-breakpoint-down(xl){
+        @include media-breakpoint-down(xl) {
             top: 490px !important;
             inset-inline-start: 460px !important;
         }
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             top: 380px !important;
             inset-inline-start: 440px !important;
         }
-        @include media-breakpoint-down(md){
+        @include media-breakpoint-down(md) {
             top: 380px !important;
             inset-inline-start: 320px !important;
         }
-        @media (max-width: 630px){
+        @media (max-width: 630px) {
             top: 440px !important;
             inset-inline-start: 30px !important;
         }
@@ -204,29 +217,29 @@
 
 // date range picker style
 
-    .flatpickr-confirm {
-        background-color: $secondary;
-        color: white;
-        border: none;
-        padding: 5px 10px;
-        margin: 5px;
-        cursor: pointer;
-        border-radius: 4px;
-    }
-    .flatpickr-cancel {
-        background-color: #6c757d;
-        color: white;
-        border: none;
-        padding: 5px 10px;
-        margin: 5px;
-        cursor: pointer;
-        border-radius: 4px;
-    }
-    /* Ensure single-month view */
-    .flatpickr-calendar.multiMonth {
-        display: none;
-    }
-    #course_dates {
-        font-size: 16px !important; 
-        color: $gray;
-      }
+.flatpickr-confirm {
+    background-color: $secondary;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.flatpickr-cancel {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+/* Ensure single-month view */
+.flatpickr-calendar.multiMonth {
+    display: none;
+}
+#course_dates {
+    font-size: 16px !important;
+    color: $gray;
+}

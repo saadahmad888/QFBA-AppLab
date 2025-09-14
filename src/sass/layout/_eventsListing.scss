@@ -1,104 +1,105 @@
-.all-events{
+.all-events {
     padding-top: 10px;
-    .all-events-content{
+    .all-events-content {
         margin-top: 32px;
-        .tabs{
-            @include media-breakpoint-down(lg){
+        .tabs {
+            @include media-breakpoint-down(lg) {
                 display: flex;
                 justify-content: center;
                 align-self: center;
                 flex-direction: column;
             }
-            .nav-pills{
+            .nav-pills {
                 width: 100%;
                 max-width: fit-content;
                 display: flex;
                 align-items: center;
                 gap: 8px;
 
-                @include media-breakpoint-down(sm){
+                @include media-breakpoint-down(sm) {
                     max-width: 100%;
                 }
-                .all-news-btn{
+                .all-news-btn {
                     // width: 100%;
                     // max-width: 164px;
                     min-width: 164px;
 
-                    @include media-breakpoint-down(sm){
+                    @include media-breakpoint-down(sm) {
                         max-width: 100%;
                     }
-                    button{
+                    button {
                         // width: 100%;
                         // max-width: 164px;
                         min-width: 164px;
-                        @include media-breakpoint-down(sm){
+                        @include media-breakpoint-down(sm) {
                             max-width: 100%;
                         }
                     }
                 }
-                .upcoming-btn{
+                .upcoming-btn {
                     // width: 100%;
                     // max-width: 171px;
                     min-width: 171px;
 
-                    @include media-breakpoint-down(sm){
+                    @include media-breakpoint-down(sm) {
                         max-width: 100%;
                     }
-                    button{
+                    button {
                         // width: 100%;
                         // max-width: 171px;
                         min-width: 171px;
 
-                        @include media-breakpoint-down(sm){
+                        @include media-breakpoint-down(sm) {
                             max-width: 100%;
                         }
                     }
                 }
-                .past-btn{
+                .past-btn {
                     // width: 100%;
                     // max-width: 126px;
                     min-width: 126px;
 
-                    @include media-breakpoint-down(sm){
+                    @include media-breakpoint-down(sm) {
                         max-width: 100%;
                     }
-                    button{
+                    button {
                         // width: 100%;
                         // max-width: 126px;
                         min-width: 126px;
 
-                        @include media-breakpoint-down(sm){
+                        @include media-breakpoint-down(sm) {
                             max-width: 100%;
                         }
                     }
                 }
-                .nav-item{
-                    @include media-breakpoint-down(sm){
+                .nav-item {
+                    @include media-breakpoint-down(sm) {
                         max-width: 100%;
                     }
-                    .nav-link{
+                    .nav-link {
                         border-radius: 42px;
                         padding: 18px 24px;
-                        background-color: #EFF2FF80;
+                        background-color: #eff2ff80;
                         color: #666666;
                         font-size: 16px;
                         font-weight: 500;
                         height: 64px;
 
-                        @include media-breakpoint-down(sm){
+                        @include media-breakpoint-down(sm) {
                             max-width: 100%;
                             text-align: start;
                         }
-                        svg, img{
+                        svg,
+                        img {
                             margin-inline-end: 12px;
                             width: 25px;
                             height: 24px;
                         }
-                        &.active{
+                        &.active {
                             color: $white !important;
                             background-color: $primary !important;
-                            svg{
-                                path{
+                            svg {
+                                path {
                                     stroke: $white;
                                 }
                             }
@@ -106,117 +107,131 @@
                     }
                 }
             }
-            .search{
+            .search {
                 width: 100%;
                 max-width: 954.5px;
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
                     margin-bottom: 10px;
                 }
-                @include media-breakpoint-down(sm){
+                @include media-breakpoint-down(sm) {
                     max-width: 100% !important;
                 }
                 // max-width: 954.5px;
-            //    @media screen and (max-width: 1440px){
-            //         width: 700px;
-            //    }
-            //    @include media-breakpoint-down(xl){
-            //         width: 500px;
-            //    }
-            //    @include media-breakpoint-down(lg){
-            //         width: 100%;
-            //         margin-bottom: 15px;
-            //    }
-                .name-icon{
+                //    @media screen and (max-width: 1440px){
+                //         width: 700px;
+                //    }
+                //    @include media-breakpoint-down(xl){
+                //         width: 500px;
+                //    }
+                //    @include media-breakpoint-down(lg){
+                //         width: 100%;
+                //         margin-bottom: 15px;
+                //    }
+                .name-icon {
                     top: 47%;
-                    img, svg{
+                    img,
+                    svg {
                         width: 25px;
                         height: 24px;
                     }
                 }
-                .name-input{
-                    border: 1px solid #011B701A;
+                .name-input {
+                    border: 1px solid #011b701a;
                     background: rgba(239, 242, 255, 0.5);
-                    &::placeholder{
+                    &::placeholder {
                         color: $gray;
                         opacity: 50%;
                     }
-                    &:focus-visible{
+                    &:focus-visible {
                         outline: none;
                     }
                 }
             }
         }
-        .tab-content{
+        .tab-content {
             padding: 67px 0 194px 0;
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 padding: 32px 0 64px 0;
             }
-            .upcoming-events{
+            .upcoming-events {
                 background: none;
                 padding: 0;
-                .events-list{
+                .events-list {
                     flex-wrap: wrap;
                     margin-top: 0;
                     column-gap: 20px;
                     row-gap: 52px;
-                    @include media-breakpoint-down(lg){
+                    @include media-breakpoint-down(lg) {
                         row-gap: 22px;
                     }
-                    .event-item{
+                    .event-item {
                         max-width: 466px;
                         box-shadow: 0px 12px 44px 2px rgba(180, 174, 174, 0.18);
                         transition: transform 0.3s ease-in-out;
                         overflow: unset;
-                        @media (max-width: 1440px){
+                        @media (max-width: 1440px) {
                             max-width: 385px;
                         }
-                        @include media-breakpoint-down(sm){
+                        @include media-breakpoint-down(sm) {
                             max-width: 100%;
                         }
-                        .nu-label, .qfba-label{
+                        @media only screen and (max-width: 640px) {
+                            max-width: 100%;
+                            width: 100%;
+                        }
+                        .nu-label,
+                        .qfba-label {
                             font-weight: 300;
                         }
-                        .event-detail{
+                        .event-detail {
                             overflow: hidden;
                             border-radius: 24px;
-                            .card-img{
+                            .card-img {
                                 max-height: 292px;
                                 max-width: 466px;
                                 overflow: hidden;
-                                @media (max-width: 1440px){
+                                @media (max-width: 1440px) {
                                     max-height: 240px;
                                 }
-                                @include media-breakpoint-down(sm){
+                                @include media-breakpoint-down(sm) {
                                     max-width: 100%;
                                 }
-                                img{
+                                @media only screen and (max-width: 640px) {
+                                    max-width: 100%;
+                                    width: 100%;
+                                }
+                                img {
                                     min-height: 292px;
                                     min-width: 466px;
                                     width: 100%;
                                     object-fit: cover;
                                     transition: transform 500ms ease;
                                     transform: translateZ(0);
-                                    @include media-breakpoint-down(sm){
+                                    @include media-breakpoint-down(sm) {
                                         min-width: 100%;
+                                    }
+                                    @media only screen and (max-width: 640px) {
+                                        max-width: 100%;
+                                        width: 100%;
                                     }
                                 }
                             }
-                            .event-content{
-                                .date-and-time{
+                            .event-content {
+                                .date-and-time {
                                     margin: 12px 0;
                                 }
-                                .buttons-wrapper{
+                                .buttons-wrapper {
                                     margin-top: 20px;
                                 }
                             }
                         }
-                        .share-news{
+                        .share-news {
                             opacity: 60%;
                         }
-                        &:hover{
-                            .event-detail{
-                                .card-img{
-                                    img{
+                        &:hover {
+                            .event-detail {
+                                .card-img {
+                                    img {
                                         transform: scale3d(1.2, 1.2, 1.2);
                                     }
                                 }
@@ -230,7 +245,7 @@
 }
 
 //upcoming label
-.upcoming-label{
+.upcoming-label {
     position: absolute;
     top: 16px;
     inset-inline-start: -9.25px;
@@ -253,7 +268,20 @@
         inset-inline-start: 0;
         width: 0;
         height: 0;
-        border-left: 10px solid transparent; 
+        border-left: 10px solid transparent;
         border-top: 10px solid #8b3333;
-      }
+    }
+}
+
+.all-news.all-events .all-events-content .tabs .nav-pills .all-news-btn {
+    min-width: 150px;
+}
+
+.all-news.all-events .all-events-content .tabs .nav-pills .nav-item .nav-link {
+    font-size: 14px;
+    padding: 16px 20px;
+    min-width: 150px;
+}
+.all-news.all-events #course_dates::placeholder {
+    font-size: 14px;
 }

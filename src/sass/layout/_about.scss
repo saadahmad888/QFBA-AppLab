@@ -1,45 +1,45 @@
-.about-us{
+.about-us {
     //about section
     padding-top: 50px;
     background-image: url("../../assets/images/counting-bg.png");
     background-repeat: no-repeat;
     background-size: inherit;
-    @include media-breakpoint-down(lg){
+    @include media-breakpoint-down(lg) {
         padding-top: 5px;
     }
-    .about-details{
+    .about-details {
         display: flex;
         // align-items: center;
         gap: 20px;
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             flex-direction: column;
         }
-        .about-content{
+        .about-content {
             width: calc(62% - 12px);
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 width: 100%;
             }
-            .p{
+            .p {
                 opacity: 97%;
                 color: $gray;
                 font-weight: 400;
             }
         }
-        .about-video{
+        .about-video {
             width: calc(44% - 12px);
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 width: 100%;
             }
             overflow: hidden;
-            video{
+            video {
                 width: 100%;
                 border-radius: 12px;
             }
         }
     }
 
-    //our mission 
-    .our-mission{
+    //our mission
+    .our-mission {
         background-color: $secondary;
         border-radius: 30px;
         position: relative;
@@ -53,7 +53,7 @@
         justify-content: center;
         align-items: center;
         overflow: hidden;
-        .mv-wrapper{
+        .mv-wrapper {
             background-image: url("../../assets/images/counting-bg.png");
             background-repeat: no-repeat;
             background-size: contain;
@@ -68,7 +68,7 @@
                 margin: 0 20px;
             }
         }
-        .mission-vision{
+        .mission-vision {
             // background-image: url("../../assets/images/counting-bg.png");
             // background-repeat: no-repeat;
             // background-size: inherit;
@@ -85,64 +85,64 @@
             flex-direction: column;
             justify-content: space-between;
             align-items: center;
-            .mission-heading{
+            .mission-heading {
                 width: 36%;
                 @include media-breakpoint-down(xl) {
                     width: 170px;
-                }        
+                }
                 @include media-breakpoint-down(lg) {
                     width: 150px;
-                }      
+                }
                 @include media-breakpoint-down(md) {
                     width: 128px;
                 }
                 @include media-breakpoint-down(sm) {
                     width: 110px;
                 }
-                &.vision{
+                &.vision {
                     width: 181px;
                     margin-inline-start: auto;
-                    img{
+                    img {
                         width: 105px;
                     }
                     @include media-breakpoint-down(xl) {
                         width: 145px;
-                        img{
+                        img {
                             width: 83px;
                         }
                     }
                     @include media-breakpoint-down(lg) {
                         width: 127px;
-                        img{
+                        img {
                             width: 70px;
                         }
                     }
-                
+
                     @include media-breakpoint-down(md) {
                         width: 109px;
-                        img{
+                        img {
                             height: 7px;
                             width: 60px;
                         }
                     }
-                
+
                     @include media-breakpoint-down(sm) {
                         width: 91px;
-                        img{
+                        img {
                             width: 50px;
                         }
                     }
                 }
-                img{
+                img {
                     float: right;
                     width: 145px;
                     height: 9.84px;
                     @include media-breakpoint-down(xl) {
                         width: 112px;
-                    }        
+                    }
                     @include media-breakpoint-down(lg) {
                         width: 100px;
-                    }      
+                    }
                     @include media-breakpoint-down(md) {
                         height: 7px;
                         width: 85px;
@@ -151,57 +151,58 @@
                         width: 74px;
                     }
                 }
-                .h2{
+                .h2 {
                     font-size: 38px;
                     font-weight: 500 !important;
-                    span{
+                    span {
                         color: $orange;
                     }
                     @include media-breakpoint-down(xl) {
                         font-size: 31px;
                     }
-                
+
                     @include media-breakpoint-down(lg) {
                         font-size: 27px;
                     }
-                
+
                     @include media-breakpoint-down(md) {
                         font-size: 23px;
                     }
-                
+
                     @include media-breakpoint-down(sm) {
                         font-size: 19px;
                     }
                 }
             }
-            .p{
+            .p {
                 margin-top: 27.16px;
                 font-size: 18px;
                 color: $white;
                 font-weight: 300;
                 line-height: 25px;
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
                     font-size: 16px;
                 }
-                @include media-breakpoint-down(md){
+                @include media-breakpoint-down(md) {
                     margin-top: 20.16px;
                     font-size: 14px;
                 }
             }
-            .vision-content{
-                .p{
+            .vision-content {
+                .p {
                     text-align: end;
                 }
             }
         }
-        .eye-icon, .aim-icon{
+        .eye-icon,
+        .aim-icon {
             height: 512px;
             width: 277px;
             @include media-breakpoint-down(lg) {
                 height: 290px;
                 width: 177px;
             }
-            border: 1px solid #FFFFFF4D;
+            border: 1px solid #ffffff4d;
             border-radius: 500px;
             display: flex;
             justify-content: center;
@@ -210,12 +211,12 @@
             inset-inline-start: 0;
             bottom: -90px;
             rotate: -90deg;
-            &.aiming{
+            &.aiming {
                 top: -90px;
                 inset-inline-end: 0;
                 inset-inline-start: unset;
             }
-            img{
+            img {
                 rotate: 90deg;
                 @include media-breakpoint-down(lg) {
                     height: 100px;
@@ -223,9 +224,11 @@
                 }
             }
         }
-        .mission-top{
+        .mission-top {
             opacity: 30%;
-            transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+            transition:
+                transform 0.5s ease-in-out,
+                opacity 0.5s ease-in-out;
             position: absolute;
             top: 0;
             inset-inline-start: 64px;
@@ -238,9 +241,11 @@
                 inset-inline-start: 24px;
             }
         }
-        .mission-bottom{
+        .mission-bottom {
             opacity: 30%;
-            transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+            transition:
+                transform 0.5s ease-in-out,
+                opacity 0.5s ease-in-out;
             position: absolute;
             bottom: 0;
             inset-inline-end: 64px;
@@ -253,8 +258,9 @@
                 inset-inline-end: 24px;
             }
         }
-        &:hover{
-            .mission-top, .mission-bottom{
+        &:hover {
+            .mission-top,
+            .mission-bottom {
                 opacity: 90%;
             }
         }
@@ -266,53 +272,52 @@
         z-index: 1;
         overflow: hidden;
         padding: 64px 0;
-        .left-bg{
+        .left-bg {
             position: absolute;
             top: 0;
             inset-inline-start: 0;
             z-index: -6;
         }
-        .right-bg{
+        .right-bg {
             position: absolute;
             bottom: -150px;
             inset-inline-end: 0;
-            z-index:-6;
+            z-index: -6;
         }
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             padding: 32px 0;
         }
-        .ceo-content-wrapper{
+        .ceo-content-wrapper {
             display: flex;
             justify-content: space-between;
             // align-items: center;
             width: 100%;
-            .ceo-img-wrapper{
+            .ceo-img-wrapper {
                 width: 30%;
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
                     width: 45%;
                 }
-               
             }
-            .ceo-text-wrapper{
+            .ceo-text-wrapper {
                 width: 59%;
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
                     width: 100%;
                 }
             }
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 flex-direction: column;
                 justify-content: center;
                 align-items: center;
                 row-gap: 32px;
             }
-            @include media-breakpoint-down(sm){
+            @include media-breakpoint-down(sm) {
                 row-gap: 20px;
             }
         }
         .ceo-image {
             width: 100%;
             height: 531px;
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 height: auto;
             }
             // @include media-breakpoint-down(xxl){
@@ -332,24 +337,24 @@
                 border-radius: 19.29px;
                 z-index: 5;
             }
-            &::after{
+            &::after {
                 content: "";
                 background-color: $primary;
                 position: absolute;
                 width: 100%;
                 // max-width: 435px;
                 height: 300px;
-                @include media-breakpoint-down(xxl){
+                @include media-breakpoint-down(xxl) {
                     height: 250px;
                 }
-                @include media-breakpoint-down(xl){
+                @include media-breakpoint-down(xl) {
                     height: 200px;
                     top: 22%;
                 }
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
                     max-width: 100%;
-                    height:100%;
-                    top:0;
+                    height: 100%;
+                    top: 0;
                 }
                 // @include media-breakpoint-down(md){
                 //     max-width: 100%;
@@ -366,34 +371,34 @@
                 border-radius: 19.29px;
             }
         }
-    
+
         .ceo-text {
             position: relative;
             padding: 32px;
             width: 100%;
             // max-width: 835px;
 
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 padding: 20px;
             }
-            .msg-frame1{
+            .msg-frame1 {
                 width: 100%;
                 display: block;
                 position: absolute;
                 top: 0;
                 inset-inline-start: 0;
-                svg{
+                svg {
                     width: 100%;
                     display: block;
                 }
             }
-            .msg-frame2{
+            .msg-frame2 {
                 width: 100%;
                 display: block;
                 position: absolute;
                 bottom: -25px;
                 inset-inline-start: 0;
-                svg{
+                svg {
                     width: 100%;
                     display: block;
                 }
@@ -408,103 +413,102 @@
             //     margin-top: 16px;
             //     max-width: 835px;
             // }
-            .p{
+            .p {
                 font-size: 20px;
                 line-height: 32px;
                 color: $gray;
-                @include media-breakpoint-down(xxl){
+                @include media-breakpoint-down(xxl) {
                     font-size: 18px;
                 }
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
                     font-size: 17px;
                 }
             }
         }
-    
-            .h4 {
-                font-size: 32px;
-                color: $orange;
-                font-weight: 500;
-                margin-top: 32px;
-                text-align: center;
-                @include media-breakpoint-down(xxl){
-                    font-size: 26px;
-                }
-                @include media-breakpoint-down(xxl){
-                    font-size: 22px;
-                }
-                @include media-breakpoint-down(lg){
-                    font-size: 18px;
-                }
+
+        .h4 {
+            font-size: 32px;
+            color: $orange;
+            font-weight: 500;
+            margin-top: 32px;
+            text-align: center;
+            @include media-breakpoint-down(xxl) {
+                font-size: 26px;
+            }
+            @include media-breakpoint-down(xxl) {
+                font-size: 22px;
+            }
+            @include media-breakpoint-down(lg) {
+                font-size: 18px;
             }
         }
-    
+    }
 
     //qfba numbers section
-    .qfba-numbers{
+    .qfba-numbers {
         background-color: $secondary;
         padding: 64px 0;
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             padding: 50px 0 32px 0;
         }
-        .qfba-numbers-details{
+        .qfba-numbers-details {
             display: flex;
             gap: 16px;
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 flex-direction: column;
             }
-            .qfba-numbers-content{
+            .qfba-numbers-content {
                 display: flex;
                 justify-content: center;
                 flex-direction: column;
                 width: calc(50% - 12px);
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
                     width: 100%;
                 }
-                .qfba-numbers-heading{
-                    .h2{
+                .qfba-numbers-heading {
+                    .h2 {
                         font-size: 40px;
                         font-weight: 500 !important;
                         margin-bottom: 32px;
-                        @include media-breakpoint-down(xxl){
+                        @include media-breakpoint-down(xxl) {
                             font-size: 34px;
                         }
-                        @include media-breakpoint-down(xl){
+                        @include media-breakpoint-down(xl) {
                             font-size: 28px;
                         }
-                        @include media-breakpoint-down(lg){
+                        @include media-breakpoint-down(lg) {
                             font-size: 28px;
                             margin-bottom: 16px;
                         }
-                        @include media-breakpoint-down(md){
+                        @include media-breakpoint-down(md) {
                             font-size: 20px;
                         }
-                        @include media-breakpoint-down(sm){
+                        @include media-breakpoint-down(sm) {
                             font-size: 18px;
                         }
-                        span{
+                        span {
                             color: $orange;
                         }
                     }
                 }
-                .p{
+                .p {
                     color: $white;
                     font-weight: 300;
                     line-height: 28px;
                 }
             }
-    
-            .qfba-numbers-wrapper{
+
+            .qfba-numbers-wrapper {
                 width: calc(50% - 12px);
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
                     width: 100%;
                 }
-                .numbers-items{
+                .numbers-items {
                     display: flex;
                     gap: 24px;
                     flex-wrap: wrap;
                     justify-content: center;
-                    .number-item{   
+                    .number-item {
                         display: flex;
                         justify-content: center;
                         align-items: center;
@@ -512,49 +516,49 @@
                         width: calc(50% - 12px);
                         border-left: 4px solid transparent;
                         padding: 40px;
-                        @include media-breakpoint-down(xl){
+                        @include media-breakpoint-down(xl) {
                             padding: 20px;
                         }
-                        @include media-breakpoint-down(md){
+                        @include media-breakpoint-down(md) {
                             padding: 10px;
                         }
                         height: 164px;
                         border-radius: 8px;
                         background-color: #304b95;
                         color: $white;
-                        .h3{
+                        .h3 {
                             font-size: 56px;
                             font-weight: 500;
                             margin-bottom: 16px;
-                            @include media-breakpoint-down(xxl){
+                            @include media-breakpoint-down(xxl) {
                                 font-size: 42px;
                             }
-                            @include media-breakpoint-down(xl){
+                            @include media-breakpoint-down(xl) {
                                 font-size: 38px;
                             }
-                            @include media-breakpoint-down(lg){
+                            @include media-breakpoint-down(lg) {
                                 font-size: 30px;
                                 margin-bottom: 16px;
                             }
-                            @include media-breakpoint-down(md){
+                            @include media-breakpoint-down(md) {
                                 font-size: 26px;
                             }
-                            @include media-breakpoint-down(sm){
+                            @include media-breakpoint-down(sm) {
                                 font-size: 22px;
                             }
                         }
-                        span{
+                        span {
                             font-size: 18px;
                             font-weight: 400;
                             text-align: center;
-                            @include media-breakpoint-down(xxl){
+                            @include media-breakpoint-down(xxl) {
                                 font-size: 16px;
                             }
-                            @include media-breakpoint-down(sm){
+                            @include media-breakpoint-down(sm) {
                                 font-size: 14px;
                             }
                         }
-                        &:hover{
+                        &:hover {
                             border-left: 4px solid $orange;
                         }
                     }
@@ -569,57 +573,57 @@
         background-repeat: no-repeat;
         background-size: inherit;
         padding: 64px 0;
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             padding: 32px 0;
         }
-        .board-heading{
+        .board-heading {
             margin-bottom: 64px;
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 margin-bottom: 32px;
             }
         }
-        .boar-wrapper{
+        .boar-wrapper {
             display: flex;
             justify-content: center;
             align-items: center;
             gap: 19px;
-            @include media-breakpoint-down(xl){
+            @include media-breakpoint-down(xl) {
                 flex-direction: column;
             }
-            h5{
+            h5 {
                 color: $dark;
                 font-size: 16px;
                 font-weight: 700;
             }
-            p{
+            p {
                 color: $gray;
                 font-size: 14px;
                 font-weight: 500;
             }
-            @include media-breakpoint-down(xl){
+            @include media-breakpoint-down(xl) {
                 flex-wrap: wrap;
                 justify-content: space-between;
             }
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 justify-content: center;
             }
-            .member-wrapper{
+            .member-wrapper {
                 // display: flex;
                 // flex-wrap: wrap;
                 row-gap: 32px;
                 column-gap: 20px;
                 display: grid;
                 grid-template-columns: 1fr 1fr;
-                @include media-breakpoint-down(xxl){
+                @include media-breakpoint-down(xxl) {
                     gap: 20px;
                 }
-                @include media-breakpoint-down(xl){
+                @include media-breakpoint-down(xl) {
                     justify-content: center;
                     // display: flex;
                     // flex-wrap: wrap;
                 }
-                
-                @include media-breakpoint-down(xl){
+
+                @include media-breakpoint-down(xl) {
                     order: 1;
                     display: flex;
                     flex-wrap: nowrap;
@@ -630,22 +634,22 @@
                     display: grid;
                 }
             }
-            .member{
+            .member {
                 // max-width: 223px;
                 // min-height: 280px;
                 @include media-breakpoint-down(lg) {
                     min-width: 40%;
                 }
-                @include media-breakpoint-down(xxl){
+                @include media-breakpoint-down(xxl) {
                     display: flex;
                     justify-content: center;
                     align-items: center;
                     flex-direction: column;
                 }
-                @media (max-width:1440px){
+                @media (max-width: 1440px) {
                     max-width: 215px;
                 }
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
                     // max-width: calc(100% / 2 - 16px);
                     // flex: 1 1 calc(50% - 16px);
                 }
@@ -654,22 +658,22 @@
                     // flex: 1 1 calc(50% - 16px);
                     // min-width: 100%;
                 }
-                @include media-breakpoint-down(xl){
+                @include media-breakpoint-down(xl) {
                     width: calc(25% - 30px);
                     max-width: unset;
                     min-width: unset;
                 }
-                @media only screen and (max-width: 767.98px){
+                @media only screen and (max-width: 767.98px) {
                     width: auto;
                     max-width: 215px;
                     min-width: 40%;
                 }
-                .member-img{
+                .member-img {
                     max-height: 223px;
                     max-width: 223px;
                     border-radius: 8px;
                     overflow: hidden;
-                    img{
+                    img {
                         min-height: 223px;
                         min-width: 223px;
                         transition: transform 500ms ease;
@@ -678,67 +682,73 @@
                         @include media-breakpoint-down(xxl) {
                             min-width: auto;
                         }
-                        @include media-breakpoint-down(lg){
+                        @include media-breakpoint-down(lg) {
                             min-height: 100%;
                             min-width: 100%;
                         }
                     }
                 }
-                &:hover{
-                    img{
+                &:hover {
+                    img {
                         transform: scale3d(1.1, 1.1, 1.1);
                     }
-                    h5{
+                    h5 {
                         color: $secondary;
                     }
-                    p{
+                    p {
                         opacity: 90%;
                     }
                 }
-                .member-content{
+                .member-content {
                     margin-top: 20px;
-                    @include media-breakpoint-down(lg){
+                    @include media-breakpoint-down(lg) {
                         min-height: 70px;
                     }
                 }
             }
-            .main-member{
+            .main-member {
                 width: 100%;
                 max-width: 440px;
                 min-height: 593px;
-                .main-member-img{
+                .main-member-img {
                     max-height: 536px;
                     max-width: 440px;
                     border-radius: 8px;
                     overflow: hidden;
-                    img{
+                    img {
                         min-height: 536px;
                         min-width: 440px;
                         transition: transform 500ms ease;
                         transform: translateZ(0);
+                        @media only screen and (max-width: 640px) {
+                            max-height: 450px;
+                        }
                     }
-                    @include media-breakpoint-down(sm){
+                    @include media-breakpoint-down(sm) {
                         max-height: 100%;
-                        img{
+                        img {
                             // min-height: 400px;
                             // min-width: 440px;
                             min-height: 100%;
                             min-width: 100%;
                         }
                     }
+                    @media only screen and (max-width: 640px) {
+                        max-height: 450px;
+                    }
                 }
-                &:hover{
-                    img{
+                &:hover {
+                    img {
                         transform: scale3d(1.1, 1.1, 1.1);
                     }
-                    h5{
+                    h5 {
                         color: $secondary;
                     }
-                    p{
+                    p {
                         opacity: 90%;
                     }
                 }
-                .main-member-content{
+                .main-member-content {
                     margin-top: 20px;
                     text-align: center;
                 }
@@ -747,83 +757,83 @@
                 }
             }
         }
-      }
+    }
 
     //committee section
-    .committee{
+    .committee {
         position: relative;
         background-color: $secondary;
         z-index: 1;
         overflow: hidden;
-        .left-bg{
+        .left-bg {
             position: absolute;
             top: 0;
             inset-inline-start: 0;
             z-index: 2;
         }
-        .right-bg{
+        .right-bg {
             position: absolute;
             bottom: -150px;
             inset-inline-end: 0;
             z-index: 2;
         }
         padding: 64px 0 86px;
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             padding: 32px 0 43px;
         }
-        .committe-wrapper{
+        .committe-wrapper {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
             column-gap: 20px;
             row-gap: 32px;
-            @include media-breakpoint-down(sm){
+            @include media-breakpoint-down(sm) {
                 column-gap: 20px;
                 row-gap: 20px;
             }
-            .committe-member{
+            .committe-member {
                 min-height: 270px;
                 z-index: 10;
-                @include media-breakpoint-down(sm){
+                @include media-breakpoint-down(sm) {
                     min-height: min-content;
                 }
-                .member-img{
+                .member-img {
                     overflow: hidden;
                     max-height: 250px;
                     max-width: 344px;
                     border-radius: 8px;
 
-                    @include media-breakpoint-down(lg){
+                    @include media-breakpoint-down(lg) {
                         max-height: 100%;
                         max-width: 100%;
                     }
-                    img{
+                    img {
                         min-height: 250px;
                         min-width: 344px;
                         transition: transform 500ms ease;
                         transform: translateZ(0);
 
-                        @include media-breakpoint-down(xxl){
+                        @include media-breakpoint-down(xxl) {
                             min-width: 100%;
                             object-fit: cover;
                         }
-                        @include media-breakpoint-down(sm){
+                        @include media-breakpoint-down(sm) {
                             min-height: min-content;
                         }
                     }
-                    &:hover{
-                        img{
+                    &:hover {
+                        img {
                             transform: scale3d(1.1, 1.1, 1.1);
                         }
                     }
                 }
-                max-width: calc(100% / 4 - 16px); 
+                max-width: calc(100% / 4 - 16px);
                 flex: 1 1 calc(25% - 16px);
-                @include media-breakpoint-down(xl){
+                @include media-breakpoint-down(xl) {
                     max-width: calc(100% / 3 - 16px);
                     flex: 1 1 calc(33.33% - 16px);
                 }
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
                     display: flex;
                     flex-direction: column;
                     // justify-content: center;
@@ -835,14 +845,14 @@
                 //     max-width: calc(100%);
                 //     flex: 1 1 100%;
                 // }
-                h5{
+                h5 {
                     font-size: 18px;
                     font-weight: 500;
                     color: $white;
                     opacity: 90%;
                     margin-top: 10px;
                 }
-                p{
+                p {
                     font-size: 16px;
                     font-weight: 500;
                     color: $grayLight;
@@ -850,7 +860,7 @@
                 }
             }
             .member-content {
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
                     min-height: 70px;
                 }
             }
@@ -858,50 +868,50 @@
     }
 
     //qfba portfolio
-    .explore-qfba{
+    .explore-qfba {
         background-image: url("../../assets/images/counting-bg.png");
         background-repeat: no-repeat;
         background-size: contain;
         background-position: bottom right;
         padding: 64px 0 230px 0;
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             padding: 32px 0 64px 0;
         }
-        .explore-qfba-content{
-            .explore-qfba-heading{
-                .h2{
+        .explore-qfba-content {
+            .explore-qfba-heading {
+                .h2 {
                     margin-bottom: 16px;
                 }
             }
-            .p{
+            .p {
                 font-weight: 300;
                 line-height: 28px;
                 color: $gray;
                 margin-bottom: 32px;
-                @include media-breakpoint-down(lg){
-                    margin-bottom: 16px; 
+                @include media-breakpoint-down(lg) {
+                    margin-bottom: 16px;
                 }
             }
-            .secondary-btn{
+            .secondary-btn {
                 width: 260px;
                 height: 47px;
                 font-size: 18px;
                 font-weight: 500;
-                img{
+                img {
                     margin-inline-start: 16px;
                 }
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
                     font-size: 16px;
                     height: 42px;
                     width: 180px;
-                    img{
+                    img {
                         margin-inline-start: 12px;
                     }
                 }
             }
         }
         .explore-qfba-img {
-            @include media-breakpoint-down(md){
+            @include media-breakpoint-down(md) {
                 margin-top: 16px;
             }
         }
@@ -914,9 +924,9 @@
     width: 200px;
     height: 200px;
     margin: 50px auto;
-  }
-  
-  .rotating-ring {
+}
+
+.rotating-ring {
     position: absolute;
     top: 0;
     left: 0;
@@ -927,9 +937,9 @@
     border-radius: 50%;
     animation: spin 2s linear infinite;
     z-index: 1;
-  }
-  
-  .apply-now-button {
+}
+
+.apply-now-button {
     position: absolute;
     top: 50%;
     left: 50%;
@@ -942,23 +952,24 @@
     align-items: center;
     justify-content: center;
     z-index: 2;
-    box-shadow: 0 0 0 12px black, 0 0 0 24px white;
-  }
-  
-  .apply-now-button span {
+    box-shadow:
+        0 0 0 12px black,
+        0 0 0 24px white;
+}
+
+.apply-now-button span {
     color: white;
     text-align: center;
     font-weight: bold;
     font-size: 18px;
     line-height: 1.2;
-  }
-  
-  @keyframes spin {
+}
+
+@keyframes spin {
     0% {
-      transform: rotate(0deg);
+        transform: rotate(0deg);
     }
     100% {
-      transform: rotate(360deg);
+        transform: rotate(360deg);
     }
-  }
-  
+}

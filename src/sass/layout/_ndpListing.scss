@@ -157,6 +157,13 @@
                 z-index: 0;
                 opacity: 35%;
               }
+              &:nth-child(7) {
+                transform: translate(50%, 0) rotate(-37deg);
+                top: 5px;
+                inset-inline-start: 30%;
+                z-index: 0;
+                opacity: 35%;
+              }
             }
             .orange-cirlce{
               position: absolute;

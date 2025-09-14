@@ -860,9 +860,9 @@ ul {
     }
 }
 .select2-container--default .select2-results__option--highlighted.select2-results__option--selectable {
-    background-color: transparent;
+    background-color: #80808012;
     color: $dark;
-    font-size: 17px;
+    // font-size: 17px;
     transition: transform 0.3s ease;
     &:first-child {
         border-radius: 12px 12px 0 0;
@@ -873,7 +873,7 @@ ul {
 }
 .select2-container--default .select2-results__option--selected {
     background-color: transparent;
-    color: $gray;
+    // color: $gray;
     &:first-child {
         border-radius: 12px 12px 0 0;
     }

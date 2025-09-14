@@ -1732,7 +1732,7 @@
             object-fit: cover;
             @include media-breakpoint-down(md) {
                 width: 90%;
-                height: 60px;
+                height: auto;
             }
         }
     }
@@ -1848,6 +1848,9 @@
             rgba(153, 174, 207, 0.0525567) 73.46%,
             rgba(95, 124, 153, 0) 100%
         );
+        @media only screen and (max-width: 767.98px) {
+            padding-inline-start: 0px;
+        }
         .together-para {
             min-height: 183px;
         }
@@ -1943,6 +1946,12 @@
                 border-radius: 24px;
                 width: 100%;
                 max-height: 94px;
+                @media only screen and (max-width: 767.98px) {
+                    width: 49%;
+                }
+                @media only screen and (max-width: 575.98px) {
+                    width: 100%;
+                }
             }
 
             @media (max-width: 840px) {
@@ -1956,6 +1965,10 @@
                 li {
                     margin-bottom: 32px;
                 }
+            }
+            @media only screen and (max-width: 767.98px) {
+                flex-direction: row;
+                flex-wrap: wrap;
             }
         }
     }
@@ -2136,6 +2149,9 @@
                 @include media-breakpoint-down(sm) {
                     max-width: 340px;
                     max-height: 280px;
+                }
+                @media only screen and (max-width: 767.98px) {
+                    max-width: calc(100% - 10px);
                 }
             }
             .sm-news {
@@ -2338,6 +2354,13 @@
         padding: 30px 0;
     }
 
+    .slick-prev {
+        left: 0;
+    }
+    .slick-next {
+        right: 0;
+    }
+
     .upcoming-events-content {
         display: flex;
         justify-content: space-between;
@@ -2485,9 +2508,9 @@
             align-items: center;
         }
 
-        .large-img {
-            display: none;
-        }
+        // .large-img {
+        //     display: none;
+        // }
 
         .sponser-logo {
             &.animate-down {
@@ -2627,6 +2650,11 @@
 }
 
 .about-img {
+    @media only screen and (max-width: 767.98px) {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
     .small-img-wrapper {
         max-width: 443px;
         max-height: 312px;
@@ -2636,6 +2664,10 @@
         }
         @include media-breakpoint-down(xl) {
             max-width: 443px;
+        }
+        @media only screen and (max-width: 767.98px) {
+            max-width: 50%;
+            max-height: 300px;
         }
     }
     .small-img {
@@ -2647,6 +2679,11 @@
         @include media-breakpoint-down(xl) {
             min-width: 443px;
         }
+        @media only screen and (max-width: 767.98px) {
+            min-width: 100%;
+            min-height: 300px;
+            object-fit: cover;
+        }
     }
     .large-img-wrapper {
         overflow: hidden;
@@ -2655,12 +2692,21 @@
         @media (max-width: 1440px) {
             max-width: 320px;
         }
+        @media only screen and (max-width: 767.98px) {
+            max-width: 50%;
+            max-height: 300px;
+        }
     }
     .large-img {
         min-width: 443px;
         min-height: 504px;
         @media (max-width: 1440px) {
             min-width: 320px;
+        }
+        @media only screen and (max-width: 767.98px) {
+            min-width: 100%;
+            min-height: 300px;
+            object-fit: cover;
         }
     }
     @include media-breakpoint-down(xl) {

@@ -607,6 +607,9 @@ $(document).ready(function () {
       742: {
         slidesPerView: 1.5,
       },
+      641: {
+        slidesPerView: 2,
+      },
       557: {
         slidesPerView: 1.4,
       },
@@ -795,5 +798,13 @@ $(document).ready(function () {
         dots: false,
         infinite: true,
         arrows: true,
+        responsive: [
+          {
+            breakpoint: 641,
+            settings: {
+              slidesToShow: 2,
+            },
+          },
+        ],
     });
 });

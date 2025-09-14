@@ -69,6 +69,11 @@ header {
 		}
 		
 		.logo{
+			img{
+				@media only screen and (max-width: 640px) and (height: 720px){
+					width: 300px;
+				}
+			}
 			// img{
 			// 	width: 422px;
 			// 	height: 91px;
@@ -506,7 +511,8 @@ header {
     //   }
 
       &.expanded {
-		height: 100vh;
+		min-height: 98vh;
+		overflow-y: scroll;
         // .search-bar {
         //   display: block;
         //   margin-top: 10px;

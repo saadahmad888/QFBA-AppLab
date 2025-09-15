@@ -132,6 +132,8 @@
         .img-banner{
             img{
                 width: 100%;
+                aspect-ratio: 640 / 123;
+                object-fit: cover;
             }
         }
         .tab-content{

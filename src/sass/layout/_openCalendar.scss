@@ -348,7 +348,7 @@ ul {
                 width: 100%;
             }
 
-            @media (min-width: 575.98px) and (max-width: 991.98px){
+            @media (min-width: 575.98px) and (max-width: 991.98px) {
                 flex: 1 1 100%;
             }
 
@@ -830,7 +830,7 @@ ul {
     box-shadow:
         0 4px 8px 0 rgba(0, 0, 0, 0.2),
         0 6px 20px 0 rgba(0, 0, 0, 0.19);
-    @media (min-width: 575.98px) and (max-width: 991.98px){
+    @media (min-width: 575.98px) and (max-width: 991.98px) {
         inset-inline-start: -30px !important;
     }
     html[dir="rtl"] & {
@@ -953,6 +953,9 @@ ul {
         top: 50% !important;
         inset-inline-start: 50% !important;
         transform: translate(-50%, -50%) !important;
+        @media only screen and (max-width: 690px) {
+            inset-inline-start: 60% !important;
+        }
     }
 }
 // .calendar-overlay {

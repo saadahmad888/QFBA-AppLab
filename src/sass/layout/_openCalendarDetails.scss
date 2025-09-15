@@ -1003,6 +1003,10 @@
     padding-inline-start: 40px;
     .slick-slide {
         margin-right: 30px;
+        @media only screen and (max-width: 640px) {
+            margin-right: 0;
+            min-height: 100%;
+        }
     }
     @media (max-width: 460px) {
         padding-inline-start: 0;
@@ -1180,14 +1184,13 @@
         max-width: 1140px;
         border-radius: 8px;
         overflow: hidden;
-        @media only screen and (max-width: 991.98px){
+        @media only screen and (max-width: 991.98px) {
             margin-top: 100px;
         }
 
-        @media only screen and (max-width: 575.98px){
+        @media only screen and (max-width: 575.98px) {
             margin-inline-start: 0px;
         }
-
 
         .modal-content {
             .modal-header-wrapper {

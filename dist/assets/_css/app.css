@@ -16631,6 +16631,11 @@ html[dir=rtl] .knowledge-wrapper .select2-dropdown {
   inset-inline-start: 50% !important;
   transform: translate(-50%, -50%) !important;
 }
+@media only screen and (max-width: 690px) {
+  .calendar .dropdown-menu {
+    inset-inline-start: 60% !important;
+  }
+}
 
 .gray-label {
   font-size: 16px;
@@ -17704,6 +17709,12 @@ html[dir=rtl] .knowledge-wrapper .select2-dropdown {
 .courses-slider .slick-slide {
   margin-right: 30px;
 }
+@media only screen and (max-width: 640px) {
+  .courses-slider .slick-slide {
+    margin-right: 0;
+    min-height: 100%;
+  }
+}
 @media (max-width: 460px) {
   .courses-slider {
     padding-inline-start: 0;
@@ -18711,6 +18722,28 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   }
   .ndp-details .ndp-content .ndp-content__details .tabs .nav-pills::-webkit-scrollbar {
     display: none;
+  }
+}
+@media only screen and (min-width: 753.98px) and (max-width: 991.98px) {
+  .ndp-details .ndp-content .ndp-content__details .tabs .nav-pills .nav-item:nth-child(3) .nav-link {
+    border-radius: 0 24px 24px 0;
+  }
+  .ndp-details .ndp-content .ndp-content__details .tabs .nav-pills .nav-item:nth-child(4) .nav-link {
+    border-radius: 24px 0 0 24px;
+  }
+}
+@media only screen and (min-width: 575.98px) and (max-width: 753.98px) {
+  .ndp-details .ndp-content .ndp-content__details .tabs .nav-pills .nav-item:nth-child(2) .nav-link {
+    border-radius: 0 24px 24px 0;
+  }
+  .ndp-details .ndp-content .ndp-content__details .tabs .nav-pills .nav-item:nth-child(3) .nav-link {
+    border-radius: 24px 0 0 24px;
+  }
+  .ndp-details .ndp-content .ndp-content__details .tabs .nav-pills .nav-item:nth-child(4) .nav-link {
+    border-radius: 0 24px 24px 0;
+  }
+  .ndp-details .ndp-content .ndp-content__details .tabs .nav-pills .nav-item:nth-child(5) .nav-link {
+    border-radius: 24px !important;
   }
 }
 .ndp-details .ndp-content .ndp-content__details .tabs .nav-pills .nav-item .nav-link {
@@ -20204,6 +20237,16 @@ table tbody td.not-available::after {
 
 .select2-search--dropdown .select2-search__field {
   display: none;
+}
+
+@media only screen and (max-width: 991.98px) {
+  .buttonLabelBox {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .buttonLabelBox .label__icons {
+    margin-top: 0;
+  }
 }
 
 .cp-content .cp-details {
@@ -23236,7 +23279,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   }
 }
 .oc-buy-now .register .registration-form .form-container .input-wrapper.pay-by-card span {
-  color: #2C2C2E;
+  color: #2c2c2e;
   font-size: 16px;
   font-weight: 500;
 }
@@ -23260,7 +23303,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 }
 .oc-buy-now .register .registration-form .form-container #step1 .schedule {
   margin: 32px 0;
-  background-color: #FBFBFB;
+  background-color: #fbfbfb;
   border-radius: 12px;
   padding: 32px 48px;
 }
@@ -23270,11 +23313,16 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
     padding: 16px 24px;
   }
 }
+@media only screen and (max-width: 767.98px) {
+  .oc-buy-now .register .registration-form .form-container #step1 .schedule {
+    padding: 16px;
+  }
+}
 .oc-buy-now .register .registration-form .form-container #step1 .schedule-wrapper {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background-color: #FBFBFB;
+  background-color: #fbfbfb;
   border: 1px solid rgba(187, 190, 196, 0.2);
   border-radius: 6px;
   overflow: visible;
@@ -23286,6 +23334,11 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   }
 }
 @media (max-width: 575.98px) {
+  .oc-buy-now .register .registration-form .form-container #step1 .schedule-wrapper {
+    margin: 0;
+  }
+}
+@media only screen and (max-width: 767.98px) {
   .oc-buy-now .register .registration-form .form-container #step1 .schedule-wrapper {
     margin: 0;
   }
@@ -23409,7 +23462,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 }
 .oc-buy-now .register .registration-form .form-container .sponsored-students {
   margin-bottom: 32px;
-  background-color: #FBFBFB;
+  background-color: #fbfbfb;
   border-radius: 12px;
   padding: 32px;
 }
@@ -23428,7 +23481,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   }
 }
 .oc-buy-now .register .registration-form .form-container .sponsored-students .inputs-wrapper select {
-  border: 1px solid #BBBEC4;
+  border: 1px solid #bbbec4;
   cursor: pointer;
 }
 .oc-buy-now .register .registration-form .form-container .sponsored-students .inputs-wrapper select:hover {
@@ -23451,7 +23504,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   width: 49%;
 }
 .oc-buy-now .register .registration-form .form-container #step2 .card-holder-details {
-  background-color: #FBFBFB;
+  background-color: #fbfbfb;
   border-radius: 12px;
   padding: 32px;
   margin: 32px 0;
@@ -23526,7 +23579,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 }
 @media (max-width: 767.98px) {
   .payment-success-modal .modal-dialog.modal-lg {
-    max-width: 578px;
+    max-width: 500px;
   }
 }
 @media (max-width: 575.98px) {
@@ -23545,18 +23598,19 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   height: 400px;
   border-radius: 12px;
   background-color: #fff;
-  border: 4px solid #D4DBF2;
+  border: 4px solid #d4dbf2;
   padding: 16px;
 }
 @media (max-width: 767.98px) {
   .payment-success-modal .modal-dialog.modal-lg .modal-content {
     gap: 16px;
+    height: 331px;
   }
 }
 @media (max-width: 575.98px) {
   .payment-success-modal .modal-dialog.modal-lg .modal-content {
     flex-direction: column;
-    height: 550px;
+    height: 510px;
   }
 }
 .payment-success-modal .modal-dialog.modal-lg .modal-content .success-icon {
@@ -23575,6 +23629,11 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
     height: 328px;
   }
 }
+@media (max-width: 767.98px) {
+  .payment-success-modal .modal-dialog.modal-lg .modal-content .success-icon {
+    height: 292px;
+  }
+}
 .payment-success-modal .modal-dialog.modal-lg .success-content {
   width: 100%;
   max-width: 368px;
@@ -23587,6 +23646,11 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   border-bottom: 1px solid rgb(241, 243, 251);
   padding: 13px 0;
 }
+@media (max-width: 767.98px) {
+  .payment-success-modal .modal-dialog.modal-lg .success-content .payment-table {
+    padding: 10px 0;
+  }
+}
 .payment-success-modal .modal-dialog.modal-lg .success-content .payment-table .title {
   color: rgb(161, 161, 166);
   font-size: 16px;
@@ -23594,7 +23658,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 }
 @media (max-width: 767.98px) {
   .payment-success-modal .modal-dialog.modal-lg .success-content .payment-table .title {
-    font-size: 14px;
+    font-size: 12px;
   }
 }
 .payment-success-modal .modal-dialog.modal-lg .success-content .payment-table .details {
@@ -23604,7 +23668,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 }
 @media (max-width: 767.98px) {
   .payment-success-modal .modal-dialog.modal-lg .success-content .payment-table .details {
-    font-size: 14px;
+    font-size: 12px;
   }
 }
 .payment-success-modal .modal-dialog.modal-lg .success-content .btn-wrappers {
@@ -23622,18 +23686,29 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   width: 100%;
   justify-content: center;
   display: flex;
-  background-color: #3351A1;
+  background-color: #3351a1;
+}
+@media (max-width: 767.98px) {
+  .payment-success-modal .modal-dialog.modal-lg .success-content .btn-wrappers .primary-btn {
+    font-size: 14px;
+  }
 }
 .payment-success-modal .modal-dialog.modal-lg .success-content .btn-wrappers .primary-btn svg {
   margin-inline-end: 10px;
   width: 24px;
   height: 24px;
 }
+@media (max-width: 767.98px) {
+  .payment-success-modal .modal-dialog.modal-lg .success-content .btn-wrappers .primary-btn svg {
+    width: 20px;
+    height: 20px;
+  }
+}
 .payment-success-modal svg {
   display: block;
   height: 224px;
   width: 224px;
-  color: #39BB9D;
+  color: #39bb9d;
 }
 @media (max-width: 991.98px) {
   .payment-success-modal svg {
@@ -23649,8 +23724,8 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 }
 @media (max-width: 440px) {
   .payment-success-modal svg {
-    height: 125px;
-    width: 125px;
+    height: 100px;
+    width: 100px;
   }
 }
 .payment-success-modal .circle {
@@ -26762,6 +26837,9 @@ html[dir=rtl] .nu-about .about-us .about-details .apply-btn {
 }
 .nu-academic-program .academic-program .img-banner img {
   width: 100%;
+  aspect-ratio: 640/123;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 .nu-academic-program .academic-program .tab-content {
   padding: 0;
@@ -30873,7 +30951,7 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
   width: 424px;
   height: 487px;
   border-radius: 20px;
-  --bs-card-border-color:none;
+  --bs-card-border-color: none;
   overflow: hidden;
   text-align: center;
   box-shadow: 0px 12px 28px 2px rgba(180, 174, 174, 0.18);
@@ -30950,12 +31028,15 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
-.card .card-content .date h6, .card .card-content .date .h6, .card .card-content .time h6, .card .card-content .time .h6 {
+.card .card-content .date h6, .card .card-content .date .h6,
+.card .card-content .time h6,
+.card .card-content .time .h6 {
   font-size: 16px;
   font-weight: 500;
   color: #000;
 }
-.card .card-content .date img, .card .card-content .time img {
+.card .card-content .date img,
+.card .card-content .time img {
   margin-inline-end: 8px;
 }
 .card .card-content .card-description {
@@ -31037,6 +31118,15 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
   }
 }
 
+@media only screen and (max-width: 767.98px) {
+  .card-details {
+    transform: translateY(0px) !important;
+  }
+  .card .card-content {
+    height: auto !important;
+    transform: translateY(-10px) !important;
+  }
+}
 .programCard {
   display: flex;
   border: 1px solid rgba(187, 190, 196, 0.1215686275);
@@ -34040,6 +34130,7 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     -moz-column-gap: 34px;
          column-gap: 34px;
     padding: 34px 42px 23px;
+    align-items: stretch;
   }
   .ndp-details .open-calendar-details .professional-banker .p {
     font-size: 16px;
@@ -34060,6 +34151,12 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     min-height: 85px;
     -o-object-fit: cover;
        object-fit: cover;
+  }
+  .oc-buy-now .register .registration-form .form-container #step1 .schedule {
+    margin-bottom: 20px;
+  }
+  .oc-buy-now .register .registration-form .form-container .sponsored-students {
+    padding: 32px 48px;
   }
   .ndp-details .ndp-content .main-partner .logos-wrapper .qcb-logo.mp {
     min-width: 159.6px;
@@ -34667,10 +34764,10 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     height: 540px;
   }
   .right-content .buy-now-form .form-img {
-    max-height: 100px;
+    max-height: 150px;
   }
   .right-content .buy-now-form .form-img img {
-    height: 100px;
+    height: 150px;
     width: 100%;
     margin-bottom: 12px;
     -o-object-position: center;
@@ -34724,7 +34821,7 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
   .right-content .buy-now-form .form-content .appointment-btns .secondary-btn {
     font-size: 14px;
     padding: 10px;
-    height: 35px;
+    height: 40px;
   }
   .right-content .buy-now-form .form-content .appointment-btns .secondary-btn.mt-3 {
     margin-top: 0.5rem !important;
@@ -34842,6 +34939,28 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
   .related-courses .card .card-content {
     height: 175px;
   }
+  .client-testimonials-content .video-slider .slick-next {
+    right: -33px;
+  }
+  .cp-request-course .cp-form .inputs-wrapper .input-wrapper {
+    min-height: 90px;
+  }
+  .form-info .h6 {
+    font-size: 16px;
+    margin-bottom: 5px;
+  }
+  .form-info .p {
+    font-size: 12px;
+  }
+  .dropzone {
+    min-height: auto;
+  }
+  .customHeightCards.related-courses.cp-cards .card {
+    height: 330px;
+  }
+  .customHeightCards.related-courses.cp-cards .card .card-image {
+    max-height: 200px;
+  }
   .cp-content .h2,
   .service-details .h2,
   .design-details .h2,
@@ -34916,20 +35035,36 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
        object-position: center center;
   }
   .inquire-card .inquire-card__content .h2 {
-    font-size: 20px;
+    font-size: 18px;
   }
   .inquire-card .inquire-card__content .p {
-    font-size: 14px;
-    line-height: 24px;
+    font-size: 12px;
+    line-height: 22px;
     letter-spacing: 0.5px;
     margin-bottom: 18px;
   }
+  .inquire-card .inquire-card__image .inquire-card__img img {
+    min-width: 280px;
+    min-height: 293px;
+  }
+  .inquire-card .inquire-card__content {
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+  .inquire-card .inquire-card__image {
+    margin-bottom: 30px;
+    margin-inline-end: 0;
+  }
+  .inquire-card .inquire-btn {
+    width: 150px;
+    height: 45px;
+  }
   .area-of-focus .area-of-focus-details .area-of-focus-heading h2,
   .area-of-focus .area-of-focus-details .area-of-focus-heading .h2 {
-    font-size: 20px;
+    font-size: 26px;
   }
   .area-of-focus .area-of-focus-details .area-of-focus-heading p {
-    font-size: 14px;
+    font-size: 12px;
     line-height: 24px;
     letter-spacing: 0.5px;
   }
@@ -34942,7 +35077,7 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
   }
   .tab-content .tab-heading h2,
   .tab-content .tab-heading .h2 {
-    font-size: 20px;
+    font-size: 26px;
   }
   .tab-content .cards-wrapper {
     padding-block-start: 20px;
@@ -34953,8 +35088,13 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
   .tab-content .cards-wrapper .card .card-content .card-description {
     font-size: 12px;
   }
+  .tab-content .cards-wrapper {
+    -moz-column-gap: 16px;
+         column-gap: 16px;
+  }
   .tab-content .cards-wrapper .card {
     height: 315px;
+    width: 273px;
   }
   .inquire-card .inquire-card__image .inquire-card__img {
     max-width: 257px;
@@ -34980,6 +35120,7 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
   }
   .related-courses.cp-cards .card {
     height: 370px;
+    box-shadow: 0px 5px 5px 0px rgba(211, 204, 204, 0.18);
   }
   .related-courses .courses-slider:hover .primary-btn {
     height: auto;
@@ -34988,6 +35129,16 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     transform: scale(0.8);
     inset-inline-end: 20px;
     top: 20px;
+  }
+  .success-item {
+    width: 273px;
+  }
+  .cp-request-course .content-details {
+    position: relative !important;
+    bottom: 18px !important;
+  }
+  .courses-slider .slick-list {
+    max-width: 100%;
   }
   .ndp-listing .ndp-content .h2,
   .our-programs .our-programs-heading .h2 {
@@ -35042,6 +35193,7 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
   }
   .programCard .pg-gallery .view-all {
     height: 90px;
+    font-size: 12px;
   }
   .programCard .primary-btn {
     padding: 6px 15px;
@@ -35066,7 +35218,7 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     height: 183px;
   }
   .ndp-details .open-calendar-details .professional-banker {
-    padding: 34px 42px;
+    padding: 34px 42px 7px 42px;
   }
   .ndp-details .ndp-content .ndp-content__details .tabs .nav-pills .nav-item .nav-link {
     padding: 14px 24px;
@@ -35134,6 +35286,85 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
   }
   .ndp-details .ndp-content .gallery-imges .logos-wrapper {
     padding-top: 16px;
+  }
+  .ndp-details .open-calendar-details .professional-banker .banker-details .content-details {
+    position: relative;
+    bottom: -37px;
+  }
+  .form-step .input-wrapper input,
+  .form-step .input-wrapper select {
+    height: 40px;
+    font-size: 12px;
+  }
+  .form-step .input-wrapper input::-moz-placeholder {
+    font-size: 12px;
+  }
+  .form-step .input-wrapper input::placeholder {
+    font-size: 12px;
+  }
+  .form-step .input-wrapper {
+    margin-top: 10px;
+  }
+  .form-step .input-wrapper .error {
+    font-size: 10px;
+    margin-top: 5px;
+  }
+  .iti__flag-container {
+    height: 26px;
+    width: 116px;
+  }
+  .form-step .input-wrapper .iti__flag-container {
+    top: 7px;
+    inset-inline-start: 2px !important;
+  }
+  .iti--separate-dial-code .iti__selected-dial-code {
+    font-size: 12px;
+  }
+  .form-step .iti .iti__selected-dial-code::after {
+    width: 10px;
+    height: 10px;
+    bottom: 9px;
+  }
+  .form-step .input-wrapper #phoneNum-input,
+  .form-step .input-wrapper .phone_number {
+    padding-inline-start: 130px !important;
+  }
+  .custom-select2 .input-select2 {
+    height: 40px;
+  }
+  .form-step button.secondary-outline-btn {
+    font-size: 12px;
+    height: 40px;
+  }
+  .form-step .lockInput-wrapper .lockInput-icon {
+    top: 44%;
+    inset-inline-start: 12px;
+  }
+  .form-step .lockInput-wrapper .lockInput-icon img {
+    height: 16px;
+  }
+  .form-step .lockInput-wrapper .form-control,
+  .form-step .lockInput-wrapper .form-select {
+    padding-inline-start: 38px;
+  }
+  .form-step .input-wrapper .upload-input {
+    padding: 16px;
+    min-height: 74px;
+  }
+  .form-step .input-wrapper .upload-input .upload-content .upload-text .h6,
+  .form-step .input-wrapper .upload-input .upload-content .upload-text .p {
+    font-size: 12px;
+  }
+  .form-step .input-wrapper .upload-input .upload-btn {
+    font-size: 12px;
+    width: 70.4px;
+    height: 30.3px;
+  }
+  .form-step .input-wrapper .file-icon {
+    font-size: 25px;
+  }
+  .form-step .input-wrapper {
+    margin-bottom: 10px;
   }
   .name-input .name-input-wrapper .name-input {
     height: 40px;
@@ -35269,10 +35500,22 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     font-size: 13px;
   }
   .about-us .our-mission {
-    height: 525px;
+    height: 470px;
+  }
+  .about-us .our-mission .mission-vision .mission-heading {
+    width: 24%;
   }
   .about-us .our-mission .mission-vision .mission-heading .h2 {
-    font-size: 30px;
+    font-size: 26px;
+  }
+  .about-us .our-mission .mission-vision .mission-heading.vision {
+    width: 123px;
+  }
+  .about-us .our-mission .mission-vision .mission-heading.vision img {
+    width: 72px;
+  }
+  .about-us .our-mission .mission-vision .mission-heading img {
+    width: 90px;
   }
   .about-us .our-mission .mission-vision .p {
     font-size: 14px;
@@ -35280,33 +35523,65 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
   .about-us .our-mission .eye-icon,
   .about-us .our-mission .aim-icon {
     width: 200px;
+    height: 330px;
   }
   .about-us .our-mission .eye-icon {
-    bottom: -125px;
+    bottom: -50px;
+    inset-inline-start: -20px;
   }
   .about-us .our-mission .eye-icon.aiming,
   .about-us .our-mission .aim-icon.aiming {
-    top: -125px;
+    top: -50px;
+    inset-inline-end: -20px;
   }
   .about-us .our-mission .eye-icon img,
   .about-us .our-mission .aim-icon img {
-    height: 150px;
+    height: 110px;
+  }
+  .about-us .our-mission .eye-icon img {
+    inset-block-end: -30px;
+    position: relative;
+  }
+  .about-us .our-mission .aim-icon img {
+    inset-block-start: -30px;
+    position: relative;
+  }
+  .about-us .our-mission .mission-top {
+    width: 180px;
+    height: 210px;
+  }
+  .about-us .our-mission .mission-bottom {
+    width: 180px;
+    height: 210px;
   }
   .about-us .our-mission .mission-vision {
     height: 335px;
+  }
+  .about-us .ceo-msg .ceo-content-wrapper {
+    align-items: center;
+  }
+  .about-us .ceo-msg .ceo-image img {
+    width: calc(100% + 1px);
   }
   .about-us .ceo-msg {
     padding-bottom: 0;
   }
   .about-us .qfba-numbers .qfba-numbers-details .qfba-numbers-content .qfba-numbers-heading .h2 {
-    font-size: 28px;
+    font-size: 20px;
   }
   .about-us .qfba-numbers .qfba-numbers-details .qfba-numbers-content .p {
     font-size: 12px;
     line-height: 22px;
   }
   .about-us .qfba-numbers .qfba-numbers-details .qfba-numbers-wrapper .numbers-items .number-item {
-    height: 145px;
+    height: 100px;
+  }
+  .about-us .qfba-numbers .qfba-numbers-details .qfba-numbers-wrapper .numbers-items .number-item .h3 {
+    font-size: 26px;
+    margin-bottom: 0;
+  }
+  .about-us .qfba-numbers .qfba-numbers-details .qfba-numbers-wrapper .numbers-items .number-item span {
+    font-size: 12px;
   }
   .about-us .board .boar-wrapper .member .member-img {
     max-height: 185px;
@@ -35326,10 +35601,10 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
   }
   .about-us .committee .committe-wrapper .committe-member h5,
   .about-us .committee .committe-wrapper .committe-member .h5 {
-    font-size: 16px;
+    font-size: 14px;
   }
   .about-us .committee .committe-wrapper .committe-member p {
-    font-size: 14px;
+    font-size: 12px;
   }
   .about-us .explore-qfba .explore-qfba-content .p {
     font-size: 14px;
@@ -35344,6 +35619,13 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     height: 16px;
     width: 16px;
     margin-inline-start: 10px;
+  }
+  .about-us .committee .committe-wrapper .committe-member .member-img {
+    height: 200px;
+  }
+  .about-us .committee .committe-wrapper .committe-member {
+    max-width: calc(20% - 16px);
+    flex: 1 1 calc(20% - 16px);
   }
   .contact-details .h2 {
     font-size: 20px;
@@ -35383,6 +35665,15 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
   .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper select,
   .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper textarea {
     height: 40px;
+    font-size: 12px;
+  }
+  .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper input::-moz-placeholder, .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper select::-moz-placeholder, .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper textarea::-moz-placeholder {
+    font-size: 12px;
+  }
+  .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper input::placeholder,
+  .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper select::placeholder,
+  .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper textarea::placeholder {
+    font-size: 12px;
   }
   #rc-anchor-container {
     transform: scale(0.8) translateX(-36px);
@@ -35392,17 +35683,23 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     height: 40px;
   }
   .contact .contact-details .contact-content {
-    padding: 30px;
+    padding: 30px 50px;
   }
   .contact .contact-details .visit-us .h2 {
-    margin-bottom: 16px;
+    margin-bottom: 15px;
   }
   .contact .contact-details .visit-us .visit-us-content .address .location .h6,
   .contact .contact-details .visit-us .visit-us-content .address .working-hours .h6 {
-    font-size: 18px;
+    font-size: 16px;
   }
   .contact .contact-details .visit-us .visit-us-content .map .iframe-map .location-box {
     transform: scale(0.8) translateX(-50px) translateY(15px);
+  }
+  .contact .contact-details .contact-content .contact-wrapper .contact-info .contact-info-list .info-item .info-content .p {
+    font-size: 12px !important;
+  }
+  .contact .contact-details .contact-content .contact-wrapper .contact-info .contact-info-list .info-item .info-content .h6 {
+    font-size: 14px !important;
   }
   .register .register-content .heading-wrapper .register-heading h2,
   .register .register-content .heading-wrapper .register-heading .h2 {
@@ -35576,7 +35873,12 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
   .oc-buy-now .register .registration-form .form-container .secondary-btn {
     height: 40px !important;
   }
-  .nu-calendar-hero-section .hero-content-wrapper .hero-textual-content h1, .nu-calendar-hero-section .hero-content-wrapper .hero-textual-content .h1 {
+  .oc-buy-now .professional-banker .content-details {
+    position: relative;
+    bottom: -35px;
+  }
+  .nu-calendar-hero-section .hero-content-wrapper .hero-textual-content h1,
+  .nu-calendar-hero-section .hero-content-wrapper .hero-textual-content .h1 {
     font-size: 22px;
   }
   .nu-calendar-hero-section .hero-content-wrapper .hero-textual-content .nu-badge-wrapper {
@@ -35603,19 +35905,23 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
   .nu-calendar .nu-academic-calendar .schedule-title .calendar-icon img {
     height: 16px;
   }
-  .nu-calendar .nu-academic-calendar .schedule-title h3, .nu-calendar .nu-academic-calendar .schedule-title .h3 {
+  .nu-calendar .nu-academic-calendar .schedule-title h3,
+  .nu-calendar .nu-academic-calendar .schedule-title .h3 {
     font-size: 18px;
   }
-  .nu-calendar .nu-academic-calendar .schedule-title p, .extendable__calendar .month-btn {
+  .nu-calendar .nu-academic-calendar .schedule-title p,
+  .extendable__calendar .month-btn {
     font-size: 12px;
   }
-  .nu-calendar .nu-academic-calendar .academic-schedule table tr td, .nu-calendar-hero-section .hero-content-wrapper .hero-textual-content p {
+  .nu-calendar .nu-academic-calendar .academic-schedule table tr td,
+  .nu-calendar-hero-section .hero-content-wrapper .hero-textual-content p {
     font-size: 12px;
   }
   .sticky-menu .menu-item.active {
     height: 40px;
   }
-  .sticky-menu .menu-item.close, .sticky-menu .menu-item.hamburger {
+  .sticky-menu .menu-item.close,
+  .sticky-menu .menu-item.hamburger {
     height: 40px;
   }
   .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper .faculty-staff-content {
@@ -35630,7 +35936,8 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
   .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper .faculty-staff-content .faculty-content-details .p {
     font-size: 12px;
   }
-  .faculty-and-staff .faculty-hero, .faculty-and-staff .faculty-staff-hero {
+  .faculty-and-staff .faculty-hero,
+  .faculty-and-staff .faculty-staff-hero {
     padding: 45px 0;
   }
   .faculty-and-staff .meet-faculty .meet-faculty-content .faculty-wrapper .faculty-item .faculty-img {

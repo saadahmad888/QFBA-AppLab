@@ -93,10 +93,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
         // },
           {
-            breakpoint: 600,
+            breakpoint: 680,
             settings: {
               slidesToShow: 1,
-              arrows: false,
+              arrows: true,
             },
           },
         ],

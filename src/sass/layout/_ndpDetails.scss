@@ -145,6 +145,40 @@
                         }
                     }
                     .nav-item {
+                        @media only screen and (min-width: 753.98px) and (max-width: 991.98px) {
+                            &:nth-child(3) {
+                                .nav-link {
+                                    border-radius: 0 24px 24px 0;
+                                }
+                            }
+                            &:nth-child(4) {
+                                .nav-link {
+                                    border-radius: 24px 0 0 24px;
+                                }
+                            }
+                        }
+                        @media only screen and (min-width: 575.98px) and (max-width: 753.98px) {
+                            &:nth-child(2) {
+                                .nav-link {
+                                    border-radius: 0 24px 24px 0;
+                                }
+                            }
+                            &:nth-child(3) {
+                                .nav-link {
+                                    border-radius: 24px 0 0 24px;
+                                }
+                            }
+                            &:nth-child(4) {
+                                .nav-link {
+                                    border-radius: 0 24px 24px 0;
+                                }
+                            }
+                            &:nth-child(5) {
+                                .nav-link {
+                                    border-radius: 24px !important;
+                                }
+                            }
+                        }
                         .nav-link {
                             width: 274.8px;
                             @include media-breakpoint-down(xxl) {
@@ -1537,3 +1571,13 @@ table {
 //   .select2-container--default .select2-selection--single .select2-selection__arrow b{
 //     display: none;
 //   }
+
+.buttonLabelBox {
+    @media only screen and (max-width: 991.98px) {
+        display: flex;
+        flex-direction: column-reverse;
+        .label__icons {
+            margin-top: 0;
+        }
+    }
+}

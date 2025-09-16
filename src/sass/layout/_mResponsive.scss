@@ -989,26 +989,26 @@
         right: -33px;
     }
 
-    .cp-request-course .cp-form .inputs-wrapper .input-wrapper{
+    .cp-request-course .cp-form .inputs-wrapper .input-wrapper {
         min-height: 90px;
     }
 
-    .form-info .h6{
+    .form-info .h6 {
         font-size: 16px;
         margin-bottom: 5px;
     }
-    .form-info .p{
+    .form-info .p {
         font-size: 12px;
     }
 
-    .dropzone{
+    .dropzone {
         min-height: auto;
     }
 
-    .customHeightCards.related-courses.cp-cards .card{
+    .customHeightCards.related-courses.cp-cards .card {
         height: 330px;
     }
-    .customHeightCards.related-courses.cp-cards .card .card-image{
+    .customHeightCards.related-courses.cp-cards .card .card-image {
         max-height: 200px;
     }
 
@@ -1278,9 +1278,9 @@
     .ndp-details .open-calendar-details .professional-banker .organizer__logo .logo__img {
         height: 183px;
     }
-    .ndp-details .open-calendar-details .professional-banker {
-        padding: 34px 42px 7px 42px;
-    }
+    // .ndp-details .open-calendar-details .professional-banker {
+    //     padding: 34px 42px 7px 42px;
+    // }
     .ndp-details .ndp-content .ndp-content__details .tabs .nav-pills .nav-item .nav-link {
         padding: 14px 24px;
         font-size: 14px;
@@ -1443,6 +1443,7 @@
     .all-events .all-events-content .tabs .nav-pills .nav-item .nav-link {
         height: 40px;
         font-size: 12px;
+        text-align: start;
     }
     .all-events .all-events-content .tabs .nav-pills .nav-item .nav-link svg,
     .all-events .all-events-content .tabs .nav-pills .nav-item .nav-link img {
@@ -1459,13 +1460,24 @@
     .all-events .all-events-content {
         margin-top: 16px;
     }
+    .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item .share-news{
+        margin-inline-end: 15px;
+    }
+
+    footer .iti__flag-container{
+        top: 13px;
+    }
+
+    #phone-input, #phone-input-sm{
+        padding-inline-start: 135px !important;
+    }
 
     // Events Details Page CSS
     .event-details-page .fs-white {
         font-size: 28px;
     }
     .event-details-page .main-content .right-content {
-        margin-top: -150px;
+        margin-top: -150px !important;
     }
     .event-details-page .main-content .right-content .buy-now-form .share-news {
         inset-inline-end: 20px;
@@ -1521,6 +1533,40 @@
     .event-details-page .main-content .left-content .event-details {
         margin-bottom: 0;
     }
+    .event-details-page .event-location .map .iframe-map{
+        height: 300px;
+    }
+    .event-details-page .event-location .map .iframe-map iframe{
+        height: 300px;
+    }
+    .event-details-page .event-location .map .iframe-map .location-box span{
+        font-size: 13px;
+    }
+    .event-details-page .event-location .map .iframe-map .location-box .secondary-btn{
+        font-size: 12px;
+        height: 40px;
+        width: 200px;
+        margin-top: 10px;
+    }
+    .event-details-page .event-location .map .iframe-map .location-box{
+        height: auto;
+        padding: 20px 25px;
+        width: auto;
+    }
+    .event-details-page .see-all a{
+        font-size: 14px;
+    }
+    .all-news.all-events .all-events-content .tabs .nav-pills .nav-item .nav-link{
+        font-size: 12px;
+        padding: 5px 20px;
+        text-align: start;
+    }
+    .all-news .date-range {
+        min-width: 230px;
+    }
+    .all-news .search{
+        width: 586px !important;
+    }
 
     // News Page CSS
     #course_dates,
@@ -1539,20 +1585,21 @@
 
     // News Details Page
     .news-detail-page .news-banner {
-        max-height: 430px;
+        max-height: 400px;
     }
     .news-detail-page .news-banner .news-content {
-        padding: 26px 65px;
+        padding: 17px 55px;
     }
     .date-time__label {
-        min-width: 190px;
-        margin-bottom: 12px;
+        min-width: 169px;
+        margin-bottom: 10px;
     }
     .news-detail-page .news-content .p {
-        font-size: 14px !important;
+        font-size: 12px !important;
     }
     .news-detail-page .news-banner .news-content .h2 {
-        font-size: 28px;
+        font-size: 26px;
+        margin-bottom: 0;
     }
     .left-side__label span i {
         font-size: 14px;
@@ -2122,6 +2169,37 @@
     }
     .meet-faculty .h2 {
         font-size: 20px;
+    }
+
+    .flatpickr-calendar {
+        width: 240px;
+        max-width: 240px;
+        min-width: 240px;
+        font-size: 0.85rem;
+        padding: 0.25rem 0.5rem;
+    }
+    .flatpickr-rContainer {
+        width: 100%;
+    }
+    span.flatpickr-weekday {
+        font-size: 10px;
+    }
+
+    .flatpickr-day {
+        font-size: 10px;
+        width: 20px;
+        height: 20px;
+        max-width: 30px;
+        line-height: 20px;
+    }
+    .flatpickr-confirm,
+    .flatpickr-cancel {
+        font-size: 12px;
+        line-height: 16px;
+    }
+    .flatpickr-current-month .flatpickr-monthDropdown-months,
+    .flatpickr-current-month input.cur-year{
+        font-size: 12px;
     }
 }
 

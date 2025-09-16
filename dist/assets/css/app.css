@@ -7494,7 +7494,7 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   opacity: 35%;
 }
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-img .image-container img:nth-child(7) {
-  transform: translate(50%, 0) rotate(-37deg);
+  transform: translate(50%, 0) rotate(-48deg);
   top: 5px;
   inset-inline-start: 30%;
   z-index: 0;
@@ -21717,6 +21717,9 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     font-size: 12px;
     margin-top: 10px;
   }
+  .northumbria-university .why-northumbria.dark-bg {
+    padding: 20px 0;
+  }
   .northumbria-university .why-northumbria.dark-bg .why-northumbria-content {
     padding: 64px 0;
   }
@@ -21788,6 +21791,250 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   }
   .student-life .our-alumni .alumni-gallary .board {
     padding: 64px 0;
+  }
+  .nu-about .about-us .about-details .apply-btn {
+    transform: translate(-50%, -76%);
+  }
+  .nu-about .about-us .about-details .about-content .p {
+    font-size: 12px !important;
+  }
+  .northumbria-university.nu-about .why-northumbria.dark-bg {
+    margin-bottom: 50px;
+  }
+  .nu-about .about-us .ceo-msg .ceo-content-wrapper {
+    padding-top: 30px;
+  }
+  .nu-about .about-us .ceo-msg .ceo-text .p {
+    font-size: 12px;
+    line-height: 22px;
+  }
+  .nu-about .about-us .ceo-msg .h4 {
+    font-size: 18px;
+    margin-top: 28px;
+  }
+  .nu-academic-program .programs-details .apply-now {
+    transform: scale(0.8);
+    top: -6.5%;
+  }
+  .nu-academic-program .programs-details .programs-heading {
+    padding-top: 60px;
+  }
+  .nu-academic-program .programs-details .programs-heading .p {
+    font-size: 12px;
+    margin-bottom: 0;
+  }
+  .academic-program .inquire-card.dark-bg {
+    margin-top: 42px;
+  }
+  .academic-details .ac-top-sec p {
+    font-size: 12px;
+  }
+  .academic-details .bof-bar .bof-bar-wrapper .bof-bar-leftside .bof-text-icon .icon-text h3,
+  .academic-details .bof-bar .bof-bar-wrapper .bof-bar-leftside .bof-text-icon .icon-text .h3,
+  .academic-details .bof-bar .bof-bar-wrapper .bof-bar-rightside .bof-text-icon .icon-text h3,
+  .academic-details .bof-bar .bof-bar-wrapper .bof-bar-rightside .bof-text-icon .icon-text .h3 {
+    font-size: 12px !important;
+  }
+  .vert-slide * {
+    font-size: 12px;
+  }
+  .bof-bar .secondary-btn {
+    font-size: 12px;
+    height: 40px;
+  }
+  .academic-details .bof-bar {
+    padding: 16px 0;
+  }
+  .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs h3, .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs .h3 {
+    font-size: 20px;
+  }
+  .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul li button {
+    font-size: 12px;
+    width: 120px;
+  }
+  .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul li {
+    max-width: 120px;
+  }
+  .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .tab-content .bof-modules-content-wrapper h3, .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .tab-content .bof-modules-content-wrapper .h3 {
+    font-size: 14px;
+  }
+  .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .tab-content .bof-modules-content-wrapper h3 strong, .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .tab-content .bof-modules-content-wrapper .h3 strong {
+    font-size: 12px;
+  }
+  .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .tab-content .bof-modules-content-wrapper p {
+    font-size: 12px;
+    line-height: 22px;
+  }
+  .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .tab-content .bof-modules-content-wrapper a {
+    font-size: 12px;
+  }
+  .academic-details .arf-main .arf-heading .h3 {
+    font-size: 20px;
+    margin-top: 40px;
+  }
+  .academic-details .arf-main .arf-cols h4, .academic-details .arf-main .arf-cols .h4 {
+    font-size: 14px;
+  }
+  .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper li {
+    font-size: 12px;
+    margin: 15px 0;
+  }
+  .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper li strong {
+    font-size: 16px;
+  }
+  .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper {
+    min-height: 250px;
+    row-gap: 20px;
+  }
+  .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper .arf-req-item h5, .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper .arf-req-item .h5 {
+    font-size: 12px;
+  }
+  .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper .arf-req-item img {
+    width: 30px;
+    height: 30px;
+  }
+  .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper {
+    min-height: 250px;
+  }
+  .academic-details .entry-reqs h3.h3, .academic-details .entry-reqs .h3 {
+    font-size: 20px;
+  }
+  .academic-details .entry-reqs .er-tabs-wrapper ul li button.active,
+  .academic-details .entry-reqs .er-tabs-wrapper ul li button {
+    font-size: 12px;
+  }
+  .academic-details .entry-reqs .er-tabs-wrapper .tab-content p {
+    font-size: 12px;
+  }
+  .academic-details .why-northumbria .p {
+    font-size: 12px;
+  }
+  .academic-details .why-northumbria .why-northumbria-heading .border-img {
+    margin-inline-start: 40px;
+  }
+  .academic-details .why-northumbria .why-nu-wrapper .why-nu-box svg {
+    width: 50px;
+    height: 50px;
+  }
+  .academic-details .why-northumbria .why-nu-wrapper .why-nu-box .why-nu-content .p {
+    margin-top: 10px;
+    font-size: 12px;
+  }
+  .student-life .child-student-life {
+    padding: 30px 0;
+  }
+  .student-life .child-student-life h2, .student-life .child-student-life .h2 {
+    font-size: 20px;
+  }
+  .student-life .campus-facilitites .light, .student-life .child-student-life p {
+    font-size: 12px !important;
+    line-height: 22px;
+  }
+  .student-life .sl-slider {
+    margin-top: 20px;
+  }
+  .student-life .sl-top-btn {
+    transform: scale(0.8);
+    bottom: 10px;
+  }
+  .student-life .sl-tabs-wrap .tab-content .h2 {
+    font-size: 20px;
+    line-height: normal;
+  }
+  .student-life .sl-tabs-wrap .tab-content p {
+    font-size: 12px;
+    line-height: 22px;
+  }
+  .student-life .campus-ex-grid .campus-ex-grid-item {
+    height: 280px !important;
+  }
+  .student-life .facilities-grid .facilities-grid-item .facilities-img {
+    height: 150px !important;
+  }
+  .student-life .facilities-grid .facilities-grid-item h4, .student-life .facilities-grid .facilities-grid-item .h4 {
+    font-size: 16px !important;
+  }
+  .student-life .sl-tabs-wrap .tab-content p {
+    font-size: 12px !important;
+    line-height: 22px !important;
+    min-height: 47px !important;
+  }
+  .student-life .sl-slider img {
+    height: 250px;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  .student-life .internship-opportunities .heading-btn .dark-btn {
+    font-size: 12px !important;
+    height: 40px;
+    width: auto;
+  }
+  .student-life .internship-opportunities .heading-btn .dark-btn img {
+    height: 16px !important;
+  }
+  .student-life .io-rows .io-row-img img {
+    height: 275px !important;
+  }
+  .student-life .educate-student .donate-to-qatar-bar .dtq-images img {
+    height: 79px !important;
+  }
+  .student-life .educate-student .donate-to-qatar-bar .dtq-cta .fs-white {
+    font-size: 16px !important;
+  }
+  .student-life .educate-student .donate-to-qatar-bar .dtq-cta a {
+    font-size: 12px;
+    height: 40px;
+    width: auto;
+    padding: 11px 20px;
+  }
+  .student-life .our-alumni .ag-scores .ag-scorebox p strong {
+    font-size: 20px;
+  }
+  .student-life .our-alumni .ag-scores .ag-scorebox p strong small, .student-life .our-alumni .ag-scores .ag-scorebox p strong .small {
+    font-size: 12px;
+  }
+  .student-life .student-club .pedal-club .col-md-6.p-custom .dark-btn {
+    font-size: 12px;
+    height: 40px;
+  }
+  .student-life .student-club .pedal-club .sc-row-img.sm img {
+    min-height: 250px;
+  }
+  .student-life .student-club .pedal-club .sc-row-img.lg {
+    max-height: 450px;
+  }
+  .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item .events-time h6, .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item .events-time .h6 {
+    font-size: 12px !important;
+  }
+  .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item .events-time img {
+    width: 16px;
+    margin-inline-end: 5px;
+  }
+  .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item .events-detail h5, .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item .events-detail .h5 {
+    font-size: 14px;
+  }
+  .why-qatar {
+    padding: 40px 0;
+  }
+  .why-qatar .h2,
+  .faqs .h2 {
+    font-size: 20px;
+  }
+  .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .item-icon svg, .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .item-icon img {
+    width: 50px;
+    height: 50px;
+  }
+  .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .p {
+    font-size: 12px !important;
+    line-height: 22px;
+    min-height: 41px;
+    margin-bottom: 0;
+  }
+  .faqs .faqs-content .faqs-heading .h4 {
+    font-size: 16px;
+  }
+  .faqs .faqs-content .faqs-accordion .accordion .accordion-item .accordion-body, .faqs .faqs-content .faqs-heading .p {
+    font-size: 12px;
   }
   .nu-calendar-hero-section .hero-content-wrapper .hero-graphic-content .img-calendar-hero {
     max-width: 570px;

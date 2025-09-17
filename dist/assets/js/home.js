@@ -671,13 +671,13 @@ $(document).ready(function () {
     slidesToScroll: 3,
     speed: 2000,
     autoplay: true,
-
     responsive: [
       {
         breakpoint: 650,
         settings: {
           slidesToShow: 1,
           slidesToScroll: 1,
+          dots: true,
         },
       },
       {
@@ -685,7 +685,7 @@ $(document).ready(function () {
         settings: {
           slidesToShow: 1,
           slidesToScroll: 1,
-          dots: false,
+          dots: true,
         },
       },
     ],
@@ -798,13 +798,70 @@ $(document).ready(function () {
         dots: false,
         infinite: true,
         arrows: true,
+        autoplay: true,
+        autoplaySpeed: 3000,
         responsive: [
           {
             breakpoint: 641,
             settings: {
-              slidesToShow: 2,
+              // slidesToShow: 2,
+              dots: true,
             },
           },
         ],
     });
 });
+
+(function () {
+  function movePrimaryBtn() {
+    const wrapper = document.querySelector(".custom-program-wrapper .custom-programs");
+    if (!wrapper) return;
+
+    const btn = wrapper.querySelector(".primary-btn");
+    const figure = wrapper.querySelector("figure");
+
+    if (!btn || !figure) return;
+
+    if (window.innerWidth < 576) {
+      if (figure.nextElementSibling !== btn) {
+        figure.insertAdjacentElement("afterend", btn);
+      }
+    } else {
+      const content = wrapper.querySelector(".custom-programs-content");
+      if (content && !content.contains(btn)) {
+        content.appendChild(btn);
+      }
+    }
+  }
+
+  function moveAboutImg() {
+    const wrapper = document.querySelector(".about-qfba");
+    if (!wrapper) return;
+
+    const aboutImg = wrapper.querySelector(".about-img");
+    const aboutContent = wrapper.querySelector(".about-content");
+    const h3 = aboutContent ? aboutContent.querySelector("h3") : null;
+
+    if (!aboutImg || !aboutContent || !h3) return;
+
+    if (window.innerWidth < 576) {
+      if (h3.nextElementSibling !== aboutImg) {
+        h3.insertAdjacentElement("afterend", aboutImg);
+      }
+    } else {
+      // put image back before content if screen larger
+      if (aboutContent.nextElementSibling !== aboutImg) {
+        aboutContent.insertAdjacentElement("afterend", aboutImg);
+      }
+    }
+  }
+
+  function handleResize() {
+    movePrimaryBtn();
+    moveAboutImg();
+  }
+
+  document.addEventListener("DOMContentLoaded", handleResize);
+  window.addEventListener("resize", handleResize);
+
+})();

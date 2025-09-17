@@ -412,7 +412,7 @@
                 }
                 @include media-breakpoint-down(lg) {
                     top: -30px;
-                    bottom: auto;
+                    bottom: auto !important;
                     transform: scaleY(-1);
                 }
             }

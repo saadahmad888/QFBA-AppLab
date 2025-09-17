@@ -994,6 +994,9 @@
     @media only screen and (max-width: 576px) {
         padding-top: 20px;
     }
+    @include media-breakpoint-down(sm) {
+        height: auto;
+    }
     &::before {
         content: "";
         position: absolute;
@@ -1209,6 +1212,9 @@
     @include media-breakpoint-down(lg) {
         background: none;
         background-size: cover;
+    }
+    @include media-breakpoint-down(sm) {
+        padding-top: 30px;
     }
 
     .progress-circle {
@@ -1796,14 +1802,15 @@
         display: flex;
         column-gap: 18px;
         padding: 32px 0;
-        animation: slide-animation 5s linear infinite alternate;
-
+        &:not(.slick-dots) {
+            animation: slide-animation 5s linear infinite alternate;
+        }
         &:hover {
             animation: none;
             cursor: pointer;
         }
     }
-
+    
     .uni-content {
         margin: 0 10px;
         // width: 225px !important;
@@ -1918,6 +1925,7 @@
 
             @include media-breakpoint-down(md) {
                 font-size: 20px;
+                font-weight: 600;
             }
         }
 
@@ -2610,6 +2618,9 @@
         @include media-breakpoint-down(lg) {
             padding: 40px 0 0 0;
         }
+        @include media-breakpoint-down(sm) {
+            order: 2;
+        }
     }
 
     .about-content {
@@ -2865,4 +2876,52 @@
 }
 [dir="rtl"] .national-development .round-slide .circle-carousel-N .pagination-N .dot-N img {
     transform: rotate(90deg) scaleX(-1);
+}
+.uni-progrmas-content, .common-slider {
+    .slick-dots {
+        justify-content: center;
+        gap: 10px;
+        position: static;
+        padding-block: 15px 10px;
+        li {
+            margin: 0;
+        }
+        button {
+            &:before {
+                content: '';
+                width: 10px;
+                height: 10px;
+                background: rgba(255,255,255,.4);
+                border-radius: 50%;
+                opacity: 1;
+                position: static;
+                display: block;
+            }
+        }
+        .slick-active {
+            button {
+                &:before {
+                    opacity: 1;
+                    background: $white;
+                }
+            }
+        }
+    }
+}
+.news-items {
+    .slick-dots {
+        button {
+            &:before {
+                background: rgba($black, .4);
+            }
+        }
+    }
+    .slick-active {
+        button {
+            &:before {
+                opacity: 1;
+                background: $black !important;
+            }
+        }
+    }
 }

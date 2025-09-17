@@ -73,6 +73,15 @@ header {
 				@media only screen and (max-width: 640px) and (height: 720px){
 					width: 300px;
 				}
+				@include media-breakpoint-down(lg) {
+					max-height: 60px;
+				}
+			}
+			@include media-breakpoint-down(md) {
+				max-width: 300px;
+			}
+			@include media-breakpoint-down(sm) {
+				max-width: 230px;
 			}
 			// img{
 			// 	width: 422px;
@@ -550,7 +559,11 @@ header {
 
 	}
 }
-
+.logo {
+	img {
+		max-width: 100%;
+	}
+}
 // sub header styling
 .sub-header {
 	background-color: #23408E;

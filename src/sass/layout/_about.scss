@@ -302,6 +302,9 @@
                 width: 59%;
                 @include media-breakpoint-down(lg) {
                     width: 100%;
+                    display: flex;
+                    flex-direction: column-reverse;
+                    gap: 30px;
                 }
             }
             @include media-breakpoint-down(lg) {
@@ -391,6 +394,11 @@
                     width: 100%;
                     display: block;
                 }
+                @include media-breakpoint-down(lg) {
+                    top: auto;
+                    bottom: 0;
+                    transform: scaleY(-1);
+                }
             }
             .msg-frame2 {
                 width: 100%;
@@ -401,6 +409,11 @@
                 svg {
                     width: 100%;
                     display: block;
+                }
+                @include media-breakpoint-down(lg) {
+                    top: -30px;
+                    bottom: auto !important;
+                    transform: scaleY(-1);
                 }
             }
             // @include media-breakpoint-down(xxl){

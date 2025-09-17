@@ -1460,15 +1460,16 @@
     .all-events .all-events-content {
         margin-top: 16px;
     }
-    .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item .share-news{
+    .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item .share-news {
         margin-inline-end: 15px;
     }
 
-    footer .iti__flag-container{
+    footer .iti__flag-container {
         top: 13px;
     }
 
-    #phone-input, #phone-input-sm{
+    #phone-input,
+    #phone-input-sm {
         padding-inline-start: 135px !important;
     }
 
@@ -1533,30 +1534,30 @@
     .event-details-page .main-content .left-content .event-details {
         margin-bottom: 0;
     }
-    .event-details-page .event-location .map .iframe-map{
+    .event-details-page .event-location .map .iframe-map {
         height: 300px;
     }
-    .event-details-page .event-location .map .iframe-map iframe{
+    .event-details-page .event-location .map .iframe-map iframe {
         height: 300px;
     }
-    .event-details-page .event-location .map .iframe-map .location-box span{
+    .event-details-page .event-location .map .iframe-map .location-box span {
         font-size: 13px;
     }
-    .event-details-page .event-location .map .iframe-map .location-box .secondary-btn{
+    .event-details-page .event-location .map .iframe-map .location-box .secondary-btn {
         font-size: 12px;
         height: 40px;
         width: 200px;
         margin-top: 10px;
     }
-    .event-details-page .event-location .map .iframe-map .location-box{
+    .event-details-page .event-location .map .iframe-map .location-box {
         height: auto;
         padding: 20px 25px;
         width: auto;
     }
-    .event-details-page .see-all a{
+    .event-details-page .see-all a {
         font-size: 14px;
     }
-    .all-news.all-events .all-events-content .tabs .nav-pills .nav-item .nav-link{
+    .all-news.all-events .all-events-content .tabs .nav-pills .nav-item .nav-link {
         font-size: 12px;
         padding: 5px 20px;
         text-align: start;
@@ -1564,7 +1565,7 @@
     .all-news .date-range {
         min-width: 230px;
     }
-    .all-news .search{
+    .all-news .search {
         width: 586px !important;
     }
 
@@ -1900,6 +1901,9 @@
         font-size: 14px !important;
     }
     // Login Page CSS
+    .register .register-content .heading-wrapper {
+        padding: 30px 0 0 0;
+    }
     .register .register-content .heading-wrapper .register-heading h2,
     .register .register-content .heading-wrapper .register-heading .h2 {
         font-size: 20px;
@@ -1924,6 +1928,10 @@
         font-size: 12px !important;
         margin-bottom: 5px;
     }
+    .register .registration-form .form-container .input-wrapper #phoneNum-input,
+    .register .registration-form .form-container .input-wrapper .phone_number {
+        padding-inline-start: 130px !important;
+    }
     .register .registration-form .form-container .input-wrapper input,
     .register .registration-form .form-container .input-wrapper select,
     .register .registration-form .form-container .input-wrapper textarea {
@@ -1942,7 +1950,7 @@
         height: 34px;
     }
     .register .registration-form .form-container .input-wrapper .iti__flag-container {
-        top: 0;
+        top: 7px;
         inset-inline-start: 3px !important;
     }
     .register .registration-form .form-container a,
@@ -1988,8 +1996,9 @@
         min-height: 90px;
     }
     .register .register-content {
-        min-height: 270px;
+        min-height: 240px;
     }
+
     // home share Popup
     .share-modal .modal-dialog {
         max-width: 40%;
@@ -2088,6 +2097,11 @@
     .nu-calendar-hero-section .hero-content-wrapper .hero-textual-content .nu-hero-badge .badge-textual-content .p {
         font-size: 12px;
         line-height: normal;
+        margin-bottom: 0;
+    }
+    .nu-calendar-hero-section .hero-content-wrapper .hero-graphic-content .apply-btn{
+        transform: scale(0.8);
+        margin-top: -90px;
     }
     .nu-calendar-hero-section .hero-content-wrapper .hero-textual-content .nu-hero-badge .badge-textual-content a {
         font-size: 14px;
@@ -2128,10 +2142,10 @@
 
     // Nu faculty Page CSS
     .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper .faculty-staff-content {
-        min-height: 340px;
+        min-height: 300px;
     }
     .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper .faculty-staff-img {
-        max-height: 340px;
+        max-height: 300px;
     }
     .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper .faculty-staff-content .faculty-content-details .h2 {
         font-size: 20px;
@@ -2160,12 +2174,12 @@
     .meet-faculty .p {
         font-size: 12px;
         line-height: 22px;
-        margin-bottom: 10px;
+        margin-bottom: 5px;
     }
     .meet-faculty .h3 {
         font-size: 14px;
         line-height: 22px;
-        margin-bottom: 5px;
+        margin-bottom: 0px;
     }
     .meet-faculty .h2 {
         font-size: 20px;
@@ -2198,7 +2212,7 @@
         line-height: 16px;
     }
     .flatpickr-current-month .flatpickr-monthDropdown-months,
-    .flatpickr-current-month input.cur-year{
+    .flatpickr-current-month input.cur-year {
         font-size: 12px;
     }
 }

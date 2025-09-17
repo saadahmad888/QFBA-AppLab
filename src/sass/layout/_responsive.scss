@@ -674,7 +674,7 @@
     }
     .nu-admission-summary-accordion .payment-section h2,
     .nu-admission-summary-accordion .payment-section .h2 {
-        font-size: 26px;
+        font-size: 20px;
         margin-bottom: 4px;
     }
     .nu-admission-summary-accordion .payment-section > p {
@@ -1195,11 +1195,12 @@
         font-size: 14px;
     }
     .academic-details .student-testimonial-academic {
-        max-height: 100vh;
+        min-height: auto;
+        height: auto;
         display: flex;
         justify-content: center;
         align-items: center;
-        padding: 70px 0 50px 0;
+        padding: 50px 0 50px 0;
         .student-testimonial-details .student-testimonial-counter {
             bottom: 6.2%;
             inset-inline-start: 48%;
@@ -1209,12 +1210,56 @@
             }
         }
     }
+    .academic-details .student-testimonial-academic .student-testimonial-details .student-heading-content .student-testimonial-heading{
+        margin-bottom: 10px;
+    }
+    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-testimonial-name .h3{
+        font-size: 18px;
+    }
+    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-comment .h4{
+        font-size: 14px;
+        line-height: 22px;
+    }
+    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-testimonial-name{
+        padding: 16px 0;
+    }
+    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-img{
+        height: 440px;
+    }
+    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-img img{
+        height: 440px;
+        width: 100%;
+        object-fit: cover;
+        object-position: top center;
+    }
+    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next::after,
+    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev::before{
+        width: 22px;
+        height: 15px;
+    }
+    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev,
+    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next{
+        font-size: 12px;
+        height: 40px;
+        top: 96%;
+    }
+    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box.slick-active .student-video{
+        height: 440px;
+    }
+    .student-testimonial .h2{
+        font-size: 20px;
+    }
+    .northumbria-university .student-testimonial .student-testimonial-details .student-heading-content .p{
+        font-size: 12px;
+        line-height: 22px;
+    }
     .northumbria-university .student-testimonial {
-        max-height: 100vh;
+        min-height: auto;
+        height: auto;
         display: flex;
         justify-content: center;
         align-items: center;
-        padding: 70px 0 50px 0;
+        padding: 50px 0 50px 0;
         overflow: hidden;
         .student-testimonial-details .student-testimonial-counter {
             bottom: 6.2%;
@@ -1224,6 +1269,49 @@
                 font-size: 13px;
             }
         }
+    }
+    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-testimonial-name{
+        padding: 16px 0;
+    }
+    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-testimonial-name .h3{
+        font-size: 18px;
+    }
+    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-testimonial-name .p{
+        font-size: 12px;
+        line-height: 22px;
+    }
+    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-comment .h4{
+        font-size: 14px;
+        line-height: 22px;
+    }
+    // .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content{
+    //     padding: 32px 40px 0 40px;
+    // }
+    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-img img{
+        max-height: 440px;
+        object-position: top center;
+    }
+    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev, .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next{
+        font-size: 12px;
+        height: 40px;
+        top: 96%;
+    }
+    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next::after{
+        width: 22px;
+        height: 15px;
+    }
+    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev::before{
+        width: 22px;
+        height: 15px;
+    }
+    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box.slick-active .student-video{
+        height: 440px;
+    }
+    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-counter{
+        bottom: 18.5%;
+    }
+    .northumbria-university .student-testimonial .student-testimonial-details{
+        height: auto;
     }
     .academic-details .why-northumbria .p {
         font-size: 14px;
@@ -1276,10 +1364,10 @@
     .faqs .faqs-content .faqs-accordion .accordion .accordion-item .p button {
         font-size: 14px;
     }
-    .northumbria-university .student-testimonial .student-testimonial-details {
-        height: auto;
-        transform: scale(0.8);
-    }
+    // .northumbria-university .student-testimonial .student-testimonial-details {
+    //     height: auto;
+    //     transform: scale(0.8);
+    // }
     .northumbria-university
         .student-testimonial
         .student-testimonial-details
@@ -1289,7 +1377,7 @@
     }
     .academic-details .student-testimonial-academic .student-testimonial-details {
         height: auto;
-        transform: scale(0.8);
+        // transform: scale(0.8);
     }
     .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper {
         // transform: scale(0.8);
@@ -1399,208 +1487,243 @@
     .vert-slide * {
         font-size: 12px;
     }
-    .bof-bar .secondary-btn{
+    .bof-bar .secondary-btn {
         font-size: 12px;
         height: 40px;
     }
-    .academic-details .bof-bar{
+    .academic-details .bof-bar {
         padding: 16px 0;
     }
-    .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs h3, .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs .h3{
+    .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs h3,
+    .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs .h3 {
         font-size: 20px;
     }
-    .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul li button{
+    .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul li button {
         font-size: 12px;
-        width: 120px;
+        max-width: 160px;
     }
-    .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul li{
-        max-width: 120px;
+    .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul li {
+        max-width: 160px;
     }
-    .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .tab-content .bof-modules-content-wrapper h3, .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .tab-content .bof-modules-content-wrapper .h3{
+    .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .tab-content .bof-modules-content-wrapper h3,
+    .academic-details
+        .bof-modules
+        .bof-modules-wrapper
+        .bof-modules-tabs
+        .tab-content
+        .bof-modules-content-wrapper
+        .h3 {
         font-size: 14px;
     }
-    .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .tab-content .bof-modules-content-wrapper h3 strong, .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .tab-content .bof-modules-content-wrapper .h3 strong{
+    .academic-details
+        .bof-modules
+        .bof-modules-wrapper
+        .bof-modules-tabs
+        .tab-content
+        .bof-modules-content-wrapper
+        h3
+        strong,
+    .academic-details
+        .bof-modules
+        .bof-modules-wrapper
+        .bof-modules-tabs
+        .tab-content
+        .bof-modules-content-wrapper
+        .h3
+        strong {
         font-size: 12px;
     }
-    .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .tab-content .bof-modules-content-wrapper p{
+    .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .tab-content .bof-modules-content-wrapper p {
         font-size: 12px;
         line-height: 22px;
     }
-    .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .tab-content .bof-modules-content-wrapper a{
+    .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .tab-content .bof-modules-content-wrapper a {
         font-size: 12px;
     }
-    .academic-details .arf-main .arf-heading .h3{
+    .academic-details .arf-main .arf-heading .h3 {
         font-size: 20px;
         margin-top: 40px;
     }
-    .academic-details .arf-main .arf-cols h4, .academic-details .arf-main .arf-cols .h4{
+    .academic-details .arf-main .arf-cols h4,
+    .academic-details .arf-main .arf-cols .h4 {
         font-size: 14px;
     }
-    .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper li{
+    .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper li {
         font-size: 12px;
         margin: 15px 0;
     }
-    .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper li strong{
+    .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper li strong {
         font-size: 16px;
     }
-    .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper{
+    .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper {
         min-height: 250px;
         row-gap: 20px;
     }
-    .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper .arf-req-item h5, .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper .arf-req-item .h5{
+    .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper .arf-req-item h5,
+    .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper .arf-req-item .h5 {
         font-size: 12px;
     }
-    .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper .arf-req-item img{
+    .academic-details .arf-main .arf-cols .arf-col .arf-col-req-wrapper .arf-req-item img {
         width: 30px;
         height: 30px;
     }
-    .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper{
+    .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper {
         min-height: 250px;
     }
-    .academic-details .entry-reqs h3.h3, .academic-details .entry-reqs .h3{
+    .academic-details .entry-reqs h3.h3,
+    .academic-details .entry-reqs .h3 {
         font-size: 20px;
     }
     .academic-details .entry-reqs .er-tabs-wrapper ul li button.active,
-    .academic-details .entry-reqs .er-tabs-wrapper ul li button{
+    .academic-details .entry-reqs .er-tabs-wrapper ul li button {
         font-size: 12px;
     }
-    .academic-details .entry-reqs .er-tabs-wrapper .tab-content p{
+    .academic-details .entry-reqs .er-tabs-wrapper .tab-content p {
         font-size: 12px;
     }
-    .academic-details .why-northumbria .p{
+    .academic-details .why-northumbria .p {
         font-size: 12px;
     }
-    .academic-details .why-northumbria .why-northumbria-heading .border-img{
+    .academic-details .why-northumbria .why-northumbria-heading .border-img {
         margin-inline-start: 40px;
     }
-    .academic-details .why-northumbria .why-nu-wrapper .why-nu-box svg{
+    .academic-details .why-northumbria .why-nu-wrapper .why-nu-box svg {
         width: 50px;
         height: 50px;
     }
-    .academic-details .why-northumbria .why-nu-wrapper .why-nu-box .why-nu-content .p{
+    .academic-details .why-northumbria .why-nu-wrapper .why-nu-box .why-nu-content .p {
         margin-top: 10px;
         font-size: 12px;
     }
     // Student Life Page CSS
-    .student-life .child-student-life{
+    .student-life .child-student-life {
         padding: 30px 0;
     }
-    .student-life .child-student-life h2, .student-life .child-student-life .h2{
+    .student-life .child-student-life h2,
+    .student-life .child-student-life .h2 {
         font-size: 20px;
     }
-    .student-life .campus-facilitites .light, .student-life .child-student-life p{
+    .student-life .campus-facilitites .light,
+    .student-life .child-student-life p {
         font-size: 12px !important;
         line-height: 22px;
     }
-    .student-life .sl-slider{
+    .student-life .sl-slider {
         margin-top: 20px;
     }
-    .student-life .sl-top-btn{
+    .student-life .sl-top-btn {
         transform: scale(0.8);
         bottom: 10px;
     }
-    .student-life .sl-tabs-wrap .tab-content .h2{
+    .student-life .sl-tabs-wrap .tab-content .h2 {
         font-size: 20px;
         line-height: normal;
     }
-    .student-life .sl-tabs-wrap .tab-content p{
+    .student-life .sl-tabs-wrap .tab-content p {
         font-size: 12px;
         line-height: 22px;
     }
-    .student-life .campus-ex-grid .campus-ex-grid-item{
+    .student-life .campus-ex-grid .campus-ex-grid-item {
         height: 280px !important;
     }
-    .student-life .facilities-grid .facilities-grid-item .facilities-img{
+    .student-life .facilities-grid .facilities-grid-item .facilities-img {
         height: 150px !important;
     }
-    .student-life .facilities-grid .facilities-grid-item h4, .student-life .facilities-grid .facilities-grid-item .h4{
+    .student-life .facilities-grid .facilities-grid-item h4,
+    .student-life .facilities-grid .facilities-grid-item .h4 {
         font-size: 16px !important;
     }
-    .student-life .sl-tabs-wrap .tab-content p{
+    .student-life .sl-tabs-wrap .tab-content p {
         font-size: 12px !important;
         line-height: 22px !important;
         min-height: 47px !important;
     }
-    .student-life .sl-slider img{
+    .student-life .sl-slider img {
         height: 250px;
         object-fit: cover;
-
     }
-    .student-life .internship-opportunities .heading-btn .dark-btn{
+    .student-life .internship-opportunities .heading-btn .dark-btn {
         font-size: 12px !important;
         height: 40px;
         width: auto;
     }
-    .student-life .internship-opportunities .heading-btn .dark-btn img{
+    .student-life .internship-opportunities .heading-btn .dark-btn img {
         height: 16px !important;
     }
-    .student-life .io-rows .io-row-img img{
+    .student-life .io-rows .io-row-img img {
         height: 275px !important;
     }
-    .student-life .educate-student .donate-to-qatar-bar .dtq-images img{
+    .student-life .educate-student .donate-to-qatar-bar .dtq-images img {
         height: 79px !important;
     }
-    .student-life .educate-student .donate-to-qatar-bar .dtq-cta .fs-white{
+    .student-life .educate-student .donate-to-qatar-bar .dtq-cta .fs-white {
         font-size: 16px !important;
     }
-    .student-life .educate-student .donate-to-qatar-bar .dtq-cta a{
+    .student-life .educate-student .donate-to-qatar-bar .dtq-cta a {
         font-size: 12px;
         height: 40px;
         width: auto;
         padding: 11px 20px;
     }
-    .student-life .our-alumni .ag-scores .ag-scorebox p strong{
+    .student-life .our-alumni .ag-scores .ag-scorebox p strong {
         font-size: 20px;
     }
-    .student-life .our-alumni .ag-scores .ag-scorebox p strong small, .student-life .our-alumni .ag-scores .ag-scorebox p strong .small{
+    .student-life .our-alumni .ag-scores .ag-scorebox p strong small,
+    .student-life .our-alumni .ag-scores .ag-scorebox p strong .small {
         font-size: 12px;
     }
-    .student-life .student-club .pedal-club .col-md-6.p-custom .dark-btn{
+    .student-life .student-club .pedal-club .col-md-6.p-custom .dark-btn {
         font-size: 12px;
         height: 40px;
-
     }
-    .student-life .student-club .pedal-club .sc-row-img.sm img{
+    .student-life .student-club .pedal-club .sc-row-img.sm img {
         min-height: 250px;
     }
-    .student-life .student-club .pedal-club .sc-row-img.lg{
+    .student-life .student-club .pedal-club .sc-row-img.lg {
         max-height: 450px;
     }
-    .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item .events-time h6, .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item .events-time .h6{
+    .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item .events-time h6,
+    .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item .events-time .h6 {
         font-size: 12px !important;
     }
-    .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item .events-time img{
+    .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item .events-time img {
         width: 16px;
         margin-inline-end: 5px;
     }
-    .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item .events-detail h5, .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item .events-detail .h5{
+    .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item .events-detail h5,
+    .student-life .sa-upcoming-events .sa-upcoming-events-items .sa-events-item .events-detail .h5 {
         font-size: 14px;
     }
     // Nu International Students Page CSS
-    .why-qatar{
+    .why-qatar {
         padding: 40px 0;
     }
     .why-qatar .h2,
-    .faqs .h2{
+    .faqs .h2 {
         font-size: 20px;
     }
-    .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .item-icon svg, .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .item-icon img{
+    .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .item-icon svg,
+    .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .item-icon img {
         width: 50px;
         height: 50px;
     }
-    .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .p{
+    .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .p {
         font-size: 12px !important;
         line-height: 22px;
         min-height: 41px;
         margin-bottom: 0;
     }
-    .faqs .faqs-content .faqs-heading .h4{
+    .faqs .faqs-content .faqs-heading .h4 {
         font-size: 16px;
     }
-    .faqs .faqs-content .faqs-accordion .accordion .accordion-item .accordion-body, .faqs .faqs-content .faqs-heading .p{
+    .faqs .faqs-content .faqs-accordion .accordion .accordion-item .accordion-body,
+    .faqs .faqs-content .faqs-heading .p {
         font-size: 12px;
     }
     //nu calendar page
+    .nu-calendar-hero-section h1 {
+        font-size: 20px !important;
+    }
     .nu-calendar-hero-section .hero-content-wrapper .hero-graphic-content .img-calendar-hero {
         max-width: 570px;
         img {
@@ -1636,6 +1759,12 @@
     .nu-calendar .nu-academic-calendar .schedule-title .h3 {
         font-size: 18px;
     }
+    .label__icons .label-wrapper{
+        margin-bottom: 12px;
+    }
+    .label__icons .label__text{
+        font-size: 12px;
+    }
     //nu faculty
     .faculty-and-staff .faculty-staff-hero .faculty-staff-wrapper .faculty-staff-content .faculty-content-details .p {
         font-size: 14px;
@@ -1667,11 +1796,12 @@
     //start application
     .start-application-page .start-application .application-details .application-content .application-heading {
         .h3 {
-            font-size: 16px;
+            font-size: 14px;
             margin-bottom: 5px;
         }
         .p {
-            font-size: 14px;
+            font-size: 12px;
+            line-height: normal;
         }
     }
     .start-application-page
@@ -1684,25 +1814,42 @@
         p {
         font-size: 14px;
     }
+    .start-application-page .start-application .application-details .application-content .icon-card-wrapper {
+        gap: 20px;
+    }
     .start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card {
-        height: 100px;
+        height: 70px;
         .icon {
-            width: 56px;
-            height: 56px;
+            width: 40px;
+            height: 40px;
             svg {
-                width: 28px;
-                height: 28px;
+                width: 20px;
+                height: 20px;
             }
         }
     }
     .action-btn a {
         font-size: 14px;
     }
+    .application-details .action-btn .btn-gray,
+    .application-details .action-btn .prev-btn,
+    .application-details .action-btn .next-btn {
+        font-size: 12px;
+        height: 40px;
+        width: auto;
+    }
     .start-application-page .start-application {
         padding-top: 12px;
         .h3 {
-            font-size: 16px;
+            font-size: 14px;
+            margin-bottom: 3px;
         }
+    }
+    .start-application-page .start-application .progress-bar .progress2 {
+        height: 5px;
+    }
+    .start-application-page .start-application .progress-bar .progress-bar2 {
+        height: 5px !important;
     }
     .start-application-page .start-application .application-details {
         padding: 24px 0;
@@ -1713,8 +1860,9 @@
         .application-details
         .application-content.content-box
         .disable-input.light {
-        height: 46px;
+        height: 40px;
         font-size: 10px;
+        padding: 5px 15px;
         &::placeholder {
             font-size: 12px;
         }
@@ -1732,7 +1880,7 @@
         width: 144px;
     }
     .start-application-page .start-application .application-details .content-box-wrapper .btns-wrapper {
-        padding-top: 0;
+        padding-top: 20px;
     }
     .badge-container .custom-badge .badge-label {
         font-size: 12px;
@@ -1742,16 +1890,29 @@
             font-size: 12px;
         }
         .upload-file {
-            height: 50px;
-            padding: 12px;
+            height: 40px;
+            padding: 9px 12px;
             padding-inline-start: 50px;
             .attachIcon {
-                top: 17px;
+                top: 13px;
             }
         }
         span {
             font-size: 12px;
         }
+    }
+    .edit-btn .edit-icon-wrapper {
+        width: 25px;
+        height: 25px;
+        img {
+            width: 13px;
+        }
+    }
+    .nu-admission-summary-accordion .h2 {
+        font-size: 20px;
+    }
+    .nu-admission-summary-accordion .edit-btn {
+        font-size: 12px !important;
     }
     .badge-container {
         height: 61px;
@@ -1775,7 +1936,8 @@
         }
     }
     .nu-admission-summary-accordion .courses-wrapper {
-        padding: 22px;
+        padding: 16px;
+        border-radius: 16px;
         .course {
             margin-bottom: 18px;
             .course-name {
@@ -1793,15 +1955,24 @@
         }
     }
     .nu-admission-summary-accordion .accordion-item .accordion-header .accordion-button {
-        font-size: 16px;
-        padding: 22px;
+        font-size: 14px;
+        padding: 16px 32px;
+        // border-radius: 16px;
+    }
+    .accordion-item:first-of-type > .accordion-header .accordion-button {
+        border-top-left-radius: 16px;
+        border-top-right-radius: 16px;
     }
     .nu-admission-summary-accordion .payment-section .application-fee {
         margin-top: 18px;
-        padding: 32px 48px;
+        padding: 16px 32px;
         .app-fee-content {
             font-size: 14px;
         }
+    }
+    .nu-admission-summary-accordion .payment-section .application-fee h3,
+    .nu-admission-summary-accordion .payment-section .application-fee .h3 {
+        font-size: 18px;
     }
     .nu-admission-summary-accordion .payment-section .terms-and-condition {
         margin-top: 18px;
@@ -1811,13 +1982,15 @@
     }
     .nu-admission-summary-accordion .payment-section .pay-btn {
         margin-top: 16px;
-        font-size: 14px;
+        font-size: 12px;
         max-width: 230px;
-        padding: 14px;
+        width: auto;
+        padding: 5px 30px;
+        height: 40px;
     }
     .nu-admission-summary-accordion .payment-section > p,
     .nu-admission-summary-accordion .accordion-item .accordion-body {
-        font-size: 14px;
+        font-size: 12px;
     }
     .nu-admission-summary-accordion .accordion-item .accordion-body .academic-form-grid {
         label {
@@ -2048,7 +2221,7 @@
     }
     //nu international students
     .international-students {
-        padding-top: 20px;
+        padding-top: 0px;
     }
     .why-qatar {
         padding: 64px 0;

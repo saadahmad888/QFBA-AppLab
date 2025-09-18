@@ -15,6 +15,7 @@ $(document).ready(function () {
           settings: {
             slidesToShow: 1,
             arrows: true,
+            dots: true,
           },
         },
       ],

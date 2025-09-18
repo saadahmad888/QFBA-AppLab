@@ -695,6 +695,9 @@
             color: $white;
             padding: 0;
             margin: 64px 0;
+            @include media-breakpoint-down(md) {
+                margin-bottom: 24px;
+            }
             .p{
                 color: $grayLight;
                 opacity: 80%;

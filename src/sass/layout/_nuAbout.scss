@@ -48,6 +48,11 @@
                     inset-inline-end: 50%;
                     inset-inline-start: unset;
                 }
+                @include media-breakpoint-down(md) {
+                    transform: translateX(-50%);
+                    top: auto;
+                    bottom: -20%;
+                }
                 // bottom: -12%;
                 // inset-inline-end: 40%;
                 
@@ -68,6 +73,9 @@
             padding: 0 0 194px 0;
             @include media-breakpoint-down(lg){
                 padding: 0 0 64px 0;
+            }
+            @include media-breakpoint-down(md){
+                padding: 0 0 24px 0;
             }
             .ceo-content-wrapper{
                 // align-items: unset;

@@ -25630,6 +25630,11 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   padding: 0;
   margin: 64px 0;
 }
+@media (max-width: 767.98px) {
+  .northumbria-university .why-northumbria.dark-bg {
+    margin-bottom: 24px;
+  }
+}
 .northumbria-university .why-northumbria.dark-bg .p {
   color: #BBBEC4;
   opacity: 80%;
@@ -26636,12 +26641,24 @@ html[dir=rtl] .nu-about .about-us .about-details .apply-btn {
   inset-inline-end: 50%;
   inset-inline-start: unset;
 }
+@media (max-width: 767.98px) {
+  .nu-about .about-us .about-details .apply-btn {
+    transform: translateX(-50%);
+    top: auto;
+    bottom: -20%;
+  }
+}
 .nu-about .about-us .ceo-msg {
   padding: 0 0 194px 0;
 }
 @media (max-width: 991.98px) {
   .nu-about .about-us .ceo-msg {
     padding: 0 0 64px 0;
+  }
+}
+@media (max-width: 767.98px) {
+  .nu-about .about-us .ceo-msg {
+    padding: 0 0 24px 0;
   }
 }
 .nu-about .about-us .ceo-msg .ceo-content-wrapper {

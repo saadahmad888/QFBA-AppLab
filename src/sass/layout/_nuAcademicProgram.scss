@@ -99,7 +99,7 @@
                 height: fit-content;
                 @include media-breakpoint-down(sm) {
                     width: 80%;
-                    margin: 0;
+                    margin: 20px auto 30px;
                 }
                 img {
                     width: 100%;
@@ -257,7 +257,7 @@
                                 width: 100%;
                             }
                             @include media-breakpoint-down(sm) {
-                                font-size: 16px;
+                                font-size: 13px;
                             }
                         }
                     }
@@ -319,6 +319,9 @@
                 width: 30%;
                 @include media-breakpoint-down(md) {
                     width: 100%;
+                }
+                @include media-breakpoint-down(sm) {
+                    display: none;
                 }
                 .image-hover-wrapper {
                     img {
@@ -501,7 +504,7 @@
                     margin-inline-end: 15px;
                     @include media-breakpoint-down(sm) {
                         margin-inline-end: 10px;
-                        width: 30px;
+                        // width: 30px;
                     }
                 }
             }
@@ -518,6 +521,9 @@
                 color: #000000cc;
                 font-weight: 500;
                 margin-top: 15px;
+                @include media-breakpoint-down(sm) {
+                    font-size: 18px;
+                }
             }
             .arf-col {
                 flex: 1;
@@ -639,6 +645,9 @@
             font-size: 24px;
             color: #000000;
             margin-bottom: 25px;
+            @include media-breakpoint-down(sm) {
+                margin-bottom: 18px;
+            }
         }
 
         .er-tabs-wrapper {
@@ -685,12 +694,22 @@
                 p {
                     font-size: 18px;
                     color: #76787c;
+                    padding-inline-start: 32px;
+                    @include media-breakpoint-down(sm) {
+                        position: relative;
 
+                    }
                     @include media-breakpoint-down(md) {
                         font-size: 16px;
                     }
                     img {
                         margin-inline-end: 15px;
+                        @include media-breakpoint-down(sm) {
+                            width: 22px;
+                            position: absolute;
+                            inset-inline-start: 0;
+                            top: 0;
+                        }
                     }
                 }
             }

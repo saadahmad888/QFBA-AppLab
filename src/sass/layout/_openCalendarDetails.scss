@@ -765,6 +765,7 @@
                         }
                         @include media-breakpoint-down(md) {
                             font-size: 16px;
+                            text-align: end;
                         }
                         span {
                             font-weight: 400;
@@ -1056,6 +1057,11 @@
             object-fit: cover;
         }
     }
+    .slick-arrow {
+        @include media-breakpoint-down(sm) {
+            display: none;
+        }
+    }
 }
 
 // related courses
@@ -1264,6 +1270,9 @@
                                     @include media-breakpoint-down(md) {
                                         width: 100%;
                                     }
+                                    @include media-breakpoint-down(sm) {
+                                        margin-inline-start: 0;
+                                    }
                                 }
                                 .last-name {
                                     width: 393px;
@@ -1381,5 +1390,63 @@
 #videoModal {
     .modal-title {
         border: none;
+    }
+}
+
+.schedule-timing {
+    .date-time {
+        @include media-breakpoint-down(sm) {
+            display: flex;
+        }
+        .gray-label {
+            @include media-breakpoint-down(sm) {
+                margin: 0;
+            }
+            span {
+                @include media-breakpoint-down(sm) {
+                    display: block;
+                }
+            }
+        }
+    }
+}
+.courses-slider, .video-slider {
+
+    .slick-dots {
+        justify-content: center;
+        gap: 10px;
+        position: static;
+        padding-block: 15px 10px;
+        padding-inline-end: 20px;
+        li {
+            margin: 0;
+        }
+        button {
+            &:before {
+                content: '';
+                width: 10px;
+                height: 10px;
+                background: rgba($black, .4);
+                border-radius: 50%;
+                opacity: 1;
+                position: static;
+                display: block;
+            }
+        }
+        .slick-active {
+            button {
+                &:before {
+                    opacity: 1;
+                    background: $black;
+                }
+            }
+        }
+    }
+}
+.iti-mobile .iti__country-list {
+    @include media-breakpoint-down(sm) {
+        max-height: 87%;
+        max-width: 87%;
+        margin-top: 20px;
     }
 }

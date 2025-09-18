@@ -316,10 +316,11 @@ html(lang="en")
                                 .form-content 
                                     span.gray-label Schedule 3:
                                     h5 Saturday 9:00am - 12:00pm
-                                    .d-flex.justify-content-between.align-items-center
+                                    .schedule-timing.d-flex.justify-content-between.align-items-center
                                         .date-time 
                                             img(src="assets/images/blue-calendar.svg", alt="calendar")
-                                            span.gray-label Date: 20 Nov 2024 - 22 Nov 2024
+                                            span.gray-label Date: 
+                                                span 20 Nov 2024 - 22 Nov 2024
                                         .language 
                                             span.gray-label Language: English
                                     .other-timings.form-schedule
@@ -360,7 +361,7 @@ html(lang="en")
 
                 // Video Modal
                 .modal.fade(id="videoModal" tabindex="-1" aria-labelledby="videoModalLabel" aria-hidden="true")
-                    .modal-dialog.modal-lg
+                    .modal-dialog.modal-lg.modal-dialog-centered
                         .modal-content
                             .modal-header
                                 h5.modal-title(id="videoModalLabel") Playing Video

@@ -522,7 +522,8 @@
             }
         }
         .back-btn,
-        .next-btn {
+        .next-btn,
+        .secondary-outline-btn {
             @include media-breakpoint-down(sm) {
                 width: 135px !important;
                 height: 40px !important;

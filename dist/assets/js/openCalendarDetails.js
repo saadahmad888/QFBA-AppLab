@@ -57,6 +57,7 @@ document.addEventListener("DOMContentLoaded", function () {
             settings: {
               slidesToShow: 1,
               arrows: false,
+              dots: true,
             },
           },
         ],
@@ -97,6 +98,7 @@ document.addEventListener("DOMContentLoaded", function () {
             settings: {
               slidesToShow: 1,
               arrows: true,
+            dots: true,
             },
           },
         ],

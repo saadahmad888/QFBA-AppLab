@@ -821,8 +821,12 @@
                     width: 32px;
                 }
                 .iti__selected-dial-code::after {
-                    bottom: 14px;
+                    bottom: 11px;
                 }
+            }
+            .iti__country-list {
+                z-index: 9;
+                max-height: 165px;
             }
         }
     }
@@ -1210,46 +1214,102 @@
             }
         }
     }
-    .academic-details .student-testimonial-academic .student-testimonial-details .student-heading-content .student-testimonial-heading{
+    .academic-details
+        .student-testimonial-academic
+        .student-testimonial-details
+        .student-heading-content
+        .student-testimonial-heading {
         margin-bottom: 10px;
     }
-    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-testimonial-name .h3{
+    .academic-details
+        .student-testimonial-academic
+        .student-testimonial-details
+        .student-testimonial-wrapper
+        .student-testimonial-box
+        .student-testimonial-content
+        .student-testimonial-name
+        .h3 {
         font-size: 18px;
     }
-    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-comment .h4{
+    .academic-details
+        .student-testimonial-academic
+        .student-testimonial-details
+        .student-testimonial-wrapper
+        .student-testimonial-box
+        .student-testimonial-content
+        .student-comment
+        .h4 {
         font-size: 14px;
         line-height: 22px;
     }
-    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-testimonial-name{
+    .academic-details
+        .student-testimonial-academic
+        .student-testimonial-details
+        .student-testimonial-wrapper
+        .student-testimonial-box
+        .student-testimonial-content
+        .student-testimonial-name {
         padding: 16px 0;
     }
-    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-img{
+    .academic-details
+        .student-testimonial-academic
+        .student-testimonial-details
+        .student-testimonial-wrapper
+        .student-testimonial-box
+        .student-testimonial-img {
         height: 440px;
     }
-    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-img img{
+    .academic-details
+        .student-testimonial-academic
+        .student-testimonial-details
+        .student-testimonial-wrapper
+        .student-testimonial-box
+        .student-testimonial-img
+        img {
         height: 440px;
         width: 100%;
         object-fit: cover;
         object-position: top center;
     }
-    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next::after,
-    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev::before{
+    .academic-details
+        .student-testimonial-academic
+        .student-testimonial-details
+        .student-testimonial-wrapper
+        .slick-next::after,
+    .academic-details
+        .student-testimonial-academic
+        .student-testimonial-details
+        .student-testimonial-wrapper
+        .slick-prev::before {
         width: 22px;
         height: 15px;
     }
-    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev,
-    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next{
+    .academic-details
+        .student-testimonial-academic
+        .student-testimonial-details
+        .student-testimonial-wrapper
+        .slick-prev,
+    .academic-details
+        .student-testimonial-academic
+        .student-testimonial-details
+        .student-testimonial-wrapper
+        .slick-next {
         font-size: 12px;
         height: 40px;
         top: 96%;
     }
-    .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box.slick-active .student-video{
+    .academic-details
+        .student-testimonial-academic
+        .student-testimonial-details
+        .student-testimonial-wrapper
+        .student-testimonial-box.slick-active
+        .student-video {
         height: 440px;
     }
-    .student-testimonial .h2{
+    .student-testimonial .h2 {
         font-size: 20px;
     }
-    .northumbria-university .student-testimonial .student-testimonial-details .student-heading-content .p{
+    .northumbria-university .student-testimonial .student-testimonial-details .student-heading-content .p {
         font-size: 12px;
         line-height: 22px;
     }
@@ -1270,47 +1330,94 @@
             }
         }
     }
-    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-testimonial-name{
+    .northumbria-university
+        .student-testimonial
+        .student-testimonial-details
+        .student-testimonial-wrapper
+        .student-testimonial-box
+        .student-testimonial-content
+        .student-testimonial-name {
         padding: 16px 0;
     }
-    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-testimonial-name .h3{
+    .northumbria-university
+        .student-testimonial
+        .student-testimonial-details
+        .student-testimonial-wrapper
+        .student-testimonial-box
+        .student-testimonial-content
+        .student-testimonial-name
+        .h3 {
         font-size: 18px;
     }
-    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-testimonial-name .p{
+    .northumbria-university
+        .student-testimonial
+        .student-testimonial-details
+        .student-testimonial-wrapper
+        .student-testimonial-box
+        .student-testimonial-content
+        .student-testimonial-name
+        .p {
         font-size: 12px;
         line-height: 22px;
     }
-    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-comment .h4{
+    .northumbria-university
+        .student-testimonial
+        .student-testimonial-details
+        .student-testimonial-wrapper
+        .student-testimonial-box
+        .student-testimonial-content
+        .student-comment
+        .h4 {
         font-size: 14px;
         line-height: 22px;
     }
     // .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content{
     //     padding: 32px 40px 0 40px;
     // }
-    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-img img{
+    .northumbria-university
+        .student-testimonial
+        .student-testimonial-details
+        .student-testimonial-wrapper
+        .student-testimonial-box
+        .student-testimonial-img
+        img {
         max-height: 440px;
         object-position: top center;
     }
-    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev, .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next{
+    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev,
+    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next {
         font-size: 12px;
         height: 40px;
         top: 96%;
     }
-    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next::after{
+    .northumbria-university
+        .student-testimonial
+        .student-testimonial-details
+        .student-testimonial-wrapper
+        .slick-next::after {
         width: 22px;
         height: 15px;
     }
-    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev::before{
+    .northumbria-university
+        .student-testimonial
+        .student-testimonial-details
+        .student-testimonial-wrapper
+        .slick-prev::before {
         width: 22px;
         height: 15px;
     }
-    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box.slick-active .student-video{
+    .northumbria-university
+        .student-testimonial
+        .student-testimonial-details
+        .student-testimonial-wrapper
+        .student-testimonial-box.slick-active
+        .student-video {
         height: 440px;
     }
-    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-counter{
+    .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-counter {
         bottom: 18.5%;
     }
-    .northumbria-university .student-testimonial .student-testimonial-details{
+    .northumbria-university .student-testimonial .student-testimonial-details {
         height: auto;
     }
     .academic-details .why-northumbria .p {
@@ -1759,10 +1866,10 @@
     .nu-calendar .nu-academic-calendar .schedule-title .h3 {
         font-size: 18px;
     }
-    .label__icons .label-wrapper{
+    .label__icons .label-wrapper {
         margin-bottom: 12px;
     }
-    .label__icons .label__text{
+    .label__icons .label__text {
         font-size: 12px;
     }
     //nu faculty

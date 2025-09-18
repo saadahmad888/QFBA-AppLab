@@ -2304,6 +2304,16 @@
         width: 70.4px;
         height: 25.3px;
     }
+    .badge-container.completed .custom-badge .badge-number .tick {
+        width: 10px;
+        height: 10px;
+        bottom: -2px;
+        inset-inline-end: -5px;
+    }
+
+    .select2-container .select2-selection--single{
+        font-size: 12px;
+    }
 }
 
 // 125% scale

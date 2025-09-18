@@ -24839,6 +24839,12 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     width: 70.4px;
     height: 25.3px;
   }
+  .badge-container.completed .custom-badge .badge-number .tick {
+    width: 10px;
+    height: 10px;
+    bottom: -2px;
+    inset-inline-end: -5px;
+  }
 }
 @media (min-width: 1400px) and (max-width: 1599px) {
   .container {

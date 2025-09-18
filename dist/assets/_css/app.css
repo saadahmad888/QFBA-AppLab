@@ -33410,7 +33410,11 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     width: 32px;
   }
   footer .iti__flag-container .iti__selected-flag .iti__selected-dial-code::after {
-    bottom: 14px;
+    bottom: 11px;
+  }
+  footer .iti__flag-container .iti__country-list {
+    z-index: 9;
+    max-height: 165px;
   }
 }
 @media (min-width: 1200px) and (max-width: 1399px) {
@@ -33829,7 +33833,8 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     -o-object-position: top center;
        object-position: top center;
   }
-  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev, .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next {
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev,
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next {
     font-size: 12px;
     height: 40px;
     top: 96%;
@@ -36922,6 +36927,15 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     font-size: 12px;
     width: 70.4px;
     height: 25.3px;
+  }
+  .badge-container.completed .custom-badge .badge-number .tick {
+    width: 10px;
+    height: 10px;
+    bottom: -2px;
+    inset-inline-end: -5px;
+  }
+  .select2-container .select2-selection--single {
+    font-size: 12px;
   }
 }
 @media (min-width: 1400px) and (max-width: 1599px) {

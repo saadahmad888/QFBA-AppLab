@@ -2099,7 +2099,7 @@
         line-height: normal;
         margin-bottom: 0;
     }
-    .nu-calendar-hero-section .hero-content-wrapper .hero-graphic-content .apply-btn{
+    .nu-calendar-hero-section .hero-content-wrapper .hero-graphic-content .apply-btn {
         transform: scale(0.8);
         margin-top: -90px;
     }
@@ -2215,6 +2215,95 @@
     .flatpickr-current-month input.cur-year {
         font-size: 12px;
     }
+
+    // Become Trainer Page CSS
+    .become-trainer .become-trainer-details .become-trainer-content .h2 {
+        font-size: 20px;
+    }
+    .become-trainer-content p {
+        font-size: 12px;
+        line-height: 22px;
+        max-width: 890px;
+    }
+    .become-trainer .become-trainer-details {
+        padding: 40px 0 60px 0;
+    }
+    .become-trainer .opportunity-card {
+        padding: 16px 20px;
+        width: 304px;
+        height: 155px;
+    }
+    .opportunity-card .p {
+        font-size: 12px;
+    }
+    .become-trainer .opportunity-card .card-location {
+        margin: 12px 0;
+    }
+    .become-trainer .opportunity-card .icon {
+        margin-inline-end: 6px;
+        svg {
+            height: 18px;
+            width: auto;
+        }
+    }
+    .responsibilities,
+    .requirements {
+        p {
+            font-size: 14px;
+        }
+        li {
+            .p {
+                font-size: 12px;
+            }
+            &::marker {
+                font-size: 12px;
+            }
+        }
+    }
+    .become-trainer .responsibilities-requirements .rr-wrapper .responsibilities,
+    .become-trainer .responsibilities-requirements .rr-wrapper .requirements {
+        padding: 16px;
+    }
+    .stepper {
+        margin-top: 10px;
+    }
+    .stepper .progress-content {
+        margin: 10px 0;
+    }
+    .become-trainer .cp-request-course .cp-form .form-step .input-wrapper label {
+        min-height: 0;
+    }
+    .become-trainer .cp-request-course .cp-form .inputs-wrapper .input-wrapper {
+        min-height: 64px;
+    }
+    .become-trainer .form-step button.secondary-outline-btn,
+    .become-trainer .form-step .secondary-btn.next-btn {
+        margin-top: 20px;
+        height: 40px;
+        font-size: 12px;
+        width: auto;
+        min-width: 150px;
+    }
+    .form-step .input-wrapper .upload-input.forED .upload-content .upload-text .h6 {
+        font-size: 12px;
+    }
+    .form-step .input-wrapper .upload-input .upload-content .upload-icon,
+    .form-step .input-wrapper .upload-input .upload-content .file-icon {
+        margin-inline-end: 10px;
+        img {
+            height: 20px;
+            width: auto;
+        }
+    }
+    .form-step .input-wrapper .upload-input.forED {
+        min-height: 40px;
+        max-height: 46px;
+    }
+    .become-trainer .form-step .input-wrapper .upload-input .upload-btn {
+        font-size: 12px;
+        width: 70.4px;
+        height: 25.3px;
+    }
 }
 
 // 125% scale
@@ -2266,13 +2355,14 @@
     .university-programs .uni-content-wrapper {
         height: 400px;
     }
-    .university-programs .awards h5, .university-programs .awards .h5{
+    .university-programs .awards h5,
+    .university-programs .awards .h5 {
         margin-top: 20px;
     }
-    .about-img .large-img-wrapper{
+    .about-img .large-img-wrapper {
         max-height: 400px;
     }
-    .about-us .ceo-msg .h4{
+    .about-us .ceo-msg .h4 {
         font-size: 26px;
     }
 }

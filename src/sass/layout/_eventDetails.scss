@@ -57,7 +57,7 @@
             gap: 10px;
         }
         .left-content{
-            width: 60%;
+            width: 64%;
             max-width: 829px;
             @include media-breakpoint-down(lg){
                 width: 100%;
@@ -123,7 +123,7 @@
             }
         }
         .right-content{
-            width: 40%;
+            width: 36%;
             max-width: 586px;
             margin-top: -165px;
             height: auto;

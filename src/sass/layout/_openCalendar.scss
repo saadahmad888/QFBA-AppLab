@@ -958,6 +958,12 @@ ul {
             inset-inline-start: 60% !important;
         }
     }
+    .filters & {
+        .dropdown-menu {
+            position: fixed !important;
+            inset-inline-start: 50% !important;
+        }
+    }
 }
 // .calendar-overlay {
 //     position: fixed;

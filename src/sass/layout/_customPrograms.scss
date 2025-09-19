@@ -285,12 +285,15 @@
 .design {
     position: relative;
     background: transparent;
-    height: 625px;
-    @include media-breakpoint-down(xxl) {
-        height: 510px;
-    }
-    @include media-breakpoint-down(sm) {
-        height: 510px;
+    // height: 550px;
+    // @include media-breakpoint-down(xxl) {
+    //     height: 510px;
+    // }
+    // @include media-breakpoint-down(sm) {
+    //     height: 510px;
+    // }
+    @include media-breakpoint-up(xl) {
+        padding-bottom: 40px;
     }
     @media only screen and (max-width: 991.98px) {
         height: auto;
@@ -568,7 +571,16 @@
                 @include media-breakpoint-down(md) {
                     justify-content: center;
                 }
-
+                @include media-breakpoint-up(xl) {
+                    display: grid;
+                    grid-template-columns: repeat(4, 1fr);
+                    button {
+                        width: 100%;
+                    }
+                    .success-item {
+                        width: 100%;
+                    }
+                }
                 gap: 16px;
 
                 .nav-item {

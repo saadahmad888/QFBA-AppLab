@@ -16497,6 +16497,10 @@ html[dir=rtl] .knowledge-wrapper .select2-dropdown {
     inset-inline-start: 60% !important;
   }
 }
+.filters .calendar .dropdown-menu {
+  position: fixed !important;
+  inset-inline-start: 50% !important;
+}
 
 .gray-label {
   font-size: 16px;
@@ -16575,7 +16579,7 @@ html[dir=rtl] .knowledge-wrapper .select2-dropdown {
   max-width: 586px;
   margin-top: -23rem;
   position: sticky;
-  top: 4rem;
+  top: 2rem;
   height: 891px;
 }
 @media (max-width: 1199.98px) {
@@ -18795,7 +18799,7 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   background-color: #23408E;
   border-radius: 6px;
   padding: 10px 20px;
-  width: 49.6%;
+  width: 49.5%;
 }
 .ndp-details .ndp-content .target-audience .target-content .audience-details-wrapper .audience-details:nth-last-child(1):nth-child(odd) {
   width: 100%;
@@ -20403,16 +20407,10 @@ table tbody td.not-available::after {
 .design {
   position: relative;
   background: transparent;
-  height: 625px;
 }
-@media (max-width: 1399.98px) {
+@media (min-width: 1200px) {
   .design {
-    height: 510px;
-  }
-}
-@media (max-width: 575.98px) {
-  .design {
-    height: 510px;
+    padding-bottom: 40px;
   }
 }
 @media only screen and (max-width: 991.98px) {
@@ -20645,6 +20643,18 @@ table tbody td.not-available::after {
 @media (max-width: 767.98px) {
   .area-of-focus .area-of-focus-details .area-focus-content .success-list {
     justify-content: center;
+  }
+}
+@media (min-width: 1200px) {
+  .area-of-focus .area-of-focus-details .area-focus-content .success-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .area-of-focus .area-of-focus-details .area-focus-content .success-list button {
+    width: 100%;
+  }
+  .area-of-focus .area-of-focus-details .area-focus-content .success-list .success-item {
+    width: 100%;
   }
 }
 @media only screen and (min-width: 991.98px) and (max-width: 1198.98px) {
@@ -21820,7 +21830,7 @@ table tbody td.not-available::after {
   }
 }
 .event-details-page .main-content .left-content {
-  width: 60%;
+  width: 64%;
   max-width: 829px;
 }
 @media (max-width: 991.98px) {
@@ -21890,7 +21900,7 @@ table tbody td.not-available::after {
   }
 }
 .event-details-page .main-content .right-content {
-  width: 40%;
+  width: 36%;
   max-width: 586px;
   margin-top: -165px;
   height: auto;
@@ -24910,7 +24920,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 .northumbria-university .nu-hero .nu-hero-img .img-wrapper img {
   width: 100%;
   border-radius: 12px;
-  min-height: 619px;
+  min-height: 450px;
   transition: transform 500ms ease;
   transform: translateZ(0);
 }
@@ -25759,7 +25769,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   }
 }
 .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-testimonial-name {
-  padding: 55px 0 62px 0;
+  padding: 50px 0;
 }
 .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-testimonial-name .std-img {
   display: none;
@@ -25780,7 +25790,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   }
 }
 .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-testimonial-name .h3 {
-  font-size: 24px;
+  font-size: 23px;
 }
 @media (max-width: 1199.98px) {
   .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-testimonial-name .h3 {
@@ -25812,7 +25822,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   }
 }
 .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-comment h4, .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-comment .h4 {
-  font-size: 22px;
+  font-size: 21px;
   font-weight: 500;
   color: #F5F5EF;
   line-height: 33px;
@@ -26704,7 +26714,7 @@ html[dir=rtl] .nu-about .about-us .about-details .apply-btn {
 .nu-about .about-us .why-northumbria-content .why-nu-wrapper {
   padding-bottom: 0;
 }
-@media (min-width: 992px) {
+@media (min-width: 768px) {
   .nu-about .about-us .why-northumbria-content .why-nu-wrapper {
     padding-inline: 40px;
     max-width: 1344px;

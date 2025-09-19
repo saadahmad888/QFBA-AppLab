@@ -540,6 +540,7 @@
 
 //area of focus
 .area-of-focus {
+    padding-top: 30px;
     .area-of-focus-details {
         .area-of-focus-heading {
             @include media-breakpoint-down(md) {

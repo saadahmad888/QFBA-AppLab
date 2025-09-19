@@ -31,6 +31,7 @@
                 @include media-breakpoint-down(md) {
                     flex-direction: column;
                 }
+
                 .academic-content {
                     padding-inline-end: 60px;
                     @include media-breakpoint-down(md) {
@@ -82,6 +83,9 @@
                 flex-direction: column;
                 align-items: flex-start;
             }
+            @media only screen and (max-width: 767.98px) {
+                flex-direction: column-reverse;
+            }
             .academic-content {
                 padding-inline-end: 200px;
                 width: 60%;
@@ -92,6 +96,9 @@
                     width: 100%;
                     padding-inline-end: 0px;
                 }
+                @media only screen and (max-width: 767.98px) {
+                    width: 100%;
+                }
             }
             .academic-img {
                 position: relative;
@@ -100,6 +107,10 @@
                 @include media-breakpoint-down(sm) {
                     width: 80%;
                     margin: 20px auto 30px;
+                }
+                @media only screen and (max-width: 767.98px) {
+                    width: 100%;
+                    margin: 0px auto 30px;
                 }
                 img {
                     width: 100%;
@@ -162,7 +173,7 @@
         position: sticky;
         top: 0;
         z-index: 334;
-        @include media-breakpoint-down(xxl){
+        @include media-breakpoint-down(xxl) {
             padding: 20px 0;
         }
         @include media-breakpoint-down(lg) {
@@ -218,6 +229,9 @@
                                 span {
                                     display: block;
                                 }
+                            }
+                            @media only screen and (max-width: 767.98px) {
+                                font-size: 12px !important;
                             }
                         }
                         .vert-slide {
@@ -319,6 +333,7 @@
                 width: 30%;
                 @include media-breakpoint-down(md) {
                     width: 100%;
+                    display: none;
                 }
                 @include media-breakpoint-down(sm) {
                     display: none;
@@ -354,12 +369,13 @@
                     @include media-breakpoint-down(md) {
                         flex-direction: column;
                         row-gap: 15px;
+                        align-items: start;
                     }
                     h3 {
                         margin: 0;
                         font-size: 36px;
-                        img{
-                            @include media-breakpoint-down(xxl){
+                        img {
+                            @include media-breakpoint-down(xxl) {
                                 width: 34px;
                                 height: 34px;
                             }
@@ -372,6 +388,9 @@
                         }
                         @include media-breakpoint-down(lg) {
                             font-size: 18px;
+                        }
+                        @include media-breakpoint-down(md) {
+                            font-size: 26px;
                         }
                     }
                     ul {
@@ -555,9 +574,9 @@
                         @media only screen and (min-width: 767.98px) and (max-width: 991.98px) {
                             width: 50%;
                         }
-                        &:last-child{
-                            h5{
-                                br{
+                        &:last-child {
+                            h5 {
+                                br {
                                     display: none;
                                 }
                             }
@@ -697,7 +716,6 @@
                     padding-inline-start: 32px;
                     @include media-breakpoint-down(sm) {
                         position: relative;
-
                     }
                     @include media-breakpoint-down(md) {
                         font-size: 16px;
@@ -954,6 +972,7 @@
                         top: 100%;
                         height: 52px;
                     }
+
                     // @media (max-width: 780px){
                     //     top: 92%;
                     //     max-width: 150px;
@@ -967,12 +986,13 @@
                     justify-content: center;
                     align-items: center;
                     color: $white;
-                    font-size: 18px;
+                    font-size: 16px;
                     font-weight: 400;
                     line-height: 28px;
                     cursor: pointer;
                     z-index: 10;
                     transition: background-color 0.3s ease;
+
                     span {
                         font-size: 16px;
                         font-weight: 600;

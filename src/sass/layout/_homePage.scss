@@ -1810,7 +1810,7 @@
             cursor: pointer;
         }
     }
-    
+
     .uni-content {
         margin: 0 10px;
         // width: 225px !important;
@@ -2063,7 +2063,7 @@
             }
         }
         @include media-breakpoint-down(sm) {
-            margin-inline-start: 10%;
+            margin-inline-start: 0%;
         }
         @media (max-width: 440px) {
             margin-inline-start: 1%;
@@ -2170,7 +2170,7 @@
                     min-height: 255px;
                 }
                 @include media-breakpoint-down(sm) {
-                    min-width: 340px;
+                    min-width: 100%;
                     min-height: 280px;
                 }
             }
@@ -2420,6 +2420,9 @@
             max-width: 466px;
             height: auto;
             overflow: hidden;
+            @media only screen and (max-width: 767.98px) {
+                margin: 10px 10px 0 10px;
+            }
             .label {
                 position: absolute;
                 top: 24px;
@@ -2882,7 +2885,8 @@
 [dir="rtl"] .national-development .round-slide .circle-carousel-N .pagination-N .dot-N img {
     transform: rotate(90deg) scaleX(-1);
 }
-.uni-progrmas-content, .common-slider {
+.uni-progrmas-content,
+.common-slider {
     .slick-dots {
         justify-content: center;
         gap: 10px;
@@ -2893,10 +2897,10 @@
         }
         button {
             &:before {
-                content: '';
+                content: "";
                 width: 10px;
                 height: 10px;
-                background: rgba(255,255,255,.4);
+                background: rgba(255, 255, 255, 0.4);
                 border-radius: 50%;
                 opacity: 1;
                 position: static;
@@ -2917,7 +2921,7 @@
     .slick-dots {
         button {
             &:before {
-                background: rgba($black, .4);
+                background: rgba($black, 0.4);
             }
         }
     }

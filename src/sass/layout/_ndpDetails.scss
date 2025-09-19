@@ -89,8 +89,8 @@
                         position: absolute;
                         top: 8px;
                         @media (max-width: 522px) {
-                            bottom: 8px;
-                            top: unset;
+                            // bottom: 8px;
+                            // top: unset;
                         }
                         inset-inline-end: 8px;
                         width: 54px;

@@ -18605,12 +18605,6 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   align-items: center;
   background-color: #fff;
 }
-@media (max-width: 522px) {
-  .ndp-details .open-calendar-details .professional-banker .organizer__logo .logo__img .share-news {
-    bottom: 8px;
-    top: unset;
-  }
-}
 .ndp-details .open-calendar-details .professional-banker .organizer__logo .logo__img .register-badge {
   inset-inline-start: -22px;
 }

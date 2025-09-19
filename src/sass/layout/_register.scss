@@ -3,7 +3,7 @@
         position: relative;
         overflow: hidden;
         background-color: $primary;
-        min-height: 300px;
+        min-height: 280px;
         z-index: 1;
 
         .left-bg {
@@ -21,7 +21,7 @@
         }
 
         .heading-wrapper {
-            padding: 55px 0 0 0;
+            padding: 40px 0 0 0;
 
             @include media-breakpoint-down(lg) {
                 padding: 132px 0 0 0;

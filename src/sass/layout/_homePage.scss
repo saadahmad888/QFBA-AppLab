@@ -2916,6 +2916,23 @@
             }
         }
     }
+    .partners & {
+        .slick-dots {
+            button {
+                &:before {
+                    background: rgba($black, .4);
+                }
+            }
+        }
+        .slick-active {
+            button {
+                &:before {
+                    opacity: 1;
+                    background: $black;
+                }
+            }
+        }
+    }
 }
 .news-items {
     .slick-dots {

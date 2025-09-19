@@ -63,10 +63,13 @@
                     height: 56px;
                     font-weight: 600;
                 }
-                .secondary-btn {
+                .secondary-btn, .secondary-outline-btn {
                     width: 202px !important;
                     height: 56px !important;
                     font-weight: 600;
+                    @include media-breakpoint-down(sm) {
+                        height: 40px !important;
+                    }
                     img {
                         margin-inline-start: 16px;
                     }

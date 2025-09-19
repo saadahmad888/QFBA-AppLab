@@ -15504,6 +15504,15 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   opacity: 1;
   background: #fff;
 }
+.partners .uni-progrmas-content .slick-dots button:before,
+.partners .common-slider .slick-dots button:before {
+  background: rgba(0, 0, 0, 0.4);
+}
+.partners .uni-progrmas-content .slick-active button:before,
+.partners .common-slider .slick-active button:before {
+  opacity: 1;
+  background: #000;
+}
 
 .news-items .slick-dots button:before {
   background: rgba(0, 0, 0, 0.4);
@@ -23165,12 +23174,17 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   height: 56px;
   font-weight: 600;
 }
-.oc-buy-now .register .registration-form .form-container .secondary-btn {
+.oc-buy-now .register .registration-form .form-container .secondary-btn, .oc-buy-now .register .registration-form .form-container .secondary-outline-btn {
   width: 202px !important;
   height: 56px !important;
   font-weight: 600;
 }
-.oc-buy-now .register .registration-form .form-container .secondary-btn img {
+@media (max-width: 575.98px) {
+  .oc-buy-now .register .registration-form .form-container .secondary-btn, .oc-buy-now .register .registration-form .form-container .secondary-outline-btn {
+    height: 40px !important;
+  }
+}
+.oc-buy-now .register .registration-form .form-container .secondary-btn img, .oc-buy-now .register .registration-form .form-container .secondary-outline-btn img {
   margin-inline-start: 16px;
 }
 .oc-buy-now .register .registration-form .form-container #step1 .schedule {

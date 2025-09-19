@@ -613,9 +613,9 @@
         .check-items {
             display: flex;
             flex-wrap: wrap;
-            gap: 10px;
+            gap: 15px;
             li {
-                margin-bottom: 10px;
+                margin-bottom: 15px;
             }
         }
     }
@@ -1410,8 +1410,8 @@
         }
     }
 }
-.courses-slider, .video-slider {
-
+.courses-slider,
+.video-slider {
     .slick-dots {
         justify-content: center;
         gap: 10px;
@@ -1423,10 +1423,10 @@
         }
         button {
             &:before {
-                content: '';
+                content: "";
                 width: 10px;
                 height: 10px;
-                background: rgba($black, .4);
+                background: rgba($black, 0.4);
                 border-radius: 50%;
                 opacity: 1;
                 position: static;
@@ -1449,4 +1449,10 @@
         max-width: 87%;
         margin-top: 20px;
     }
+}
+
+.course-pre-requisite .check-items {
+    display: flex;
+    flex-direction: column;
+    column-gap: 20px;
 }

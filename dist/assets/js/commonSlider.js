@@ -18,3 +18,27 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 });
+
+
+$(document).ready(function () {
+    $(".common-slider").slick({
+        rtl: isRTL,
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        dots: false,
+        infinite: true,
+        arrows: true,
+        autoplay: true,
+        autoplaySpeed: 3000,
+        responsive: [
+          {
+            breakpoint: 641,
+            settings: {
+              // slidesToShow: 2,
+              dots: true,
+              arrows: false,
+            },
+          },
+        ],
+    });
+});

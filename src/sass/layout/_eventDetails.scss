@@ -1,120 +1,121 @@
-.event-details-page{
-    .fs-white{
+.event-details-page {
+    .fs-white {
         font-size: 40px;
         font-weight: 400;
-        @include media-breakpoint-down(xl){
+        @include media-breakpoint-down(xl) {
             font-size: 32px;
         }
     }
-    .fs-secondary{
+    .fs-secondary {
         font-size: 32px;
         font-weight: 400;
-        @include media-breakpoint-down(xl){
+        @include media-breakpoint-down(xl) {
             font-size: 28px;
         }
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             font-size: 20px;
         }
     }
-    .p{
+    .p {
         color: #919396;
         line-height: 30px;
         font-weight: 500;
         opacity: 85%;
     }
-    .virtual-event{
+    .virtual-event {
         background-color: $primary;
         background-image: url("../../assets/images/counting-bg.png");
         background-repeat: no-repeat;
         background-size: inherit;
         padding: 66px 0;
 
-        @include media-breakpoint-down(md){
+        @include media-breakpoint-down(md) {
             background-image: none;
             border-radius: 16px;
             padding: 20px 0;
         }
-        .h2{
+        .h2 {
             max-width: 829px;
-            @include media-breakpoint-down(xxl){
+            @include media-breakpoint-down(xxl) {
                 max-width: 700px;
             }
-            @include media-breakpoint-down(xl){
+            @include media-breakpoint-down(xl) {
                 max-width: 525px;
             }
-            @include media-breakpoint-down(md){
+            @include media-breakpoint-down(md) {
                 font-size: 18px;
             }
         }
     }
 
-    .main-content{
+    .main-content {
         display: flex;
         position: relative;
         gap: 30px;
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             flex-direction: column-reverse;
             gap: 10px;
         }
-        .left-content{
+        .left-content {
             width: 60%;
             max-width: 829px;
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 width: 100%;
                 max-width: 100%;
             }
-            .about-event{
+            .about-event {
                 padding: 30px 0 40px 0;
 
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
                     padding: 10px 0;
                 }
             }
             //event details
-            .event-details{
+            .event-details {
                 margin-bottom: 50px;
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
                     margin-bottom: 10px;
                 }
-                .event-details-content{
-                    .event-item{
-                        span{
-                            img{
+                .event-details-content {
+                    .event-item {
+                        span {
+                            img {
                                 width: 20px;
                                 height: 20px;
                             }
                         }
                     }
-                    .content-data{
+                    .content-data {
                         background-color: $secondary;
                         border-radius: 8px;
                         padding: 59px;
-                        @include media-breakpoint-down(lg){
+                        @include media-breakpoint-down(lg) {
                             padding: 29px 20px;
                         }
-                        .event-wrapper{
+                        .event-wrapper {
                             margin-bottom: 28px;
-                            @include media-breakpoint-down(xl){
+                            @include media-breakpoint-down(xl) {
                                 flex-direction: column;
                                 justify-content: start;
                                 margin-bottom: 0;
                             }
-                            .event-type, .mode{
+                            .event-type,
+                            .mode {
                                 width: 55%;
                             }
-                            @include media-breakpoint-down(xl){
-                                .event-item{
+                            @include media-breakpoint-down(xl) {
+                                .event-item {
                                     width: 100%;
                                     margin-bottom: 12px;
                                 }
                             }
                         }
-                        .event-text{
+                        .event-text {
                             font-size: 18px;
                             font-weight: 400;
                             color: $white;
                             margin-inline-start: 10px;
-                            @include media-breakpoint-down(lg){
+                            @include media-breakpoint-down(lg) {
                                 font-size: 16px;
                             }
                         }
@@ -122,12 +123,12 @@
                 }
             }
         }
-        .right-content{
+        .right-content {
             width: 40%;
             max-width: 586px;
             margin-top: -165px;
             height: auto;
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 width: 100%;
                 margin-top: 20px;
                 max-width: 100%;
@@ -136,51 +137,52 @@
                 justify-content: center;
                 align-items: center;
             }
-            .buy-now-form{
+            .buy-now-form {
                 height: auto;
                 max-width: 576px;
-                @media (max-width: 1440px){
+                min-height: 670px;
+                @media (max-width: 1440px) {
                     min-height: auto;
                 }
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
                     width: 100%;
                 }
-                @media (max-width: 480px){
+                @media (max-width: 480px) {
                     height: auto;
                 }
-                .form-img{
-                    max-height: 380px;
-                    @media (max-width: 1440px){
+                .form-img {
+                    max-height: 250px;
+                    @media (max-width: 1440px) {
                         max-height: auto;
                     }
-                    img{
-                        min-height: 380px;
-                        @media (max-width: 1440px){
+                    img {
+                        min-height: 250px;
+                        @media (max-width: 1440px) {
                             min-height: auto;
                         }
                     }
                 }
-                .form-content{
-                    .other-timings.form-schedule{
+                .form-content {
+                    .other-timings.form-schedule {
                         margin: 14px 0 32px 0;
-                        .other-timings-content.bg-light-dark{
+                        .other-timings-content.bg-light-dark {
                             padding: 26px 14px;
-                            border: 1px solid #BBBEC414;
-                            .schedule{
-                                .date-time{
+                            border: 1px solid #bbbec414;
+                            .schedule {
+                                .date-time {
                                     display: flex;
                                     align-items: center;
                                     margin-bottom: 15px;
-                                    .form-text{
+                                    .form-text {
                                         display: block;
                                         font-size: 18px;
                                         font-weight: 500;
-                                        color: #161A1D;
+                                        color: #161a1d;
                                         margin-inline-start: 11px;
-                                        @include media-breakpoint-down(lg){
+                                        @include media-breakpoint-down(lg) {
                                             font-size: 16px;
                                         }
-                                        @include media-breakpoint-down(md){
+                                        @include media-breakpoint-down(md) {
                                             font-size: 14px;
                                         }
                                     }
@@ -188,16 +190,16 @@
                             }
                         }
                     }
-                    .appointment-btns{
-                        .outline-btns{
-                            a{
-                                img{
+                    .appointment-btns {
+                        .outline-btns {
+                            a {
+                                img {
                                     margin-inline-start: 0;
                                 }
                             }
-                            @include media-breakpoint-down(sm){
+                            @include media-breakpoint-down(sm) {
                                 flex-direction: column;
-                                a{
+                                a {
                                     width: 100% !important;
                                     margin-bottom: 10px;
                                 }
@@ -205,7 +207,7 @@
                         }
                     }
                 }
-                @include media-breakpoint-down(xl){
+                @include media-breakpoint-down(xl) {
                     margin-inline-end: 0;
                 }
                 .share-news {
@@ -223,21 +225,21 @@
             }
         }
     }
-    .event-location{
+    .event-location {
         padding: 50px 0 40px 0;
 
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             padding: 20px 0 20px 0;
         }
-        .map{
+        .map {
             width: 100%;
-            .iframe-map{
+            .iframe-map {
                 position: relative;
-                iframe{
+                iframe {
                     border: 1px solid #00000040 !important;
                     border-radius: 12.8px;
                 }
-                .location-box{
+                .location-box {
                     width: 317px;
                     height: 141px;
                     padding: 24px 32px;
@@ -245,26 +247,26 @@
                     position: absolute;
                     bottom: 24px;
                     inset-inline-start: 24px;
-                    @include media-breakpoint-down(sm){
+                    @include media-breakpoint-down(sm) {
                         bottom: 12px;
                         inset-inline-start: 12px;
                     }
-                    background: #FFFFFFE5;
+                    background: #ffffffe5;
                     backdrop-filter: blur(24px);
                     box-shadow: 0px 2px 8px 0px #00000040;
-                    span{
+                    span {
                         font-size: 15px;
                         font-weight: 600;
                         color: $primary;
                     }
-                    .secondary-btn{
+                    .secondary-btn {
                         margin-top: 16px;
                         width: 253px;
                         height: 51px;
                         font-size: 16px;
                         font-weight: 400;
                         border-radius: 40px;
-                        i{
+                        i {
                             margin-inline-start: 16px;
                         }
                     }
@@ -273,21 +275,21 @@
         }
     }
 
-    .more-events{
+    .more-events {
         margin-bottom: 190px;
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             margin-bottom: 100px;
         }
-        @include media-breakpoint-down(md){
+        @include media-breakpoint-down(md) {
             margin-bottom: 32px;
         }
-        .tab-content{
+        .tab-content {
             padding: 0 0 32px 0;
         }
-        .upcoming-events{
+        .upcoming-events {
             background: none;
             padding: 0;
-            .event-item{
+            .event-item {
                 box-shadow: 0px 12px 44px 2px rgba(180, 174, 174, 0.18);
             }
         }

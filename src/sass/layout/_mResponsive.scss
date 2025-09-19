@@ -2311,7 +2311,7 @@
         inset-inline-end: -5px;
     }
 
-    .select2-container .select2-selection--single{
+    .select2-container .select2-selection--single {
         font-size: 12px;
     }
 }
@@ -2374,5 +2374,18 @@
     }
     .about-us .ceo-msg .h4 {
         font-size: 26px;
+    }
+    .news-detail-page .more-news .news-items .news-item {
+        max-width: 395px !important;
+    }
+    .success-item {
+        width: 293px;
+    }
+    .success-item .success-content h6,
+    .success-item .success-content .h6 {
+        font-size: 14px;
+    }
+    .ndp-details .ndp-content .target-audience .target-content .audience-details-wrapper .audience-details {
+        width: 49.5%;
     }
 }

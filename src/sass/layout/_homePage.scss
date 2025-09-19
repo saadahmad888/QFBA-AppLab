@@ -2640,6 +2640,11 @@
             }
         }
     }
+    .about-img {
+        @media (min-width: 1440px) {
+            max-width: 32%;
+        }
+    }
 }
 
 //sponser logo animation

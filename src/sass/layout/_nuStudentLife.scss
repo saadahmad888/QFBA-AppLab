@@ -14,6 +14,9 @@
     .child-student-life {
         padding: 50px 0;
         position: relative;
+        @include media-breakpoint-down(sm) {
+            padding-bottom: 20px;
+        }
         h2 {
             font-weight: 500 !important;
         }
@@ -33,6 +36,9 @@
         margin: 0 auto;
         @include media-breakpoint-down(md) {
             inset-inline-start: 40%;
+        }
+        @include media-breakpoint-down(sm) {
+            bottom: 60px;
         }
         @media (max-width: 440px) {
             inset-inline-start: 35%;
@@ -70,7 +76,9 @@
     .sl-slider {
         margin-top: 40px;
         .slick-slide:nth-child(even) img {
-            transform: translateY(30px);
+            @include media-breakpoint-up(sm) {
+                transform: translateY(30px);
+            }
         }
         .slick-track {
             padding-bottom: 50px;
@@ -209,6 +217,9 @@
                 border-radius: 8px;
                 overflow: hidden;
                 margin-bottom: 20px;
+                @include media-breakpoint-down(sm) {
+                    max-width: 100%;
+                }
                 img {
                     // min-width: 310px;
                     // min-height: 288px;
@@ -217,6 +228,9 @@
                     aspect-ratio: 310 / 288;
                     @media only screen and (min-width: 767.98px) and (max-width: 991.98px) {
                         height: 150px;
+                    }
+                    @include media-breakpoint-down(sm) {
+                        width: 100%;
                     }
                 }
             }
@@ -272,6 +286,11 @@
                 min-width: 180px;
                 img {
                     margin-inline-end: 10px;
+                }
+            }
+            h2 + .dark-btn {
+                @include media-breakpoint-down(sm) {
+                    display: none !important;
                 }
             }
         }
@@ -389,6 +408,11 @@
                 }
             }
         }
+        .select2-dropdown {
+            @include media-breakpoint-down(sm) {
+                min-width: 83vw;
+            }
+        }
     }
 
     .io-rows {
@@ -417,6 +441,11 @@
         .col-md-7 {
             // border: 1px solid rgba(239, 242, 255, 0.5019607843);
             border: 1px solid #00000012;
+            @include media-breakpoint-down(sm) {
+                padding: 20px !important;
+                margin: 18px;
+                max-width: calc(100% - 36px);
+            }
         }
     }
 
@@ -904,7 +933,11 @@
                     padding: 20px !important;
                     padding-inline-end: 0%;
                     margin-top: 15px;
-                    border: none;
+                    // border: none;
+                }
+                @include media-breakpoint-down(md) {
+                    margin-inline: 24px;
+                    max-width: calc(100% - 48px);
                 }
                 .sc-row-content {
                     &.large {
@@ -1078,7 +1111,7 @@
                 }
             }
             .img-cs-right {
-                margin-top: 36px;
+                // margin-top: 36px;
                 &:after {
                     inset-inline-end: 0;
                     inset-inline-start: -110px;

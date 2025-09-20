@@ -584,14 +584,14 @@
                     <div class="student-club">
                       <div class="sc-rows">
                         <div class="row align-items-stretch">
-                          <div class="col-md-7 d-flex flex-column justify-content-center rounded-4">
+                          <div class="col-lg-7 d-flex flex-column justify-content-center rounded-4">
                             <div class="sc-row-content">
                               <h2 class="h2">Student Club</h2>
                               <p class="p">At QFBA, our student clubs are where passion meets purpose! Whether you’re into tech, arts, business, or social impact, there’s a club for every interest. These dynamic groups bring together like-minded students to collaborate, innovate, and make a real difference. From hackathons to creative workshops, leadership opportunities to community outreach – being part of a student club means shaping your experience and leaving a lasting impact. Get involved, make new friends, and unlock your potential with the vibrant community of student clubs at QFBA!</p>
                               <p class="p">It’s more than just extracurricular – it’s where you can turn ideas into action and build memories that last a lifetime. With countless opportunities to get involved, QFBA’s student clubs empower you to make your mark, develop your leadership abilities, and build connections that will support you long after you graduate. Join the movement and become part of something bigger!</p>
                             </div>
                           </div>
-                          <div class="col-md-5 d-flex flex-column justify-content-center">
+                          <div class="col-lg-5 d-flex flex-column justify-content-center">
                             <div class="sc-row-vid">
                               <video src="assets/videos/about-us.mp4" controls autoplay></video>
                             </div>
@@ -1013,10 +1013,10 @@
     <script src="assets/js/nuStudentLife.js"></script>
     <script type="importmap" defer>
       {
-          "imports": {
-              "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
-              "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
-          }
+        "imports": {
+          "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+          "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+        }
       }
     </script>
     <script type="module" defer>
@@ -1026,74 +1026,74 @@
     </script>
     <script>
       $(function(){
-          $('[data-bs-toggle="tooltip"]').tooltip();
+        $('[data-bs-toggle="tooltip"]').tooltip();
       })
     </script>
     <script>
       document.addEventListener("DOMContentLoaded", function () {
-          const fileWrappers = document.querySelectorAll(".input-wrapper");
+        const fileWrappers = document.querySelectorAll(".input-wrapper");
       
-          fileWrappers.forEach(wrapper => {
-              const fileInput = wrapper.querySelector("input[type='file']");
-              const uploadBtn = wrapper.querySelector(".upload-btn");
-              const uploadMessage = wrapper.querySelector(".upload-text h6");
-              const uploadInput = wrapper.querySelector(".upload-input");
-              const uploadIcon = wrapper.querySelector(".upload-icon");
-              const fileIcon = wrapper.querySelector(".file-icon");
+        fileWrappers.forEach(wrapper => {
+          const fileInput = wrapper.querySelector("input[type='file']");
+          const uploadBtn = wrapper.querySelector(".upload-btn");
+          const uploadMessage = wrapper.querySelector(".upload-text h6");
+          const uploadInput = wrapper.querySelector(".upload-input");
+          const uploadIcon = wrapper.querySelector(".upload-icon");
+          const fileIcon = wrapper.querySelector(".file-icon");
       
-              if (!(fileInput && uploadBtn && uploadMessage && uploadInput && uploadIcon && fileIcon)) {
-                  return;
-              }
+          if (!(fileInput && uploadBtn && uploadMessage && uploadInput && uploadIcon && fileIcon)) {
+            return;
+          }
       
-              // SVG for the "Select File" button
-              const selectFileSvg = `
-                  <svg width="18" height="22" viewBox="0 0 18 22" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-right: 8px; vertical-align: middle;">
-                      <path fill-rule="evenodd" clip-rule="evenodd" d="M4.91 2.17655C4.08528 2.17997 3.29424 2.50407 2.7042 3.08028C2.11416 3.65649 1.7714 4.43963 1.74842 5.26403V16.4078C1.74051 16.8092 1.81179 17.2083 1.95821 17.5822C2.10463 17.9561 2.3233 18.2974 2.60172 18.5868C2.88015 18.8761 3.21287 19.1077 3.58086 19.2683C3.94885 19.429 4.3449 19.5155 4.74636 19.523H13.1433C13.9605 19.5098 14.7397 19.1761 15.3132 18.5938C15.8867 18.0114 16.2084 17.2271 16.2091 16.4098V7.14739L11.44 2.17655H4.91ZM4.73195 21.0668C3.51208 21.047 2.34995 20.5438 1.50087 19.6677C0.651791 18.7916 0.185216 17.6143 0.203651 16.3944V5.24242C0.235955 4.01388 0.74474 2.84605 1.62244 1.98582C2.50015 1.1256 3.67797 0.640403 4.90691 0.632812H11.7683C11.8723 0.632856 11.9751 0.653838 12.0708 0.694506C12.1665 0.735175 12.2529 0.794696 12.3251 0.869519L17.5388 6.30245C17.6761 6.44642 17.7527 6.63767 17.7529 6.83659V16.4078C17.7511 17.6328 17.2675 18.808 16.4066 19.6796C15.5457 20.5511 14.3765 21.049 13.1515 21.0657L4.73195 21.0668Z" fill="#76787C"/>
-                      <path fill-rule="evenodd" clip-rule="evenodd" d="M11.3069 12.6219H6.26406C6.05934 12.6219 5.86302 12.5405 5.71826 12.3958C5.57351 12.251 5.49219 12.0547 5.49219 11.85C5.49219 11.6453 5.57351 11.449 5.71826 11.3042C5.86302 11.1594 6.05934 11.0781 6.26406 11.0781H11.3069C11.5117 11.0781 11.708 11.1594 11.8527 11.3042C11.9975 11.449 12.0788 11.6453 12.0788 11.85C12.0788 12.0547 11.9975 12.251 11.8527 12.3958C11.708 12.5405 11.5117 12.6219 11.3069 12.6219Z" fill="#76787C"/>
-                      <path fill-rule="evenodd" clip-rule="evenodd" d="M8.7914 15.1491C8.58669 15.1491 8.39036 15.0678 8.24561 14.923C8.10085 14.7783 8.01953 14.582 8.01953 14.3773V9.33437C8.01953 9.12966 8.10085 8.93333 8.24561 8.78858C8.39036 8.64382 8.58669 8.5625 8.7914 8.5625C8.99611 8.5625 9.19244 8.64382 9.3372 8.78858C9.48195 8.93333 9.56327 9.12966 9.56327 9.33437V14.3773C9.56327 14.582 9.48195 14.7783 9.3372 14.923C9.19244 15.0678 8.99611 15.1491 8.7914 15.1491Z" fill="#76787C"/>
-                  </svg>
-              `;
+          // SVG for the "Select File" button
+          const selectFileSvg = `
+            <svg width="18" height="22" viewBox="0 0 18 22" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-right: 8px; vertical-align: middle;">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M4.91 2.17655C4.08528 2.17997 3.29424 2.50407 2.7042 3.08028C2.11416 3.65649 1.7714 4.43963 1.74842 5.26403V16.4078C1.74051 16.8092 1.81179 17.2083 1.95821 17.5822C2.10463 17.9561 2.3233 18.2974 2.60172 18.5868C2.88015 18.8761 3.21287 19.1077 3.58086 19.2683C3.94885 19.429 4.3449 19.5155 4.74636 19.523H13.1433C13.9605 19.5098 14.7397 19.1761 15.3132 18.5938C15.8867 18.0114 16.2084 17.2271 16.2091 16.4098V7.14739L11.44 2.17655H4.91ZM4.73195 21.0668C3.51208 21.047 2.34995 20.5438 1.50087 19.6677C0.651791 18.7916 0.185216 17.6143 0.203651 16.3944V5.24242C0.235955 4.01388 0.74474 2.84605 1.62244 1.98582C2.50015 1.1256 3.67797 0.640403 4.90691 0.632812H11.7683C11.8723 0.632856 11.9751 0.653838 12.0708 0.694506C12.1665 0.735175 12.2529 0.794696 12.3251 0.869519L17.5388 6.30245C17.6761 6.44642 17.7527 6.63767 17.7529 6.83659V16.4078C17.7511 17.6328 17.2675 18.808 16.4066 19.6796C15.5457 20.5511 14.3765 21.049 13.1515 21.0657L4.73195 21.0668Z" fill="#76787C"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M11.3069 12.6219H6.26406C6.05934 12.6219 5.86302 12.5405 5.71826 12.3958C5.57351 12.251 5.49219 12.0547 5.49219 11.85C5.49219 11.6453 5.57351 11.449 5.71826 11.3042C5.86302 11.1594 6.05934 11.0781 6.26406 11.0781H11.3069C11.5117 11.0781 11.708 11.1594 11.8527 11.3042C11.9975 11.449 12.0788 11.6453 12.0788 11.85C12.0788 12.0547 11.9975 12.251 11.8527 12.3958C11.708 12.5405 11.5117 12.6219 11.3069 12.6219Z" fill="#76787C"/>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M8.7914 15.1491C8.58669 15.1491 8.39036 15.0678 8.24561 14.923C8.10085 14.7783 8.01953 14.582 8.01953 14.3773V9.33437C8.01953 9.12966 8.10085 8.93333 8.24561 8.78858C8.39036 8.64382 8.58669 8.5625 8.7914 8.5625C8.99611 8.5625 9.19244 8.64382 9.3372 8.78858C9.48195 8.93333 9.56327 9.12966 9.56327 9.33437V14.3773C9.56327 14.582 9.48195 14.7783 9.3372 14.923C9.19244 15.0678 8.99611 15.1491 8.7914 15.1491Z" fill="#76787C"/>
+            </svg>
+          `;
       
-              // Prevent scrolling when clicking the button
-              uploadBtn.addEventListener("click", function (event) {
-                  event.preventDefault();
-                  uploadBtn.blur();
+          // Prevent scrolling when clicking the button
+          uploadBtn.addEventListener("click", function (event) {
+            event.preventDefault();
+            uploadBtn.blur();
       
-                  // Check if button is in "Select File" state (contains SVG, not "Remove")
-                  if (uploadBtn.textContent !== "Remove") {
-                      fileInput.click();
-                  } else {
-                      // Reset file input
-                      fileInput.value = "";
-                      uploadMessage.innerHTML = `Upload file<span>*</span>`;
-                      uploadBtn.innerHTML = selectFileSvg;
-                      uploadBtn.classList.remove("remove");
-                      uploadInput.classList.remove("bg-white");
-      
-                      // Show upload image & hide file icon
-                      uploadIcon.style.display = "block";
-                      fileIcon.style.display = "none";
-                  }
-              });
-      
-              // When a file is selected
-              fileInput.addEventListener("change", function () {
-                  if (fileInput.files.length > 0) {
-                      const fileName = fileInput.files[0].name;
-                      uploadMessage.textContent = fileName;
-                      uploadBtn.textContent = "Remove";
-                      uploadBtn.classList.add("remove");
-                      uploadInput.classList.add("bg-white");
-      
-                      // Hide upload image & show file icon
-                      uploadIcon.style.display = "none";
-                      fileIcon.style.display = "block";
-                  }
-              });
-      
-              // Initialize button with SVG
+            // Check if button is in "Select File" state (contains SVG, not "Remove")
+            if (uploadBtn.textContent !== "Remove") {
+              fileInput.click();
+            } else {
+              // Reset file input
+              fileInput.value = "";
+              uploadMessage.innerHTML = `Upload file<span>*</span>`;
               uploadBtn.innerHTML = selectFileSvg;
+              uploadBtn.classList.remove("remove");
+              uploadInput.classList.remove("bg-white");
+      
+              // Show upload image & hide file icon
+              uploadIcon.style.display = "block";
+              fileIcon.style.display = "none";
+            }
           });
+      
+          // When a file is selected
+          fileInput.addEventListener("change", function () {
+            if (fileInput.files.length > 0) {
+              const fileName = fileInput.files[0].name;
+              uploadMessage.textContent = fileName;
+              uploadBtn.textContent = "Remove";
+              uploadBtn.classList.add("remove");
+              uploadInput.classList.add("bg-white");
+      
+              // Hide upload image & show file icon
+              uploadIcon.style.display = "none";
+              fileIcon.style.display = "block";
+            }
+          });
+      
+          // Initialize button with SVG
+          uploadBtn.innerHTML = selectFileSvg;
+        });
       });
     </script>
   </body>

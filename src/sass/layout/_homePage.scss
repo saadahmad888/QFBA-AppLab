@@ -2311,6 +2311,7 @@
     color: $orange;
     text-decoration: underline;
     margin-inline-end: 37px;
+    white-space: nowrap;
 
     @include media-breakpoint-down(lg) {
         font-size: 16px;
@@ -2722,6 +2723,9 @@
         @media (max-width: 1440px) {
             max-width: 320px;
         }
+        @media only screen and (max-width: 991.98px) {
+            max-width: 443px;
+        }
         @media only screen and (max-width: 767.98px) {
             max-width: 50%;
             max-height: 300px;
@@ -2931,7 +2935,7 @@
         .slick-dots {
             button {
                 &:before {
-                    background: rgba($black, .4);
+                    background: rgba($black, 0.4);
                 }
             }
         }

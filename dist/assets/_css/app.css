@@ -21348,6 +21348,12 @@ table tbody td.not-available::after {
 .all-news .latest-news .news-items .news-item .news {
   min-width: 465px;
   min-height: 500px;
+  width: auto;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
 }
 @media (max-width: 1440px) {
   .all-news .latest-news .news-items .news-item .news {

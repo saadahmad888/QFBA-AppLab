@@ -1439,6 +1439,7 @@
     .all-events .all-events-content .tabs .search .name-icon img,
     .all-events .all-events-content .tabs .search .name-icon svg {
         height: 16px;
+        object-fit: contain;
     }
     .all-events .all-events-content .tabs .nav-pills .nav-item .nav-link {
         height: 40px;

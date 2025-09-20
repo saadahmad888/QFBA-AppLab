@@ -14294,7 +14294,7 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 }
 
 .university-programs {
-  background-image: url("../../assets/images/university-banner.png");
+  background-image: url("../../assets/images/black-white-NU-building.jpg");
   background-size: contain;
   height: 963px;
   background-repeat: no-repeat;
@@ -14302,6 +14302,7 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   background-color: black;
   padding: 64px 0;
   color: #fff;
+  position: relative;
 }
 @media (max-width: 991.98px) {
   .university-programs {
@@ -14318,6 +14319,17 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   .university-programs .container {
     padding: 0;
   }
+}
+.university-programs:before {
+  content: "";
+  background: rgba(0, 0, 0, 0.7);
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.university-programs .container {
+  position: relative;
 }
 .university-programs .uni-logo img {
   width: 373px;
@@ -28021,7 +28033,7 @@ html[dir=rtl] .student-life .educate-student .donate-to-qatar-bar .dtq-cta a img
   border-radius: 25px;
 }
 .student-life .student-activity .sa-shuffle {
-  margin-top: 100px;
+  margin-top: 80px;
 }
 @media (max-width: 991.98px) {
   .student-life .student-activity .sa-shuffle {
@@ -35852,6 +35864,7 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
   .all-events .all-events-content .tabs .search .name-icon img,
   .all-events .all-events-content .tabs .search .name-icon svg {
     height: 16px;
+    object-fit: contain;
   }
   .all-events .all-events-content .tabs .nav-pills .nav-item .nav-link {
     height: 40px;

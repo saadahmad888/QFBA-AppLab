@@ -210,6 +210,8 @@
                         column-gap: 10px;
                         align-items: flex-end;
                         border-inline-end: 1px solid #491e0a;
+
+                        padding-inline-end: 20px;
                         @include media-breakpoint-down(md) {
                             // margin-bottom: 15px;
                             align-items: center;
@@ -225,7 +227,7 @@
                                 font-size: 14px;
                             }
                             @include media-breakpoint-down(lg) {
-                                font-size: 13px;
+                                font-size: 13px !important;
                                 span {
                                     display: block;
                                 }
@@ -236,7 +238,6 @@
                         }
                         .vert-slide {
                             width: 90px;
-                            margin-inline-end: 20px;
                             @include media-breakpoint-down(xxl) {
                                 min-width: 90px;
                                 font-size: 14px;

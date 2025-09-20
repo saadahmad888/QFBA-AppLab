@@ -18,7 +18,8 @@
     @include media-breakpoint-down(lg){
       flex-direction: column;
       gap: 10px;
-      padding: 32px 0;
+      padding: 0;
+      margin-bottom: 120px;
     }
     @media (max-width: 499px) {
       gap: 10px;
@@ -35,7 +36,7 @@
       //   max-width: 500px;
       // }
       @include media-breakpoint-down(lg){
-        padding-top: 64px;
+        padding-top: 0;
       }
       @include media-breakpoint-down(sm){
         padding-top: 0;

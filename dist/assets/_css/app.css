@@ -14526,6 +14526,7 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   border-radius: 24px;
   width: 100%;
   max-height: 94px;
+  overflow: hidden;
 }
 @media only screen and (max-width: 767.98px) {
   .university-programs .awards .awards-content .awards-item {
@@ -16353,6 +16354,7 @@ ul {
 .select2-container .select2-selection__rendered {
   display: flex;
   align-items: center;
+  max-width: 100%;
 }
 
 .language-wrapper .select2-dropdown {
@@ -17550,6 +17552,9 @@ html[dir=rtl] .knowledge-wrapper .select2-dropdown {
   justify-content: center;
   align-items: center;
 }
+[dir=rtl] .client-testimonials .video-slider .video-slide .video-wrapper .play-button {
+  transform: translate(50%, -50%);
+}
 .client-testimonials .video-slider .video-slide .video-wrapper .play-button i {
   color: #F26522;
   font-size: 12px;
@@ -17580,6 +17585,9 @@ html[dir=rtl] .knowledge-wrapper .select2-dropdown {
   padding: 15px;
   border-radius: 50%;
   font-size: 24px;
+}
+[dir=rtl] .client-testimonials .video-slider .play-button {
+  transform: translate(50%, -50%);
 }
 
 .courses-slider {
@@ -32402,6 +32410,11 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
 .iti__country-list {
   top: 52px;
   width: 350px;
+}
+
+[dir=rtl] .modal-header .btn-close {
+  margin-left: 0;
+  margin-right: auto;
 }
 
 @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {

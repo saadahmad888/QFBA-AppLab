@@ -790,6 +790,7 @@ ul {
 .select2-container .select2-selection__rendered {
     display: flex;
     align-items: center;
+    max-width: 100%;
 }
 .language-wrapper .select2-dropdown {
     width: 300px !important;

@@ -78,3 +78,9 @@ html[dir="rtl"] .iti__flag-container + input[type="tel"] {
 	top: 52px;
 	width: 350px;
 }
+.modal-header .btn-close {
+	[dir="rtl"] & {
+		margin-left: 0;
+    	margin-right: auto;
+	}
+}

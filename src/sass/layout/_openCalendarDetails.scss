@@ -936,6 +936,9 @@
                     display: flex;
                     justify-content: center;
                     align-items: center;
+                    [dir="rtl"] & {
+                        transform: translate(50%, -50%);
+                    }
                     i {
                         color: $orange;
                         font-size: 12px;
@@ -971,6 +974,9 @@
             padding: 15px;
             border-radius: 50%;
             font-size: 24px;
+            [dir="rtl"] & {
+                transform: translate(50%, -50%);
+            }
         }
 
         // .slick-prev,

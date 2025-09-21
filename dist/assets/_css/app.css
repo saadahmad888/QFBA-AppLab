@@ -32486,6 +32486,92 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
   margin-right: auto;
 }
 
+#cookies-policy.cookies {
+  left: 0;
+  width: 100%;
+  text-align: center;
+}
+
+#cookies-policy div.cookies__alert {
+  margin: 5px;
+  width: calc(100% - 10px);
+  max-width: calc(100% - 10px);
+  background: #2A3F89;
+  color: #fff;
+  border: 0;
+}
+
+#cookies-policy div.cookies__wrapper {
+  padding: 10px;
+  text-align: center;
+}
+#cookies-policy div.cookies__wrapper .cookiesBtn__link {
+  background: #E16E38;
+}
+#cookies-policy div.cookies__wrapper .cookies__title {
+  font-size: 18px;
+  margin: 0 0 10px;
+  color: #fff;
+}
+#cookies-policy div.cookies__wrapper .cookies__intro p {
+  margin-bottom: 5px;
+  color: #fff;
+}
+#cookies-policy div.cookies__wrapper .cookies__actions {
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+#cookies-policy div.cookies__wrapper .cookiesBtn {
+  width: auto;
+}
+@media (min-width: 992px) {
+  #cookies-policy div.cookies__wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  #cookies-policy div.cookies__wrapper .cookies__title {
+    margin: 0;
+  }
+  #cookies-policy div.cookies__wrapper .cookies__intro p {
+    margin: 0;
+  }
+  #cookies-policy div.cookies__wrapper .cookies__actions {
+    margin: 0 0 0 auto;
+  }
+}
+
+#cookies-policy .cookies__btn.cookies__btn--customize {
+  justify-content: center;
+  border-color: #3f75aa;
+  color: #fff;
+}
+#cookies-policy .cookies__btn.cookies__btn--customize:hover {
+  border-color: #3f75aa !important;
+}
+
+#cookies-policy .cookies__sections .cookies__info {
+  margin-bottom: 10px;
+}
+
+.cookies__alert .cookies__btn.cookies__btn--customize svg path {
+  fill: #fff !important;
+}
+
+.cookies__alert .cookies__btn.cookies__btn--customize:hover svg path {
+  fill: #fff !important;
+}
+
+#cookies-policy .cookies__section .cookies__box {
+  padding: 12px 32px;
+}
+#cookies-policy .cookies__section .cookies__label, #cookies-policy .cookies__section .cookies__info, #cookies-policy .cookies__section .cookies__details {
+  color: #fff !important;
+}
+
 @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
   .container-header {
     padding: 14px;

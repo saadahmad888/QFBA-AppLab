@@ -158,9 +158,9 @@
                 }
                 .sci {
                     transform: translateY(40px);
-                    opacity: 0;
-                    transition: 0.5s;
-                    display: none;
+                    // opacity: 0;
+                    transition: 0.5s all ease;
+                    // display: none;
                     ul {
                         .read-attend {
                             .read-more {
@@ -178,7 +178,7 @@
                 }
                 &:hover .sci {
                     display: block;
-                    transform: translateY(5px);
+                    transform: translateY(-20px);
                     opacity: 1;
                 }
             }

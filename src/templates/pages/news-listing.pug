@@ -1,411 +1,411 @@
 doctype html
-html(lang="en")
-    head
-        meta(charset="UTF-8")
-        meta(name="viewport", content="width=device-width, initial-scale=1.0")
-        link(rel="preconnect", href="https://fonts.googleapis.com")
-        link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin)
-        link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
-        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
-        link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
-        link(rel="preload", href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
-        
-        noscript
-            link(rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap")
+html(lang="ar", dir="rtl")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    link(rel="preconnect", href="https://fonts.googleapis.com")
+    link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin)
+    link(rel="preload", href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+    link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+    link(rel="preload", href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
+    link(rel="preload", href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css", as="style", onload="this.onload=null;this.rel=\'stylesheet\'")
 
-        link(rel="stylesheet", href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
-        //- link(rel="stylesheet", href="assets/css/app.min.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
-        noscript
-            link(rel="stylesheet", href="assets/_css/app.css")
-            //- link(rel="stylesheet", href="assets/css/app.min.css")
-        title QFBA | News Listing
-    body
-        include ../partials/_header
-        .main 
-            .container
-                .bread-crumb
-                    ul 
-                        li.enable 
-                            a(href="/") 
-                                img.img-fluid(src="assets/images/home-icon.svg", alt="home")
-                                |Home              
-                        li.disable  
-                            | | Media center 
-                        li.existing-page
-                            | | News    
-            section
-                .all-events.all-news                  
-                    .container
-                        .all-events-heading.d-flex.align-items-center.justify-content-between 
-                            h2.h2.fs-secondary.mb-0 
-                                |All News
-                            .reset-btn
-                                a(href="#") 
-                                    img.img-fluid(src="assets/images/reset-icon.svg", alt="reset-icon")
-                                    |Reset Filter
-                        .all-events-content 
-                            .tabs.d-flex.align-items-center.justify-content-between.gap-2 
-                                .name-input.search
-                                    .name-input-wrapper.position-relative
-                                        .name-content
-                                            .name-icon.filters-icon
-                                                img(src="assets/images/search-icon.svg", alt="search")
-                                            input.name-input.mb-0(type="text" placeholder="Searching events by keyword !")   
-                                ul.nav.nav-pills#pills-tab(role='tablist') 
-                                    li.nav-item.all-news-btn(role='presentation')
-                                        button#pills-all-tab.nav-link.active(data-bs-toggle='pill' data-bs-target='#pills-all' type='button' role='tab' aria-controls='pills-all' aria-selected='true') 
-                                            svg(xmlns='http://www.w3.org/2000/svg' width='25' height='24' viewbox='0 0 25 24' fill='none')
-                                                path(d='M15.75 12H10.75' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                path(d='M15.75 8H10.75' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                path(d='M19.75 17V5C19.75 4.46957 19.5393 3.96086 19.1642 3.58579C18.7891 3.21071 18.2804 3 17.75 3H4.75' stroke='#23408E' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round')
-                                                path(d='M8.75 21H20.75C21.2804 21 21.7891 20.7893 22.1642 20.4142C22.5393 20.0391 22.75 19.5304 22.75 19V18C22.75 17.7348 22.6446 17.4804 22.4571 17.2929C22.2696 17.1054 22.0152 17 21.75 17H11.75C11.4848 17 11.2304 17.1054 11.0429 17.2929C10.8554 17.4804 10.75 17.7348 10.75 18V19C10.75 19.5304 10.5393 20.0391 10.1642 20.4142C9.78914 20.7893 9.28043 21 8.75 21ZM8.75 21C8.21957 21 7.71086 20.7893 7.33579 20.4142C6.96071 20.0391 6.75 19.5304 6.75 19V5C6.75 4.46957 6.53929 3.96086 6.16421 3.58579C5.78914 3.21071 5.28043 3 4.75 3C4.21957 3 3.71086 3.21071 3.33579 3.58579C2.96071 3.96086 2.75 4.46957 2.75 5V7C2.75 7.26522 2.85536 7.51957 3.04289 7.70711C3.23043 7.89464 3.48478 8 3.75 8H6.75' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                            |All News
-                                    li.nav-item.featured-btn(role='presentation')
-                                        button#pills-upcoming-tab.nav-link(data-bs-toggle='pill' data-bs-target='#pills-upcoming' type='button' role='tab' aria-controls='pills-upcoming' aria-selected='false')
-                                            svg(xmlns='http://www.w3.org/2000/svg' width='25' height='24' viewbox='0 0 25 24' fill='none')
-                                                path(d='M19.75 3H5.75C4.64543 3 3.75 3.89543 3.75 5V19C3.75 20.1046 4.64543 21 5.75 21H19.75C20.8546 21 21.75 20.1046 21.75 19V5C21.75 3.89543 20.8546 3 19.75 3Z' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                path(d='M7.75 7V17' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                path(d='M11.75 7V17' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                path(d='M15.75 7L17.75 17' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                            |Featured
-                                    //- li.nav-item(role='presentation')
-                                    //-     button#date_range.nav-link(aria-selected='false') 
-                                    //-         svg(xmlns='http://www.w3.org/2000/svg' width='23' height='23' viewbox='0 0 23 23' fill='none')
-                                    //-             path(d='M8.08594 2.33594V6.0026' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                    //-             path(d='M15.4141 2.33594V6.0026' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                    //-             path(d='M18.1667 4.16406H5.33333C4.32081 4.16406 3.5 4.98487 3.5 5.9974V18.8307C3.5 19.8433 4.32081 20.6641 5.33333 20.6641H18.1667C19.1792 20.6641 20 19.8433 20 18.8307V5.9974C20 4.98487 19.1792 4.16406 18.1667 4.16406Z' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                    //-             path(d='M3.5 9.66406H20' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                    //-             path(d='M8.08594 13.3359H8.09594' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                    //-             path(d='M11.75 13.3359H11.76' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                    //-             path(d='M15.4141 13.3359H15.4241' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                    //-             path(d='M8.08594 17H8.09594' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                    //-             path(d='M11.75 17H11.76' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                    //-             path(d='M15.4141 17H15.4241' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                    //-         |13 Nov 2024 to 16 Nov 2024
-                                    li.nav-item.name-input.date-range
-                                        .nav-link.name-input-wrapper.position-relative
-                                            .name-content
-                                                .name-icon
-                                                    svg(xmlns='http://www.w3.org/2000/svg' width='23' height='23' viewbox='0 0 23 23' fill='none')
-                                                        path(d='M8.08594 2.33594V6.0026' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                        path(d='M15.4141 2.33594V6.0026' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                        path(d='M18.1667 4.16406H5.33333C4.32081 4.16406 3.5 4.98487 3.5 5.9974V18.8307C3.5 19.8433 4.32081 20.6641 5.33333 20.6641H18.1667C19.1792 20.6641 20 19.8433 20 18.8307V5.9974C20 4.98487 19.1792 4.16406 18.1667 4.16406Z' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                        path(d='M3.5 9.66406H20' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                        path(d='M8.08594 13.3359H8.09594' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                        path(d='M11.75 13.3359H11.76' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                        path(d='M15.4141 13.3359H15.4241' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                        path(d='M8.08594 17H8.09594' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                        path(d='M11.75 17H11.76' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                        path(d='M15.4141 17H15.4241' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
-                                                input.name-input.form-control#course_dates(type="text" name="course_dates" placeholder="13 Nov 2024 to 16 Nov 2024") 
+    noscript
+      link(rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap")
 
-                            #pills-tabContent.tab-content
-                                    #pills-all.tab-pane.fade.show.active.upcoming-events.latest-news(role='tabpanel' aria-labelledby='pills-all-tab')
-                                        .news-items 
-                                            .news-item 
-                                                img.news(src="assets/images/all-news1.png", alt="news")
-                                                .news-shared-by
-                                                    .nu-label 
-                                                        |NU
-                                                .news-detail
-                                                    .news-heading.d-flex.justify-content-between 
-                                                        h5 
-                                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
-                                                        a(href="#").share-news     
-                                                            img(src="assets/images/share-icon.svg", alt="share")
-                                                    p 
-                                                        |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
-                                                    .news-time 
-                                                        img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
-                                                        h6.mb-0 
-                                                            | 07 Oct 2024,
-                                                    .sci
-                                                        ul.d-flex.justify-content-end 
-                                                            .read-attend.d-flex                        
-                                                                li
-                                                                    a(href="news-details.html").read-more Read More 
-                                                                        img(src="assets/images/arrow-right.svg", alt="right-arrow")
-                                            .news-item 
-                                                img.news(src="assets/images/all-news2.png", alt="news")
-                                                .news-shared-by
-                                                    .qfba-label 
-                                                        |QFBA
-                                                .news-detail
-                                                    .news-heading.d-flex.justify-content-between 
-                                                        h5 
-                                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
-                                                        a(href="#").share-news     
-                                                            img(src="assets/images/share-icon.svg", alt="share")
-                                                    p 
-                                                        |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
-                                                    .news-time 
-                                                        img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
-                                                        h6.mb-0 
-                                                            | 07 Oct 2024,
-                                                    .sci
-                                                        ul.d-flex.justify-content-end 
-                                                            .read-attend.d-flex                        
-                                                                li
-                                                                    a(href="#").read-more Read More 
-                                                                        img(src="assets/images/arrow-right.svg", alt="right-arrow")
-                                            .news-item 
-                                                img.news(src="assets/images/all-news3.png", alt="news")
-                                                .news-shared-by
-                                                    .nu-label 
-                                                        |NU
-                                                .news-detail
-                                                    .news-heading.d-flex.justify-content-between 
-                                                        h5 
-                                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
-                                                        a(href="#").share-news     
-                                                            img(src="assets/images/share-icon.svg", alt="share")
-                                                    p 
-                                                        |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
-                                                    .news-time 
-                                                        img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
-                                                        h6.mb-0 
-                                                            | 07 Oct 2024,
-                                                    .sci
-                                                        ul.d-flex.justify-content-end 
-                                                            .read-attend.d-flex                        
-                                                                li
-                                                                    a(href="#").read-more Read More 
-                                                                        img(src="assets/images/arrow-right.svg", alt="right-arrow")
-                                            .news-item 
-                                                img.news(src="assets/images/all-news1.png", alt="news")
-                                                .news-shared-by
-                                                    .nu-label 
-                                                        |NU
-                                                .news-detail
-                                                    .news-heading.d-flex.justify-content-between 
-                                                        h5 
-                                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
-                                                        a(href="#").share-news     
-                                                            img(src="assets/images/share-icon.svg", alt="share")
-                                                    p 
-                                                        |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
-                                                    .news-time 
-                                                        img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
-                                                        h6.mb-0 
-                                                            | 07 Oct 2024,
-                                                    .sci
-                                                        ul.d-flex.justify-content-end 
-                                                            .read-attend.d-flex                        
-                                                                li
-                                                                    a(href="#").read-more Read More 
-                                                                        img(src="assets/images/arrow-right.svg", alt="right-arrow")
-                                            .news-item 
-                                                img.news(src="assets/images/all-news2.png", alt="news")
-                                                .news-shared-by
-                                                    .nu-label 
-                                                        |NU
-                                                .news-detail
-                                                    .news-heading.d-flex.justify-content-between 
-                                                        h5 
-                                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
-                                                        a(href="#").share-news     
-                                                            img(src="assets/images/share-icon.svg", alt="share")
-                                                    p 
-                                                        |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
-                                                    .news-time 
-                                                        img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
-                                                        h6.mb-0 
-                                                            | 07 Oct 2024,
-                                                    .sci
-                                                        ul.d-flex.justify-content-end 
-                                                            .read-attend.d-flex                        
-                                                                li
-                                                                    a(href="#").read-more Read More 
-                                                                        img(src="assets/images/arrow-right.svg", alt="right-arrow")
-                                            .news-item 
-                                                img.news(src="assets/images/all-news3.png", alt="news")
-                                                .news-shared-by
-                                                    .nu-label 
-                                                        |NU
-                                                .news-detail
-                                                    .news-heading.d-flex.justify-content-between 
-                                                        h5 
-                                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
-                                                        a(href="#").share-news     
-                                                            img(src="assets/images/share-icon.svg", alt="share")
-                                                    p 
-                                                        |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
-                                                    .news-time 
-                                                        img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
-                                                        h6.mb-0 
-                                                            | 07 Oct 2024,
-                                                    .sci
-                                                        ul.d-flex.justify-content-end 
-                                                            .read-attend.d-flex                        
-                                                                li
-                                                                    a(href="#").read-more Read More 
-                                                                        img(src="assets/images/arrow-right.svg", alt="right-arrow")
-                                            .news-item 
-                                                img.news(src="assets/images/all-news1.png", alt="news")
-                                                .news-shared-by
-                                                    .nu-label 
-                                                        |NU
-                                                .news-detail
-                                                    .news-heading.d-flex.justify-content-between 
-                                                        h5 
-                                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
-                                                        a(href="#").share-news     
-                                                            img(src="assets/images/share-icon.svg", alt="share")
-                                                    p 
-                                                        |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
-                                                    .news-time 
-                                                        img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
-                                                        h6.mb-0 
-                                                            | 07 Oct 2024,
-                                                    .sci
-                                                        ul.d-flex.justify-content-end 
-                                                            .read-attend.d-flex                        
-                                                                li
-                                                                    a(href="#").read-more Read More 
-                                                                        img(src="assets/images/arrow-right.svg", alt="right-arrow")
-                                            .news-item 
-                                                img.news(src="assets/images/all-news2.png", alt="news")
-                                                .news-shared-by
-                                                    .nu-label 
-                                                        |NU
-                                                .news-detail
-                                                    .news-heading.d-flex.justify-content-between 
-                                                        h5 
-                                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
-                                                        a(href="#").share-news     
-                                                            img(src="assets/images/share-icon.svg", alt="share")
-                                                    p 
-                                                        |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
-                                                    .news-time 
-                                                        img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
-                                                        h6.mb-0 
-                                                            | 07 Oct 2024,
-                                                    .sci
-                                                        ul.d-flex.justify-content-end 
-                                                            .read-attend.d-flex                        
-                                                                li
-                                                                    a(href="#").read-more Read More 
-                                                                        img(src="assets/images/arrow-right.svg", alt="right-arrow")
-                                            .news-item 
-                                                img.news(src="assets/images/all-news3.png", alt="news")
-                                                .news-shared-by
-                                                    .nu-label 
-                                                        |NU
-                                                .news-detail
-                                                    .news-heading.d-flex.justify-content-between 
-                                                        h5 
-                                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
-                                                        a(href="#").share-news     
-                                                            img(src="assets/images/share-icon.svg", alt="share")
-                                                    p 
-                                                        |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
-                                                    .news-time 
-                                                        img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
-                                                        h6.mb-0 
-                                                            | 07 Oct 2024,
-                                                    .sci
-                                                        ul.d-flex.justify-content-end 
-                                                            .read-attend.d-flex                        
-                                                                li
-                                                                    a(href="#").read-more Read More 
-                                                                        img(src="assets/images/arrow-right.svg", alt="right-arrow")
+    link(rel="stylesheet", href="assets/_css/app.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+    //- link(rel="stylesheet", href="assets/css/app.min.css" media="print" onload="this.onload=null;this.removeAttribute('media');")
+    noscript
+      link(rel="stylesheet", href="assets/_css/app.css")
+      //- link(rel="stylesheet", href="assets/css/app.min.css")
+    title QFBA | News Listing
+  body
+    include ../partials/_header
+    .main 
+      .container
+        .bread-crumb
+          ul 
+            li.enable 
+              a(href="/") 
+                img.img-fluid(src="assets/images/home-icon.svg", alt="home")
+                |Home              
+            li.disable  
+              | | Media center 
+            li.existing-page
+              | | News    
+      section
+        .all-events.all-news                  
+          .container
+            .all-events-heading.d-flex.align-items-center.justify-content-between 
+              h2.h2.fs-secondary.mb-0 
+                |All News
+              .reset-btn
+                a(href="#") 
+                  img.img-fluid(src="assets/images/reset-icon.svg", alt="reset-icon")
+                  |Reset Filter
+            .all-events-content 
+              .tabs.d-flex.align-items-center.justify-content-between.gap-2 
+                .name-input.search
+                  .name-input-wrapper.position-relative
+                    .name-content
+                      .name-icon.filters-icon
+                        img(src="assets/images/search-icon.svg", alt="search")
+                      input.name-input.mb-0(type="text" placeholder="Searching events by keyword !")   
+                ul.nav.nav-pills#pills-tab(role='tablist') 
+                  li.nav-item.all-news-btn(role='presentation')
+                    button#pills-all-tab.nav-link.active(data-bs-toggle='pill' data-bs-target='#pills-all' type='button' role='tab' aria-controls='pills-all' aria-selected='true') 
+                      svg(xmlns='http://www.w3.org/2000/svg' width='25' height='24' viewbox='0 0 25 24' fill='none')
+                        path(d='M15.75 12H10.75' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                        path(d='M15.75 8H10.75' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                        path(d='M19.75 17V5C19.75 4.46957 19.5393 3.96086 19.1642 3.58579C18.7891 3.21071 18.2804 3 17.75 3H4.75' stroke='#23408E' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round')
+                        path(d='M8.75 21H20.75C21.2804 21 21.7891 20.7893 22.1642 20.4142C22.5393 20.0391 22.75 19.5304 22.75 19V18C22.75 17.7348 22.6446 17.4804 22.4571 17.2929C22.2696 17.1054 22.0152 17 21.75 17H11.75C11.4848 17 11.2304 17.1054 11.0429 17.2929C10.8554 17.4804 10.75 17.7348 10.75 18V19C10.75 19.5304 10.5393 20.0391 10.1642 20.4142C9.78914 20.7893 9.28043 21 8.75 21ZM8.75 21C8.21957 21 7.71086 20.7893 7.33579 20.4142C6.96071 20.0391 6.75 19.5304 6.75 19V5C6.75 4.46957 6.53929 3.96086 6.16421 3.58579C5.78914 3.21071 5.28043 3 4.75 3C4.21957 3 3.71086 3.21071 3.33579 3.58579C2.96071 3.96086 2.75 4.46957 2.75 5V7C2.75 7.26522 2.85536 7.51957 3.04289 7.70711C3.23043 7.89464 3.48478 8 3.75 8H6.75' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                      |All News
+                  li.nav-item.featured-btn(role='presentation')
+                    button#pills-upcoming-tab.nav-link(data-bs-toggle='pill' data-bs-target='#pills-upcoming' type='button' role='tab' aria-controls='pills-upcoming' aria-selected='false')
+                      svg(xmlns='http://www.w3.org/2000/svg' width='25' height='24' viewbox='0 0 25 24' fill='none')
+                        path(d='M19.75 3H5.75C4.64543 3 3.75 3.89543 3.75 5V19C3.75 20.1046 4.64543 21 5.75 21H19.75C20.8546 21 21.75 20.1046 21.75 19V5C21.75 3.89543 20.8546 3 19.75 3Z' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                        path(d='M7.75 7V17' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                        path(d='M11.75 7V17' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                        path(d='M15.75 7L17.75 17' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                      |Featured
+                  //- li.nav-item(role='presentation')
+                  //-     button#date_range.nav-link(aria-selected='false') 
+                  //-         svg(xmlns='http://www.w3.org/2000/svg' width='23' height='23' viewbox='0 0 23 23' fill='none')
+                  //-             path(d='M8.08594 2.33594V6.0026' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                  //-             path(d='M15.4141 2.33594V6.0026' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                  //-             path(d='M18.1667 4.16406H5.33333C4.32081 4.16406 3.5 4.98487 3.5 5.9974V18.8307C3.5 19.8433 4.32081 20.6641 5.33333 20.6641H18.1667C19.1792 20.6641 20 19.8433 20 18.8307V5.9974C20 4.98487 19.1792 4.16406 18.1667 4.16406Z' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                  //-             path(d='M3.5 9.66406H20' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                  //-             path(d='M8.08594 13.3359H8.09594' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                  //-             path(d='M11.75 13.3359H11.76' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                  //-             path(d='M15.4141 13.3359H15.4241' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                  //-             path(d='M8.08594 17H8.09594' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                  //-             path(d='M11.75 17H11.76' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                  //-             path(d='M15.4141 17H15.4241' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                  //-         |13 Nov 2024 to 16 Nov 2024
+                  li.nav-item.name-input.date-range
+                    .nav-link.name-input-wrapper.position-relative
+                      .name-content
+                        .name-icon
+                          svg(xmlns='http://www.w3.org/2000/svg' width='23' height='23' viewbox='0 0 23 23' fill='none')
+                            path(d='M8.08594 2.33594V6.0026' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                            path(d='M15.4141 2.33594V6.0026' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                            path(d='M18.1667 4.16406H5.33333C4.32081 4.16406 3.5 4.98487 3.5 5.9974V18.8307C3.5 19.8433 4.32081 20.6641 5.33333 20.6641H18.1667C19.1792 20.6641 20 19.8433 20 18.8307V5.9974C20 4.98487 19.1792 4.16406 18.1667 4.16406Z' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                            path(d='M3.5 9.66406H20' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                            path(d='M8.08594 13.3359H8.09594' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                            path(d='M11.75 13.3359H11.76' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                            path(d='M15.4141 13.3359H15.4241' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                            path(d='M8.08594 17H8.09594' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                            path(d='M11.75 17H11.76' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                            path(d='M15.4141 17H15.4241' stroke='#23408E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round')
+                        input.name-input.form-control#course_dates(type="text" name="course_dates" placeholder="13 Nov 2024 to 16 Nov 2024") 
 
-                                    #pills-upcoming.tab-pane.fade.upcoming-events.latest-news(role='tabpanel' aria-labelledby='pills-upcoming-tab')
-                                        .news-items 
-                                            .news-item 
-                                                img.news(src="assets/images/all-news1.png", alt="news")
-                                                .news-shared-by
-                                                    .nu-label 
-                                                        |NU
-                                                .news-detail
-                                                    .news-heading.d-flex.justify-content-between 
-                                                        h5 
-                                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
-                                                        a(href="#").share-news     
-                                                            img(src="assets/images/share-icon.svg", alt="share")
-                                                    p 
-                                                        |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
-                                                    .news-time 
-                                                        img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
-                                                        h6.mb-0 
-                                                            | 07 Oct 2024,
-                                                    .sci
-                                                        ul.d-flex.justify-content-end 
-                                                            .read-attend.d-flex                        
-                                                                li
-                                                                    a(href="#").read-more Read More 
-                                                                        img(src="assets/images/arrow-right.svg", alt="right-arrow")
-                                            .news-item 
-                                                img.news(src="assets/images/all-news2.png", alt="news")
-                                                .news-shared-by
-                                                    .nu-label 
-                                                        |NU
-                                                .news-detail
-                                                    .news-heading.d-flex.justify-content-between 
-                                                        h5 
-                                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
-                                                        a(href="#").share-news     
-                                                            img(src="assets/images/share-icon.svg", alt="share")
-                                                    p 
-                                                        |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
-                                                    .news-time 
-                                                        img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
-                                                        h6.mb-0 
-                                                            | 07 Oct 2024,
-                                                    .sci
-                                                        ul.d-flex.justify-content-end 
-                                                            .read-attend.d-flex                        
-                                                                li
-                                                                    a(href="#").read-more Read More 
-                                                                        img(src="assets/images/arrow-right.svg", alt="right-arrow")
-                                            .news-item 
-                                                img.news(src="assets/images/all-news3.png", alt="news")
-                                                .news-shared-by
-                                                    .nu-label 
-                                                        |NU
-                                                .news-detail
-                                                    .news-heading.d-flex.justify-content-between 
-                                                        h5 
-                                                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
-                                                        a(href="#").share-news     
-                                                            img(src="assets/images/share-icon.svg", alt="share")
-                                                    p 
-                                                        |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
-                                                    .news-time 
-                                                        img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
-                                                        h6.mb-0 
-                                                            | 07 Oct 2024,
-                                                    .sci
-                                                        ul.d-flex.justify-content-end 
-                                                            .read-attend.d-flex                        
-                                                                li
-                                                                    a(href="#").read-more Read More 
-                                                                        img(src="assets/images/arrow-right.svg", alt="right-arrow")
+              #pills-tabContent.tab-content
+                #pills-all.tab-pane.fade.show.active.upcoming-events.latest-news(role='tabpanel' aria-labelledby='pills-all-tab')
+                  .news-items 
+                    .news-item 
+                      img.news(src="assets/images/all-news1.png", alt="news")
+                      .news-shared-by
+                        .nu-label 
+                          |NU
+                      .news-detail
+                        .news-heading.d-flex.justify-content-between 
+                          h5 
+                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                          a(href="#").share-news     
+                            img(src="assets/images/share-icon.svg", alt="share")
+                        p 
+                          |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                        .news-time 
+                          img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
+                          h6.mb-0 
+                            | 07 Oct 2024,
+                        .sci
+                          ul.d-flex.justify-content-end 
+                            .read-attend.d-flex                        
+                              li
+                                a(href="news-details.html").read-more Read More 
+                                  img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                    .news-item 
+                      img.news(src="assets/images/all-news2.png", alt="news")
+                      .news-shared-by
+                        .qfba-label 
+                          |QFBA
+                      .news-detail
+                        .news-heading.d-flex.justify-content-between 
+                          h5 
+                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                          a(href="#").share-news     
+                            img(src="assets/images/share-icon.svg", alt="share")
+                        p 
+                          |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                        .news-time 
+                          img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
+                          h6.mb-0 
+                            | 07 Oct 2024,
+                        .sci
+                          ul.d-flex.justify-content-end 
+                            .read-attend.d-flex                        
+                              li
+                                a(href="#").read-more Read More 
+                                  img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                    .news-item 
+                      img.news(src="assets/images/all-news3.png", alt="news")
+                      .news-shared-by
+                        .nu-label 
+                          |NU
+                      .news-detail
+                        .news-heading.d-flex.justify-content-between 
+                          h5 
+                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                          a(href="#").share-news     
+                            img(src="assets/images/share-icon.svg", alt="share")
+                        p 
+                          |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                        .news-time 
+                          img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
+                          h6.mb-0 
+                            | 07 Oct 2024,
+                        .sci
+                          ul.d-flex.justify-content-end 
+                            .read-attend.d-flex                        
+                              li
+                                a(href="#").read-more Read More 
+                                  img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                    .news-item 
+                      img.news(src="assets/images/all-news1.png", alt="news")
+                      .news-shared-by
+                        .nu-label 
+                          |NU
+                      .news-detail
+                        .news-heading.d-flex.justify-content-between 
+                          h5 
+                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                          a(href="#").share-news     
+                            img(src="assets/images/share-icon.svg", alt="share")
+                        p 
+                          |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                        .news-time 
+                          img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
+                          h6.mb-0 
+                            | 07 Oct 2024,
+                        .sci
+                          ul.d-flex.justify-content-end 
+                            .read-attend.d-flex                        
+                              li
+                                a(href="#").read-more Read More 
+                                  img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                    .news-item 
+                      img.news(src="assets/images/all-news2.png", alt="news")
+                      .news-shared-by
+                        .nu-label 
+                          |NU
+                      .news-detail
+                        .news-heading.d-flex.justify-content-between 
+                          h5 
+                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                          a(href="#").share-news     
+                            img(src="assets/images/share-icon.svg", alt="share")
+                        p 
+                          |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                        .news-time 
+                          img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
+                          h6.mb-0 
+                            | 07 Oct 2024,
+                        .sci
+                          ul.d-flex.justify-content-end 
+                            .read-attend.d-flex                        
+                              li
+                                a(href="#").read-more Read More 
+                                  img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                    .news-item 
+                      img.news(src="assets/images/all-news3.png", alt="news")
+                      .news-shared-by
+                        .nu-label 
+                          |NU
+                      .news-detail
+                        .news-heading.d-flex.justify-content-between 
+                          h5 
+                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                          a(href="#").share-news     
+                            img(src="assets/images/share-icon.svg", alt="share")
+                        p 
+                          |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                        .news-time 
+                          img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
+                          h6.mb-0 
+                            | 07 Oct 2024,
+                        .sci
+                          ul.d-flex.justify-content-end 
+                            .read-attend.d-flex                        
+                              li
+                                a(href="#").read-more Read More 
+                                  img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                    .news-item 
+                      img.news(src="assets/images/all-news1.png", alt="news")
+                      .news-shared-by
+                        .nu-label 
+                          |NU
+                      .news-detail
+                        .news-heading.d-flex.justify-content-between 
+                          h5 
+                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                          a(href="#").share-news     
+                            img(src="assets/images/share-icon.svg", alt="share")
+                        p 
+                          |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                        .news-time 
+                          img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
+                          h6.mb-0 
+                            | 07 Oct 2024,
+                        .sci
+                          ul.d-flex.justify-content-end 
+                            .read-attend.d-flex                        
+                              li
+                                a(href="#").read-more Read More 
+                                  img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                    .news-item 
+                      img.news(src="assets/images/all-news2.png", alt="news")
+                      .news-shared-by
+                        .nu-label 
+                          |NU
+                      .news-detail
+                        .news-heading.d-flex.justify-content-between 
+                          h5 
+                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                          a(href="#").share-news     
+                            img(src="assets/images/share-icon.svg", alt="share")
+                        p 
+                          |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                        .news-time 
+                          img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
+                          h6.mb-0 
+                            | 07 Oct 2024,
+                        .sci
+                          ul.d-flex.justify-content-end 
+                            .read-attend.d-flex                        
+                              li
+                                a(href="#").read-more Read More 
+                                  img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                    .news-item 
+                      img.news(src="assets/images/all-news3.png", alt="news")
+                      .news-shared-by
+                        .nu-label 
+                          |NU
+                      .news-detail
+                        .news-heading.d-flex.justify-content-between 
+                          h5 
+                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                          a(href="#").share-news     
+                            img(src="assets/images/share-icon.svg", alt="share")
+                        p 
+                          |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                        .news-time 
+                          img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
+                          h6.mb-0 
+                            | 07 Oct 2024,
+                        .sci
+                          ul.d-flex.justify-content-end 
+                            .read-attend.d-flex                        
+                              li
+                                a(href="#").read-more Read More 
+                                  img(src="assets/images/arrow-right.svg", alt="right-arrow")
 
-                                    #pills-past.tab-pane.fade(role='tabpanel' aria-labelledby='pills-past-tab')
-                                        p Past news will be displayed here.
+                #pills-upcoming.tab-pane.fade.upcoming-events.latest-news(role='tabpanel' aria-labelledby='pills-upcoming-tab')
+                  .news-items 
+                    .news-item 
+                      img.news(src="assets/images/all-news1.png", alt="news")
+                      .news-shared-by
+                        .nu-label 
+                          |NU
+                      .news-detail
+                        .news-heading.d-flex.justify-content-between 
+                          h5 
+                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                          a(href="#").share-news     
+                            img(src="assets/images/share-icon.svg", alt="share")
+                        p 
+                          |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                        .news-time 
+                          img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
+                          h6.mb-0 
+                            | 07 Oct 2024,
+                        .sci
+                          ul.d-flex.justify-content-end 
+                            .read-attend.d-flex                        
+                              li
+                                a(href="#").read-more Read More 
+                                  img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                    .news-item 
+                      img.news(src="assets/images/all-news2.png", alt="news")
+                      .news-shared-by
+                        .nu-label 
+                          |NU
+                      .news-detail
+                        .news-heading.d-flex.justify-content-between 
+                          h5 
+                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                          a(href="#").share-news     
+                            img(src="assets/images/share-icon.svg", alt="share")
+                        p 
+                          |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                        .news-time 
+                          img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
+                          h6.mb-0 
+                            | 07 Oct 2024,
+                        .sci
+                          ul.d-flex.justify-content-end 
+                            .read-attend.d-flex                        
+                              li
+                                a(href="#").read-more Read More 
+                                  img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                    .news-item 
+                      img.news(src="assets/images/all-news3.png", alt="news")
+                      .news-shared-by
+                        .nu-label 
+                          |NU
+                      .news-detail
+                        .news-heading.d-flex.justify-content-between 
+                          h5 
+                            |Qatar’s financial wealth forecast to surge to $388bn by 2027
+                          a(href="#").share-news     
+                            img(src="assets/images/share-icon.svg", alt="share")
+                        p 
+                          |Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.
+                        .news-time 
+                          img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
+                          h6.mb-0 
+                            | 07 Oct 2024,
+                        .sci
+                          ul.d-flex.justify-content-end 
+                            .read-attend.d-flex                        
+                              li
+                                a(href="#").read-more Read More 
+                                  img(src="assets/images/arrow-right.svg", alt="right-arrow")
 
-        
-        include ../partials/_footer
-        script(src='assets/js/vendor/jquery-3.6.3.min.js')
+                #pills-past.tab-pane.fade(role='tabpanel' aria-labelledby='pills-past-tab')
+                  p Past news will be displayed here.
 
-        script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
-        script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
-        script(src='https://cdn.jsdelivr.net/npm/flatpickr')
-        script(src='assets/js/header.js')
-        script(src='assets/js/newsListing.js')
-        script(type="importmap" defer).
-            {
-                "imports": {
-                    "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
-                    "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
-                }
-            }
-        script(type="module" defer).
-            import * as bootstrap from 'bootstrap'
-            new bootstrap.Popover(document.getElementById('popoverButton'))
 
-        script.
-            $(function(){
-                $('[data-bs-toggle="tooltip"]').tooltip();
-            })
+    include ../partials/_footer
+    script(src='assets/js/vendor/jquery-3.6.3.min.js')
+
+    script(async, src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js", crossorigin="anonymous")
+    script(src='https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js')
+    script(src='https://cdn.jsdelivr.net/npm/flatpickr')
+    script(src='assets/js/header.js')
+    script(src='assets/js/newsListing.js')
+    script(type="importmap" defer).
+      {
+        "imports": {
+          "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+          "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.esm.min.js"
+        }
+      }
+    script(type="module" defer).
+      import * as bootstrap from 'bootstrap'
+      new bootstrap.Popover(document.getElementById('popoverButton'))
+
+    script.
+      $(function(){
+        $('[data-bs-toggle="tooltip"]').tooltip();
+      })

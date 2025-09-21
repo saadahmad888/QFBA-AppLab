@@ -812,19 +812,26 @@
                 }
                 .member-img {
                     overflow: hidden;
-                    max-height: 250px;
-                    max-width: 344px;
+                    height: 250px;
+                    width: 100%;
                     border-radius: 8px;
 
                     @include media-breakpoint-down(lg) {
                         max-height: 100%;
                         max-width: 100%;
                     }
+                    @media only screen and (max-width: 575.98px) {
+                        height: 150px;
+                    }
                     img {
-                        min-height: 250px;
-                        min-width: 344px;
+                        // min-height: 250px;
+                        // min-width: 344px;
                         transition: transform 500ms ease;
                         transform: translateZ(0);
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                        object-position: center;
 
                         @include media-breakpoint-down(xxl) {
                             min-width: 100%;
@@ -864,12 +871,18 @@
                     color: $white;
                     opacity: 90%;
                     margin-top: 10px;
+                    @media only screen and (max-width: 575.98px) {
+                        font-size: 14px;
+                    }
                 }
                 p {
                     font-size: 16px;
                     font-weight: 500;
                     color: $grayLight;
                     opacity: 90%;
+                    @media only screen and (max-width: 575.98px) {
+                        font-size: 12px;
+                    }
                 }
             }
             .member-content {

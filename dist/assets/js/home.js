@@ -845,7 +845,7 @@ $(document).ready(function () {
 
     if (!aboutImg || !aboutContent || !h3) return;
 
-    if (window.innerWidth < 576) {
+    if (window.innerWidth < 1200) {
       if (h3.nextElementSibling !== aboutImg) {
         h3.insertAdjacentElement("afterend", aboutImg);
       }

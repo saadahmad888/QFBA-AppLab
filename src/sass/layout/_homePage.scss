@@ -1941,11 +1941,13 @@
                 linear-gradient(180deg, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0.09) 100%);
             backdrop-filter: blur(5px);
             animation: none;
-
+            max-width: 100%;
             @include media-breakpoint-down(sm) {
                 padding: 17px;
             }
-
+            img {
+                object-fit: contain;
+            }
             // flex-wrap: wrap;
             .awards-item {
                 display: flex;

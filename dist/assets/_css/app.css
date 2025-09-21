@@ -14513,11 +14513,15 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   background: linear-gradient(0deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0) 100%), linear-gradient(180deg, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0.09) 100%);
   backdrop-filter: blur(5px);
   animation: none;
+  max-width: 100%;
 }
 @media (max-width: 575.98px) {
   .university-programs .awards .awards-content {
     padding: 17px;
   }
+}
+.university-programs .awards .awards-content img {
+  object-fit: contain;
 }
 .university-programs .awards .awards-content .awards-item {
   display: flex;

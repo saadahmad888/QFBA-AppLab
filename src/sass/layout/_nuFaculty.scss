@@ -1,127 +1,148 @@
-.faculty-and-staff{
-    .faculty-hero, .faculty-staff-hero{
+.faculty-and-staff {
+    .faculty-hero,
+    .faculty-staff-hero {
         background-color: $black;
         background-image: url("../../assets/images/counting-bg.png");
         background-repeat: no-repeat;
         background-size: inherit;
         padding: 120px 0;
-        @include media-breakpoint-down(xl){
+        @include media-breakpoint-down(xl) {
             padding: 100px 0 70px 0;
         }
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             padding: 100px 0 40px 0;
         }
-        &.staff-hero{
-            @include media-breakpoint-down(lg){
+        &.staff-hero {
+            @include media-breakpoint-down(lg) {
                 padding: 40px 0;
             }
         }
     }
-    .faculty-staff-hero{
-        .faculty-staff-wrapper{
+    .faculty-staff-hero {
+        .faculty-staff-wrapper {
             display: flex;
-            @include media-breakpoint-down(xxl){
+            @include media-breakpoint-down(xxl) {
                 width: 98%;
             }
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 flex-direction: column;
                 justify-content: center;
             }
-            .faculty-staff-content{
+            .faculty-staff-content {
                 width: 50%;
                 max-width: 730px;
                 min-height: 430px;
                 padding: 50px 70px 0 50px;
-                @include media-breakpoint-down(xl){
+                @include media-breakpoint-down(xl) {
                     padding: 20px 50px 0 50px;
                 }
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
                     width: 100%;
                     margin-bottom: 20px;
                     padding: 20px;
                     min-height: 100%;
                     max-width: 100%;
                 }
-               
+
                 border-radius: 20px;
                 overflow: hidden;
                 border: 2px solid;
-                background: linear-gradient(245.55deg, rgba(177, 204, 232, 0) 6.33%, rgba(177, 204, 232, 0.36) 84.48%, rgba(177, 204, 232, 0) 94.19%);
-                border-image-source: linear-gradient(245.55deg, rgba(177, 204, 232, 0) 6.33%, rgba(177, 204, 232, 0.36) 84.48%, rgba(177, 204, 232, 0) 94.19%);
-                .faculty-content-details{
+                background: linear-gradient(
+                    245.55deg,
+                    rgba(177, 204, 232, 0) 6.33%,
+                    rgba(177, 204, 232, 0.36) 84.48%,
+                    rgba(177, 204, 232, 0) 94.19%
+                );
+                border-image-source: linear-gradient(
+                    245.55deg,
+                    rgba(177, 204, 232, 0) 6.33%,
+                    rgba(177, 204, 232, 0.36) 84.48%,
+                    rgba(177, 204, 232, 0) 94.19%
+                );
+                .faculty-content-details {
                     max-width: 610px;
-                    .h2{
+                    .h2 {
                         font-weight: 500 !important;
                     }
-                    .p{
+                    .p {
                         color: $offWhite;
                         line-height: 150%;
                     }
-                    .border-img{
+                    .border-img {
                         margin-top: 11%;
-                        @media (max-width:1440px) {
+                        @media (max-width: 1440px) {
                             margin-top: 6%;
                         }
-                        @include media-breakpoint-down(xxl){
+                        @include media-breakpoint-down(xxl) {
                             margin-top: 4%;
                         }
-                        @include media-breakpoint-down(xl){
+                        @include media-breakpoint-down(xl) {
                             margin-top: 1%;
                         }
                     }
                 }
             }
-            .faculty-staff-img{
+            .faculty-staff-img {
                 width: 50%;
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
+                    max-width: 100%;
                     width: 100%;
                 }
                 max-width: 730px;
                 max-height: 430px;
                 border-radius: 20px;
                 overflow: hidden;
-                img{
+                img {
                     max-width: 100%;
                     min-height: 430px;
                     object-fit: cover;
-                    @include media-breakpoint-down(lg){
+                    @include media-breakpoint-down(lg) {
                         min-height: 100%;
+                        width: 100%;
                     }
                 }
             }
         }
     }
-    .meet-faculty{
+    .meet-faculty {
         background-image: url("../../assets/images/counting-bg.png");
         background-repeat: no-repeat;
         background-size: inherit;
         padding: 64px 0 194px 0;
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             padding: 32px 0 64px 0;
         }
-        .meet-faculty-content{
-            .faculty-wrapper{
+        .meet-faculty-content {
+            .faculty-wrapper {
                 display: flex;
-                flex-wrap: wrap; 
+                flex-wrap: wrap;
                 column-gap: 18px;
-                row-gap: 32px; 
+                row-gap: 32px;
                 margin-top: 16px;
-                .faculty-item{
+                .faculty-item {
                     border-radius: 22px;
                     background-color: $black;
-                    flex: 1 1 calc(25% - 14px); 
+                    flex: 1 1 calc(25% - 14px);
                     max-width: calc(25% - 14px);
-                    .faculty-img{
+                    overflow: hidden;
+                    border: 0;
+                    outline: 0;
+                    line-height: 0;
+                    .faculty-img {
                         border-radius: 16px;
                         overflow: hidden;
                         max-height: 346px;
+                        width: calc(100% + 2px);
+                        left: -1px;
+                        top: -1px;
+                        position: relative;
                         // @media (max-width:1440px) {
                         //     max-height: 270px;
                         // }
                         // @include media-breakpoint-down(md) {
                         //     max-height: auto;
                         // }
-                        img{
+                        img {
                             width: 100%;
                             transition: transform 500ms ease;
                             transform: translateZ(0);
@@ -129,7 +150,7 @@
                             border-radius: 16px;
                             aspect-ratio: 320 / 346;
                             object-fit: cover;
-                            @media (max-width:1440px) {
+                            @media (max-width: 1440px) {
                                 min-height: 270px;
                             }
                             @include media-breakpoint-down(md) {
@@ -137,10 +158,10 @@
                             }
                         }
                     }
-                    .faculty-content{
+                    .faculty-content {
                         padding: 32px 32px 16px 32px;
                     }
-                    .explore-btn{
+                    .explore-btn {
                         display: flex;
                         justify-content: center;
                         align-items: center;
@@ -149,42 +170,42 @@
                         height: 50px;
                         border-radius: 50%;
                     }
-                    
+
                     @include media-breakpoint-down(xl) {
-                        flex: 1 1 calc(33% - 14px); 
+                        flex: 1 1 calc(33% - 14px);
                         max-width: calc(33% - 14px);
                     }
                     @include media-breakpoint-down(lg) {
-                        flex: 1 1 calc(50% - 14px); 
+                        flex: 1 1 calc(50% - 14px);
                         max-width: calc(50% - 14px);
                     }
                     @include media-breakpoint-down(md) {
-                        flex: 1 1 40%; 
+                        flex: 1 1 40%;
                         max-width: 50%;
                     }
                     @media (max-width: 400px) {
-                        flex: 1 1 100%; 
+                        flex: 1 1 100%;
                         max-width: 100%;
                     }
                     @media only screen and (min-width: 767.98px) and (max-width: 991.98px) {
-                        flex: 1 1 calc(33% - 14px); 
+                        flex: 1 1 calc(33% - 14px);
                         max-width: calc(33% - 14px);
                     }
-                    &:hover{
-                        .faculty-img{
-                            img{
+                    &:hover {
+                        .faculty-img {
+                            img {
                                 transform: scale3d(1.1, 1.1, 1.1);
                             }
                         }
                     }
                 }
             }
-            .meet-faculty-heading{
-                &.meet-details{
+            .meet-faculty-heading {
+                &.meet-details {
                     display: flex;
                     justify-content: space-between;
                     align-items: center;
-                    .dark-btn{
+                    .dark-btn {
                         background-color: $black;
                         width: 111px;
                         height: 46px;
@@ -193,62 +214,62 @@
                 }
             }
         }
-        &.details-page{
+        &.details-page {
             background: none;
         }
     }
 
     //details page
-    .faculty-details{
+    .faculty-details {
         background-image: url("../../assets/images/counting-bg.png");
         background-repeat: no-repeat;
         background-size: inherit;
         padding-top: 34px;
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             padding-top: 18px;
         }
-        .faculty-content-wrapper{
+        .faculty-content-wrapper {
             display: flex;
             gap: 70px;
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 flex-direction: column-reverse;
                 gap: 40px;
             }
-            .faculty-content{
+            .faculty-content {
                 width: 100%;
                 max-width: 890px;
-                .h3{
+                .h3 {
                     font-size: 24px;
-                    @include media-breakpoint-down(lg){
+                    @include media-breakpoint-down(lg) {
                         font-size: 22px;
                     }
-                    @include media-breakpoint-down(md){
+                    @include media-breakpoint-down(md) {
                         font-size: 20px;
                     }
                 }
-                .h4{
+                .h4 {
                     font-size: 20px;
                     font-weight: 500;
                     margin: 16px 0 22px 0;
-                    @include media-breakpoint-down(lg){
+                    @include media-breakpoint-down(lg) {
                         font-size: 18px;
                     }
-                    @include media-breakpoint-down(md){
+                    @include media-breakpoint-down(md) {
                         font-size: 16px;
                     }
                 }
-                .p{
+                .p {
                     color: $gray;
                 }
-                .social-icons-list{
+                .social-icons-list {
                     display: flex;
                     gap: 10px;
-                    .social-icon{
+                    .social-icon {
                         margin-top: 17px;
                         width: 40px;
                         height: 40px;
-                        background-color: #F4F4F4;
-                        border: 1px solid #DDDDDD00;
+                        background-color: #f4f4f4;
+                        border: 1px solid #dddddd00;
                         border-radius: 50%;
                         display: flex;
                         justify-content: center;
@@ -261,17 +282,17 @@
                 // max-width: 480px;
                 // overflow: hidden;
                 border-radius: 22px;
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
                     margin: 0 auto;
                 }
-                img{
+                img {
                     // min-width: 480px;
                     // min-height: 572px;
                     width: 480px;
                     height: 572px;
                     object-fit: cover;
                     border-radius: 22px;
-                    @include media-breakpoint-down(md){
+                    @include media-breakpoint-down(md) {
                         width: 100%;
                         height: auto;
                     }

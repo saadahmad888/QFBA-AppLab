@@ -524,8 +524,8 @@
                     }
                 }
             }
-            .ranking-img{
-                img{
+            .ranking-img {
+                img {
                     width: auto;
                     height: 70px;
                     margin: 0 auto;
@@ -1071,6 +1071,7 @@
                     max-height: 308px;
                 }
             }
+
             .news-time {
                 justify-content: space-between;
             }
@@ -1099,5 +1100,27 @@
         color: $gray;
         font-weight: 500;
         opacity: 0.9;
+    }
+}
+
+// .NUEventsSec {
+//     .latest-news {
+//         .news-items {
+//             .news-item {
+//                 .news-detail {
+//                     @media only screen and (min-height: 1399.98px) {
+//                         height: 130px !important;
+//                     }
+//                 }
+//             }
+//         }
+//     }
+// }
+.NUEventsSec .latest-news .news-items .news-item .news-detail {
+    @media only screen and (min-width: 1399.98px) {
+        height: 132px !important;
+    }
+    @media only screen and (max-width: 1399.98px) {
+        height: 130px !important;
     }
 }

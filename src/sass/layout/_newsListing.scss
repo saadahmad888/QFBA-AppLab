@@ -135,6 +135,12 @@
                     border: 1px solid rgba(255, 255, 255, 0.16);
                     background: linear-gradient(184deg, rgba(255, 255, 255, 0) -1.35%, rgba(9, 17, 38, 0.32) 49.01%);
                     backdrop-filter: blur(4px);
+                    width: 100%;
+                    height: 115px;
+                    overflow: hidden;
+                    @media only screen and (max-width: 1199.98px) {
+                        height: 130px;
+                    }
                     .news-heading {
                         h5 {
                             font-size: 18px;
@@ -171,6 +177,9 @@
                                     width: 14px;
                                     height: 14px;
                                     margin-inline-start: 7px;
+                                    &:dir(rtl) {
+                                        transform: scaleX(-1);
+                                    }
                                 }
                             }
                         }

@@ -85,7 +85,7 @@ html[dir="rtl"] .iti__flag-container + input[type="tel"] {
 	}
 }
 
-
+/* purgecss start ignore */
 // Cookie
 #cookies-policy.cookies {
 	left: 0;
@@ -169,3 +169,8 @@ html[dir="rtl"] .iti__flag-container + input[type="tel"] {
 	width: 100%;
 }
 // Cookie end
+.ec-toolbar {
+	flex-wrap: wrap;
+    gap: 10px;
+}
+/* purgecss end ignore */

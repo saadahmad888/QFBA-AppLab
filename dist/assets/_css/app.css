@@ -15180,6 +15180,15 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   font-weight: 300;
   height: 39px;
 }
+@media (max-width: 767.98px) {
+  .upcoming-events .slick-slide {
+    margin-inline: 3px;
+  }
+  .upcoming-events .slick-slide .news-item {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
 
 .about-qfba {
   display: flex;

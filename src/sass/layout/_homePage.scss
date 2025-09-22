@@ -2587,6 +2587,15 @@
             }
         }
     }
+    .slick-slide {
+        @include media-breakpoint-down(md) {
+            margin-inline: 3px;
+            .news-item {
+                width: 100% !important;
+                max-width: 100% !important;
+            }
+        }
+    }
 }
 
 //about qfba

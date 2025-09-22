@@ -79,12 +79,62 @@
     font-weight: 300;
 
   }
+
+  //arabic font 
+  @font-face {
+    font-family: 'Beiruti';
+    src: url('../../assets/fonts/Beiruti-ExtraBold.ttf');
+    font-weight: 700; /* Extra Bold weight */
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Beiruti';
+    src: url('../../assets/fonts/Beiruti-Bold.ttf');
+    font-weight: 600; /* Bold weight */
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Beiruti';
+    src: url('../../assets/fonts/Beiruti-SemiBold.ttf');
+    font-weight: 500; /* Semi Bold weight */
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Beiruti';
+    src: url('../../assets/fonts/Beiruti-Regular.ttf');
+    font-weight: 400; /* Semi Bold weight */
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Beiruti';
+    src: url('../../assets/fonts/Beiruti-Light.ttf');
+    font-weight: 300; /* Semi Bold weight */
+    font-style: normal;
+  }
+  @font-face {
+    font-family: 'Beiruti';
+    src: url('../../assets/fonts/Beiruti-ExtraLight.ttf');
+    font-weight: 200; /* Semi Bold weight */
+    font-style: normal;
+  }
   
 
 :root {
   --primary-font: "Paralucent", sans-serif;
   --secondary-font:"spaceGrotesk", sans-serif;
-} 
+  --arabic-font: "Beiruti", sans-serif;
+
+}   
+
+// html[dir="rtl"] & {
+//   :root {
+//     --primary-font: "Beiruti", sans-serif;
+//     --secondary-font:"spaceGrotesk", sans-serif;
+//   } 
+
+// }
+
+
 
 // $paralucent:var(--primary-font);
 

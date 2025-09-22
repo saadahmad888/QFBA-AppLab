@@ -39,6 +39,10 @@
                 h2 {
                     font-weight: 500 !important;
                     font-family: "Paralucent-medium";
+                    html[dir="rtl"] & {
+                        font-family: var(--arabic-font);
+                        font-weight: 500;
+                    }
                 }
             }
 

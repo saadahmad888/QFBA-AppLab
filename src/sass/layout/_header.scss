@@ -746,6 +746,10 @@ header {
 		font-size: 16px;
 		font-weight: 400;
 		font-family: "Paralucent-medium";
+		html[dir="rtl"] & {
+			font-family: var(--arabic-font);
+			font-weight: 500;
+		}
 		@include media-breakpoint-down(lg) {
 			font-size: 14px;
 		}
@@ -764,6 +768,10 @@ header {
 				font-size: 16px;
 				font-weight: 400;
 				font-family: "Paralucent-medium";
+				html[dir="rtl"] & {
+					font-family: var(--arabic-font);
+					font-weight: 500;
+				}
 				@include media-breakpoint-down(lg) {
 					font-size: 14px;
 				}
@@ -789,6 +797,10 @@ header {
 				font-size: 14px;
 				font-weight: 400;
 				font-family: "Paralucent-medium";
+				html[dir="rtl"] & {
+					font-family: var(--arabic-font);
+					font-weight: 500;
+				}
 				white-space: nowrap;
 				overflow: hidden;
 				text-overflow: ellipsis;

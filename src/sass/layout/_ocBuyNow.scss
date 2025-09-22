@@ -192,6 +192,10 @@
                             margin-bottom: 4px;
                             font-weight: 500;
                             font-family: "Paralucent-medium";
+                            html[dir="rtl"] & {
+                                font-family: var(--arabic-font);
+                                font-weight: 500;
+                            }
                             color: $dark;
                             @include media-breakpoint-down(lg) {
                                 font-size: 16px;

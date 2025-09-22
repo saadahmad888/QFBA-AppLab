@@ -12073,9 +12073,46 @@ textarea.form-control-lg {
   src: url("../../assets/fonts/SpaceGrotesk-Light.ttf");
   font-weight: 300;
 }
+@font-face {
+  font-family: "Beiruti";
+  src: url("../../assets/fonts/Beiruti-ExtraBold.ttf");
+  font-weight: 700; /* Extra Bold weight */
+  font-style: normal;
+}
+@font-face {
+  font-family: "Beiruti";
+  src: url("../../assets/fonts/Beiruti-Bold.ttf");
+  font-weight: 600; /* Bold weight */
+  font-style: normal;
+}
+@font-face {
+  font-family: "Beiruti";
+  src: url("../../assets/fonts/Beiruti-SemiBold.ttf");
+  font-weight: 500; /* Semi Bold weight */
+  font-style: normal;
+}
+@font-face {
+  font-family: "Beiruti";
+  src: url("../../assets/fonts/Beiruti-Regular.ttf");
+  font-weight: 400; /* Semi Bold weight */
+  font-style: normal;
+}
+@font-face {
+  font-family: "Beiruti";
+  src: url("../../assets/fonts/Beiruti-Light.ttf");
+  font-weight: 300; /* Semi Bold weight */
+  font-style: normal;
+}
+@font-face {
+  font-family: "Beiruti";
+  src: url("../../assets/fonts/Beiruti-ExtraLight.ttf");
+  font-weight: 200; /* Semi Bold weight */
+  font-style: normal;
+}
 :root {
   --primary-font: "Paralucent", sans-serif;
   --secondary-font:"spaceGrotesk", sans-serif;
+  --arabic-font: "Beiruti", sans-serif;
 }
 
 .container-header {
@@ -12785,6 +12822,10 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   font-weight: 400;
   font-family: "Paralucent-medium";
 }
+html[dir=rtl] #searchDropdown .main-header {
+  font-family: var(--arabic-font);
+  font-weight: 500;
+}
 @media (max-width: 991.98px) {
   #searchDropdown .main-header {
     font-size: 14px;
@@ -12811,6 +12852,10 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   overflow: hidden;
   text-overflow: ellipsis;
   max-width: 500px;
+}
+html[dir=rtl] #searchDropdown .searchLi a .h5 {
+  font-family: var(--arabic-font);
+  font-weight: 500;
 }
 @media (max-width: 991.98px) {
   #searchDropdown .searchLi a .h5 {
@@ -12846,6 +12891,10 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   overflow: hidden;
   text-overflow: ellipsis;
   max-width: 500px;
+}
+html[dir=rtl] #searchDropdown .searchLi a .p {
+  font-family: var(--arabic-font);
+  font-weight: 500;
 }
 @media (max-width: 1550px) {
   #searchDropdown .searchLi a .p {
@@ -12915,6 +12964,10 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   font-weight: 500 !important;
   font-family: "Paralucent-demibold";
 }
+html[dir=rtl] .h2 {
+  font-family: var(--arabic-font);
+  font-weight: 500;
+}
 @media (max-width: 1399.98px) {
   .h2 {
     font-size: 32px;
@@ -12979,6 +13032,10 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   font-size: 22px;
   font-weight: 500;
   font-family: "Paralucent-demibold";
+}
+html[dir=rtl] .h3 {
+  font-family: var(--arabic-font);
+  font-weight: 500;
 }
 @media (max-width: 1399.98px) {
   .h3 {
@@ -13093,6 +13150,10 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   margin-bottom: 16px;
   text-align: center;
   font-family: "Paralucent-demibold";
+}
+html[dir=rtl] .hero .slider-content .slider-for .slide h1, html[dir=rtl] .hero .slider-content .slider-for .slide .h1 {
+  font-family: var(--arabic-font);
+  font-weight: 600;
 }
 @media (max-width: 1575px) {
   .hero .slider-content .slider-for .slide h1, .hero .slider-content .slider-for .slide .h1 {
@@ -13343,9 +13404,19 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 [dir=rtl] .hero .slider-content .slider-nav .slick-track .slick-slide.first-visible .nav-item {
   border-radius: 0 12px 12px 0;
 }
+@media (max-width: 745px) {
+  [dir=rtl] .hero .slider-content .slider-nav .slick-track .slick-slide.first-visible .nav-item {
+    border-radius: 12px;
+  }
+}
 
 [dir=rtl] .hero .slider-content .slider-nav .slick-track .slick-slide.last-visible .nav-item {
   border-radius: 12px 0 0 12px;
+}
+@media (max-width: 745px) {
+  [dir=rtl] .hero .slider-content .slider-nav .slick-track .slick-slide.last-visible .nav-item {
+    border-radius: 12px;
+  }
 }
 
 .hero .slick-next:before {
@@ -13507,6 +13578,10 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   transition: all 500ms ease;
   height: 70px;
   cursor: pointer;
+}
+html[dir=rtl] .explore-courses .counting-wrapper .counting-content h3.h3, html[dir=rtl] .explore-courses .counting-wrapper .counting-content .h3 {
+  font-family: var(--arabic-font);
+  font-weight: 700;
 }
 @media (max-width: 575.98px) {
   .explore-courses .counting-wrapper .counting-content h3.h3, .explore-courses .counting-wrapper .counting-content .h3 {
@@ -14499,10 +14574,6 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 [dir=rtl] .national-development .round-slide .circle-carousel-N .slide-N .slide-content {
   transform: scaleX(-1);
   text-align: right;
-}
-[dir=rtl] .national-development .round-slide .circle-carousel-N .circle-btn {
-  transform: scaleX(-1);
-  top: 38%;
 }
 
 .university-programs {
@@ -16918,6 +16989,10 @@ html[dir=rtl] .knowledge-wrapper .select2-dropdown {
   display: flex;
   justify-content: center;
   align-items: center;
+}
+html[dir=rtl] .closed-badge {
+  font-family: var(--arabic-font);
+  font-weight: 500;
 }
 
 .page-content-wrapper {
@@ -20958,6 +21033,10 @@ table tbody td.not-available::after {
   margin-top: 24px;
   font-family: "Paralucent-medium";
 }
+html[dir=rtl] .design .design-details .design-content h4, html[dir=rtl] .design .design-details .design-content .h4 {
+  font-family: var(--arabic-font);
+  font-weight: 500;
+}
 @media (max-width: 767.98px) {
   .design .design-details .design-content h4, .design .design-details .design-content .h4 {
     font-size: 14px;
@@ -22662,6 +22741,10 @@ table tbody td.not-available::after {
   font-weight: 500 !important;
   font-family: "Paralucent-medium";
 }
+html[dir=rtl] .register .register-content .heading-wrapper .register-heading h2, html[dir=rtl] .register .register-content .heading-wrapper .register-heading .h2 {
+  font-family: var(--arabic-font);
+  font-weight: 500;
+}
 .register .register-content .heading-wrapper .login-btn {
   display: flex;
   align-items: center;
@@ -23287,6 +23370,10 @@ table tbody td.not-available::after {
   font-family: "Paralucent-medium";
   color: #76787C;
 }
+html[dir=rtl] .contact .contact-details .contact-content .contact-wrapper .contact-info .h6 {
+  font-family: var(--arabic-font);
+  font-weight: 500;
+}
 @media (max-width: 991.98px) {
   .contact .contact-details .contact-content .contact-wrapper .contact-info .h6 {
     font-size: 16px;
@@ -23444,6 +23531,10 @@ html[dir=rtl] .contact .contact-details .contact-content .contact-wrapper .conta
 }
 .contact .contact-details .contact-content .contact-wrapper .get-in-touch .policy-check .p {
   font-family: "Paralucent-medium";
+}
+html[dir=rtl] .contact .contact-details .contact-content .contact-wrapper .get-in-touch .policy-check .p {
+  font-family: var(--arabic-font);
+  font-weight: 500;
 }
 .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-name-wrapper {
   display: flex;
@@ -23848,6 +23939,10 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   font-weight: 500;
   font-family: "Paralucent-medium";
   color: #091126;
+}
+html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .declaration .heading {
+  font-family: var(--arabic-font);
+  font-weight: 500;
 }
 @media (max-width: 991.98px) {
   .oc-buy-now .register .registration-form .form-container #step1 .declaration .heading {
@@ -29840,6 +29935,10 @@ html[dir=rtl] .academic-details .bof-bar .bof-bar-wrapper .secondary-btn img {
   font-weight: 600;
   font-family: "Paralucent-medium";
 }
+html[dir=rtl] .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper li strong {
+  font-family: var(--arabic-font);
+  font-weight: 500;
+}
 @media (max-width: 575.98px) {
   .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper li strong {
     font-size: 18px;
@@ -30777,6 +30876,10 @@ html[dir=rtl] .academic-details .student-testimonial-academic .student-testimoni
   font-weight: 500;
   font-family: "Paralucent-medium";
 }
+html[dir=rtl] .nu-calendar .nu-academic-calendar .h4 {
+  font-family: var(--arabic-font);
+  font-weight: 500;
+}
 
 .nu-admission-summary-accordion {
   margin-top: 50px;
@@ -31055,6 +31158,10 @@ html[dir=rtl] .academic-details .student-testimonial-academic .student-testimoni
 .start-application-page .start-application .application-details .application-content .h3 {
   color: #000;
   font-family: "Paralucent-medium";
+}
+html[dir=rtl] .start-application-page .start-application .application-details .application-content .h3 {
+  font-family: var(--arabic-font);
+  font-weight: 500;
 }
 .start-application-page .start-application .application-details .application-content .h3 span {
   color: #F26522;
@@ -32990,7 +33097,7 @@ body, html {
 }
 body[dir=rtl], html[dir=rtl] {
   direction: rtl;
-  font-family: "Cairo", sans-serif;
+  font-family: var(--arabic-font);
 }
 
 body {
@@ -33001,7 +33108,7 @@ body {
 }
 html[dir=rtl] body {
   direction: rtl;
-  font-family: "Cairo", sans-serif;
+  font-family: var(--arabic-font);
 }
 
 .container-lg {
@@ -33063,6 +33170,9 @@ p a:hover, h6 a:hover, .h6 a:hover {
 
 body {
   font-family: var(--primary-font);
+}
+html[dir=rtl] body {
+  font-family: var(--arabic-font);
 }
 body .h2, body .h3, body .h4, body .h5, body .h6 {
   font-weight: 500;

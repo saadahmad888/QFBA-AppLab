@@ -2,6 +2,11 @@
     font-size: 36px;
     font-weight: 500 !important;
     font-family: "Paralucent-demibold";
+    html[dir="rtl"] & {
+        font-family: var(--arabic-font);
+        font-weight: 500;
+    }
+    
     @include media-breakpoint-down(xxl) {
         font-size: 32px;
     }
@@ -64,6 +69,10 @@
     font-size: 22px;
     font-weight: 500;
     font-family: "Paralucent-demibold";
+    html[dir="rtl"] & {
+        font-family: var(--arabic-font);
+        font-weight: 500;
+    }
     @include media-breakpoint-down(xxl) {
         font-size: 18px;
     }
@@ -172,6 +181,10 @@
                     margin-bottom: 16px;
                     text-align: center;
                     font-family: "Paralucent-demibold";
+                    html[dir="rtl"] & {
+                        font-family: var(--arabic-font);
+                        font-weight: 600;
+                    }
                     @media (max-width: 1575px) {
                         font-size: 54px;
                     }
@@ -511,9 +524,15 @@
 
 [dir="rtl"] .hero .slider-content .slider-nav .slick-track .slick-slide.first-visible .nav-item {
     border-radius: 0 12px 12px 0;
+    @media (max-width: 745px) {
+        border-radius: 12px;
+    }
 }
 [dir="rtl"] .hero .slider-content .slider-nav .slick-track .slick-slide.last-visible .nav-item {
     border-radius: 12px 0 0 12px;
+    @media (max-width: 745px) {
+        border-radius: 12px;
+    }
 }
 
 .hero {
@@ -672,6 +691,10 @@
             h3.h3 {
                 font-family: $font-secondary;
                 font-weight: 700;
+                html[dir="rtl"] & {
+                    font-family: var(--arabic-font);
+                    font-weight: 700;
+                }
                 transition: all 500ms ease;
                 height: 70px;
                 cursor: pointer;
@@ -1736,10 +1759,10 @@
         transform: scaleX(-1);
         text-align: right;
     }
-    .round-slide .circle-carousel-N .circle-btn {
-        transform: scaleX(-1);
-        top: 38%;
-    }
+    // .round-slide .circle-carousel-N .circle-btn {
+    //     transform: scaleX(-1);
+    //     top: 38%;
+    // }
 }
 //university progrmas section
 .university-programs {

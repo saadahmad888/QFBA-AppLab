@@ -5,7 +5,7 @@ body, html {
 	min-height: 100%;
 	&[dir="rtl"] {
 		direction: rtl;
-		font-family: 'Cairo', sans-serif;
+		font-family: var(--arabic-font);
 	}
 }
 body {
@@ -15,7 +15,7 @@ body {
 	overflow-x: hidden;
 	html[dir="rtl"] & {
 		direction: rtl;
-		font-family: 'Cairo', sans-serif;
+		font-family: var(--arabic-font);
 	}
 	// @include media-breakpoint-between(xl, xxl) {
 	// 	background-color: red;

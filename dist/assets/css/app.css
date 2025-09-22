@@ -1917,9 +1917,46 @@ textarea.form-control {
   src: url("../../assets/fonts/SpaceGrotesk-Light.ttf");
   font-weight: 300;
 }
+@font-face {
+  font-family: "Beiruti";
+  src: url("../../assets/fonts/Beiruti-ExtraBold.ttf");
+  font-weight: 700; /* Extra Bold weight */
+  font-style: normal;
+}
+@font-face {
+  font-family: "Beiruti";
+  src: url("../../assets/fonts/Beiruti-Bold.ttf");
+  font-weight: 600; /* Bold weight */
+  font-style: normal;
+}
+@font-face {
+  font-family: "Beiruti";
+  src: url("../../assets/fonts/Beiruti-SemiBold.ttf");
+  font-weight: 500; /* Semi Bold weight */
+  font-style: normal;
+}
+@font-face {
+  font-family: "Beiruti";
+  src: url("../../assets/fonts/Beiruti-Regular.ttf");
+  font-weight: 400; /* Semi Bold weight */
+  font-style: normal;
+}
+@font-face {
+  font-family: "Beiruti";
+  src: url("../../assets/fonts/Beiruti-Light.ttf");
+  font-weight: 300; /* Semi Bold weight */
+  font-style: normal;
+}
+@font-face {
+  font-family: "Beiruti";
+  src: url("../../assets/fonts/Beiruti-ExtraLight.ttf");
+  font-weight: 200; /* Semi Bold weight */
+  font-style: normal;
+}
 :root {
   --primary-font: "Paralucent", sans-serif;
   --secondary-font:"spaceGrotesk", sans-serif;
+  --arabic-font: "Beiruti", sans-serif;
 }
 
 .container-header {
@@ -2545,6 +2582,10 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   font-weight: 400;
   font-family: "Paralucent-medium";
 }
+html[dir=rtl] #searchDropdown .main-header {
+  font-family: var(--arabic-font);
+  font-weight: 500;
+}
 @media (max-width: 991.98px) {
   #searchDropdown .main-header {
     font-size: 14px;
@@ -2571,6 +2612,10 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   overflow: hidden;
   text-overflow: ellipsis;
   max-width: 500px;
+}
+html[dir=rtl] #searchDropdown .searchLi a .h5 {
+  font-family: var(--arabic-font);
+  font-weight: 500;
 }
 @media (max-width: 991.98px) {
   #searchDropdown .searchLi a .h5 {
@@ -2606,6 +2651,10 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   overflow: hidden;
   text-overflow: ellipsis;
   max-width: 500px;
+}
+html[dir=rtl] #searchDropdown .searchLi a .p {
+  font-family: var(--arabic-font);
+  font-weight: 500;
 }
 @media (max-width: 1550px) {
   #searchDropdown .searchLi a .p {
@@ -2675,6 +2724,10 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   font-weight: 500 !important;
   font-family: "Paralucent-demibold";
 }
+html[dir=rtl] .h2 {
+  font-family: var(--arabic-font);
+  font-weight: 500;
+}
 @media (max-width: 1399.98px) {
   .h2 {
     font-size: 32px;
@@ -2739,6 +2792,10 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   font-size: 22px;
   font-weight: 500;
   font-family: "Paralucent-demibold";
+}
+html[dir=rtl] .h3 {
+  font-family: var(--arabic-font);
+  font-weight: 500;
 }
 @media (max-width: 1399.98px) {
   .h3 {
@@ -2840,6 +2897,10 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   margin-bottom: 16px;
   text-align: center;
   font-family: "Paralucent-demibold";
+}
+html[dir=rtl] .hero .slider-content .slider-for .slide h1, html[dir=rtl] .hero .slider-content .slider-for .slide .h1 {
+  font-family: var(--arabic-font);
+  font-weight: 600;
 }
 @media (max-width: 1575px) {
   .hero .slider-content .slider-for .slide h1, .hero .slider-content .slider-for .slide .h1 {
@@ -2959,6 +3020,51 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   inset-inline-end: 0;
   margin: 0 auto;
 }
+.hero .slider-content .slider-nav .slick-track {
+  display: flex;
+  gap: 8px;
+}
+@media (max-width: 767.98px) {
+  .hero .slider-content .slider-nav .slick-track {
+    gap: 10px;
+  }
+}
+@media (max-width: 575.98px) {
+  .hero .slider-content .slider-nav .slick-track {
+    gap: 2px;
+  }
+}
+.hero .slider-content .slider-nav .slick-track .slick-slide.slick-current .nav-item {
+  background-color: #fff;
+  color: #011B70;
+  font-size: 22px;
+  font-weight: 500;
+  min-width: 100%;
+}
+@media (max-width: 1399.98px) {
+  .hero .slider-content .slider-nav .slick-track .slick-slide.slick-current .nav-item {
+    font-size: 18px;
+  }
+}
+@media (max-width: 745px) {
+  .hero .slider-content .slider-nav .slick-track .slick-slide.slick-current .nav-item {
+    padding: 13px 7px;
+    font-size: 18px;
+  }
+}
+@media (max-width: 575px) {
+  .hero .slider-content .slider-nav .slick-track .slick-slide.slick-current .nav-item {
+    padding: 13px 7px;
+    font-size: 16px;
+  }
+}
+.hero .slider-content .slider-nav .slick-track .slick-slide:not(.slick-current) .nav-item {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.22) 100%);
+  -webkit-backdrop-filter: blur(5px);
+          backdrop-filter: blur(5px);
+  color: white;
+  min-width: 100%;
+}
 .hero .slider-content .slider-nav .nav-item {
   cursor: pointer;
   width: 326px !important;
@@ -3025,6 +3131,37 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   height: 100%;
   width: 0;
   background-color: #F26522;
+}
+
+.hero .slick-next:before {
+  content: "›";
+  display: block;
+  font-family: "FontAwesome";
+  background-color: rgba(255, 255, 255, 0.75);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  line-height: 33px;
+  font-size: 12px;
+  color: black;
+  position: absolute;
+  top: -5px;
+  inset-inline-start: 8px;
+}
+.hero .slick-prev:before {
+  content: "‹";
+  display: block;
+  font-family: "FontAwesome";
+  background-color: rgba(255, 255, 255, 0.75);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  line-height: 33px;
+  font-size: 12px;
+  color: black;
+  position: absolute;
+  top: -5px;
+  inset-inline-end: 10px;
 }
 
 .explore-courses {
@@ -3156,6 +3293,10 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   height: 70px;
   cursor: pointer;
 }
+html[dir=rtl] .explore-courses .counting-wrapper .counting-content h3.h3, html[dir=rtl] .explore-courses .counting-wrapper .counting-content .h3 {
+  font-family: var(--arabic-font);
+  font-weight: 700;
+}
 @media (max-width: 575.98px) {
   .explore-courses .counting-wrapper .counting-content h3.h3, .explore-courses .counting-wrapper .counting-content .h3 {
     height: 26px;
@@ -3229,6 +3370,9 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 .freature-training {
   max-width: 1920px;
   margin: 0 auto;
+}
+.freature-training .slick-list {
+  padding: 20px 0;
 }
 .freature-training .progress {
   margin-top: 24px;
@@ -4077,10 +4221,6 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   transform: scaleX(-1);
   text-align: right;
 }
-[dir=rtl] .national-development .round-slide .circle-carousel-N .circle-btn {
-  transform: scaleX(-1);
-  top: 38%;
-}
 
 .university-programs {
   background-image: url("../../assets/images/black-white-NU-building.jpg");
@@ -4354,6 +4494,9 @@ html[dir=rtl] .users .unregister-user .outer-circle {
     padding: 17px;
     height: 170px;
   }
+}
+.university-programs .awards .awards-content .common-slider .slick-slide {
+  margin: 0 10px;
 }
 .university-programs .awards .awards-content .awards-item {
   display: flex;
@@ -4824,6 +4967,12 @@ html[dir=rtl] .users .unregister-user .outer-circle {
     padding: 30px 0;
   }
 }
+.upcoming-events .slick-prev {
+  left: 0;
+}
+.upcoming-events .slick-next {
+  right: 0;
+}
 .upcoming-events .upcoming-events-content {
   display: flex;
   justify-content: space-between;
@@ -4949,6 +5098,15 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   font-size: 16px;
   font-weight: 300;
   height: 39px;
+}
+@media (max-width: 767.98px) {
+  .upcoming-events .slick-slide {
+    margin-inline: 3px;
+  }
+  .upcoming-events .slick-slide .news-item {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
 }
 
 .about-qfba {
@@ -5314,6 +5472,51 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   transform: rotate(90deg) scaleX(-1);
 }
 
+.uni-progrmas-content .slick-dots,
+.common-slider .slick-dots {
+  justify-content: center;
+  gap: 10px;
+  position: static;
+  padding-block: 15px 10px;
+}
+.uni-progrmas-content .slick-dots li,
+.common-slider .slick-dots li {
+  margin: 0;
+}
+.uni-progrmas-content .slick-dots button:before,
+.common-slider .slick-dots button:before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  opacity: 1;
+  position: static;
+  display: block;
+}
+.uni-progrmas-content .slick-dots .slick-active button:before,
+.common-slider .slick-dots .slick-active button:before {
+  opacity: 1;
+  background: #fff;
+}
+.partners .uni-progrmas-content .slick-dots button:before,
+.partners .common-slider .slick-dots button:before {
+  background: rgba(0, 0, 0, 0.4);
+}
+.partners .uni-progrmas-content .slick-active button:before,
+.partners .common-slider .slick-active button:before {
+  opacity: 1;
+  background: #000;
+}
+
+.news-items .slick-dots button:before {
+  background: rgba(0, 0, 0, 0.4);
+}
+.news-items .slick-active button:before {
+  opacity: 1;
+  background: #000 !important;
+}
+
 ul {
   list-style: none !important;
 }
@@ -5378,6 +5581,9 @@ ul {
 }
 .open-calendar-courses .oc-wrapper .oc-slider .slider-container {
   width: 100%;
+}
+.open-calendar-courses .oc-wrapper .oc-slider .slider-container .slick-list {
+  border-radius: 16px;
 }
 .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide {
   position: relative;
@@ -5541,6 +5747,38 @@ ul {
   font-weight: 400;
   color: #fff;
   line-height: 18px;
+}
+.open-calendar-courses .oc-wrapper .oc-slider .slider-container .slick-slide img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.open-calendar-courses .oc-wrapper .oc-slider .slider-container .slick-dots {
+  display: flex !important;
+  justify-content: center;
+  margin-top: 20px;
+  list-style: none !important;
+}
+.open-calendar-courses .oc-wrapper .oc-slider .slider-container .slick-dots li {
+  margin: 0;
+}
+.open-calendar-courses .oc-wrapper .oc-slider .slider-container .slick-dots li button {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1px solid #F26522;
+  background-color: #fcece5;
+}
+.open-calendar-courses .oc-wrapper .oc-slider .slider-container .slick-dots li button::before {
+  content: "";
+}
+.open-calendar-courses .oc-wrapper .oc-slider .slider-container .slick-dots .slick-active button {
+  width: 16px;
+  height: 16px;
+  background-color: #F26522;
 }
 
 .reset-btn a {
@@ -6160,6 +6398,10 @@ ul {
   display: flex;
   justify-content: center;
   align-items: center;
+}
+html[dir=rtl] .closed-badge {
+  font-family: var(--arabic-font);
+  font-weight: 500;
 }
 
 .page-content-wrapper {
@@ -7125,6 +7367,41 @@ ul {
 .client-testimonials .video-slider {
   padding: 0 0 0 40px;
 }
+@media (max-width: 1199.98px) {
+  .client-testimonials .video-slider .slick-list {
+    max-width: 95%;
+  }
+}
+.client-testimonials .video-slider .slick-prev:before {
+  content: "‹";
+  display: block;
+  font-family: "FontAwesome";
+  background-color: rgb(248, 245, 245);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  line-height: 33px;
+  font-size: 12px;
+  color: black;
+  position: absolute;
+  inset-inline-start: 25px;
+  top: -22px;
+}
+.client-testimonials .video-slider .slick-next:before {
+  content: "›";
+  display: block;
+  font-family: "FontAwesome";
+  background-color: rgb(248, 245, 245);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  line-height: 33px;
+  font-size: 12px;
+  color: black;
+  position: absolute;
+  top: -22px;
+  inset-inline-end: 25px;
+}
 @media (max-width: 767.98px) {
   .client-testimonials .video-slider {
     margin: 0 auto;
@@ -7201,9 +7478,56 @@ ul {
 .courses-slider {
   padding-inline-start: 40px;
 }
+.courses-slider .slick-slide {
+  margin-right: 30px;
+}
+@media only screen and (max-width: 640px) {
+  .courses-slider .slick-slide {
+    margin-right: 0;
+    min-height: 100%;
+  }
+}
 @media (max-width: 460px) {
   .courses-slider {
     padding-inline-start: 0;
+  }
+}
+.courses-slider .slick-prev:before {
+  content: "‹";
+  display: block;
+  font-family: "FontAwesome";
+  background-color: rgb(248, 245, 245);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  line-height: 33px;
+  font-size: 12px;
+  color: black;
+  position: absolute;
+  inset-inline-start: 25px;
+  top: -41px;
+}
+.courses-slider .slick-next:before {
+  content: "›";
+  display: block;
+  font-family: "FontAwesome";
+  background-color: rgb(248, 245, 245);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  line-height: 33px;
+  font-size: 12px;
+  color: black;
+  position: absolute;
+  top: -41px;
+  inset-inline-end: 18px;
+}
+.courses-slider .slick-list {
+  padding-bottom: 20px;
+}
+@media (max-width: 1399.98px) {
+  .courses-slider .slick-list {
+    max-width: 95%;
   }
 }
 .courses-slider div.card {
@@ -7214,6 +7538,11 @@ ul {
 .courses-slider div.card img {
   -o-object-fit: cover;
      object-fit: cover;
+}
+@media (max-width: 575.98px) {
+  .courses-slider .slick-arrow {
+    display: none;
+  }
 }
 
 .related-courses {
@@ -7583,6 +7912,35 @@ ul {
   }
 }
 
+.courses-slider .slick-dots,
+.video-slider .slick-dots {
+  justify-content: center;
+  gap: 10px;
+  position: static;
+  padding-block: 15px 10px;
+  padding-inline-end: 20px;
+}
+.courses-slider .slick-dots li,
+.video-slider .slick-dots li {
+  margin: 0;
+}
+.courses-slider .slick-dots button:before,
+.video-slider .slick-dots button:before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 50%;
+  opacity: 1;
+  position: static;
+  display: block;
+}
+.courses-slider .slick-dots .slick-active button:before,
+.video-slider .slick-dots .slick-active button:before {
+  opacity: 1;
+  background: #000;
+}
+
 .course-pre-requisite .check-items {
   display: flex;
   flex-direction: column;
@@ -7864,6 +8222,72 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
 .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper:hover .gallery-slider {
   opacity: 1;
   visibility: visible;
+}
+.ndp-listing .ndp-details .ndp-gallery .slick-dots {
+  display: flex !important;
+  justify-content: center;
+  margin-top: 20px;
+  list-style: none !important;
+  bottom: 80px;
+}
+@media (max-width: 991.98px) {
+  .ndp-listing .ndp-details .ndp-gallery .slick-dots {
+    bottom: 5px;
+  }
+}
+.ndp-listing .ndp-details .ndp-gallery .slick-dots li {
+  margin: 0;
+}
+.ndp-listing .ndp-details .ndp-gallery .slick-dots li button {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1px solid #F26522;
+  background-color: #FCECE5;
+}
+.ndp-listing .ndp-details .ndp-gallery .slick-dots li button::before {
+  content: "";
+}
+.ndp-listing .ndp-details .ndp-gallery .slick-dots .slick-active button {
+  width: 16px;
+  height: 16px;
+  background-color: #F26522;
+}
+.ndp-listing .ndp-details .ndp-gallery .slick-prev {
+  z-index: 3;
+}
+.ndp-listing .ndp-details .ndp-gallery .slick-prev::before {
+  content: "‹";
+  display: block;
+  font-family: "FontAwesome";
+  background-color: #011B70;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  line-height: 30px;
+  font-size: 12px;
+  color: #fff;
+  position: absolute;
+  border: 1px solid #fff;
+  top: -5px;
+  inset-inline-end: -40px;
+}
+.ndp-listing .ndp-details .ndp-gallery .slick-next::before {
+  content: "›";
+  display: block;
+  font-family: "FontAwesome";
+  background-color: #011B70;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  line-height: 30px;
+  font-size: 12px;
+  color: #fff;
+  position: absolute;
+  border: 1px solid #fff;
+  inset-inline-end: 25px;
+  top: -5px;
 }
 
 .our-programs {
@@ -9837,6 +10261,10 @@ table tbody td.secondary {
   margin-top: 24px;
   font-family: "Paralucent-medium";
 }
+html[dir=rtl] .design .design-details .design-content h4, html[dir=rtl] .design .design-details .design-content .h4 {
+  font-family: var(--arabic-font);
+  font-weight: 500;
+}
 @media (max-width: 767.98px) {
   .design .design-details .design-content h4, .design .design-details .design-content .h4 {
     font-size: 14px;
@@ -11473,6 +11901,10 @@ table tbody td.secondary {
   font-weight: 500 !important;
   font-family: "Paralucent-medium";
 }
+html[dir=rtl] .register .register-content .heading-wrapper .register-heading h2, html[dir=rtl] .register .register-content .heading-wrapper .register-heading .h2 {
+  font-family: var(--arabic-font);
+  font-weight: 500;
+}
 .register .register-content .heading-wrapper .login-btn {
   display: flex;
   align-items: center;
@@ -12068,6 +12500,10 @@ table tbody td.secondary {
   font-family: "Paralucent-medium";
   color: #76787C;
 }
+html[dir=rtl] .contact .contact-details .contact-content .contact-wrapper .contact-info .h6 {
+  font-family: var(--arabic-font);
+  font-weight: 500;
+}
 @media (max-width: 991.98px) {
   .contact .contact-details .contact-content .contact-wrapper .contact-info .h6 {
     font-size: 16px;
@@ -12225,6 +12661,10 @@ html[dir=rtl] .contact .contact-details .contact-content .contact-wrapper .conta
 }
 .contact .contact-details .contact-content .contact-wrapper .get-in-touch .policy-check .p {
   font-family: "Paralucent-medium";
+}
+html[dir=rtl] .contact .contact-details .contact-content .contact-wrapper .get-in-touch .policy-check .p {
+  font-family: var(--arabic-font);
+  font-weight: 500;
 }
 .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-name-wrapper {
   display: flex;
@@ -12605,6 +13045,10 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   font-weight: 500;
   font-family: "Paralucent-medium";
   color: #091126;
+}
+html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .declaration .heading {
+  font-family: var(--arabic-font);
+  font-weight: 500;
 }
 @media (max-width: 991.98px) {
   .oc-buy-now .register .registration-form .form-container #step1 .declaration .heading {
@@ -14111,7 +14555,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 }
 .northumbria-university .nu-hero {
   background-color: #000;
-  background-image: url("../../assets/images/counting-bg.png");
+  background-image: url("../images/counting-bg.png");
   background-repeat: no-repeat;
   background-size: inherit;
   padding: 100px 0;
@@ -14761,6 +15205,29 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
     flex-wrap: wrap;
   }
 }
+.northumbria-university .ranking .ranking-content .slick-dots {
+  justify-content: center;
+  gap: 10px;
+  position: static;
+  padding-block: 15px 10px;
+}
+.northumbria-university .ranking .ranking-content .slick-dots li {
+  margin: 0;
+}
+.northumbria-university .ranking .ranking-content .slick-dots button:before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  opacity: 1;
+  position: static;
+  display: block;
+}
+.northumbria-university .ranking .ranking-content .slick-dots .slick-active button:before {
+  opacity: 1;
+  background: #fff;
+}
 .northumbria-university .why-northumbria {
   padding: 76px 0;
 }
@@ -14920,7 +15387,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 .northumbria-university .student-testimonial {
   padding: 140px 0 350px 0;
   position: relative;
-  background-image: url("../../assets/images/testimonials-bg.png");
+  background-image: url("../images/testimonials-bg.png");
   background-repeat: no-repeat;
   background-size: cover;
 }
@@ -15106,6 +15573,151 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-comment h4, .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-comment .h4 {
     font-size: 16px;
   }
+}
+.northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box.slick-active .student-video {
+  width: 100%;
+  height: 579px;
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box.slick-active .student-video {
+    height: 512px;
+  }
+}
+.northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box.slick-active .student-video video {
+  width: 100%;
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box.slick-active .student-video video {
+    height: 512px;
+  }
+}
+.northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-dots {
+  display: flex !important;
+  justify-content: center;
+  bottom: 27px;
+  inset-inline-start: 3%;
+}
+@media (max-width: 1120px) {
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-dots {
+    inset-inline-start: 8%;
+  }
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-dots {
+    inset-inline-start: 0;
+    bottom: 10px;
+  }
+}
+.northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-dots li {
+  width: auto;
+}
+.northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-dots li button {
+  width: 11px;
+  height: 7px;
+  border-radius: 4.5px;
+  background-color: #d9d9d9;
+  opacity: 0.2;
+  transition: width 0.3s ease;
+}
+.northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-dots li button::before {
+  content: "";
+}
+.northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-dots li.slick-active button {
+  width: 39px;
+  background-color: white;
+  opacity: 1;
+  z-index: 1;
+}
+.northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev,
+.northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next {
+  position: absolute;
+  top: 93%;
+  transform: translateY(-50%);
+  width: 100%;
+  max-width: 226px;
+  height: 86px;
+  background-color: #707070;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+  cursor: pointer;
+  z-index: 10;
+  transition: background-color 0.3s ease;
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev,
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next {
+    max-width: 140px;
+    top: 100%;
+    height: 52px;
+  }
+}
+.northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev span,
+.northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next span {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+}
+.northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev img,
+.northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next img {
+  width: 24px;
+  height: 24px;
+}
+.northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev {
+  inset-inline-start: 0;
+  background-color: rgba(98, 100, 105, 0.7294117647);
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev {
+    top: auto;
+    bottom: 60px;
+    inset-inline-end: 50%;
+    transform: translateY(0);
+    inset-inline-start: auto;
+  }
+}
+.northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev::before {
+  content: "";
+  background: url("../images/arrow-right.svg") no-repeat;
+  display: block;
+  width: 20px;
+  height: 16px;
+  transform: rotate(180deg);
+  margin-inline-end: 22px;
+}
+[dir=rtl] .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev::before {
+  scale: -1;
+}
+.northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next {
+  inset-inline-start: 226px;
+}
+@media (max-width: 991.98px) {
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next {
+    top: auto;
+    bottom: 60px;
+    inset-inline-end: auto;
+    transform: translateY(0);
+    inset-inline-start: 50%;
+  }
+}
+.northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next::before {
+  content: "";
+}
+.northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next::after {
+  content: "";
+  content: "";
+  background: url("../images/arrow-right.svg") no-repeat;
+  display: block;
+  width: 20px;
+  height: 16px;
+  margin-inline-start: 22px;
+}
+[dir=rtl] .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next::after {
+  scale: -1;
 }
 .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-counter {
   position: absolute;
@@ -16135,6 +16747,14 @@ html[dir=rtl] .nu-about .about-us .about-details .apply-btn {
 }
 .student-life .sl-slider {
   margin-top: 40px;
+}
+@media (min-width: 576px) {
+  .student-life .sl-slider .slick-slide:nth-child(even) img {
+    transform: translateY(30px);
+  }
+}
+.student-life .sl-slider .slick-track {
+  padding-bottom: 50px;
 }
 .student-life .sl-slider img {
   border-radius: 25px;
@@ -18318,6 +18938,10 @@ html[dir=rtl] .academic-details .bof-bar .bof-bar-wrapper .secondary-btn img {
   font-weight: 600;
   font-family: "Paralucent-medium";
 }
+html[dir=rtl] .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper li strong {
+  font-family: var(--arabic-font);
+  font-weight: 500;
+}
 @media (max-width: 575.98px) {
   .academic-details .arf-main .arf-cols .arf-col .arf-col-fees-wrapper li strong {
     font-size: 18px;
@@ -18615,6 +19239,151 @@ html[dir=rtl] .academic-details .bof-bar .bof-bar-wrapper .secondary-btn img {
   .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-comment h4, .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-comment .h4 {
     font-size: 16px;
   }
+}
+.academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box.slick-active .student-video {
+  width: 100%;
+  height: 579px;
+}
+@media (max-width: 991.98px) {
+  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box.slick-active .student-video {
+    height: 512px;
+  }
+}
+.academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box.slick-active .student-video video {
+  width: 100%;
+}
+@media (max-width: 991.98px) {
+  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box.slick-active .student-video video {
+    height: 512px;
+  }
+}
+.academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-dots {
+  display: flex !important;
+  justify-content: center;
+  bottom: 27px;
+  inset-inline-start: 3%;
+}
+@media (max-width: 1120px) {
+  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-dots {
+    inset-inline-start: 8%;
+  }
+}
+@media (max-width: 991.98px) {
+  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-dots {
+    inset-inline-start: 0;
+    bottom: 10px;
+  }
+}
+.academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-dots li {
+  width: auto;
+}
+.academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-dots li button {
+  width: 11px;
+  height: 7px;
+  border-radius: 4.5px;
+  background-color: #d9d9d9;
+  opacity: 0.2;
+  transition: width 0.3s ease;
+}
+.academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-dots li button::before {
+  content: "";
+}
+.academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-dots li.slick-active button {
+  width: 39px;
+  background-color: white;
+  opacity: 1;
+  z-index: 1;
+}
+.academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev,
+.academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next {
+  position: absolute;
+  top: 93%;
+  transform: translateY(-50%);
+  width: 100%;
+  max-width: 226px;
+  height: 86px;
+  background-color: #707070;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 28px;
+  cursor: pointer;
+  z-index: 10;
+  transition: background-color 0.3s ease;
+}
+@media (max-width: 991.98px) {
+  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev,
+  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next {
+    max-width: 140px;
+    top: 100%;
+    height: 52px;
+  }
+}
+.academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev span,
+.academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next span {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+}
+.academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev img,
+.academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next img {
+  width: 24px;
+  height: 24px;
+}
+.academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev {
+  inset-inline-start: 0;
+  background-color: rgba(98, 100, 105, 0.7294117647);
+}
+@media (max-width: 991.98px) {
+  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev {
+    top: auto;
+    bottom: 60px;
+    inset-inline-end: 50%;
+    transform: translateY(0);
+    inset-inline-start: auto;
+  }
+}
+.academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev::before {
+  content: "";
+  background: url("../../assets/images/arrow-right.svg") no-repeat;
+  display: block;
+  width: 20px;
+  height: 16px;
+  transform: rotate(180deg);
+  margin-inline-end: 22px;
+}
+html[dir=rtl] .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev::before {
+  rotate: 180deg;
+}
+.academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next {
+  inset-inline-start: 226px;
+}
+@media (max-width: 991.98px) {
+  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next {
+    top: auto;
+    bottom: 60px;
+    inset-inline-end: auto;
+    transform: translateY(0);
+    inset-inline-start: 50%;
+  }
+}
+.academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next::before {
+  content: "";
+}
+.academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next::after {
+  content: "";
+  content: "";
+  background: url("../../assets/images/arrow-right.svg") no-repeat;
+  display: block;
+  width: 20px;
+  height: 16px;
+  margin-inline-start: 22px;
+}
+html[dir=rtl] .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next::after {
+  rotate: 180deg;
 }
 .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-counter {
   position: absolute;
@@ -19105,6 +19874,10 @@ html[dir=rtl] .academic-details .bof-bar .bof-bar-wrapper .secondary-btn img {
   font-weight: 500;
   font-family: "Paralucent-medium";
 }
+html[dir=rtl] .nu-calendar .nu-academic-calendar .h4 {
+  font-family: var(--arabic-font);
+  font-weight: 500;
+}
 
 .nu-admission-summary-accordion {
   margin-top: 50px;
@@ -19383,6 +20156,10 @@ html[dir=rtl] .academic-details .bof-bar .bof-bar-wrapper .secondary-btn img {
 .start-application-page .start-application .application-details .application-content .h3 {
   color: #000;
   font-family: "Paralucent-medium";
+}
+html[dir=rtl] .start-application-page .start-application .application-details .application-content .h3 {
+  font-family: var(--arabic-font);
+  font-weight: 500;
 }
 .start-application-page .start-application .application-details .application-content .h3 span {
   color: #F26522;
@@ -21068,7 +21845,7 @@ body, html {
 }
 body[dir=rtl], html[dir=rtl] {
   direction: rtl;
-  font-family: "Cairo", sans-serif;
+  font-family: var(--arabic-font);
 }
 
 body {
@@ -21079,7 +21856,7 @@ body {
 }
 html[dir=rtl] body {
   direction: rtl;
-  font-family: "Cairo", sans-serif;
+  font-family: var(--arabic-font);
 }
 
 ul {
@@ -21137,6 +21914,9 @@ p a:hover, h6 a:hover, .h6 a:hover {
 
 body {
   font-family: var(--primary-font);
+}
+html[dir=rtl] body {
+  font-family: var(--arabic-font);
 }
 body .h2, body .h3, body .h4, body .h5, body .h6 {
   font-weight: 500;
@@ -21327,6 +22107,9 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   }
   .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper .date-and-time .secondary-btn-large {
     font-size: 16px;
+  }
+  .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slick-dots {
+    bottom: 20px;
   }
   .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content {
     min-height: 200px;
@@ -21720,6 +22503,10 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   }
   .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box .student-testimonial-content .student-comment .h4 {
     font-size: 18px;
+  }
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev,
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next {
+    font-size: 16px;
   }
   .latest-news .latest-news-content .latest-news-heading {
     margin-bottom: 22px;
@@ -22332,6 +23119,20 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     -o-object-position: top center;
        object-position: top center;
   }
+  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next::after,
+  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev::before {
+    width: 22px;
+    height: 15px;
+  }
+  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-prev,
+  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-next {
+    font-size: 12px;
+    height: 40px;
+    top: 96%;
+  }
+  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box.slick-active .student-video {
+    height: 440px;
+  }
   .student-testimonial .h2 {
     font-size: 20px;
   }
@@ -22374,6 +23175,23 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     max-height: 440px;
     -o-object-position: top center;
        object-position: top center;
+  }
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev,
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next {
+    font-size: 12px;
+    height: 40px;
+    top: 96%;
+  }
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next::after {
+    width: 22px;
+    height: 15px;
+  }
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev::before {
+    width: 22px;
+    height: 15px;
+  }
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .student-testimonial-box.slick-active .student-video {
+    height: 440px;
   }
   .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-counter {
     bottom: 18.5%;
@@ -22436,6 +23254,14 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   }
   .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper {
     margin-top: 20px;
+  }
+  .academic-details .student-testimonial-academic .student-testimonial-details .student-testimonial-wrapper .slick-dots {
+    inset-inline-start: 7%;
+    bottom: 34px;
+  }
+  .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-dots {
+    inset-inline-start: 7%;
+    bottom: 34px;
   }
   .academic-details .ac-top-sec {
     padding: 24px 0 42px;
@@ -23616,7 +24442,8 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     height: 78px;
     padding-block: 30px;
   }
-  .hero .slider-content .slider-nav .nav-item {
+  .hero .slider-content .slider-nav .nav-item,
+  .hero .slider-content .slider-nav .slick-track .slick-slide.slick-current .nav-item {
     font-size: 14px;
     height: 60px;
     padding: 15px;
@@ -24232,6 +25059,9 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   .related-courses .card .card-content {
     height: 175px;
   }
+  .client-testimonials-content .video-slider .slick-next {
+    right: -33px;
+  }
   .cp-request-course .cp-form .inputs-wrapper .input-wrapper {
     min-height: 90px;
   }
@@ -24427,6 +25257,9 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     position: relative !important;
     bottom: 18px !important;
   }
+  .courses-slider .slick-list {
+    max-width: 100%;
+  }
   .ndp-listing .ndp-content .h2,
   .our-programs .our-programs-heading .h2 {
     font-size: 20px;
@@ -24455,6 +25288,9 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   }
   .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-slider .slide .slide-img {
     max-height: 280px;
+  }
+  .ndp-listing .ndp-details .ndp-gallery .slick-dots {
+    bottom: 7px;
   }
   .ndp-listing {
     min-height: 400px;
@@ -25384,7 +26220,8 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     height: 78px;
     padding-block: 30px;
   }
-  .hero .slider-content .slider-nav .nav-item {
+  .hero .slider-content .slider-nav .nav-item,
+  .hero .slider-content .slider-nav .slick-track .slick-slide.slick-current .nav-item {
     font-size: 14px;
     height: 60px;
     padding: 15px;

@@ -17,7 +17,7 @@
     "css-prefix": "postcss --replace ./dist/assets/_css/**/*.css --use autoprefixer --map",
     "postbuild": "postcss css-prefix css-purge dist/assets/_css/*.css --use autoprefixer -r --no-map",
     "cssnano": "postcss ./dist/assets/css/app.css > ./dist/assets/css/app.min.css -s",
-    "css-purge": "purgecss --css dist/assets/_css/**/*.css -o dist/assets/css --content ./dist/*.html --safelist show hover active owl-nav owl-prev owl-next collapsed collapsing modal-backdrop fade",
+    "css-purge": "purgecss --css dist/assets/_css/**/*.css -o dist/assets/css --content ./dist/*.html --safelist show hover active owl-nav owl-prev owl-next collapsed collapsing modal-backdrop fade slick slick-initialized slick-slider slick-list slick-track slick-slide slick-current slick-active slick-cloned slick-dots slick-arrow slick-prev slick-next",
     "watch": "npm-run-all -r --map --parallel watch:*",
     "serve": "browser-sync start --server dist --files dist",
     "webpack": "webpack",

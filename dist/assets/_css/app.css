@@ -25537,7 +25537,7 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
 }
 .northumbria-university .nu-hero {
   background-color: #000;
-  background-image: url("../../assets/images/counting-bg.png");
+  background-image: url("../images/counting-bg.png");
   background-repeat: no-repeat;
   background-size: inherit;
   padding: 100px 0;
@@ -26369,7 +26369,7 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
 .northumbria-university .student-testimonial {
   padding: 140px 0 350px 0;
   position: relative;
-  background-image: url("../../assets/images/testimonials-bg.png");
+  background-image: url("../images/testimonials-bg.png");
   background-repeat: no-repeat;
   background-size: cover;
 }
@@ -26664,12 +26664,15 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
 }
 .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev::before {
   content: "";
-  background: url("../../assets/images/arrow-right.svg") no-repeat;
+  background: url("../images/arrow-right.svg") no-repeat;
   display: block;
   width: 20px;
   height: 16px;
   transform: rotate(180deg);
   margin-inline-end: 22px;
+}
+[dir=rtl] .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-prev::before {
+  scale: -1;
 }
 .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next {
   inset-inline-start: 226px;
@@ -26689,11 +26692,14 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
 .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next::after {
   content: "";
   content: "";
-  background: url("../../assets/images/arrow-right.svg") no-repeat;
+  background: url("../images/arrow-right.svg") no-repeat;
   display: block;
   width: 20px;
   height: 16px;
   margin-inline-start: 22px;
+}
+[dir=rtl] .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-next::after {
+  scale: -1;
 }
 .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-counter {
   position: absolute;

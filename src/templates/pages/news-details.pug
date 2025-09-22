@@ -33,7 +33,7 @@ html(lang="en")
                         li.enable
                             a(href="news-listing.html") 
                                 || News    
-                        li.existing-page
+                        li.existing-page#char60
                             | | FIFA World Cup Qatar 2022 boosts retail and services sectors    
                 section
                     .news-detail-page 
@@ -96,6 +96,12 @@ html(lang="en")
                                             img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
                                             h6.mb-0 
                                                 | 07 Oct 2024,
+                                        .sci
+                                            ul.d-flex.justify-content-end 
+                                                .read-attend.d-flex                        
+                                                    li
+                                                        a(href="news-details.html").read-more Read More 
+                                                            img(src="assets/images/arrow-right.svg", alt="right-arrow")
                                 .news-item 
                                     img.news(src="assets/images/more-news.png", alt="news")
                                     .news-shared-by
@@ -110,6 +116,12 @@ html(lang="en")
                                             img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
                                             h6.mb-0 
                                                 | 07 Oct 2024,
+                                        .sci
+                                            ul.d-flex.justify-content-end 
+                                                .read-attend.d-flex                        
+                                                    li
+                                                        a(href="news-details.html").read-more Read More 
+                                                            img(src="assets/images/arrow-right.svg", alt="right-arrow")
                                 .news-item 
                                     img.news(src="assets/images/more-news.png", alt="news")
                                     .news-shared-by
@@ -124,6 +136,12 @@ html(lang="en")
                                             img.img-fluid(src="assets/images/news-time.svg", alt="news-time")
                                             h6.mb-0 
                                                 | 07 Oct 2024,
+                                        .sci
+                                            ul.d-flex.justify-content-end 
+                                                .read-attend.d-flex                        
+                                                    li
+                                                        a(href="news-details.html").read-more Read More 
+                                                            img(src="assets/images/arrow-right.svg", alt="right-arrow")
 
         
         include ../partials/_footer
@@ -147,3 +165,12 @@ html(lang="en")
             $(function(){
                 $('[data-bs-toggle="tooltip"]').tooltip();
             })
+        script.
+            const el = document.getElementById('char60');
+            if (el) {
+                const text = el.textContent.trim();
+                if (text.length > 60) {
+                    el.textContent = text.slice(0, 60) + '…';
+                }
+            }
+

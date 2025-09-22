@@ -191,7 +191,7 @@
                | Media center </li>
             <li class="enable"><a href="news-listing.html">
                  | News    </a></li>
-            <li class="existing-page">| FIFA World Cup Qatar 2022 boosts retail and services sectors    </li>
+            <li class="existing-page" id="char60">| FIFA World Cup Qatar 2022 boosts retail and services sectors    </li>
           </ul>
         </div>
         <section>
@@ -242,21 +242,12 @@
                       <h6 class="mb-0">
                          07 Oct 2024,</h6>
                     </div>
-                  </div>
-                </div>
-                <div class="news-item"> <img class="news" src="assets/images/more-news.png" alt="news">
-                  <div class="news-shared-by">
-                    <div class="nu-label">
-                       NU</div>
-                  </div>
-                  <div class="news-detail"> 
-                    <h5>
-                       Qatar’s financial wealth forecast to surge to $388bn by 2027</h5>
-                    <p>
-                       Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.</p>
-                    <div class="news-time"> <img class="img-fluid" src="assets/images/news-time.svg" alt="news-time">
-                      <h6 class="mb-0">
-                         07 Oct 2024,</h6>
+                    <div class="sci">
+                      <ul class="d-flex justify-content-end"> 
+                        <div class="read-attend d-flex">                       
+                          <li><a class="read-more" href="news-details.html">Read More <img src="assets/images/arrow-right.svg" alt="right-arrow"></a></li>
+                        </div>
+                      </ul>
                     </div>
                   </div>
                 </div>
@@ -273,6 +264,36 @@
                     <div class="news-time"> <img class="img-fluid" src="assets/images/news-time.svg" alt="news-time">
                       <h6 class="mb-0">
                          07 Oct 2024,</h6>
+                    </div>
+                    <div class="sci">
+                      <ul class="d-flex justify-content-end"> 
+                        <div class="read-attend d-flex">                       
+                          <li><a class="read-more" href="news-details.html">Read More <img src="assets/images/arrow-right.svg" alt="right-arrow"></a></li>
+                        </div>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="news-item"> <img class="news" src="assets/images/more-news.png" alt="news">
+                  <div class="news-shared-by">
+                    <div class="nu-label">
+                       NU</div>
+                  </div>
+                  <div class="news-detail"> 
+                    <h5>
+                       Qatar’s financial wealth forecast to surge to $388bn by 2027</h5>
+                    <p>
+                       Ultra-High Net Worth (UHNW) individuals, with assets exceeding $100 million, are expected to be the primary drivers behind the impressive growth.</p>
+                    <div class="news-time"> <img class="img-fluid" src="assets/images/news-time.svg" alt="news-time">
+                      <h6 class="mb-0">
+                         07 Oct 2024,</h6>
+                    </div>
+                    <div class="sci">
+                      <ul class="d-flex justify-content-end"> 
+                        <div class="read-attend d-flex">                       
+                          <li><a class="read-more" href="news-details.html">Read More <img src="assets/images/arrow-right.svg" alt="right-arrow"></a></li>
+                        </div>
+                      </ul>
                     </div>
                   </div>
                 </div>
@@ -434,6 +455,15 @@
       $(function(){
           $('[data-bs-toggle="tooltip"]').tooltip();
       })
+    </script>
+    <script>
+      const el = document.getElementById('char60');
+      if (el) {
+          const text = el.textContent.trim();
+          if (text.length > 60) {
+              el.textContent = text.slice(0, 60) + '…';
+          }
+      }
     </script>
   </body>
 </html>

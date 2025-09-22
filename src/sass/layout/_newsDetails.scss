@@ -161,6 +161,34 @@
                         width: 100%;
                     }
                 }
+                .sci {
+                    transform: translateY(40px);
+                    // opacity: 0;
+                    transition: 0.5s all ease;
+                    // display: none;
+                    ul {
+                        .read-attend {
+                            .read-more {
+                                color: $white;
+                                font-size: 14px;
+                                font-weight: 500;
+                                img {
+                                    width: 14px;
+                                    height: 14px;
+                                    margin-inline-start: 7px;
+                                    &:dir(rtl) {
+                                        transform: scaleX(-1);
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                &:hover .sci {
+                    display: block;
+                    transform: translateY(-20px);
+                    opacity: 1;
+                }
             }
         }
         .see-all a {

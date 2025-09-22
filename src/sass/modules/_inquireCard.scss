@@ -9,7 +9,7 @@
         gap: 10px;
     }
     // background-color: $primary;
-    &.dark-bg{
+    &.dark-bg {
         background: $black url("../../assets/images/counting-bg.png") no-repeat right / contain;
         // background-color: $black;
     }
@@ -17,7 +17,7 @@
     display: flex;
     justify-content: space-between;
     gap: 40px;
-    .inquire-card__content{
+    .inquire-card__content {
         width: 100%;
         max-width: 870px;
         // padding: 64px 0 64px 64px;
@@ -27,22 +27,22 @@
         @include media-breakpoint-down(md) {
             padding: 32px 32px 32px 32px;
         }
-        .h2{
+        .h2 {
             font-weight: 500 !important;
             line-height: 150%;
             margin-bottom: 0;
         }
-        .p{
+        .p {
             color: $offWhite;
             line-height: 32px;
             margin-bottom: 22px;
             opacity: 90%;
             letter-spacing: 0;
-            @include media-breakpoint-down(xxl){
+            @include media-breakpoint-down(xxl) {
                 font-size: 14px;
             }
         }
-        @include media-breakpoint-down(sm){
+        @include media-breakpoint-down(sm) {
             padding: 24px;
             text-align: center;
             display: flex;
@@ -51,7 +51,7 @@
             flex-direction: column;
         }
     }
-    .inquire-card__image{
+    .inquire-card__image {
         width: 100%;
         max-width: 446px;
         display: flex;
@@ -65,11 +65,11 @@
             max-width: 100%;
             margin: 20px 0 0 0;
         }
-        .inquire-card__img{
+        .inquire-card__img {
             width: 100%;
             max-width: 317.01px;
             max-height: 312px;
-            @include media-breakpoint-down(sm){
+            @include media-breakpoint-down(sm) {
                 max-width: 217px;
                 max-height: 212px;
             }
@@ -79,37 +79,38 @@
             justify-content: center;
             align-items: center;
             overflow: hidden;
-            img{
+            img {
                 min-width: 297px;
                 min-height: 312px;
                 border-radius: 50%;
                 padding: 15px;
-                @include media-breakpoint-down(sm){
+                @include media-breakpoint-down(sm) {
                     min-width: 217px;
                     min-height: 212px;
                 }
             }
         }
     }
-    .inquire-btn{
+    .inquire-btn {
         display: flex;
         align-items: center;
         justify-content: center;
         border-radius: 48px;
-        width: 160px;
+        width: fit-content;
         height: 50px;
         background-color: $white;
-        .secondary-btn{
-            width: 104px;
+        padding: 10px;
+        .secondary-btn {
+            width: fit-content;
             height: 34px;
             font-size: 15px;
             font-weight: 300;
             padding: 12px;
-            &.btn-dark{
+            &.btn-dark {
                 background-color: $black;
             }
         }
-        .headphone-icon{
+        .headphone-icon {
             margin-inline-start: 8px;
         }
     }

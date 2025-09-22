@@ -783,6 +783,10 @@
                 width: 45%;
             }
 
+            @include media-breakpoint-down(md){
+                height: auto;
+            }
+
             @media (max-width: 460px) {
                 width: 100%;
             }

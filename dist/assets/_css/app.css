@@ -13456,6 +13456,9 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 @media (max-width: 575.98px) {
   .explore-courses .counting-wrapper {
     padding-top: 12px;
+    grid-template-columns: repeat(2, 1fr);
+    -moz-column-gap: 20px;
+         column-gap: 20px;
   }
 }
 .explore-courses .counting-wrapper p {
@@ -13479,13 +13482,21 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 }
 @media (max-width: 575.98px) {
   .explore-courses .counting-wrapper .counting-content {
-    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    width: 100%;
+    border: 0;
+    border-left: 4px solid #304b95;
+    padding: 20px 30px;
+    height: auto;
+    border-radius: 8px;
+    background-color: #304b95;
+    color: #fff;
   }
-  .explore-courses .counting-wrapper .counting-content:first-child {
-    margin-top: 0;
-  }
-  .explore-courses .counting-wrapper .counting-content:last-child {
-    border-bottom: 0;
+  .explore-courses .counting-wrapper .counting-content:hover {
+    border-left: 4px solid rgb(242, 101, 34);
   }
 }
 .explore-courses .counting-wrapper .counting-content h3.h3, .explore-courses .counting-wrapper .counting-content .h3 {
@@ -13513,9 +13524,10 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 }
 @media only screen and (max-width: 575.98px) {
   .explore-courses .counting-wrapper .counting-content h3.h3, .explore-courses .counting-wrapper .counting-content .h3 {
-    font-size: 30px !important;
+    font-size: 26px !important;
     color: rgb(242, 101, 34) !important;
     height: 35px !important;
+    margin-bottom: 10px;
   }
 }
 .explore-courses .counting-wrapper .counting-content p {
@@ -13537,7 +13549,9 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 }
 @media (max-width: 575.98px) {
   .explore-courses .counting-wrapper .counting-content p {
-    margin-bottom: 15px;
+    margin-bottom: 0px;
+    font-size: 12px;
+    line-height: 20px;
   }
 }
 
@@ -13659,6 +13673,11 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 .freature-training .card {
   margin: 0 10px;
   width: auto;
+}
+@media only screen and (max-width: 767.98px) {
+  .freature-training .card {
+    height: 485px;
+  }
 }
 .freature-training .card .bulb-icon {
   transition: opacity 800ms linear;
@@ -13786,7 +13805,7 @@ html[dir=rtl] .users .unregister-user .outer-circle {
     padding-top: 20px;
   }
 }
-@media (max-width: 575.98px) {
+@media (max-width: 767.98px) {
   .custom-program-wrapper {
     height: auto;
   }
@@ -13918,7 +13937,7 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 }
 @media (max-width: 575.98px) {
   .custom-programs .clients-slider {
-    margin: 40px 0 10px 0;
+    margin: 10px 0 10px 0;
   }
 }
 .custom-programs .clients-slider ul {
@@ -14574,6 +14593,9 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 @media (max-width: 575.98px) {
   .university-programs .uni-content-wrapper .uni-progrmas-content .uni-programs-btn {
     margin-inline-start: 15px;
+    margin: 0 auto;
+    width: -moz-fit-content;
+    width: fit-content;
   }
 }
 .university-programs .uni-content-wrapper .uni-progrmas-content .uni-programs-btn img {
@@ -14610,6 +14632,11 @@ html[dir=rtl] .users .unregister-user .outer-circle {
      object-fit: cover;
   border-bottom: 3px solid #fff;
 }
+@media (max-width: 767.98px) {
+  .university-programs .uni-content img {
+    aspect-ratio: 428/136;
+  }
+}
 .university-programs .uni-content p {
   color: #fff;
   font-size: 20px;
@@ -14629,6 +14656,7 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 @media (max-width: 767.98px) {
   .university-programs .uni-content p {
     font-size: 14px;
+    height: 70px;
   }
 }
 .university-programs .together-content {
@@ -21245,6 +21273,11 @@ table tbody td.not-available::after {
     width: 45%;
   }
 }
+@media (max-width: 767.98px) {
+  .tab-content .cards-wrapper .card {
+    height: auto;
+  }
+}
 @media (max-width: 460px) {
   .tab-content .cards-wrapper .card {
     width: 100%;
@@ -24963,19 +24996,19 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 }
 @media (max-width: 1199.98px) {
   .about-us .board .boar-wrapper .member-wrapper {
+    grid-template-columns: repeat(4, 1fr);
     justify-content: center;
   }
 }
 @media (max-width: 1199.98px) {
   .about-us .board .boar-wrapper .member-wrapper {
     order: 1;
-    display: flex;
-    flex-wrap: nowrap;
     gap: 10px;
   }
 }
 @media only screen and (max-width: 767.98px) {
   .about-us .board .boar-wrapper .member-wrapper {
+    grid-template-columns: repeat(2, 1fr);
     flex-wrap: wrap;
     display: grid;
   }
@@ -25000,7 +25033,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 }
 @media (max-width: 1199.98px) {
   .about-us .board .boar-wrapper .member {
-    width: calc(25% - 30px);
+    width: 100%;
     max-width: unset;
     min-width: unset;
   }
@@ -25280,6 +25313,9 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 }
 .about-us .explore-qfba .explore-qfba-content .secondary-btn img {
   margin-inline-start: 16px;
+}
+.about-us .explore-qfba .explore-qfba-content .secondary-btn img:dir(rtl) {
+  transform: scaleX(-1);
 }
 @media (max-width: 991.98px) {
   .about-us .explore-qfba .explore-qfba-content .secondary-btn {
@@ -25861,6 +25897,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content {
     transform: none;
     height: 100%;
+    transform: translateY(0px) !important;
   }
 }
 .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content .card-title {
@@ -25966,6 +26003,12 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   width: auto;
   height: 70px;
   margin: 0 auto;
+}
+@media (max-width: 575.98px) {
+  .northumbria-university .ranking .ranking-content .ranking-img img {
+    width: 100%;
+    height: auto;
+  }
 }
 .northumbria-university .ranking .ranking-content .ranking-slider {
   display: flex;
@@ -31947,12 +31990,15 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
   align-items: center;
   justify-content: center;
   border-radius: 48px;
-  width: 160px;
+  width: -moz-fit-content;
+  width: fit-content;
   height: 50px;
   background-color: #fff;
+  padding: 10px;
 }
 .inquire-card .inquire-btn .secondary-btn {
-  width: 104px;
+  width: -moz-fit-content;
+  width: fit-content;
   height: 34px;
   font-size: 15px;
   font-weight: 300;

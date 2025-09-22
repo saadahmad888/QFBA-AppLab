@@ -4344,6 +4344,12 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   height: 100%;
 }
 @media (max-width: 575.98px) {
+  .university-programs .awards .awards-content img {
+    -o-object-fit: contain;
+       object-fit: contain;
+  }
+}
+@media (max-width: 575.98px) {
   .university-programs .awards .awards-content {
     padding: 17px;
     height: 170px;
@@ -15546,9 +15552,6 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   border-radius: 16px;
   overflow: hidden;
   max-height: 346px;
-  width: calc(100% + 2px);
-  left: -1px;
-  top: -1px;
   position: relative;
 }
 .faculty-and-staff .meet-faculty .meet-faculty-content .faculty-wrapper .faculty-item .faculty-img img {
@@ -15581,6 +15584,9 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   width: 50px;
   height: 50px;
   border-radius: 50%;
+}
+.faculty-and-staff .meet-faculty .meet-faculty-content .faculty-wrapper .faculty-item .explore-btn:dir(rtl) svg {
+  transform: scaleX(-1);
 }
 @media (max-width: 1199.98px) {
   .faculty-and-staff .meet-faculty .meet-faculty-content .faculty-wrapper .faculty-item {

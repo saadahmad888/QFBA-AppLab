@@ -47,6 +47,10 @@
                 .h3{
                     color: $black;
                     font-family: "Paralucent-medium";
+                    html[dir="rtl"] & {
+                        font-family: var(--arabic-font);
+                        font-weight: 500;
+                    }
                     span{
                         color: $orange;
                     }

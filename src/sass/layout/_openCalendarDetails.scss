@@ -20,6 +20,10 @@
     font-size: 13px;
     font-weight: 400;
     font-family: "Paralucent-medium";
+    html[dir="rtl"] & {
+        font-family: var(--arabic-font);
+        font-weight: 500;
+    }
     display: flex;
     justify-content: center;
     align-items: center;

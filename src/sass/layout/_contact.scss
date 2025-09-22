@@ -50,6 +50,10 @@
                     .h6{
                         font-size: 18px;
                         font-family: "Paralucent-medium";
+                        html[dir="rtl"] & {
+                            font-family: var(--arabic-font);
+                            font-weight: 500;
+                        }
                         color: $gray;
                         @include media-breakpoint-down(lg){
                             font-size: 16px;
@@ -205,6 +209,10 @@
                         margin: 20px 0;
                         .p{
                             font-family: "Paralucent-medium";
+                            html[dir="rtl"] & {
+                                font-family: var(--arabic-font);
+                                font-weight: 500;
+                            }
                         }
                     }
                     .form-container{

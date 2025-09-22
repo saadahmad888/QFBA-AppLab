@@ -9,6 +9,9 @@ p, h6 {
 }
 body {
 	 font-family: $font-primary;
+	html[dir="rtl"] & {
+		font-family: var(--arabic-font);
+	}
 	.h2, .h3, .h4, .h5, .h6 {
 		font-weight: 500;
 	}

@@ -40,7 +40,7 @@ $(document).ready(function () {
       allowClear: false,
       minimumResultsForSearch: Infinity,
       dropdownParent: $('.knowledge-wrapper'),
-      closeOnSelect: true,
+      closeOnSelect: false,
       templateResult: formatOption,
       templateSelection: formatSelection,
   });

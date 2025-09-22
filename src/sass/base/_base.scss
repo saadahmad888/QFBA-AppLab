@@ -176,4 +176,8 @@ html[dir="rtl"] .iti__flag-container + input[type="tel"] {
 	flex-wrap: wrap;
     gap: 10px;
 }
+
+.open-calendar-courses .oc-wrapper .oc-content p {
+    margin-bottom: 0;
+}
 /* purgecss end ignore */

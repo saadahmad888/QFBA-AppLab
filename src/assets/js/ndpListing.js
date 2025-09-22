@@ -8,5 +8,6 @@ $(document).ready(function () {
         infinite: true,
         arrows: true,
         autoplay: false,
+        adaptiveHeight: true
     });
 });

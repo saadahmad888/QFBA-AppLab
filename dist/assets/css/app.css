@@ -1816,6 +1816,9 @@ textarea.form-control {
   .flex-md-row-reverse {
     flex-direction: row-reverse !important;
   }
+  .justify-content-md-start {
+    justify-content: flex-start !important;
+  }
 }
 @media (min-width: 992px) {
   .d-lg-block {
@@ -3511,7 +3514,8 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 }
 @media (max-width: 575.98px) {
   .custom-programs .clients-slider {
-    margin: 10px 0 10px 0;
+    margin: 10px 0 20px 0;
+    height: auto;
   }
 }
 .custom-programs .clients-slider ul {
@@ -4208,7 +4212,7 @@ html[dir=rtl] .users .unregister-user .outer-circle {
 }
 @media (max-width: 767.98px) {
   .university-programs .uni-content img {
-    aspect-ratio: 428/136;
+    aspect-ratio: 270/136;
   }
 }
 .university-programs .uni-content p {
@@ -14047,6 +14051,11 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   }
   .about-us .explore-qfba .explore-qfba-content .secondary-btn img {
     margin-inline-start: 12px;
+  }
+}
+@media (max-width: 575.98px) {
+  .about-us .explore-qfba .explore-qfba-content .secondary-btn {
+    margin: 0 auto;
   }
 }
 @media (max-width: 767.98px) {

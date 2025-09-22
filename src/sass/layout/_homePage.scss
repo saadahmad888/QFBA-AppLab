@@ -665,8 +665,8 @@
                 border-radius: 8px;
                 background-color: #304b95;
                 color: #fff;
-                &:hover{
-                    border-left: 4px solid  rgba(242, 101, 34, 1);
+                &:hover {
+                    border-left: 4px solid rgba(242, 101, 34, 1);
                 }
             }
             h3.h3 {
@@ -692,7 +692,6 @@
                     color: rgba(242, 101, 34, 1) !important;
                     height: 35px !important;
                     margin-bottom: 10px;
-
                 }
             }
 
@@ -1149,7 +1148,8 @@
         height: 127px;
         margin-top: 50px;
         @include media-breakpoint-down(sm) {
-            margin: 10px 0 10px 0;
+            margin: 10px 0 20px 0;
+            height: auto;
         }
 
         ul {
@@ -1862,6 +1862,10 @@
         background: linear-gradient(180deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.15) 100%);
         backdrop-filter: blur(5px);
 
+        // @include media-breakpoint-down(sm) {
+        //     width: 200px !important;
+        // }
+
         img {
             width: 100%;
             border-radius: 32px 32px 0 0;
@@ -1869,7 +1873,7 @@
             object-fit: cover;
             border-bottom: 3px solid #fff;
             @include media-breakpoint-down(md) {
-                aspect-ratio: 428 / 136;
+                aspect-ratio: 270 / 136;
             }
         }
 

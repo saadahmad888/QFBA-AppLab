@@ -560,7 +560,7 @@ $(document).ready(function () {
       {
         breakpoint: 380,
         settings: {
-          slidesToShow: 1,
+          slidesToShow: 2,
           slidesToScroll: 1,
           dots: true,
         },
@@ -675,7 +675,7 @@ $(document).ready(function () {
       {
         breakpoint: 650,
         settings: {
-          slidesToShow: 1,
+          slidesToShow: 1.5,
           slidesToScroll: 1,
           dots: true,
         },
@@ -683,7 +683,7 @@ $(document).ready(function () {
       {
         breakpoint: 400,
         settings: {
-          slidesToShow: 1,
+          slidesToShow: 1.5,
           slidesToScroll: 1,
           dots: true,
         },

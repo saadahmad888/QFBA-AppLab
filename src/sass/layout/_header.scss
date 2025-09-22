@@ -477,6 +477,8 @@ header {
 							background-position: center;
 							border-radius: 50%;
 							color: white;
+							margin-left: 0;
+							margin-inline-start: auto;
 						}
 						&:dir(rtl) {
 							&:after {

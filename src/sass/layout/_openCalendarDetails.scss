@@ -898,6 +898,9 @@
     }
     .video-slider {
         padding: 0 0 0 40px;
+        @media (max-width: 767px) {
+            padding-inline-start: 0;
+        }
         .slick-list {
             // max-width: 746px;
             @include media-breakpoint-down(xl) {

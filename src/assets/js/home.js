@@ -1,103 +1,96 @@
 // for slick slider in hero section
-var isRTL = false;
+const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
 
-$(document).ready(function () {
-  isRTL = document.documentElement.getAttribute('dir') === 'rtl';
-
-  const sliderFor = $(".slider-for");
-  const sliderNav = $(".slider-nav");
-
-  // Initialize the main slider
-
-  // Progress bar
-  const progressBar = $('<div class="progress"></div>');
-  $(".progress-bar").append(progressBar);
-
-  const autoplaySpeed = 3000;
-
-  sliderFor.on("init", function () {
-    startProgress();
-    console.log("init")
-  });
-
-  sliderFor.slick({
-    rtl: isRTL,  
-    slidesToShow: 1,
-    slidesToScroll: 1,
-    arrows: false,
-    fade: true,
-    autoplay: true,
-    autoplaySpeed: 3000,
-    speed: 1000,
-    infinite: true,
-    pauseOnHover: false,
-    //asNavFor: null, // manual control below
-    asNavFor: sliderNav,
-  });
-
-  // Initialize the navigation slider (without asNavFor)
-  sliderNav.slick({
-    rtl: isRTL,  
-    slidesToShow: 4,
-    slidesToScroll: 1,
-    arrows: true,
-    dots: false,
-    infinite: true,
-    pauseOnHover: false,
-    focusOnSelect: true,
-    responsive: [
-      { breakpoint: 1512, settings: { slidesToShow: 3 } },
-      { breakpoint: 1100, settings: { slidesToShow: 2 } },
-      { breakpoint: 745, settings: { slidesToShow: 1 } }
-    ],
-    asNavFor: sliderFor,
-  });
+const sliderFor = $(".slider-for");
+const sliderNav = $(".slider-nav");
 
 
-  sliderFor.on("beforeChange", function () {
-    // progressBar.css("width", "0%");
-  });
+const origFor = sliderFor.children().length;
+const origNav = sliderNav.children().length;
+const orig = Math.min(origFor || 0, origNav || 0);
 
-  
-  // run on every slide change
-  sliderFor.on("afterChange", function () {
-    startProgress();
-    console.log("afterChange")
-  });
 
-  function startProgress() {
-    // reset instantly
-    console.log("first")
-    progressBar.css({ transition: "none", width: "0%" });
+const targetNav = Math.max(5, Math.ceil(Math.max(orig, 1) / 4) * 4);
+const targetFor = targetNav;
 
-    // force reflow (so 0% applies before transition)
-    void progressBar[0].offsetWidth;
+function padClones($container, target) {
+  if ($container.children().length >= target) return;
+  const $base = $container.children().clone(true, true);
 
-    // animate over autoplay speed
-    progressBar.css({
-      transition: `width ${autoplaySpeed}ms linear`,
-      width: "100%"
+  while ($container.children().length < target) {
+
+    $base.each(function () {
+      $container.append($(this).clone(true, true));
+      if ($container.children().length >= target) return false;
     });
   }
+}
 
-   sliderFor.on("afterChange", function () {
-    // progressBar.css("width", "100%");
-  });
+if (orig > 0) {
+  padClones(sliderFor, targetFor);
+  padClones(sliderNav, targetNav);
+}
 
-  function updateNavVisibleClasses() {
-    sliderNav.find(".slick-slide").removeClass("first-visible last-visible");
-    const visibleSlides = sliderNav.find(".slick-slide.slick-active");
-    visibleSlides.first().addClass("first-visible");
-    visibleSlides.last().addClass("last-visible");
-  }
 
-  sliderNav.on("init", updateNavVisibleClasses);
-  sliderNav.on("afterChange", updateNavVisibleClasses);
+const autoplaySpeed = 3000;
+const progressBar = $('<div class="progress"></div>');
+$(".progress-bar").empty().append(progressBar);
+function startProgress() {
+  progressBar.css({ transition: "none", width: "0%" });
+  void progressBar[0].offsetWidth;
+  progressBar.css({ transition: `width ${autoplaySpeed}ms linear`, width: "100%" });
+}
 
-  // Manually trigger initial nav state
-  sliderNav.slick("slickGoTo", 0);
 
-  progressBar.css("width", "100%");
+sliderFor.on("init", () => startProgress());
+sliderFor.slick({
+  rtl: isRTL,
+  slidesToShow: 1,
+  slidesToScroll: 1,
+  arrows: false,
+  fade: true,
+  autoplay: true,
+  autoplaySpeed,
+  speed: 1000,
+  infinite: true,
+  pauseOnHover: false,
+  asNavFor: sliderNav,
+});
+
+sliderFor.on("beforeChange", () => {
+  progressBar.css({ transition: "none", width: "0%" });
+  void progressBar[0].offsetWidth;
+});
+sliderFor.on("afterChange", () => startProgress());
+
+
+function updateNavVisibleClasses() {
+  if (!sliderNav.hasClass('slick-initialized')) return;
+  const $slides = sliderNav.find(".slick-slide");
+  $slides.removeClass("first-visible last-visible");
+  const $visible = sliderNav.find(".slick-slide.slick-active");
+  $visible.first().addClass("first-visible");
+  $visible.last().addClass("last-visible");
+}
+
+sliderNav.on("init", updateNavVisibleClasses);
+sliderNav.on("afterChange", updateNavVisibleClasses);
+
+sliderNav.slick({
+  rtl: isRTL,
+  slidesToShow: 4,
+  slidesToScroll: 1,
+  arrows: true,
+  dots: false,
+  infinite: true,
+  pauseOnHover: false,
+  focusOnSelect: true,
+  responsive: [
+    { breakpoint: 1512, settings: { slidesToShow: 3 } },
+    { breakpoint: 1100, settings: { slidesToShow: 2 } },
+    { breakpoint: 745, settings: { slidesToShow: 1 } }
+  ],
+  asNavFor: sliderFor,
 });
 
 
@@ -287,38 +280,38 @@ function initCarousel(options) {
     return this;
   }
 
- CustomCarousel.prototype.setSlide = function (slideN) {
-  const totalSlides = this.slidesN;
-  const forwardButton = this.node.querySelector(
-    ".circle-btn span:nth-child(2)"
-  );
-  const backwardButton = this.node.querySelector(
-    ".circle-btn span:nth-child(3)"
-  );
+  CustomCarousel.prototype.setSlide = function (slideN) {
+    const totalSlides = this.slidesN;
+    const forwardButton = this.node.querySelector(
+      ".circle-btn span:nth-child(2)"
+    );
+    const backwardButton = this.node.querySelector(
+      ".circle-btn span:nth-child(3)"
+    );
 
-  this.slides[this.activeN].classList.remove("active");
-  if (this.dots[this.activeN])
-    this.dots[this.activeN].classList.remove("active");
+    this.slides[this.activeN].classList.remove("active");
+    if (this.dots[this.activeN])
+      this.dots[this.activeN].classList.remove("active");
 
-  this.prevN = this.activeN;
-  this.activeN = slideN;
-  if (this.activeN < 0) this.activeN = totalSlides - 1;
-  else if (this.activeN >= totalSlides) this.activeN = 0;
+    this.prevN = this.activeN;
+    this.activeN = slideN;
+    if (this.activeN < 0) this.activeN = totalSlides - 1;
+    else if (this.activeN >= totalSlides) this.activeN = 0;
 
-  this.slides[this.activeN].classList.add("active");
-  if (this.dots[this.activeN])
-    this.dots[this.activeN].classList.add("active");
+    this.slides[this.activeN].classList.add("active");
+    if (this.dots[this.activeN])
+      this.dots[this.activeN].classList.add("active");
 
-  const currentSlideNumber = this.activeN + 1;
-  const nextSlideNumber = ((this.activeN + 1) % totalSlides) + 1;
-  const prevSlideNumber = ((this.activeN - 1 + totalSlides) % totalSlides) + 1;
+    const currentSlideNumber = this.activeN + 1;
+    const nextSlideNumber = ((this.activeN + 1) % totalSlides) + 1;
+    const prevSlideNumber = ((this.activeN - 1 + totalSlides) % totalSlides) + 1;
 
-  forwardButton.textContent = nextSlideNumber.toString().padStart(2, "0");
-  backwardButton.textContent = prevSlideNumber.toString().padStart(2, "0");
+    forwardButton.textContent = nextSlideNumber.toString().padStart(2, "0");
+    backwardButton.textContent = prevSlideNumber.toString().padStart(2, "0");
 
-  this.rotate();
-  this.updateProgressBar(); // <- 🔥 Add this line
-};
+    this.rotate();
+    this.updateProgressBar(); // <- 🔥 Add this line
+  };
 
   CustomCarousel.prototype.init = function (options) {
     this.node = options.node;
@@ -789,28 +782,28 @@ $(document).ready(function () {
 });
 
 
-  //common slider
+//common slider
 $(document).ready(function () {
-    $(".common-slider").slick({
-        rtl: isRTL,
-        slidesToShow: 1,
-        slidesToScroll: 1,
-        dots: false,
-        infinite: true,
-        arrows: true,
-        autoplay: true,
-        autoplaySpeed: 3000,
-        responsive: [
-          {
-            breakpoint: 641,
-            settings: {
-              // slidesToShow: 2,
-              dots: true,
-              arrows: false,
-            },
-          },
-        ],
-    });
+  $(".common-slider").slick({
+    rtl: isRTL,
+    slidesToShow: 1,
+    slidesToScroll: 1,
+    dots: false,
+    infinite: true,
+    arrows: true,
+    autoplay: true,
+    autoplaySpeed: 3000,
+    responsive: [
+      {
+        breakpoint: 641,
+        settings: {
+          // slidesToShow: 2,
+          dots: true,
+          arrows: false,
+        },
+      },
+    ],
+  });
 });
 
 (function () {

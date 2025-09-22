@@ -1,104 +1,97 @@
 // for slick slider in hero section
-var isRTL = false;
-
-$(document).ready(function () {
-  isRTL = document.documentElement.getAttribute('dir') === 'rtl';
+const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
 
   const sliderFor = $(".slider-for");
   const sliderNav = $(".slider-nav");
 
-  // Initialize the main slider
+  // ---- 1) Pad (clone) items BEFORE slick init ----
+  const origFor = sliderFor.children().length;
+  const origNav = sliderNav.children().length;
+  const orig = Math.min(origFor || 0, origNav || 0); // keep indices aligned
 
-  // Progress bar
-  const progressBar = $('<div class="progress"></div>');
-  $(".progress-bar").append(progressBar);
+  // target: at least 5 (so infinite works with 4 shown), and a multiple of 4 for nice rows
+  const targetNav = Math.max(5, Math.ceil(Math.max(orig, 1) / 4) * 4);
+  const targetFor = targetNav; // keep same count as nav for asNavFor
 
+  function padClones($container, target) {
+    if ($container.children().length >= target) return;
+    const $base = $container.children().clone(true, true); // clone the originals
+    // Keep appending cloned cycles until we reach target
+    while ($container.children().length < target) {
+      // append only what's needed in this cycle
+      $base.each(function () {
+        $container.append($(this).clone(true, true));
+        if ($container.children().length >= target) return false; // break .each
+      });
+    }
+  }
+
+  if (orig > 0) {
+    padClones(sliderFor, targetFor);
+    padClones(sliderNav, targetNav);
+  }
+
+  // ---- 2) Progress bar (optional) ----
   const autoplaySpeed = 3000;
+  const progressBar = $('<div class="progress"></div>');
+  $(".progress-bar").empty().append(progressBar);
+  function startProgress() {
+    progressBar.css({ transition: "none", width: "0%" });
+    void progressBar[0].offsetWidth; // reflow
+    progressBar.css({ transition: `width ${autoplaySpeed}ms linear`, width: "100%" });
+  }
 
-  sliderFor.on("init", function () {
-    startProgress();
-    console.log("init")
-  });
-
+  // ---- 3) Init main slider ----
+  sliderFor.on("init", () => startProgress());
   sliderFor.slick({
-    rtl: isRTL,  
+    rtl: isRTL,
     slidesToShow: 1,
     slidesToScroll: 1,
     arrows: false,
     fade: true,
     autoplay: true,
-    autoplaySpeed: 3000,
+    autoplaySpeed,
     speed: 1000,
-    infinite: true,
+    infinite: true,              // always loop (we padded to allow this)
     pauseOnHover: false,
-    //asNavFor: null, // manual control below
     asNavFor: sliderNav,
   });
 
-  // Initialize the navigation slider (without asNavFor)
-  sliderNav.slick({
-    rtl: isRTL,  
-    slidesToShow: 4,
-    slidesToScroll: 1,
-    arrows: true,
-    dots: false,
-    infinite: true,
-    pauseOnHover: false,
-    focusOnSelect: true,
-    responsive: [
-      { breakpoint: 1512, settings: { slidesToShow: 3 } },
-      { breakpoint: 1100, settings: { slidesToShow: 2 } },
-      { breakpoint: 745, settings: { slidesToShow: 1 } }
-    ],
-    asNavFor: sliderFor,
-  });
-
-
-  sliderFor.on("beforeChange", function () {
-    // progressBar.css("width", "0%");
-  });
-
-  
-  // run on every slide change
-  sliderFor.on("afterChange", function () {
-    startProgress();
-    console.log("afterChange")
-  });
-
-  function startProgress() {
-    // reset instantly
-    console.log("first")
+  sliderFor.on("beforeChange", () => {
     progressBar.css({ transition: "none", width: "0%" });
-
-    // force reflow (so 0% applies before transition)
     void progressBar[0].offsetWidth;
-
-    // animate over autoplay speed
-    progressBar.css({
-      transition: `width ${autoplaySpeed}ms linear`,
-      width: "100%"
-    });
-  }
-
-   sliderFor.on("afterChange", function () {
-    // progressBar.css("width", "100%");
   });
+  sliderFor.on("afterChange", () => startProgress());
 
+  // ---- 4) Init nav slider (always show 4, loop thanks to padding) ----
   function updateNavVisibleClasses() {
-    sliderNav.find(".slick-slide").removeClass("first-visible last-visible");
-    const visibleSlides = sliderNav.find(".slick-slide.slick-active");
-    visibleSlides.first().addClass("first-visible");
-    visibleSlides.last().addClass("last-visible");
+    if (!sliderNav.hasClass('slick-initialized')) return;
+    const $slides = sliderNav.find(".slick-slide");
+    $slides.removeClass("first-visible last-visible");
+    const $visible = sliderNav.find(".slick-slide.slick-active");
+    $visible.first().addClass("first-visible");
+    $visible.last().addClass("last-visible");
   }
 
   sliderNav.on("init", updateNavVisibleClasses);
   sliderNav.on("afterChange", updateNavVisibleClasses);
 
-  // Manually trigger initial nav state
-  sliderNav.slick("slickGoTo", 0);
-
-  progressBar.css("width", "100%");
-});
+  sliderNav.slick({
+    rtl: isRTL,
+    slidesToShow: 4,             // <- fixed at 4 as you wanted
+    slidesToScroll: 1,
+    arrows: true,
+    dots: false,
+    infinite: true,              // safe because we padded
+    pauseOnHover: false,
+    focusOnSelect: true,
+    responsive: [
+      { breakpoint: 1512, settings: { slidesToShow: 3 } },
+      { breakpoint: 1100, settings: { slidesToShow: 2 } },
+      { breakpoint: 745,  settings: { slidesToShow: 1 } }
+    ],
+    asNavFor: sliderFor,
+  });
 
 
 

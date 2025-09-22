@@ -378,6 +378,10 @@
     background-color: $primary;
     padding: 32px;
     border-radius: 12px;
+    .p{
+        font-size: 14px;
+        line-height: 22px;
+    }
     .target-content {
         display: flex;
         gap: 8px;

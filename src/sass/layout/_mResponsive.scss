@@ -1727,8 +1727,11 @@
     .about-us .board .boar-wrapper .member .member-img {
         max-height: 185px;
     }
+    .about-us .board .board-heading {
+        margin-bottom: 16px !important;
+    }
     .about-us .board .boar-wrapper .main-member .main-member-img {
-        max-height: 450px;
+        max-height: 705px;
     }
     .about-us .board .boar-wrapper h5,
     .about-us .board .boar-wrapper .h5 {
@@ -2314,6 +2317,14 @@
 
     .select2-container .select2-selection--single {
         font-size: 12px;
+    }
+
+    .target-audience .p {
+        font-size: 12px;
+        line-height: 20px;
+    }
+    .blue-muted-badge {
+        font-size: 12px !important;
     }
 }
 

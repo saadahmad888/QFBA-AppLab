@@ -1,39 +1,39 @@
-footer{
+footer {
     background-color: $primary;
     border-bottom: 1px solid $white;
     background-image: url("../../assets/images/Footer.png");
     background-size: contain;
     background-repeat: no-repeat;
-    .footer-content{
+    .footer-content {
         color: $white;
         padding: 74px 0;
-        @media only screen and (max-width: 992px){
+        @media only screen and (max-width: 992px) {
             margin-top: 30px;
         }
-        @include media-breakpoint-down(sm){
-            padding:40px 6px;
+        @include media-breakpoint-down(sm) {
+            padding: 40px 6px;
         }
-        .social-icons{
-            .icon-style{
-                width:47px;
+        .social-icons {
+            .icon-style {
+                width: 47px;
                 height: 47px;
                 border-radius: 50%;
                 display: flex;
                 justify-content: center;
                 align-items: center;
-                background-color:#D0D0C8;
+                background-color: #d0d0c8;
                 margin-inline-end: 10px;
                 margin-top: 53px;
-                color: #181A1B;
-                @include media-breakpoint-down(lg){
+                color: #181a1b;
+                @include media-breakpoint-down(lg) {
                     margin-top: 25px;
                 }
             }
-            i{
+            i {
                 font-size: 19px;
             }
         }
-        .news-form{
+        .news-form {
             // background: linear-gradient(140.34deg, rgba(251, 251, 251, 0.6) 18.43%, rgba(251, 251, 251, 0.1) 36.09%, rgba(251, 251, 251, 0.4) 54.44%, rgba(251, 251, 251, 0.6) 72.79%, rgba(251, 251, 251, 0.9) 90.57%),
             // linear-gradient(0deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5));
             background-image: url("../../assets/images/footer-form-bg.png");
@@ -42,7 +42,7 @@ footer{
             backdrop-filter: blur(3px);
             margin-top: -196px;
             width: 100%;
-            max-width:785px;
+            max-width: 785px;
             height: 353px;
             padding: 32px 34px;
             border-radius: 24px;
@@ -51,98 +51,95 @@ footer{
             }
             @include media-breakpoint-down(md) {
                 height: 400px;
-                .subscribe-btn{
+                .subscribe-btn {
                     margin-top: 16px !important;
                 }
             }
-            @include media-breakpoint-down(sm){
-                padding:17px;
+            @include media-breakpoint-down(sm) {
+                padding: 17px;
             }
-            
+
             // background: linear-gradient(0deg, rgba(255, 255, 255, 0.50) 0%, rgba(255, 255, 255, 0.50) 100%), linear-gradient(140deg, rgba(251, 251, 251, 0.60) 18.43%, rgba(251, 251, 251, 0.10) 36.09%, rgba(251, 251, 251, 0.40) 54.44%, rgba(251, 251, 251, 0.60) 72.79%, rgba(251, 251, 251, 0.90) 90.57%), url(<path-to-image>) lightgray -396.557px -219.669px / 190.177% 286.025% no-repeat;
-            h5{
+            h5 {
                 color: $primary;
                 font-weight: 500;
                 margin-bottom: 19px;
                 font-size: 24px;
             }
-            .footer-secondary-btn{
+            .footer-secondary-btn {
                 font-weight: 900;
                 display: flex;
                 justify-content: center;
                 margin-top: 14px;
                 padding: 16px 32px;
                 width: 260px;
-                font-size:18px;
-                @include media-breakpoint-down(sm){
-                    margin-top:20px;
+                font-size: 18px;
+                @include media-breakpoint-down(sm) {
+                    margin-top: 20px;
                 }
-                img{
+                img {
                     margin-inline-start: 16px;
                 }
             }
         }
-        .quick-links{
-            @include media-breakpoint-down(sm){
+        .quick-links {
+            @include media-breakpoint-down(sm) {
                 margin-top: 1.5rem !important;
             }
-            ul{
-
-                li{
-                    .training, .university{
+            ul {
+                li {
+                    .training,
+                    .university {
                         color: $orange;
                         text-decoration: underline;
                     }
                     margin-bottom: 14px;
-                    &:last-child{
+                    &:last-child {
                         margin-bottom: 0;
                     }
-                    a{
+                    a {
                         color: $white;
                         font-size: 18px;
                         font-weight: 300;
                         font-style: normal;
                     }
                 }
-
-            } 
+            }
         }
-        .map-content{
-
-            .location-details{
+        .map-content {
+            .location-details {
                 width: 100%;
                 max-width: 785px;
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
                     width: 100%;
-
                 }
             }
 
             @include media-breakpoint-down(lg) {
                 margin-top: 20px;
             }
-            h6{
+            h6 {
                 color: $white;
                 font-size: 20px;
                 font-weight: 500;
-                margin-top:22px;
+                margin-top: 22px;
                 margin-bottom: 22px;
             }
-            .map{
-                border: 16px solid #23408E;
+            .map {
+                border: 16px solid #23408e;
                 border-radius: 33px;
                 max-width: 790px;
-                height:221px;
+                height: 221px;
                 background: linear-gradient(90deg, rgba(187, 204, 249, 0) 0%, rgba(187, 204, 249, 0.5) 100%);
-                iframe{
+                iframe {
                     border-radius: 20px;
-                    border: 2px solid var(--White, #FFF);
+                    border: 2px solid var(--White, #fff);
                 }
                 .iframe-map {
                     position: relative;
                     // width: 600px;
                     // height: 400px;
-                    .qfba{
+                    .qfba {
                         display: flex;
                         justify-content: center;
                         align-items: center;
@@ -154,15 +151,15 @@ footer{
                         color: $orange;
                         font-size: 18px;
                         font-weight: 600;
-                        background: linear-gradient(180deg, rgba(252, 143, 91, 0.03) 0%, rgba(255, 255, 255, 0.00) 100%);
+                        background: linear-gradient(180deg, rgba(252, 143, 91, 0.03) 0%, rgba(255, 255, 255, 0) 100%);
                         box-shadow: 0px 4px 4px 0px rgba(121, 146, 172, 0.28);
                         backdrop-filter: blur(4px);
-                        @include media-breakpoint-down(lg){
+                        @include media-breakpoint-down(lg) {
                             font-size: 16px;
                             font-weight: 600;
                         }
                     }
-                    .po-box{
+                    .po-box {
                         margin-top: 7px;
                         display: flex;
                         justify-content: center;
@@ -174,58 +171,58 @@ footer{
                         color: $orange;
                         font-size: 18px;
                         font-weight: 600;
-                        background: linear-gradient(180deg, #FFF3ED 0%, rgba(255, 255, 255, 0.05) 100%);
+                        background: linear-gradient(180deg, #fff3ed 0%, rgba(255, 255, 255, 0.05) 100%);
                         box-shadow: 0px 4px 4px 0px rgba(121, 146, 172, 0.28);
                         backdrop-filter: blur(4px);
-                        @include media-breakpoint-down(lg){
+                        @include media-breakpoint-down(lg) {
                             font-size: 16px;
                             font-weight: 600;
                         }
-                        @include media-breakpoint-down(sm){
+                        @include media-breakpoint-down(sm) {
                             width: 100%;
                             padding: 0 14px;
                             font-size: 14px;
                         }
-                        img{
+                        img {
                             margin-inline-end: 10px;
                         }
                     }
-                  }
-                  .location-box {
+                }
+                .location-box {
                     position: absolute;
                     top: 90px;
                     inset-inline-start: 290px;
-                    @include media-breakpoint-down(xl){
+                    @include media-breakpoint-down(xl) {
                         inset-inline-start: 200px;
                     }
-                    @include media-breakpoint-down(lg){
+                    @include media-breakpoint-down(lg) {
                         inset-inline-start: 270px;
                     }
-                    @include media-breakpoint-down(md){
+                    @include media-breakpoint-down(md) {
                         inset-inline-start: 190px;
                     }
-                    @include media-breakpoint-down(sm){
+                    @include media-breakpoint-down(sm) {
                         inset-inline-start: 130px;
                     }
                     @media (max-width: 490px) {
                         inset-inline-start: 15px;
                     }
-                  }
-                  .direction {
+                }
+                .direction {
                     display: flex;
                     align-items: center;
                     cursor: pointer;
                     margin-top: 10px;
-                  }
-                  .direction img {
+                }
+                .direction img {
                     margin-inline-end: 5px;
-                  }
+                }
             }
         }
     }
 }
-[dir="rtl"] .footer-secondary-btn{
-    img{
+[dir="rtl"] .footer-secondary-btn {
+    img {
         rotate: 180deg;
     }
 }
@@ -233,109 +230,100 @@ footer{
     left: 0;
 }
 
-
 .name-input {
     .name-input-wrapper {
-      position: relative;
+        position: relative;
 
-      .name-input {
-        margin-bottom: 10px;
-        width: 100%;
-        // padding: 10px 15px 10px 76px;
-        padding-top: 10px;
-        padding-bottom: 10px;
-        padding-inline-start: 76px;
-        padding-inline-end: 15px;
-        border-radius: 43px;
-        border: none;
-        background: linear-gradient(180deg, rgba(255, 255, 255, 0.6) 0%, rgba(255, 255, 255, 0.6) 100%);
-        font-size: 18px;
-        height: 64px;
-        &::placeholder {
-          color: rgba(35, 64, 142, 1);
+        .name-input {
+            margin-bottom: 10px;
+            width: 100%;
+            // padding: 10px 15px 10px 76px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            padding-inline-start: 76px;
+            padding-inline-end: 15px;
+            border-radius: 43px;
+            border: none;
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.6) 0%, rgba(255, 255, 255, 0.6) 100%);
+            font-size: 18px;
+            height: 64px;
+            &::placeholder {
+                color: rgba(35, 64, 142, 1);
+            }
         }
-      }
 
-      .name-icon {
-        position: absolute;
-        top: 44%;
-        padding-inline-start: 36px;
-        transform: translateY(-50%);
-        i{
-            color: $primary;
+        .name-icon {
+            position: absolute;
+            top: 44%;
+            padding-inline-start: 36px;
+            transform: translateY(-50%);
+            i {
+                color: $primary;
+            }
         }
-      }
     }
-  }
+}
 // sub footer styling
-.sub-footer{
-    background-color: #23408E;
+.sub-footer {
+    background-color: #23408e;
     border-top: 1px solid $white;
     color: $white;
     font-weight: 100;
     padding: 21px 0;
 }
 
-
 //phone input with flag
-#phone-input, #phone-input-sm{
+#phone-input,
+#phone-input-sm {
     padding-inline-start: 169px !important;
-     color:Grey;
-     &::placeholder{
-         color:Grey;
-     }
-     html[dir="rtl"] & {
+    color: Grey;
+    &::placeholder {
+        color: Grey;
+    }
+    html[dir="rtl"] & {
         padding-inline-start: 56px !important;
-     }
+    }
 }
 // [dir="rtl"] #phone-input, #phone-input-sm{
 //     padding-inline-start: 56px !important;
 //   }
-.email-phone-gap{
-
+.email-phone-gap {
     column-gap: 12px;
 
-    @include media-breakpoint-down(sm){
+    @include media-breakpoint-down(sm) {
         column-gap: 0;
     }
 
-
-    .email-field{
+    .email-field {
         width: 100%;
         max-width: 395px;
-        @include media-breakpoint-down(sm){
+        @include media-breakpoint-down(sm) {
             max-width: 100%;
         }
-        
     }
-    .phone-field{
+    .phone-field {
         width: 100%;
         max-width: 310px;
-        @include media-breakpoint-down(sm){
+        @include media-breakpoint-down(sm) {
             max-width: 100%;
         }
-    
     }
-
 }
-
-
-
 
 .iti {
     position: relative;
     width: 100%;
-  }
+}
 
-  .iti__flag{
+.iti__flag {
     box-shadow: none;
-  }
+}
 
-  .iti--separate-dial-code .iti__selected-flag {
+.iti--separate-dial-code .iti__selected-flag {
     background-color: rgba(226, 221, 221, 0.55);
 }
-  
-  .iti__flag-container {
+
+.iti__flag-container {
     position: absolute;
     top: 12px;
     bottom: 0;
@@ -347,62 +335,64 @@ footer{
     width: 132px;
     height: 40px;
     margin-inline-end: 8px;
-  }
-  .iti__selected-flag{
+}
+.iti__selected-flag {
     border-radius: 32px;
-    padding:0 9px 0 10px;
+    padding: 0 9px 0 10px;
     height: 44px;
     width: 132px;
-  }
-  .iti__country-name{
+}
+.iti__country-name {
     color: $gray;
-  }
-  .iti__selected-flag{
-    .iti__flag.iti__qa{
+}
+.iti__selected-flag {
+    .iti__flag.iti__qa {
         background-image: url(../../assets/images/qatar-flag.png);
         background-size: cover;
         height: 21px !important;
         width: 36px !important;
         background-position: center !important;
-      }
-  }
- 
-  .iti__selected-dial-code{
-    
-    &::after{
-        content:"\2335";
-        font-family:"Font Awesome 5 free";
+    }
+}
+
+.iti__selected-dial-code {
+    &::after {
+        content: "\2335";
+        font-family: "Font Awesome 5 free";
         width: 20px;
         font-weight: bold;
         height: 19px;
-        color:rgba(1, 27, 112, 1);
+        color: rgba(1, 27, 112, 1);
         position: absolute;
-        bottom:16px;
+        bottom: 16px;
         inset-inline-end: 6px;
-        
     }
-
-  }
-  .iti__arrow{
+}
+.iti__arrow {
     display: none;
-  }
-  .iti--separate-dial-code .iti__selected-dial-code{
+}
+.iti--separate-dial-code .iti__selected-dial-code {
     color: $secondary;
-  }
-  .sub-footer{
-    p{
-        span{
+}
+.sub-footer {
+    p {
+        span {
             font-size: 24px;
             font-weight: 300;
-            margin-inline-end:9px;
-            @include media-breakpoint-down(lg){
-                font-size: 20px
+            margin-inline-end: 9px;
+            @include media-breakpoint-down(lg) {
+                font-size: 20px;
             }
         }
         font-size: 18px;
         font-weight: 300;
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             font-size: 16px;
         }
     }
-  }
+}
+
+.iti.iti--allow-dropdown input::placeholder {
+    display: none !important;
+    color: transparent !important;
+}

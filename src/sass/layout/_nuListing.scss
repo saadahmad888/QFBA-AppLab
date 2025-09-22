@@ -432,6 +432,7 @@
                         @include media-breakpoint-down(md) {
                             transform: none;
                             height: 100%;
+                            transform: translateY(0px) !important;
                         }
                         .card-title {
                             min-height: 60px;
@@ -529,6 +530,10 @@
                     width: auto;
                     height: 70px;
                     margin: 0 auto;
+                    @include media-breakpoint-down(sm) {
+                        width: 100%;
+                        height: auto;
+                    }
                 }
             }
             .ranking-slider {

@@ -217,7 +217,7 @@ html(lang="en" dir="ltr")
                     +card("assets/images/anti-money1.jpg", "Certified Anti-Money Laundering Specialist", "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor")
                 // Add Scrollbar
                 .swiper-scrollbar
-            .viewMore.d-flex.d-sm-none.justify-content-start.mt-4.px-3
+            .viewMore.d-flex.d-sm-none.justify-content-center.mt-4.px-3
               a(href="#").primary-btn  View more
       section.custom-program-wrapper 
         .custom-programs
@@ -225,11 +225,12 @@ html(lang="en" dir="ltr")
             .custom-programs-content    
               h2.h2.fs-primary
                 |Custom programs
+              figure.d-md-none.d-block.mt-3
+                img.img-fluid.w-100.rounded(src="assets/images/home-custom-program-mb.png", alt="bank")
               p 
                 |At QFBA, we believe that our work goes well beyond training. Therefore, in the design and delivery of QFBA educational programs, we focus on both education and training. Through in-depth research in education and a vast experience in training, we can deliver quality programs and excellent techniques in both public and professional training.
-              a(href="custom-programs.html").primary-btn  View more
-            figure.d-sm-none.d-block.mt-3
-              img.img-fluid.w-100.rounded(src="assets/images/home-custom-program-mb.png", alt="bank")
+              a(href="custom-programs.html" style="width: fit-content").primary-btn.d-none.d-sm-flex  View more
+            
             .clients-slider 
               .client 
                 img(src="assets/images/dukhan-bank.png", alt="bank")
@@ -262,6 +263,9 @@ html(lang="en" dir="ltr")
               .client 
                 img(src="assets/images/qfc-qatar.png", alt="bank")
 
+            .viewMore.d-flex.d-sm-none.justify-content-center.mt-1.px-3
+              a(href="#").primary-btn  View more
+
       //- section 
       //-     .national-development
       //-         .slider-part 
@@ -277,8 +281,11 @@ html(lang="en" dir="ltr")
               .col-12.p-0
                 .d-block.d-lg-none.mt-3.mb-1
                   h2.h2.fs-primary National Development Programs
+                  figure.d-md-none.d-block.mt-3
+                    img.img-fluid.w-100.rounded(src="assets/images/home-custom-program-mb.png", alt="bank")
                   p.p At QFBA, we believe that our work goes well beyond training. Therefore, in the design and delivery of QFBA educational programs
-                  a(href="ndp-details.html").primary-btn  View more
+                  .d-flex.justify-content-center.justify-content-sm-start
+                    a(href="ndp-details.html").primary-btn  View more
                 .round-slide
                   .container-N 
                     .circle-carousel-N(data-speed="2000" data-autoplay="2500")
@@ -477,9 +484,10 @@ html(lang="en" dir="ltr")
                       | - NU 
                       br
                       |Stduent Careers
-                a(href="nu-academic-program.html").uni-programs-btn
-                  |University Programmes 
-                  img(src="assets/images/arrow-right.svg", alt="right-arrow")
+                .d-flex.justify-content-center.justify-content-sm-start
+                  a(href="nu-academic-program.html").uni-programs-btn
+                    |University Programmes 
+                    img(src="assets/images/arrow-right.svg", alt="right-arrow")
               .together-content 
                 h2.h2.fs-white.fs--2  
                   | Together We Can Take On Tomorrow!
@@ -839,7 +847,8 @@ html(lang="en" dir="ltr")
                 |Qatar Finance and Business Academy, founded in 2009, specializes in offering training and professional development programs for the Qatari financial sector. It also offers its students a set of the top certified worldwide credentials in the financial and banking sectors, and it excels at offering four types of programs: certification programs, national development programs, tailor-made programs, and Degree programs in collaboration with Northumbria University. 
               p
                 |The Academy aims to support the process of localization in Qatar through its programs by providing the labor market with competencies and professional leaders equipped with the most up-to- date theoretical and applied knowledge and skills in the financial and banking fields, working alongside with its partners from government and private entities.
-              a(href="about.html").mt-2.primary-btn View more
+              .d-flex.justify-content-center.justify-content-sm-start
+                a(href="about.html").mt-2.primary-btn View more
             .about-img
               .small-img-wrapper
                 img.small-img(src="assets/images/about-02.png", alt="about-1")

@@ -4298,16 +4298,17 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   animation: none;
   max-width: 100%;
 }
-@media (max-width: 575.98px) {
-  .university-programs .awards .awards-content {
-    padding: 17px;
-  }
-}
 .university-programs .awards .awards-content img {
   -o-object-fit: cover;
      object-fit: cover;
   width: 100%;
   height: 100%;
+}
+@media (max-width: 575.98px) {
+  .university-programs .awards .awards-content {
+    padding: 17px;
+    height: 170px;
+  }
 }
 .university-programs .awards .awards-content .awards-item {
   display: flex;
@@ -4315,7 +4316,7 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   background-color: white;
   border-radius: 24px;
   width: 200px;
-  height: 100px;
+  height: 110px;
   overflow: hidden;
 }
 @media only screen and (max-width: 767.98px) {

@@ -495,7 +495,7 @@ html(lang="en" dir="ltr")
             .awards 
               h5
                 |Awards
-              .awards-content
+              .awards-content.d-none.d-sm-flex
                 .awards-item 
                   img(src="assets/images/awards-the.png", alt="the")
 
@@ -507,6 +507,20 @@ html(lang="en" dir="ltr")
 
                 .awards-item 
                   img(src="assets/images/awards-the.png", alt="the")
+              .d-block.d-sm-none.awards-content 
+                .common-slider
+                  div 
+                    .awards-item 
+                      img(src="assets/images/awards-the.png", alt="the")
+                  div 
+                    .awards-item
+                      img(src="assets/images/awards-qs.png", alt="qs")
+                  div 
+                    .awards-item 
+                      img(src="assets/images/award-2023.png", alt="award-2023")
+                  div 
+                    .awards-item
+                      img(src="assets/images/awards-the.png", alt="the")
       section.latest-news-section.home-latest-news
         .container 
           .latest-news

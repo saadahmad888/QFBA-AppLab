@@ -118,6 +118,10 @@
                         min-height: auto;
                     }
                 }
+                &:has(video) {
+                    aspect-ratio: 400 / 240;
+                    max-height: none !important;
+                }
             }
         }
         border-radius: 12px;

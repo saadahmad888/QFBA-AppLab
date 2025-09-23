@@ -12521,6 +12521,10 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   position: relative;
   padding: 15px 0;
 }
+html[dir=rtl] .sub-header ul li.outerLi {
+  font-family: var(--arabic-font);
+  font-weight: 400;
+}
 .sub-header ul li.outerLi ul li a {
   width: 100%;
   font-size: 18px;
@@ -26260,7 +26264,7 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
   display: flex !important;
   justify-content: center;
   bottom: 27px;
-  inset-inline-start: 3%;
+  inset-inline-start: 6%;
 }
 @media (max-width: 1120px) {
   .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-wrapper .slick-dots {
@@ -34354,8 +34358,10 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     margin-top: 20px;
   }
   .student-life .sl-top-btn {
-    transform: scale(0.8);
     bottom: 10px;
+  }
+  .student-life .sl-top-btn .nu-apply-now.white-btn {
+    transform: scale(0.8);
   }
   .student-life .sl-tabs-wrap .tab-content .h2 {
     font-size: 20px;

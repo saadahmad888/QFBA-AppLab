@@ -1719,8 +1719,10 @@
         margin-top: 20px;
     }
     .student-life .sl-top-btn {
-        transform: scale(0.8);
         bottom: 10px;
+        .nu-apply-now.white-btn{
+            transform: scale(0.8);
+        }
     }
     .student-life .sl-tabs-wrap .tab-content .h2 {
         font-size: 20px;

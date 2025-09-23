@@ -158,6 +158,16 @@
                     align-items: center;
                     gap: 72px;
                     margin-bottom: 40px;
+                    .combine-logo {
+                        img {
+                            width: auto;
+                            height: 55px;
+                            @media only screen and (max-width: 400px) {
+                                width: 100%;
+                                height: auto;
+                            }
+                        }
+                    }
                     .nu-logo {
                         max-width: 178px;
                         max-height: 56px;
@@ -913,8 +923,8 @@
                 .slick-dots {
                     display: flex !important;
                     justify-content: center;
-                    bottom: 27px;
-                    inset-inline-start: 3%;
+                    bottom: 26px;
+                    inset-inline-start: 60px;
                     @media (max-width: 1120px) {
                         inset-inline-start: 8%;
                     }
@@ -955,7 +965,7 @@
                     transform: translateY(-50%);
                     width: 100%;
                     max-width: 226px;
-                    
+
                     height: 86px;
                     background-color: #707070;
                     display: flex;
@@ -1003,7 +1013,7 @@
                         height: 16px;
                         transform: rotate(180deg);
                         margin-inline-end: 22px;
-                        [dir=rtl] & {
+                        [dir="rtl"] & {
                             scale: -1;
                         }
                     }
@@ -1030,7 +1040,7 @@
                         width: 20px;
                         height: 16px;
                         margin-inline-start: 22px;
-                        [dir=rtl] & {
+                        [dir="rtl"] & {
                             scale: -1;
                         }
                     }

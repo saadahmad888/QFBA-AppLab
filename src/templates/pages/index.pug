@@ -263,7 +263,7 @@ html(lang="en" dir="ltr")
               .client 
                 img(src="assets/images/qfc-qatar.png", alt="bank")
 
-            .viewMore.d-flex.d-sm-none.justify-content-center.mt-1.px-3
+            .viewMore.flip.d-flex.d-sm-none.justify-content-center.mt-1.px-3
               a(href="#").primary-btn  View more
 
       //- section 
@@ -427,13 +427,13 @@ html(lang="en" dir="ltr")
                   //- .see-all.d-sm-none.justify-content-start.d-flex.mt-3
                   //-     a(href="news-listing.html")
                   //-         |See All
-                .d-flex.d-md-none.justify-content-center.justify-content-md-start.mb-5
+                .viewMore.flip.d-flex.d-md-none.justify-content-center.justify-content-md-start.mb-5
                   a(href="ndp-listing.html").primary-btn  View more
 
         .university-programs
           .container
             .uni-logo 
-              img(src="assets/images/logo-uni.svg", alt="logo-uni")
+              img(src="assets/images/QFBA-NU-Logo-white.png", alt="logo-uni")
             .uni-content-wrapper  
               .uni-progrmas-content    
                 .uni-slider 
@@ -505,30 +505,42 @@ html(lang="en" dir="ltr")
                 |Awards
               .awards-content.d-none.d-sm-flex
                 .awards-item 
-                  img(src="assets/images/awards-the.png", alt="the")
+                  img(src="assets/images/NU-Section-in-home-page-02.jpg", alt="the")
 
                 .awards-item
-                  img(src="assets/images/awards-qs.png", alt="qs")
+                  img(src="assets/images/NU-Section-in-home-page-03.jpg", alt="qs")
 
                 .awards-item 
-                  img(src="assets/images/award-2023.png", alt="award-2023")
+                  img(src="assets/images/NU-Section-in-home-page-04.jpg", alt="award-2023")
 
                 .awards-item 
-                  img(src="assets/images/awards-the.png", alt="the")
+                  img(src="assets/images/NU-Section-in-home-page-05.jpg", alt="the")
+
+                .awards-item 
+                  img(src="assets/images/NU-Section-in-home-page-06.jpg", alt="the")
+
+                .awards-item 
+                  img(src="assets/images/NU-Section-in-home-page-07.jpg", alt="the")
               .d-block.d-sm-none.awards-content 
                 .common-slider
                   div 
                     .awards-item 
-                      img(src="assets/images/awards-the.png", alt="the")
+                      img(src="assets/images/NU-Section-in-home-page-02.jpg", alt="the")
                   div 
                     .awards-item
-                      img(src="assets/images/awards-qs.png", alt="qs")
+                      img(src="assets/images/NU-Section-in-home-page-03.jpg", alt="the")
                   div 
                     .awards-item 
-                      img(src="assets/images/award-2023.png", alt="award-2023")
+                      img(src="assets/images/NU-Section-in-home-page-04.jpg", alt="the")
                   div 
                     .awards-item
-                      img(src="assets/images/awards-the.png", alt="the")
+                      img(src="assets/images/NU-Section-in-home-page-05.jpg", alt="the")
+                  div 
+                    .awards-item
+                      img(src="assets/images/NU-Section-in-home-page-06.jpg", alt="the")
+                  div 
+                    .awards-item
+                      img(src="assets/images/NU-Section-in-home-page-07.jpg", alt="the")
       section.latest-news-section.home-latest-news
         .container 
           .latest-news
@@ -705,13 +717,15 @@ html(lang="en" dir="ltr")
             .events-list.d-none.d-lg-flex 
               .event-item
                 .event-img-wrapper 
-                  img.event-img(src="assets/images/event1.png", alt="events")
+                  a.d-block(href="event-details.html")
+                    img.event-img(src="assets/images/event1.png", alt="events")
                 .label 
                   .nu-label 
                     |NU
                 .event-content     
-                  h3.h3.fs-dark1  
-                    | IF Qatar Dialogues 2023 Review 
+                  a.d-block(href="event-details.html")
+                    h3.h3.fs-dark1  
+                      | IF Qatar Dialogues 2023 Review 
                   p.mb-0 
                     |Doha, Qatar 
                   .date-and-time.d-flex.align-items-center
@@ -729,13 +743,15 @@ html(lang="en" dir="ltr")
                       |Attend 
               .event-item 
                 .event-img-wrapper
-                  img.event-img(src="assets/images/event2.png", alt="events")
+                  a.d-block(href="event-details.html")
+                    img.event-img(src="assets/images/event2.png", alt="events")
                 .label 
                   .qfba-label 
                     |QFBA
                 .event-content     
-                  h3.h3.fs-dark1  
-                    | Qatar Tourism hosts massive Indian!
+                  a.d-block(href="event-details.html")
+                    h3.h3.fs-dark1  
+                      | Qatar Tourism hosts massive Indian!
                   p.mb-0 
                     |Doha, Qatar 
                   .date-and-time.d-flex.align-items-center
@@ -753,13 +769,15 @@ html(lang="en" dir="ltr")
                       |Attend 
               .event-item 
                 .event-img-wrapper
-                  img.event-img(src="assets/images/event2.png", alt="events")
+                  a.d-block(href="event-details.html")
+                    img.event-img(src="assets/images/event2.png", alt="events")
                 .label 
                   .nu-label 
                     |NU
-                .event-content     
-                  h3.h3.fs-dark1  
-                    | Essex experts secure £500,000 grant 
+                .event-content    
+                  a.d-block(href="event-details.html") 
+                    h3.h3.fs-dark1  
+                      | Essex experts secure £500,000 grant 
                   p.mb-0 
                     |Doha, Qatar 
                   .date-and-time.d-flex.align-items-center
@@ -779,13 +797,15 @@ html(lang="en" dir="ltr")
               div     
                 .event-item.mx-auto
                   .event-img-wrapper 
-                    img.event-img(src="assets/images/event1.png", alt="events")
+                    a.d-block(href="event-details.html")
+                      img.event-img(src="assets/images/event1.png", alt="events")
                   .label 
                     .nu-label 
                       |NU
                   .event-content     
-                    h3.h3.fs-dark1  
-                      | IF Qatar Dialogues 2023 Review 
+                    a.d-block(href="event-details.html")
+                      h3.h3.fs-dark1  
+                        | IF Qatar Dialogues 2023 Review 
                     p.mb-0 
                       |Doha, Qatar 
                     .date-and-time.d-flex.align-items-center
@@ -804,13 +824,15 @@ html(lang="en" dir="ltr")
               div 
                 .event-item.mx-auto 
                   .event-img-wrapper
-                    img.event-img(src="assets/images/event2.png", alt="events")
+                    a.d-block(href="event-details.html")
+                      img.event-img(src="assets/images/event2.png", alt="events")
                   .label 
                     .qfba-label 
                       |QFBA
                   .event-content     
-                    h3.h3.fs-dark1  
-                      | Qatar Tourism hosts massive Indian!
+                    a.d-block(href="event-details.html")
+                      h3.h3.fs-dark1  
+                        | Qatar Tourism hosts massive Indian!
                     p.mb-0 
                       |Doha, Qatar 
                     .date-and-time.d-flex.align-items-center

@@ -707,6 +707,7 @@ $(document).ready(function () {
   var sliderpartner = $(".sponser-logo-wrapper .myPartnerabout");
   sliderpartner.slick({
     vertical: true,
+    rtl: isRTL,
     slidesToShow: 3,
     slidesToScroll: 3,
     infinite: true,
@@ -732,6 +733,7 @@ $(document).ready(function () {
   var sliderAcademic = $(".academicabout");
   sliderAcademic.slick({
     vertical: true,
+    rtl: isRTL,
     slidesToShow: 3,
     slidesToScroll: 3,
     infinite: true,

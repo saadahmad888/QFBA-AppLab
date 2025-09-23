@@ -4968,10 +4968,10 @@ html[dir=rtl] .explore-courses .counting-wrapper .counting-content h3.h3, html[d
   }
 }
 .upcoming-events .slick-prev {
-  left: 0;
+  inset-inline-start: 0;
 }
 .upcoming-events .slick-next {
-  right: 0;
+  inset-inline-end: 0;
 }
 .upcoming-events .upcoming-events-content {
   display: flex;

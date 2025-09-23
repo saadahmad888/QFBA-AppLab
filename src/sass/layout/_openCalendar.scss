@@ -243,8 +243,16 @@ ul {
         font-size: 16px;
         font-weight: 500;
         text-decoration: underline !important;
+        display: flex;
+        align-items: center;
+        justify-content: start;
         img {
             margin-inline-end: 8px;
+            &:dir(rtl){
+                order: 2;
+                margin-inline-end: 0;
+                margin-inline-start: 8px;
+            }
         }
     }
 }

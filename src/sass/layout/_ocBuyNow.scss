@@ -63,7 +63,8 @@
                     height: 56px;
                     font-weight: 600;
                 }
-                .secondary-btn, .secondary-outline-btn {
+                .secondary-btn,
+                .secondary-outline-btn {
                     width: 202px !important;
                     height: 56px !important;
                     font-weight: 600;
@@ -491,5 +492,11 @@
         to {
             stroke-dashoffset: 0;
         }
+    }
+}
+
+.banker-details.forOCBuyNow {
+    @media (min-width: 1200px) and (max-width: 1399px) {
+        min-height: 340px;
     }
 }

@@ -14884,8 +14884,8 @@ html[dir=rtl] .explore-courses .counting-wrapper .counting-content h3.h3, html[d
   max-width: 100%;
 }
 .university-programs .awards .awards-content img {
-  -o-object-fit: cover;
-     object-fit: cover;
+  -o-object-fit: contain;
+     object-fit: contain;
   width: 100%;
   height: 100%;
 }
@@ -14910,7 +14910,8 @@ html[dir=rtl] .explore-courses .counting-wrapper .counting-content h3.h3, html[d
   background-color: white;
   border-radius: 24px;
   width: 200px;
-  height: 110px;
+  height: -moz-fit-content;
+  height: fit-content;
   overflow: hidden;
 }
 @media only screen and (max-width: 767.98px) {
@@ -16261,9 +16262,17 @@ ul {
   font-size: 16px;
   font-weight: 500;
   text-decoration: underline !important;
+  display: flex;
+  align-items: center;
+  justify-content: start;
 }
 .reset-btn a img {
   margin-inline-end: 8px;
+}
+.reset-btn a img:dir(rtl) {
+  order: 2;
+  margin-inline-end: 0;
+  margin-inline-start: 8px;
 }
 
 .select2-checkbox {
@@ -17288,6 +17297,9 @@ html[dir=rtl] .closed-badge {
 .right-content .buy-now-form .form-content .appointment-btns .secondary-btn img {
   margin-inline-start: 16px;
 }
+.right-content .buy-now-form .form-content .appointment-btns .secondary-btn img:dir(rtl) {
+  transform: scaleX(-1);
+}
 .right-content .buy-now-form .share-news {
   position: absolute;
   inset-inline-end: 48px;
@@ -17898,6 +17910,14 @@ html[dir=rtl] .closed-badge {
     display: block;
   }
 }
+.other-timings.form-schedule .other-timings-content .schedule .date-time span {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+.other-timings.form-schedule .other-timings-content .schedule .date-time span.gray-label {
+  color: #76787c !important;
+}
 .other-timings.form-schedule .other-timings-content .schedule .pricing h5, .other-timings.form-schedule .other-timings-content .schedule .pricing .h5 {
   font-size: 20px;
   font-weight: 600;
@@ -17918,13 +17938,13 @@ html[dir=rtl] .closed-badge {
   font-weight: 400;
   font-family: "Paralucent-demibold";
 }
-.other-timings.form-schedule .other-timings-content .schedule:first-child .gray-label {
+.other-timings.form-schedule .other-timings-content .schedule .pricing.closed h5, .other-timings.form-schedule .other-timings-content .schedule .pricing.closed .h5 {
   color: #76787c;
 }
-.other-timings.form-schedule .other-timings-content .schedule:first-child .pricing h5, .other-timings.form-schedule .other-timings-content .schedule:first-child .pricing .h5 {
+.other-timings.form-schedule .other-timings-content .schedule .gray-label {
   color: #76787c;
 }
-.other-timings.form-schedule .other-timings-content .schedule:first-child .closed-badge {
+.other-timings.form-schedule .other-timings-content .schedule .closed-badge {
   background-color: rgba(118, 120, 124, 0.2901960784);
   color: #000;
 }
@@ -18132,6 +18152,9 @@ html[dir=rtl] .closed-badge {
 
 .courses-slider {
   padding-inline-start: 40px;
+}
+.courses-slider:dir(rtl) {
+  padding-inline-start: 0px;
 }
 .courses-slider .slick-slide {
   margin-right: 30px;
@@ -21444,6 +21467,9 @@ html[dir=rtl] .design .design-details .design-content h4, html[dir=rtl] .design 
 .tab-content .tab-heading .secondary-btn img {
   margin-inline-end: 10px;
 }
+.tab-content .tab-heading .secondary-btn img:dir(rtl) {
+  transform: scaleX(-1);
+}
 .tab-content .cards-wrapper {
   padding: 32px 0 0 0;
   display: flex;
@@ -23640,11 +23666,13 @@ html[dir=rtl] .contact .contact-details .contact-content .contact-wrapper .get-i
     gap: 0;
   }
 }
-.contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-name-wrapper .first-name, .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-name-wrapper .last-name {
+.contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-name-wrapper .first-name,
+.contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-name-wrapper .last-name {
   width: 50%;
 }
 @media (max-width: 575.98px) {
-  .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-name-wrapper .first-name, .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-name-wrapper .last-name {
+  .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-name-wrapper .first-name,
+  .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-name-wrapper .last-name {
     width: 100%;
   }
 }
@@ -23660,7 +23688,9 @@ html[dir=rtl] .contact .contact-details .contact-content .contact-wrapper .get-i
 .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper label span {
   color: #F26522;
 }
-.contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper input, .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper select, .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper textarea {
+.contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper input,
+.contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper select,
+.contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper textarea {
   height: 56px;
   background-color: #f6f6f7;
   border-radius: 10px;
@@ -23672,13 +23702,17 @@ html[dir=rtl] .contact .contact-details .contact-content .contact-wrapper .get-i
   color: #76787C;
   opacity: 65%;
 }
-.contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper input::placeholder, .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper select::placeholder, .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper textarea::placeholder {
+.contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper input::placeholder,
+.contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper select::placeholder,
+.contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper textarea::placeholder {
   font-size: 14px;
   font-weight: 500;
   color: #76787C;
   opacity: 65%;
 }
-.contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper input.text-area, .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper select.text-area, .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper textarea.text-area {
+.contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper input.text-area,
+.contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper select.text-area,
+.contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper textarea.text-area {
   height: 78px;
 }
 .contact .contact-details .contact-content .contact-wrapper .get-in-touch .form-container .input-wrapper select {
@@ -23786,25 +23820,30 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 .contact .contact-details .visit-us .visit-us-content .address .h3 {
   margin-bottom: 16px;
 }
-.contact .contact-details .visit-us .visit-us-content .address .location, .contact .contact-details .visit-us .visit-us-content .address .working-hours {
+.contact .contact-details .visit-us .visit-us-content .address .location,
+.contact .contact-details .visit-us .visit-us-content .address .working-hours {
   display: flex;
   align-items: center;
 }
-.contact .contact-details .visit-us .visit-us-content .address .location .h6, .contact .contact-details .visit-us .visit-us-content .address .working-hours .h6 {
+.contact .contact-details .visit-us .visit-us-content .address .location .h6,
+.contact .contact-details .visit-us .visit-us-content .address .working-hours .h6 {
   font-size: 20px;
   font-weight: 500;
 }
 @media (max-width: 991.98px) {
-  .contact .contact-details .visit-us .visit-us-content .address .location .h6, .contact .contact-details .visit-us .visit-us-content .address .working-hours .h6 {
+  .contact .contact-details .visit-us .visit-us-content .address .location .h6,
+  .contact .contact-details .visit-us .visit-us-content .address .working-hours .h6 {
     font-size: 18px;
   }
 }
 @media (max-width: 767.98px) {
-  .contact .contact-details .visit-us .visit-us-content .address .location .h6, .contact .contact-details .visit-us .visit-us-content .address .working-hours .h6 {
+  .contact .contact-details .visit-us .visit-us-content .address .location .h6,
+  .contact .contact-details .visit-us .visit-us-content .address .working-hours .h6 {
     font-size: 16px;
   }
 }
-.contact .contact-details .visit-us .visit-us-content .address .location img, .contact .contact-details .visit-us .visit-us-content .address .working-hours img {
+.contact .contact-details .visit-us .visit-us-content .address .location img,
+.contact .contact-details .visit-us .visit-us-content .address .working-hours img {
   margin-inline-end: 8px;
 }
 .contact .contact-details .visit-us .visit-us-content .address .p {
@@ -23817,11 +23856,18 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   top: 8px;
   inset-inline-start: 8px !important;
 }
-.contact.terms-and-conditions ul, .contact.terms-and-conditions ol {
+.contact.terms-and-conditions ul,
+.contact.terms-and-conditions ol {
   list-style: revert !important;
 }
-.contact.terms-and-conditions ul li, .contact.terms-and-conditions ol li {
+.contact.terms-and-conditions ul li,
+.contact.terms-and-conditions ol li {
   list-style: revert;
+}
+
+.form-select:dir(rtl) {
+  padding: 0.375rem 0.75rem 0.375rem 2.25rem;
+  background-position: left 0.75rem center;
 }
 
 .buy-now {
@@ -23884,17 +23930,20 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
   height: 56px;
   font-weight: 600;
 }
-.oc-buy-now .register .registration-form .form-container .secondary-btn, .oc-buy-now .register .registration-form .form-container .secondary-outline-btn {
+.oc-buy-now .register .registration-form .form-container .secondary-btn,
+.oc-buy-now .register .registration-form .form-container .secondary-outline-btn {
   width: 202px !important;
   height: 56px !important;
   font-weight: 600;
 }
 @media (max-width: 575.98px) {
-  .oc-buy-now .register .registration-form .form-container .secondary-btn, .oc-buy-now .register .registration-form .form-container .secondary-outline-btn {
+  .oc-buy-now .register .registration-form .form-container .secondary-btn,
+  .oc-buy-now .register .registration-form .form-container .secondary-outline-btn {
     height: 40px !important;
   }
 }
-.oc-buy-now .register .registration-form .form-container .secondary-btn img, .oc-buy-now .register .registration-form .form-container .secondary-outline-btn img {
+.oc-buy-now .register .registration-form .form-container .secondary-btn img,
+.oc-buy-now .register .registration-form .form-container .secondary-outline-btn img {
   margin-inline-start: 16px;
 }
 .oc-buy-now .register .registration-form .form-container #step1 .schedule {
@@ -24341,6 +24390,12 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
 @keyframes draw {
   to {
     stroke-dashoffset: 0;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1399px) {
+  .banker-details.forOCBuyNow {
+    min-height: 340px;
   }
 }
 
@@ -25988,6 +26043,9 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
     width: 40% !important;
     margin-bottom: 20px;
   }
+}
+.northumbria-university .academic-program .academic-content .academic-heading {
+  width: 100%;
 }
 .northumbria-university .academic-program .nav-pills {
   width: 705px;
@@ -36290,7 +36348,7 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     font-size: 12px;
   }
   .knowledge-wrapper .select2-container--default .select2-selection--multiple .select2-search--inline .select2-search__field {
-    height: 13px;
+    height: 15px;
   }
   .training-programs .filters .name-input .name-content .select2-arrow .select2-container img {
     height: 8px;
@@ -36320,7 +36378,7 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     min-height: 130px;
   }
   .professional-banker {
-    min-height: 390px;
+    min-height: 300px;
   }
   .blue-muted-badge {
     font-size: 12px;
@@ -36853,7 +36911,7 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
   }
   .ndp-details .open-calendar-details .professional-banker .banker-details .content-details {
     position: relative;
-    bottom: -37px;
+    bottom: -23px;
   }
   .form-step .input-wrapper input,
   .form-step .input-wrapper select {

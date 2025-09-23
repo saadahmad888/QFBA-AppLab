@@ -215,6 +215,9 @@
                     font-weight: 600;
                     img {
                         margin-inline-start: 16px;
+                        &:dir(rtl){
+                            transform: scaleX(-1);
+                        }
                     }
                 }
             }
@@ -386,7 +389,7 @@
     background-color: $primary;
     padding: 32px;
     border-radius: 12px;
-    .p{
+    .p {
         font-size: 14px;
         line-height: 22px;
     }
@@ -774,6 +777,14 @@
                             }
                         }
                     }
+                    span {
+                        font-size: 14px;
+                        font-weight: 500;
+                        margin-bottom: 12px;
+                        &.gray-label {
+                            color: #76787c !important;
+                        }
+                    }
                 }
 
                 .pricing {
@@ -793,20 +804,19 @@
                             font-family: "Paralucent-demibold";
                         }
                     }
-                }
-                &:first-child {
-                    .gray-label {
-                        color: #76787c;
-                    }
-                    .pricing {
+                    &.closed {
                         h5 {
                             color: #76787c;
                         }
                     }
-                    .closed-badge {
-                        background-color: #76787c4a;
-                        color: #000;
-                    }
+                }
+                .gray-label {
+                    color: #76787c;
+                }
+
+                .closed-badge {
+                    background-color: #76787c4a;
+                    color: #000;
                 }
             }
         }
@@ -1046,6 +1056,9 @@
 
 .courses-slider {
     padding-inline-start: 40px;
+    &:dir(rtl){
+        padding-inline-start: 0px;
+    }
     .slick-slide {
         margin-right: 30px;
         @media only screen and (max-width: 640px) {
@@ -1501,9 +1514,15 @@
     column-gap: 20px;
 }
 
-
-.inquire-modal .modal-dialog.modal-lg .modal-content .modal-body .register .registration-form .form-container .input-wrapper{
-    @media only screen and (max-width: 1199px){
+.inquire-modal
+    .modal-dialog.modal-lg
+    .modal-content
+    .modal-body
+    .register
+    .registration-form
+    .form-container
+    .input-wrapper {
+    @media only screen and (max-width: 1199px) {
         min-height: auto;
         height: auto;
     }

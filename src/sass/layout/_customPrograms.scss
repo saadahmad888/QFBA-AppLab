@@ -760,6 +760,9 @@
 
             img {
                 margin-inline-end: 10px;
+                &:dir(rtl) {
+                    transform: scaleX(-1);
+                }
             }
         }
     }

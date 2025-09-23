@@ -588,6 +588,10 @@ header {
 
 		li.outerLi {
 			font-family: $font-secondary;
+			html[dir="rtl"] & {
+				font-family: var(--arabic-font);
+				font-weight: 400;
+			}
 			margin-inline-end: 32px;
 			position: relative;
 			padding: 15px 0;

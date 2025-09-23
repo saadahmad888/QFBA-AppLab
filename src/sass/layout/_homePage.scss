@@ -2504,10 +2504,10 @@
     }
 
     .slick-prev {
-        left: 0;
+        inset-inline-start: 0;
     }
     .slick-next {
-        right: 0;
+        inset-inline-end: 0;
     }
 
     .upcoming-events-content {

@@ -122,10 +122,6 @@
                         min-height: auto;
                     }
                 }
-                &:has(video) {
-                    aspect-ratio: 400 / 240;
-                    max-height: none !important;
-                }
             }
         }
         border-radius: 12px;
@@ -165,6 +161,10 @@
                     min-height: 200px;
                     margin-bottom: 16px;
                 }
+            }
+            &:has(video) {
+                aspect-ratio: 400 / 240;
+                max-height: none !important;
             }
         }
         .form-content {

@@ -2450,6 +2450,10 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   position: relative;
   padding: 15px 0;
 }
+html[dir=rtl] .sub-header ul li.outerLi {
+  font-family: var(--arabic-font);
+  font-weight: 400;
+}
 .sub-header ul li.outerLi ul li a {
   width: 100%;
   font-size: 18px;
@@ -6561,10 +6565,6 @@ html[dir=rtl] .closed-badge {
     min-height: auto;
   }
 }
-.right-content .buy-now-form.small-form .form-img:has(video) {
-  aspect-ratio: 400/240;
-  max-height: none !important;
-}
 .right-content .buy-now-form .form-img {
   max-height: 200px;
   overflow: hidden;
@@ -6611,6 +6611,10 @@ html[dir=rtl] .closed-badge {
     min-height: 200px;
     margin-bottom: 16px;
   }
+}
+.right-content .buy-now-form .form-img:has(video) {
+  aspect-ratio: 400/240;
+  max-height: none !important;
 }
 .right-content .buy-now-form .form-content h5, .right-content .buy-now-form .form-content .h5 {
   font-size: 18px;
@@ -23524,8 +23528,10 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     margin-top: 20px;
   }
   .student-life .sl-top-btn {
-    transform: scale(0.8);
     bottom: 10px;
+  }
+  .student-life .sl-top-btn .nu-apply-now.white-btn {
+    transform: scale(0.8);
   }
   .student-life .sl-tabs-wrap .tab-content .h2 {
     font-size: 20px;

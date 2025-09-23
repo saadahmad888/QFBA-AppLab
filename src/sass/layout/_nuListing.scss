@@ -154,9 +154,9 @@
                 .logo-wrapper {
                     width: 548.42px;
                     display: flex;
-                    justify-content: space-between;
+                    justify-content: start;
                     align-items: center;
-                    gap: 72px;
+                    gap: 30px;
                     margin-bottom: 40px;
                     .combine-logo {
                         img {
@@ -169,21 +169,23 @@
                         }
                     }
                     .nu-logo {
-                        max-width: 178px;
-                        max-height: 56px;
-                        overflow: hidden;
+                        // max-width: 178px;
+                        // max-height: 56px;
+                        // overflow: hidden;
                         img {
-                            min-width: 178px;
-                            min-height: 56px;
+                            width: 178px;
+                            height: 56px;
+                            object-fit: contain;
                         }
                     }
                     .qfba-logo {
-                        max-width: 300px;
-                        max-height: 57px;
-                        overflow: hidden;
+                        // max-width: 300px;
+                        // max-height: 57px;
+                        // overflow: hidden;
                         img {
-                            min-width: 300px;
-                            min-height: 57px;
+                            width: 300px;
+                            height: 57px;
+                            object-fit: contain;
                         }
                     }
                     @include media-breakpoint-down(lg) {
@@ -195,11 +197,7 @@
                         width: 100%;
                     }
                     @include media-breakpoint-down(sm) {
-                        flex-direction: column;
-                        justify-content: start;
-                        align-items: start;
-                        gap: 10px;
-                        width: 100%;
+                        gap: 15px;
                     }
                 }
             }

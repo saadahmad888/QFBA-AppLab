@@ -1500,3 +1500,11 @@
     flex-direction: column;
     column-gap: 20px;
 }
+
+
+.inquire-modal .modal-dialog.modal-lg .modal-content .modal-body .register .registration-form .form-container .input-wrapper{
+    @media only screen and (max-width: 1199px){
+        min-height: auto;
+        height: auto;
+    }
+}

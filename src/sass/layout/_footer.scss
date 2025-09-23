@@ -50,7 +50,7 @@ footer {
                 margin-top: 20px;
             }
             @include media-breakpoint-down(md) {
-                height: 400px;
+                height: auto;
                 .subscribe-btn {
                     margin-top: 16px !important;
                 }

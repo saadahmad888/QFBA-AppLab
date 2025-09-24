@@ -10882,6 +10882,16 @@ html[dir=rtl] .design .design-details .design-content h4, html[dir=rtl] .design 
     justify-content: center;
   }
 }
+@media (max-width: 575.98px) {
+  .all-news .nav-pills {
+    display: none !important;
+  }
+}
+@media (max-width: 575.98px) {
+  .all-news .reset-btn {
+    display: none !important;
+  }
+}
 .all-news .all-news-btn button {
   min-width: 154px;
 }
@@ -11058,7 +11068,6 @@ html[dir=rtl] .design .design-details .design-content h4, html[dir=rtl] .design 
   border-radius: 20px;
   max-height: 496px;
   overflow: hidden;
-  width: calc(100% - 100px);
   margin: 0 auto;
 }
 @media (max-width: 767.98px) {
@@ -11085,7 +11094,7 @@ html[dir=rtl] .design .design-details .design-content h4, html[dir=rtl] .design 
 }
 .news-detail-page .news-banner .news-content {
   width: 100%;
-  padding: 17px 30px;
+  padding: 15px;
   position: absolute;
   bottom: 0;
   background: linear-gradient(184deg, rgba(255, 255, 255, 0) -6.59%, rgba(0, 0, 0, 0.15) 50.21%);
@@ -11093,6 +11102,9 @@ html[dir=rtl] .design .design-details .design-content h4, html[dir=rtl] .design 
           backdrop-filter: blur(8px);
   border-radius: 32px 32px 20px 20px;
   border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 @media (max-width: 991.98px) {
   .news-detail-page .news-banner .news-content {
@@ -11102,6 +11114,13 @@ html[dir=rtl] .design .design-details .design-content h4, html[dir=rtl] .design 
 @media (max-width: 767.98px) {
   .news-detail-page .news-banner .news-content {
     padding: 15px 30px;
+  }
+}
+@media (max-width: 575.98px) {
+  .news-detail-page .news-banner .news-content {
+    flex-direction: column;
+    align-items: start;
+    padding: 10px 15px;
   }
 }
 .news-detail-page .news-banner .news-content .h2 {
@@ -11319,7 +11338,8 @@ html[dir=rtl] .design .design-details .design-content h4, html[dir=rtl] .design 
 }
 
 .date-time__label {
-  min-width: 232px;
+  width: -moz-fit-content;
+  width: fit-content;
   max-width: -moz-max-content;
   max-width: max-content;
   height: 30px;
@@ -11330,16 +11350,18 @@ html[dir=rtl] .design .design-details .design-content h4, html[dir=rtl] .design 
   opacity: 90%;
   border-radius: 50px;
   padding: 5px 10px;
-  margin-bottom: 25px;
 }
-@media (max-width: 991.98px) {
+@media (max-width: 575.98px) {
   .date-time__label {
-    margin-bottom: 15px;
+    margin-bottom: 10px;
   }
 }
+.date-time__label img {
+  height: 15px;
+}
 .date-time__label .p {
-  font-size: 18px !important;
-  margin-inline-start: 8px;
+  font-size: 13px !important;
+  margin-inline-start: 5px;
   font-weight: 400 !important;
   line-height: 151% !important;
 }
@@ -11357,6 +11379,9 @@ html[dir=rtl] .design .design-details .design-content h4, html[dir=rtl] .design 
   .left-side__label {
     margin: 10px 0 15px 0;
   }
+}
+.left-side__label .h2 {
+  margin-inline-start: 8px;
 }
 .left-side__label span i {
   font-size: 16px;
@@ -11389,6 +11414,31 @@ html[dir=rtl] .design .design-details .design-content h4, html[dir=rtl] .design 
   margin-inline-start: 8px;
 }
 .left-side__label .social-icons a i {
+  font-size: 14px;
+  color: #fff;
+}
+
+.social-icons {
+  margin-top: 0px;
+}
+.social-icons a {
+  background-color: #091126;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  border: 1px solid #76787C;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 6px;
+  margin-inline-start: 8px;
+}
+@media (max-width: 575.98px) {
+  .social-icons a {
+    margin-inline-start: 4px;
+  }
+}
+.social-icons a i {
   font-size: 14px;
   color: #fff;
 }
@@ -11458,6 +11508,7 @@ html[dir=rtl] .design .design-details .design-content h4, html[dir=rtl] .design 
 @media (max-width: 575.98px) {
   .all-events .all-events-content .tabs .nav-pills .past-btn {
     max-width: 100%;
+    display: none;
   }
 }
 .all-events .all-events-content .tabs .nav-pills .past-btn button {
@@ -25910,11 +25961,7 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     max-height: 400px;
   }
   .news-detail-page .news-banner .news-content {
-    padding: 17px 30px;
-  }
-  .date-time__label {
-    min-width: 169px;
-    margin-bottom: 10px;
+    padding: 15px;
   }
   .news-detail-page .news-content .p {
     font-size: 12px !important;

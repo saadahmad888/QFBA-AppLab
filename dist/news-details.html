@@ -204,14 +204,14 @@
               <div class="news-content"> 
                 <div class="date-time__label">
                   <div class="d-flex align-items-center"><img src="assets/images/calendar.svg" alt="calendar">
-                    <p class="p mb-0">Jan. 11, 2025, 3:00 PM</p>
+                    <p class="p mb-0">Jan. 11, 2025</p>
                   </div>
                 </div>
-                <h2 class="h2 fs-white">FIFA World Cup Qatar 2022 boosts retail and services sectors</h2>
+                <div class="social-icons d-flex"> <a class="facebook icon-style" href="#"> <i class="fa-brands fa-facebook"></i></a><a class="twitter icon-style" href="#"> <i class="fa-brands fa-x-twitter"></i></a><a class="instagram icon-style" href="#"> <i class="fa-brands fa-instagram"></i></a><a class="send icon-style" href="#"><i class="fa-solid fa-paper-plane"> </i></a><a class="whatsapp icon-style" href="#"> <i class="fa-brands fa-whatsapp"></i></a><a class="share-icon-style" href="#"> <i class="fa fa-share-nodes"></i></a></div>
               </div>
             </div>
-            <div class="left-side__label"> <span> <i>Growth of financial services activity accelerates further</i></span>
-              <div class="social-icons d-flex"> <a class="facebook icon-style" href="#"> <i class="fa-brands fa-facebook"></i></a><a class="twitter icon-style" href="#"> <i class="fa-brands fa-x-twitter"></i></a><a class="instagram icon-style" href="#"> <i class="fa-brands fa-instagram"></i></a><a class="send icon-style" href="#"><i class="fa-solid fa-paper-plane"> </i></a><a class="whatsapp icon-style" href="#"> <i class="fa-brands fa-whatsapp"></i></a><a class="share-icon-style" href="#"> <i class="fa fa-share-nodes"></i></a></div>
+            <div class="left-side__label"> 
+              <h2 class="h2 fs-dark">FIFA World Cup Qatar 2022 boosts retail and services sectors</h2><span> <i>Growth of financial services activity accelerates further</i></span>
             </div>
             <div class="news-content">
               <p class="p">The latest Purchasing Managers’ Index™ (PMI™) survey data from Qatar Financial Centre (QFC) indicated further rapid growth of business activity in December as the FIFA World Cup Qatar 2022TM progressed through the month. As was the case in November, wholesale, retail, and service providers in particular registered rapid expansions in activity. These sectors also drove a record overall increase in prices charged for goods and services. Furthermore, the 12-month outlook for business activity strengthened further to the highest since July 2020.  </p>
@@ -465,8 +465,8 @@
       const el = document.getElementById('char60');
       if (el) {
           const text = el.textContent.trim();
-          if (text.length > 60) {
-              el.textContent = text.slice(0, 60) + '…';
+          if (text.length > 30) {
+              el.textContent = text.slice(0, 30) + '…';
           }
       }
     </script>

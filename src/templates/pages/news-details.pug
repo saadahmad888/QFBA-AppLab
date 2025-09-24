@@ -43,24 +43,38 @@ html(lang="en")
                                 .date-time__label
                                     .d-flex.align-items-center
                                         img(src="assets/images/calendar.svg", alt="calendar")
-                                        p.p.mb-0 Jan. 11, 2025, 3:00 PM
-                                h2.h2.fs-white FIFA World Cup Qatar 2022 boosts retail and services sectors
+                                        p.p.mb-0 Jan. 11, 2025
+                                .social-icons.d-flex 
+                                    a(href="#").facebook.icon-style 
+                                        i.fa-brands.fa-facebook
+                                    a(href="#").twitter.icon-style 
+                                        i.fa-brands.fa-x-twitter
+                                    a(href="#").instagram.icon-style 
+                                        i.fa-brands.fa-instagram
+                                    a(href="#").send.icon-style
+                                        i.fa-solid.fa-paper-plane 
+                                    a(href="#").whatsapp.icon-style 
+                                        i.fa-brands.fa-whatsapp
+                                    a(href="#").share-icon-style 
+                                        i.fa.fa-share-nodes
+                                //- h2.h2.fs-white FIFA World Cup Qatar 2022 boosts retail and services sectors
                         .left-side__label 
+                            h2.h2.fs-dark FIFA World Cup Qatar 2022 boosts retail and services sectors
                             span 
                                 i Growth of financial services activity accelerates further
-                            .social-icons.d-flex 
-                                a(href="#").facebook.icon-style 
-                                    i.fa-brands.fa-facebook
-                                a(href="#").twitter.icon-style 
-                                    i.fa-brands.fa-x-twitter
-                                a(href="#").instagram.icon-style 
-                                    i.fa-brands.fa-instagram
-                                a(href="#").send.icon-style
-                                    i.fa-solid.fa-paper-plane 
-                                a(href="#").whatsapp.icon-style 
-                                    i.fa-brands.fa-whatsapp
-                                a(href="#").share-icon-style 
-                                    i.fa.fa-share-nodes
+                            //- .social-icons.d-flex 
+                            //-     a(href="#").facebook.icon-style 
+                            //-         i.fa-brands.fa-facebook
+                            //-     a(href="#").twitter.icon-style 
+                            //-         i.fa-brands.fa-x-twitter
+                            //-     a(href="#").instagram.icon-style 
+                            //-         i.fa-brands.fa-instagram
+                            //-     a(href="#").send.icon-style
+                            //-         i.fa-solid.fa-paper-plane 
+                            //-     a(href="#").whatsapp.icon-style 
+                            //-         i.fa-brands.fa-whatsapp
+                            //-     a(href="#").share-icon-style 
+                            //-         i.fa.fa-share-nodes
                         .news-content
                             p.p The latest Purchasing Managers’ Index™ (PMI™) survey data from Qatar Financial Centre (QFC) indicated further rapid growth of business activity in December as the FIFA World Cup Qatar 2022TM progressed through the month. As was the case in November, wholesale, retail, and service providers in particular registered rapid expansions in activity. These sectors also drove a record overall increase in prices charged for goods and services. Furthermore, the 12-month outlook for business activity strengthened further to the highest since July 2020.  
                             p.p THE latest Purchasing Managers’ Index™ (PMI™) survey data from Qatar Financial Centre (QFC) indicated further rapid growth of business activity in December as the FIFA World Cup Qatar 2022TM progressed through the month. As was the case in November, wholesale, retail, and service providers in particular registered rapid expansions in activity. 
@@ -177,8 +191,8 @@ html(lang="en")
             const el = document.getElementById('char60');
             if (el) {
                 const text = el.textContent.trim();
-                if (text.length > 60) {
-                    el.textContent = text.slice(0, 60) + '…';
+                if (text.length > 30) {
+                    el.textContent = text.slice(0, 30) + '…';
                 }
             }
 

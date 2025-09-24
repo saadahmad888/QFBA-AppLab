@@ -33,6 +33,14 @@
         @include media-breakpoint-down(md) {
             justify-content: center;
         }
+        @include media-breakpoint-down(sm) {
+            display: none !important;
+        }
+    }
+    .reset-btn {
+        @include media-breakpoint-down(sm) {
+            display: none !important;
+        }
     }
     .all-news-btn {
         // width: 100%;

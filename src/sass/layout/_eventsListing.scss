@@ -61,6 +61,7 @@
 
                     @include media-breakpoint-down(sm) {
                         max-width: 100%;
+                        display: none;
                     }
                     button {
                         // width: 100%;

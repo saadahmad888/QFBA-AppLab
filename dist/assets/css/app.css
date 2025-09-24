@@ -2222,6 +2222,7 @@ header .header-content .nav-toggler i {
 }
 .users .lang-switcher a.visible {
   opacity: 1;
+  font-size: 13px;
 }
 .users .lang-switcher a.d-none {
   display: none;
@@ -8626,8 +8627,8 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   height: 100%;
   -o-object-fit: cover;
      object-fit: cover;
-  -o-object-position: top center;
-     object-position: top center;
+  -o-object-position: center center;
+     object-position: center center;
 }
 .ndp-details .ndp-content .ndp-content__details .tabs {
   background-color: rgba(245, 245, 239, 0.5019607843);
@@ -9889,6 +9890,9 @@ table tbody td.secondary {
 }
 .form-step button.secondary-btn img {
   margin-inline-start: 16px;
+}
+.form-step button.secondary-btn img:dir(rtl) {
+  transform: scale(-1);
 }
 @media (max-width: 575.98px) {
   .form-step button {
@@ -12348,6 +12352,10 @@ html[dir=rtl] .register .register-content .heading-wrapper .register-heading h2,
 .register .registration-form .form-container button.secondary-btn img {
   margin-inline-start: 16px;
 }
+.register .registration-form .form-container a.secondary-btn img:dir(rtl),
+.register .registration-form .form-container button.secondary-btn img:dir(rtl) {
+  transform: scale(-1);
+}
 @media (max-width: 575.98px) {
   .register .registration-form .form-container a.secondary-btn img,
   .register .registration-form .form-container button.secondary-btn img {
@@ -12498,6 +12506,11 @@ html[dir=rtl] .register .register-content .heading-wrapper .register-heading h2,
   .register .registration-form .secondary-outline-btn img {
     width: 15px !important;
     height: 11px !important;
+  }
+  .register .registration-form .back-btn img:dir(rtl),
+  .register .registration-form .next-btn img:dir(rtl),
+  .register .registration-form .secondary-outline-btn img:dir(rtl) {
+    transform: scale(-1);
   }
 }
 .register .registration-form .error {
@@ -13102,6 +13115,10 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 .oc-buy-now .register .registration-form .form-container .secondary-btn img,
 .oc-buy-now .register .registration-form .form-container .secondary-outline-btn img {
   margin-inline-start: 16px;
+}
+.oc-buy-now .register .registration-form .form-container .secondary-btn img:dir(rtl),
+.oc-buy-now .register .registration-form .form-container .secondary-outline-btn img:dir(rtl) {
+  transform: scale(-1);
 }
 .oc-buy-now .register .registration-form .form-container #step1 .schedule {
   margin: 32px 0;
@@ -17244,6 +17261,9 @@ html[dir=rtl] .nu-about .about-us .about-details .apply-btn {
 .student-life .internship-opportunities .heading-btn .dark-btn img {
   margin-inline-end: 10px;
 }
+.student-life .internship-opportunities .heading-btn .dark-btn img:dir(rtl) {
+  transform: scale(-1);
+}
 @media (max-width: 575.98px) {
   .student-life .internship-opportunities .heading-btn h2 + .dark-btn, .student-life .internship-opportunities .heading-btn .h2 + .dark-btn {
     display: none !important;
@@ -17800,6 +17820,9 @@ html[dir=rtl] .student-life .educate-student .donate-to-qatar-bar .dtq-cta a img
 }
 .student-life .stay-connected-form .cp-form .dark-btn img {
   margin-inline-start: 10px;
+}
+.student-life .stay-connected-form .cp-form .dark-btn img:dir(rtl) {
+  transform: scale(-1);
 }
 @media (max-width: 575.98px) {
   .student-life .stay-connected-form .cp-form .dark-btn {
@@ -18941,7 +18964,8 @@ html[dir=rtl] .academic-details .bof-bar .bof-bar-wrapper .secondary-btn img {
   background-color: rgba(187, 190, 196, 0.2);
   border-radius: 50px;
   align-items: center;
-  width: 100%;
+  width: -moz-fit-content;
+  width: fit-content;
   max-width: 630px;
 }
 @media (max-width: 1440px) {
@@ -18963,10 +18987,12 @@ html[dir=rtl] .academic-details .bof-bar .bof-bar-wrapper .secondary-btn img {
   flex: 1;
   width: 100%;
   max-width: 180px;
+  width: 180px;
 }
 @media (max-width: 1440px) {
   .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul li {
     max-width: 150px;
+    width: 150px;
   }
 }
 .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul li button {
@@ -19004,6 +19030,12 @@ html[dir=rtl] .academic-details .bof-bar .bof-bar-wrapper .secondary-btn img {
 .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul li .active {
   background-color: #000;
   color: #fff;
+  padding: 9px 36px;
+}
+@media (max-width: 575.98px) {
+  .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs ul li .active {
+    padding: 6px 0;
+  }
 }
 .academic-details .bof-modules .bof-modules-wrapper .bof-modules-tabs .bof-heading-tabs img {
   margin-inline-end: 20px;
@@ -21501,7 +21533,7 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
   bottom: 30px;
   z-index: 444;
   width: 98%;
-  max-width: 370px;
+  max-width: 450px;
   background: rgba(98, 100, 105, 0.73);
   box-shadow: 0px 42px 50px 0px rgba(0, 0, 0, 0.03);
   -webkit-backdrop-filter: blur(8.5px);
@@ -25158,7 +25190,7 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   .right-content {
     top: 2rem;
     margin-top: -16rem !important;
-    height: 540px;
+    height: 575px;
   }
   .right-content .buy-now-form .form-img {
     max-height: 150px;
@@ -25570,7 +25602,7 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     bottom: 7px;
   }
   .ndp-listing {
-    min-height: 400px;
+    min-height: 375px;
   }
   .our-programs .our-programs-text .p {
     font-size: 12px;
@@ -26284,7 +26316,7 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     line-height: 22px;
   }
   .oc-buy-now .register .registration-form .form-container .secondary-outline-btn {
-    height: 40px;
+    height: 40px !important;
   }
   .oc-buy-now .register .registration-form .form-container .secondary-btn {
     height: 40px !important;

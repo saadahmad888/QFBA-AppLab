@@ -759,6 +759,9 @@
         .select2-search--inline
         .select2-search__field {
         height: 15px;
+        &:dir(rtl){
+            height: 17px;
+        }
     }
 
     .training-programs .filters .name-input .name-content .select2-arrow .select2-container img {
@@ -800,7 +803,7 @@
     .right-content {
         top: 2rem;
         margin-top: -16rem !important;
-        height: 540px;
+        height: 575px;
     }
     .right-content .buy-now-form .form-img {
         max-height: 150px;
@@ -1232,7 +1235,7 @@
         bottom: 7px;
     }
     .ndp-listing {
-        min-height: 400px;
+        min-height: 375px;
     }
     .our-programs .our-programs-text .p {
         font-size: 12px;
@@ -2081,7 +2084,7 @@
     }
 
     .oc-buy-now .register .registration-form .form-container .secondary-outline-btn {
-        height: 40px;
+        height: 40px !important;
     }
     .oc-buy-now .register .registration-form .form-container .secondary-btn {
         height: 40px !important;

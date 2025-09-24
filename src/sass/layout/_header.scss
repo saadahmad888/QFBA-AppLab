@@ -234,6 +234,7 @@ header {
 			transition: opacity 500ms ease;
 			&.visible {
 				opacity: 1;
+				font-size: 13px;
 			}
 			&.d-none {
 				display: none;

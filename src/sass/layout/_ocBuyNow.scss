@@ -73,6 +73,9 @@
                     }
                     img {
                         margin-inline-start: 16px;
+                        &:dir(rtl){
+                            transform: scale(-1);
+                        }
                     }
                 }
                 #step1 {

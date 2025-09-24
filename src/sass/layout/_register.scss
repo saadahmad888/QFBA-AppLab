@@ -360,6 +360,9 @@
                 &.secondary-btn {
                     img {
                         margin-inline-start: 16px;
+                        &:dir(rtl){
+                            transform: scale(-1);
+                        }
                         @include media-breakpoint-down(sm) {
                             margin-inline-start: 12px;
                         }
@@ -536,6 +539,9 @@
                 img {
                     width: 15px !important;
                     height: 11px !important;
+                    &:dir(rtl){
+                        transform: scale(-1);
+                    }
                 }
             }
         }

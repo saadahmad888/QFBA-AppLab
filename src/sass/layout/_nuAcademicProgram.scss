@@ -403,7 +403,7 @@
                         background-color: #bbbec433;
                         border-radius: 50px;
                         align-items: center;
-                        width: 100%;
+                        width: fit-content;
                         max-width: 630px;
                         @media (max-width: 1440px) {
                             max-width: 450px;
@@ -418,8 +418,10 @@
                             flex: 1;
                             width: 100%;
                             max-width: 180px;
+                            width: 180px;
                             @media (max-width: 1440px) {
                                 max-width: 150px;
+                                width: 150px;
                             }
                             button {
                                 width: 100%;
@@ -451,6 +453,10 @@
                             .active {
                                 background-color: #000;
                                 color: #fff;
+                                padding: 9px 36px;
+                                @include media-breakpoint-down(sm) {
+                                    padding: 6px 0;
+                                }
                             }
                         }
                     }

@@ -176,7 +176,7 @@ html(lang="en")
 
                             include ../mixins/_successItem
                             .area-focus-content 
-                                ul.success-list.nav.nav-pills#pills-tab(role='tablist') 
+                                ul.d-none.success-list.nav.nav-pills#pills-tab(role='tablist') 
                                     // Default visible items
                                     li.default-item.nav-item(role='presentation')
                                         button#pills-insurance-tab.nav-link(data-bs-toggle='pill' data-bs-target='#pills-insurance' type='button' role='tab' aria-controls='pills-insurance' aria-selected='true') 
@@ -224,12 +224,12 @@ html(lang="en")
                                             +successItem("Sales and Marketing")
 
                                 // Toggle Button
-                                button#toggle-button.view-all.d-block.d-sm-none.mt-3(type='button') 
+                                button#toggle-button.view-all.d-none.d-sm-none.mt-3(type='button') 
                                     span#view-all View all
 
 
-                                #pills-tabContent.tab-content
-                                    #pills-insurance.tab-pane.fade(role='tabpanel' aria-labelledby='pills-insurance-tab')
+                                #pills-tabContent.tab-content.pt-0
+                                    #pills-insurance.tab-pane.fade.d-none(role='tabpanel' aria-labelledby='pills-insurance-tab')
                                         .tab-heading 
                                             h2.h2.fs-secondary 
                                                 |Insurance
@@ -238,7 +238,7 @@ html(lang="en")
                                             //-         img(src="assets/images/white-phone.svg", alt="phone") 
                                             //-         |Inquire now
 
-                                    #pills-cisi.tab-pane.fade(role='tabpanel' aria-labelledby='pills-cisi-tab')
+                                    #pills-cisi.tab-pane.fade.d-none(role='tabpanel' aria-labelledby='pills-cisi-tab')
                                         h.tab-heading 
                                             h2.h2.fs-secondary 
                                                 |Certificate - CISI
@@ -247,7 +247,7 @@ html(lang="en")
                                             //-         img(src="assets/images/white-phone.svg", alt="phone") 
                                             //-         |Inquire now
 
-                                    #pills-islamic-finance.tab-pane.fade(role='tabpanel' aria-labelledby='pills-islamic-finance-tab')
+                                    #pills-islamic-finance.tab-pane.fade.d-none(role='tabpanel' aria-labelledby='pills-islamic-finance-tab')
                                         .tab-heading 
                                             h2.h2.fs-secondary 
                                                 |Islamic Finance
@@ -257,7 +257,7 @@ html(lang="en")
                                             //-         |Inquire now
 
                                     #pills-self-management.tab-pane.fade.show.active(role='tabpanel' aria-labelledby='pills-self-management-tab')
-                                        .tab-heading 
+                                        .tab-heading.d-none
                                             h2.h2.fs-secondary 
                                                 |Self management
                                             //- span 
@@ -265,7 +265,7 @@ html(lang="en")
                                             //-         img(src="assets/images/white-phone.svg", alt="phone") 
                                             //-         |Inquire now
                                         include ../mixins/_card
-                                        .cards-wrapper 
+                                        .cards-wrapper.p-0
                                             +card("assets/images/cp-rc1.png", "Conflict Resolution", "For managers, team leaders, and HR professionals who often deal with conflicts among team members or between departments.", "custom-program-details.html")
                                             +card("assets/images/cp-ns.png", "Negotiation Skills", "Suitable for professionals at all levels who are involved in negotiations, such as sales professionals, managers, and project leaders." , "custom-program-details.html")
                                             +card("assets/images/cp-pb.png", "Personal branding", "suitable for individuals looking to advance their careers, establish thought leadership in their industry," , "custom-program-details.html")

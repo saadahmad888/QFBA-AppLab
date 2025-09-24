@@ -114,6 +114,9 @@
         </div>
         <div class="accordion w-100 d-lg-none" id="accordionExample">
           <div class="accordion-item">
+            <h2 class="accordion-header"><a class="accordion-button" href="index.html">Home</a></h2>
+          </div>
+          <div class="accordion-item">
             <h2 class="accordion-header"><a class="accordion-button" href="about.html">About Us</a></h2>
           </div>
           <div class="accordion-item">
@@ -162,6 +165,7 @@
     </header>
     <div class="sub-header">
       <ul> 
+        <li class="outerLi"> <a href="index.html">Home</a></li>
         <li class="outerLi"> <a href="about.html">About us</a></li>
         <li class="outerLi has-dropdown"> <a href="#" id="dropdownLink">Training <i class="fa fa-angle-down light-arrow"> </i></a>
           <div class="dropdown-menu dropdown-menu-end">
@@ -380,7 +384,7 @@
                    The point of using Lorem Ipsum is to using 'Content here, content here'</p>
               </div>
               <div class="area-focus-content"> 
-                <ul class="success-list nav nav-pills" id="pills-tab" role="tablist"> 
+                <ul class="d-none success-list nav nav-pills" id="pills-tab" role="tablist"> 
                   <!-- Default visible items-->
                   <li class="default-item nav-item" role="presentation">
                     <button class="nav-link" id="pills-insurance-tab" data-bs-toggle="pill" data-bs-target="#pills-insurance" type="button" role="tab" aria-controls="pills-insurance" aria-selected="true"> 
@@ -595,32 +599,32 @@
                   </li>
                 </ul>
                 <!-- Toggle Button-->
-                <button class="view-all d-block d-sm-none mt-3" id="toggle-button" type="button"> <span id="view-all">View all</span></button>
-                <div class="tab-content" id="pills-tabContent">
-                  <div class="tab-pane fade" id="pills-insurance" role="tabpanel" aria-labelledby="pills-insurance-tab">
+                <button class="view-all d-none d-sm-none mt-3" id="toggle-button" type="button"> <span id="view-all">View all</span></button>
+                <div class="tab-content pt-0" id="pills-tabContent">
+                  <div class="tab-pane fade d-none" id="pills-insurance" role="tabpanel" aria-labelledby="pills-insurance-tab">
                     <div class="tab-heading"> 
                       <h2 class="h2 fs-secondary">
                          Insurance</h2>
                     </div>
                   </div>
-                  <div class="tab-pane fade" id="pills-cisi" role="tabpanel" aria-labelledby="pills-cisi-tab">
+                  <div class="tab-pane fade d-none" id="pills-cisi" role="tabpanel" aria-labelledby="pills-cisi-tab">
                     <h class="tab-heading"> 
                       <h2 class="h2 fs-secondary">
                          Certificate - CISI</h2>
                     </h>
                   </div>
-                  <div class="tab-pane fade" id="pills-islamic-finance" role="tabpanel" aria-labelledby="pills-islamic-finance-tab">
+                  <div class="tab-pane fade d-none" id="pills-islamic-finance" role="tabpanel" aria-labelledby="pills-islamic-finance-tab">
                     <div class="tab-heading"> 
                       <h2 class="h2 fs-secondary">
                          Islamic Finance</h2>
                     </div>
                   </div>
                   <div class="tab-pane fade show active" id="pills-self-management" role="tabpanel" aria-labelledby="pills-self-management-tab">
-                    <div class="tab-heading"> 
+                    <div class="tab-heading d-none">
                       <h2 class="h2 fs-secondary">
                          Self management</h2>
                     </div>
-                    <div class="cards-wrapper"> 
+                    <div class="cards-wrapper p-0">
                                           <div class="card">
                                             <div class="bulb-icon"> 
                                               <svg xmlns="http://www.w3.org/2000/svg" width="25" height="34" viewbox="0 0 25 34" fill="none">

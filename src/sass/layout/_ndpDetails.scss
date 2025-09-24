@@ -116,7 +116,7 @@
                         min-width: 100%;
                         height: 100%;
                         object-fit: cover;
-                        object-position: top center;
+                        object-position: center center;
                     }
                 }
             }
@@ -1370,6 +1370,9 @@ table {
         &.secondary-btn {
             img {
                 margin-inline-start: 16px;
+                &:dir(rtl){
+                    transform: scale(-1);
+                }
             }
         }
         @include media-breakpoint-down(sm) {
@@ -1473,6 +1476,56 @@ table {
             font-size: 85%;
             margin-top: 8px;
             margin-inline-start: 12px;
+        }
+    }
+    .select2-selection__rendered {
+        height: 30px;
+        display: flex !important;
+        width: 100%;
+        overflow: hidden;
+        .select2-selection__choice {
+            width: fit-content;
+        }
+        .select2-selection__choice__display {
+            white-space: nowrap;
+        }
+    }
+    .select2-search {
+        height: unset;
+        display: flex;
+        align-items: center;
+        margin-bottom: 0px;
+        width: fit-content;
+        .select2-search__field {
+            width: 100%;
+            border: 0;
+            border-radius: 0;
+            background-color: transparent;
+            &:hover {
+                border: 0;
+                border-radius: 0;
+                background-color: transparent;
+            }
+            &::placeholder{
+                font-size: 10px !important;
+                font-weight: 600;
+            }
+        }
+    }
+    &:dir(rtl) {
+        .select2-selection--multiple {
+            // flex-direction: row-reverse !important;
+            padding-right: 10px;
+            padding-left: 32px;
+        }
+        .select2-selection__rendered {
+            justify-content: end;
+        }
+        .custom-select2 .select2-search {
+            justify-content: end;
+        }
+        .select2-search__field {
+            text-align: right;
         }
     }
 }

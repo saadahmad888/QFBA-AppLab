@@ -315,7 +315,7 @@
                     margin-bottom: 20px;
                 }
             }
-            .academic-heading{
+            .academic-heading {
                 width: 100%;
             }
         }
@@ -1145,5 +1145,84 @@
     }
     @media only screen and (max-width: 1399.98px) {
         height: 130px !important;
+    }
+}
+
+.NUEventsSec .latest-news .news-items.forLessCards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 15px;
+    row-gap: 25px;
+
+    .news-item {
+        height: 330px;
+        .news {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+        .news-detail {
+            height: 110px !important;
+            .news-heading {
+                gap: 5px;
+                h5 {
+                    font-size: 14px;
+                }
+                .share-news {
+                    img {
+                        border-radius: 24px;
+                    }
+                }
+            }
+            p {
+                font-size: 12px;
+            }
+            .news-time {
+                display: flex;
+                align-items: center;
+                justify-content: start;
+                img {
+                    border-radius: 24px;
+                }
+                h6 {
+                    font-size: 12px;
+                }
+            }
+            .sci {
+                position: absolute;
+                inset-inline-end: 16px;
+                inset-block-end: 11px;
+                transform: translateY(30px);
+                transition: 0.3s all ease;
+                .read-attend {
+                    .read-more {
+                        font-size: 12px;
+                        color: #fff;
+                        display: flex;
+                        align-items: center;
+                        justify-content: end;
+                        gap: 6px;
+                        img {
+                            height: 12px;
+                            width: auto;
+                        }
+                    }
+                }
+            }
+        }
+        &:hover {
+            .sci {
+                transform: translateY(0);
+            }
+        }
+    }
+
+    @media (max-width: 992px) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: 576px) {
+        grid-template-columns: 1fr;
     }
 }

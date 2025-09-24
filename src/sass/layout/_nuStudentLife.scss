@@ -38,6 +38,10 @@
         // @include media-breakpoint-down(md) {
         //     inset-inline-start: 40%;
         // }
+        &:dir(rtl) {
+            inset-inline-start: unset;
+            inset-inline-end: 50%;
+        }
         @include media-breakpoint-down(sm) {
             bottom: 60px;
         }
@@ -1446,5 +1450,5 @@
 }
 .sc-row-content p {
     font-weight: 500;
-    color: #76787C;
+    color: #76787c;
 }

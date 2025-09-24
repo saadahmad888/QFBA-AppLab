@@ -668,7 +668,7 @@ $(document).ready(function () {
       {
         breakpoint: 650,
         settings: {
-          slidesToShow: 1.5,
+          slidesToShow: 1.8,
           slidesToScroll: 1,
           dots: true,
         },
@@ -676,7 +676,7 @@ $(document).ready(function () {
       {
         breakpoint: 400,
         settings: {
-          slidesToShow: 1.5,
+          slidesToShow: 1.8,
           slidesToScroll: 1,
           dots: true,
         },
@@ -707,7 +707,7 @@ $(document).ready(function () {
   var sliderpartner = $(".sponser-logo-wrapper .myPartnerabout");
   sliderpartner.slick({
     vertical: true,
-    rtl: isRTL,
+    // rtl: isRTL,
     slidesToShow: 3,
     slidesToScroll: 3,
     infinite: true,
@@ -725,6 +725,7 @@ $(document).ready(function () {
         settings: {
           vertical: false,
           slidesToShow: 2,
+          rtl: isRTL,
         },
       },
     ],
@@ -733,7 +734,7 @@ $(document).ready(function () {
   var sliderAcademic = $(".academicabout");
   sliderAcademic.slick({
     vertical: true,
-    rtl: isRTL,
+    // rtl: isRTL,
     slidesToShow: 3,
     slidesToScroll: 3,
     infinite: true,
@@ -751,6 +752,7 @@ $(document).ready(function () {
         settings: {
           vertical: false,
           slidesToShow: 2,
+          rtl: isRTL,
         },
       },
     ],

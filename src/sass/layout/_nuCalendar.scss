@@ -1,4 +1,4 @@
-.nu-calendar-hero-section{
+.nu-calendar-hero-section {
     background-color: black;
     background-image: url(../../assets/images/net-nu-calendar.png);
     background-repeat: no-repeat;
@@ -6,17 +6,17 @@
     padding-top: 64px;
     padding-bottom: 160px;
 
-    @include media-breakpoint-down(md){
+    @include media-breakpoint-down(md) {
         padding-top: 25px;
         padding-bottom: 120px;
     }
-    .hero-content-wrapper{
-        row-gap:64px;
+    .hero-content-wrapper {
+        row-gap: 64px;
 
-        @include media-breakpoint-down(xxl){
+        @include media-breakpoint-down(xxl) {
             column-gap: 70px;
         }
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             column-gap: 0px;
         }
 
@@ -25,207 +25,197 @@
                 flex-direction: row !important;
             }
         }
-        .hero-textual-content{
+        .hero-textual-content {
             max-width: 581px;
-            @media only screen and (min-width: 767.98px) and (max-width: 991.98px){
+            @media only screen and (min-width: 767.98px) and (max-width: 991.98px) {
                 max-width: 100%;
             }
-            h1{
+            h1 {
                 font-size: 36px;
                 color: white;
 
-                @include media-breakpoint-down(md){
-                    font-size:24px;
+                @include media-breakpoint-down(md) {
+                    font-size: 24px;
                 }
             }
-            p{ 
-                color: #BBBEC4;
+            p {
+                color: #bbbec4;
             }
-            .nu-badge-wrapper{
+            .nu-badge-wrapper {
                 margin-top: 64px;
 
-                @include media-breakpoint-down(md){
+                @include media-breakpoint-down(md) {
                     margin-top: 25px;
                 }
             }
-            .nu-hero-badge{
+            .nu-hero-badge {
                 background-color: #fff;
                 padding: 11px 32px;
                 max-width: 579px;
                 border-radius: 16px;
                 align-items: center;
                 margin-bottom: 16px;
-                @media only screen and (min-width: 767.98px) and (max-width: 991.98px){
+                @media only screen and (min-width: 767.98px) and (max-width: 991.98px) {
                     max-width: 100%;
                 }
-                
-                .badge-textual-content{
-                    .p{
+
+                .badge-textual-content {
+                    .p {
                         color: #000;
                         margin-bottom: 4px;
                         font-weight: 500;
                     }
-                    a{
-                        color: #F26522;
+                    a {
+                        color: #f26522;
                         text-decoration: none;
                         font-weight: 500;
                     }
-                } 
-                .badge-tick-wrapper{
+                }
+                .badge-tick-wrapper {
                     width: 32px;
                     height: 32px;
                     border-radius: 50%;
-                    background-color: #F26522;
+                    background-color: #f26522;
                     display: flex;
                     justify-content: center;
                     align-items: center;
                 }
-
             }
-            
         }
-        .hero-graphic-content{
-            display:flex;
+        .hero-graphic-content {
+            display: flex;
             flex-direction: column;
             align-items: center;
-            .img-calendar-hero{
+            .img-calendar-hero {
                 border-radius: 12px;
                 max-height: 356px;
                 overflow: hidden;
                 max-width: 708px;
-                img{
+                img {
                     width: 100%;
                     min-width: 708px;
                     min-height: 356px;
                     transition: transform 500ms ease;
                     transform: translateZ(0);
-    
-                    @include media-breakpoint-down(md){
+
+                    @include media-breakpoint-down(md) {
                         min-width: auto;
                         min-height: 100%;
                     }
                 }
             }
-            .apply-btn{
+            .apply-btn {
                 margin-top: -66px;
             }
         }
     }
-   
 }
 
-.nu-calendar{
-    .ndp-details{
+.nu-calendar {
+    .ndp-details {
         margin-top: -128px;
-        .ndp-content{
-            .tab-content{
+        .ndp-content {
+            .tab-content {
                 padding-top: 25px;
                 padding-bottom: 25px;
                 border-radius: 12px;
 
-                .month-btn{
-                    color: #76787C;
+                .month-btn {
+                    color: #76787c;
                     font-weight: 500;
-                    
-                    &.active{
+
+                    &.active {
                         color: #000;
                         background-color: #fff;
-                        border: 1px solid #0000001A;
+                        border: 1px solid #0000001a;
                     }
                 }
-                
 
-                table{
-                    td.primary{
-                        background: #FAEEBF;
+                table {
+                    td.primary {
+                        background: #faeebf;
                     }
-                    td.secondary{
-                        background-color: #EED6C2;
+                    td.secondary {
+                        background-color: #eed6c2;
                     }
-                    td.available{
-                        background-color: #C8F6F2;
+                    td.available {
+                        background-color: #c8f6f2;
                     }
                 }
-                
             }
 
-            .buttons-labels{
+            .buttons-labels {
                 width: 100%;
                 max-width: 672px;
-                @include media-breakpoint-down(xxl){
+                @include media-breakpoint-down(xxl) {
                     max-width: 534px;
                 }
-                .nav{
+                .nav {
                     border-radius: 35px;
                     background-color: #eee;
                     justify-content: space-between;
 
-                    @include media-breakpoint-down(md){
+                    @include media-breakpoint-down(md) {
                         flex-direction: column;
                     }
-                    .nav-item{
-                       
-                        .nav-link{
+                    .nav-item {
+                        .nav-link {
                             width: 336px;
                             padding: 15px 24px;
                             border-radius: 35px;
                             color: black;
+                            margin-bottom: 0;
                             @media (max-width: 1440px) {
                                 width: 216px;
                             }
-                            @include media-breakpoint-down(xxl){
+                            @include media-breakpoint-down(xxl) {
                                 width: 266px;
                             }
                             @media (max-width: 1200px) {
                                 width: 185px;
                             }
-                            @include media-breakpoint-down(lg){
+                            @include media-breakpoint-down(lg) {
                                 width: 266px;
                             }
-                            @include media-breakpoint-down(md){
+                            @include media-breakpoint-down(md) {
                                 width: 100%;
                             }
-                           
                         }
-                        .nav-link.active{
+                        .nav-link.active {
                             background-color: black !important;
                             color: #fff !important;
                         }
-                        
                     }
-
                 }
             }
-           
         }
     }
 
-    .nu-academic-calendar{
+    .nu-academic-calendar {
         border-radius: 12px;
         padding: 24px;
-        background-color: #F9FAFA;
+        background-color: #f9fafa;
         margin-bottom: 194px;
-        @include media-breakpoint-down(lg){
+        @include media-breakpoint-down(lg) {
             margin-bottom: 40px;
         }
-        @include media-breakpoint-down(md){
-            padding:10px;
+        @include media-breakpoint-down(md) {
+            padding: 10px;
         }
-        .academic-schedule{
-            table{
+        .academic-schedule {
+            table {
                 border-collapse: separate;
                 border-spacing: 6px;
-                tr{
-                    
-                    td{
+                tr {
+                    td {
                         font-size: 16px;
                         font-weight: 400;
                         padding: 10px 20px;
-                        color: #000000CC;
-                        @include media-breakpoint-down(md){
-                            padding:10px;
+                        color: #000000cc;
+                        @include media-breakpoint-down(md) {
+                            padding: 10px;
                         }
-                        &.text-dangerDark{
+                        &.text-dangerDark {
                             color: rgba(77, 18, 0, 0.7);
                         }
                     }
@@ -233,46 +223,44 @@
                     //     white-space: nowrap;
                     // }
                 }
-                tr:nth-child(even){
-                    td{
+                tr:nth-child(even) {
+                    td {
                         background-color: rgba(255, 255, 255, 0.6);
                         border-radius: 12px;
-
                     }
                 }
-                
             }
-        } 
-        .schedule-title{
+        }
+        .schedule-title {
             display: flex;
             align-items: center;
             column-gap: 16px;
-            padding-bottom:12px;
-            @include media-breakpoint-down(md){
+            padding-bottom: 12px;
+            @include media-breakpoint-down(md) {
                 padding-top: 8px;
             }
-            border-bottom: 2px solid #BBBEC41A;
-            h3{
+            border-bottom: 2px solid #bbbec41a;
+            h3 {
                 color: #000000;
                 font-size: 22px;
                 margin-bottom: 3px;
             }
-            p{
-                color: #F26522;
+            p {
+                color: #f26522;
                 margin-bottom: 3px;
             }
-            .calendar-icon{
+            .calendar-icon {
                 display: flex;
                 justify-content: center;
                 align-items: center;
                 width: 42px;
                 height: 42px;
-                border-radius:50%;
-                background-color: #23408E0D;
+                border-radius: 50%;
+                background-color: #23408e0d;
             }
-        }     
+        }
 
-        .h4{
+        .h4 {
             padding: 10px 0 0 25px;
             margin: 0;
             font-size: 18px;
@@ -284,6 +272,5 @@
                 font-weight: 500;
             }
         }
-
-    } 
+    }
 }

@@ -1,14 +1,25 @@
 .news-detail-page {
+    width: 70%;
+    margin: 0 auto;
+    @include media-breakpoint-down(md) {
+        width: 100%;
+    }
     .news-banner {
         position: relative;
         border-radius: 20px;
         max-height: 496px;
         overflow: hidden;
+        width: calc(100% - 100px);
+        margin: 0 auto;
+        @include media-breakpoint-down(md) {
+            width: 100%;
+        }
         .banner-img {
-            min-height: 496px;
+            // min-height: 496px;
             width: 100%;
             transition: transform 500ms ease;
             transform: translateZ(0);
+            object-fit: cover;
 
             @include media-breakpoint-down(md) {
                 min-height: 100%;
@@ -21,7 +32,7 @@
         }
         .news-content {
             width: 100%;
-            padding: 37px 120px;
+            padding: 17px 30px;
             position: absolute;
             bottom: 0;
             background: linear-gradient(184deg, rgba(255, 255, 255, 0) -6.59%, rgba(0, 0, 0, 0.15) 50.21%);
@@ -35,13 +46,13 @@
                 padding: 15px 30px;
             }
             .h2 {
-                font-size: 40px;
+                font-size: 25px;
                 font-weight: 400;
                 @include media-breakpoint-down(xxl) {
-                    font-size: 34px;
+                    font-size: 25px;
                 }
                 @include media-breakpoint-down(xl) {
-                    font-size: 28px;
+                    font-size: 22px;
                 }
                 @include media-breakpoint-down(lg) {
                     font-size: 22px;
@@ -81,17 +92,23 @@
                 flex-direction: column-reverse;
             }
             .football {
-                max-width: 600px;
+                // max-width: 600px;
                 max-height: 394px;
                 overflow: hidden;
                 border-radius: 8px;
+                width: 50%;
                 @include media-breakpoint-down(md) {
                     margin-top: 10px;
                     max-width: 100%;
                 }
                 img {
-                    min-width: 600px;
-                    min-height: 394px;
+                    // min-width: 600px;
+                    // min-height: 394px;
+                    // width: 100%;
+                    // height: 100%;
+                    object-fit: contain;
+                    object-position: center center;
+                    border-radius: 8px;
                     @include media-breakpoint-down(md) {
                         margin-top: 10px;
                         min-width: 100%;
@@ -99,7 +116,8 @@
                 }
             }
             .content {
-                max-width: 794px;
+                // max-width: 794px;
+                width: 50%;
                 margin-bottom: 0;
                 @include media-breakpoint-down(xxl) {
                     max-width: 609px;
@@ -139,22 +157,33 @@
                 margin-inline-start: 0;
             }
             .news-item {
-                max-width: 461px;
-                max-height: 474px;
+                // max-width: 461px;
+                max-width: 255px;
+                max-height: 330px;
+                height: 330px;
                 @media (max-width: 1440px) {
-                    max-width: 380px;
-                    max-height: 410px;
+                    max-width: 255px;
+                    max-height: 330px;
+                    height: 330px;
                 }
                 @media only screen and (max-width: 640px) {
                     max-width: 100%;
                     width: 100%;
                 }
                 .news {
-                    min-width: 461px;
-                    min-height: 474px;
+                    // min-width: 461px;
+                    // min-height: 474px;
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    object-position: center;
                     @media (max-width: 1440px) {
-                        min-width: 380px;
-                        min-height: 410px;
+                        // min-width: 380px;
+                        // min-height: 410px;
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                        object-position: center;
                     }
                     @media only screen and (max-width: 640px) {
                         max-width: 100%;

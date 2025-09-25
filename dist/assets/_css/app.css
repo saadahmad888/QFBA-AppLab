@@ -12658,6 +12658,10 @@ html[dir=rtl] .users .unregister-user .outer-circle {
   .header-content .accordion .accordion-item:last-child .accordion-button:after {
     display: none;
   }
+  .header-content .accordion .accordion-item:nth-of-type(2) .accordion-button:after,
+  .header-content .accordion .accordion-item:last-child .accordion-button:after {
+    display: none;
+  }
   .header-content.expanded {
     min-height: 98vh;
     overflow-y: scroll;
@@ -16145,6 +16149,10 @@ ul {
   margin-bottom: 0;
   color: #fff;
   opacity: 90%;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
 }
 @media (max-width: 1399.98px) {
   .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper h5, .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper .h5 {
@@ -16168,6 +16176,11 @@ ul {
   padding: 14px 0 20px 0;
   line-height: 23px;
   margin-bottom: 0;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  height: 50px;
 }
 @media (max-width: 991.98px) {
   .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper p {
@@ -17033,6 +17046,9 @@ html[dir=rtl] .knowledge-wrapper .select2-dropdown {
   .calendar .dropdown-menu {
     inset-inline-start: 60% !important;
   }
+}
+.calendar .dropdown-menu:dir(rtl) {
+  inset-inline-start: 0% !important;
 }
 .filters .calendar .dropdown-menu {
   position: fixed !important;
@@ -19055,8 +19071,8 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
 
 [dir=rtl] .register-badge {
   direction: ltr;
-  inset-inline-start: -31px;
-  inset-inline-end: unset;
+  inset-inline-end: -15px !important;
+  inset-inline-start: unset;
 }
 @media (max-width: 1440px) {
   [dir=rtl] .register-badge {
@@ -20853,6 +20869,34 @@ table tbody td.not-available::after {
   .buttonLabelBox .label__icons {
     margin-top: 0;
   }
+}
+
+.terms-block {
+  padding-left: 0;
+}
+.terms-block h5, .terms-block .h5 {
+  font-size: 14px;
+  font-weight: 600;
+}
+.terms-block .heading {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.terms-block p {
+  font-size: 12px;
+  color: #76787C;
+  margin-bottom: 8px;
+}
+.terms-block p a {
+  font-size: 12px;
+}
+.terms-block .form-check-input {
+  margin-inline-start: 10px;
+}
+.terms-block .p {
+  font-size: 12px;
+  margin-inline-start: 35px;
 }
 
 .cp-content .cp-details {
@@ -23128,6 +23172,9 @@ html[dir=rtl] .register .register-content .heading-wrapper .register-heading h2,
     width: 120px;
   }
 }
+.register .registration-form .form-container .input-name-wrapper .salutation .error {
+  font-size: 9px;
+}
 .register .registration-form .form-container .input-name-wrapper .first-name {
   width: 536px;
 }
@@ -23881,9 +23928,6 @@ html[dir=rtl] .contact .contact-details .contact-content .contact-wrapper .get-i
   border-radius: 10px;
   font-weight: 400;
   margin-top: 20px;
-}
-.contact .contact-details .contact-content .contact-wrapper .iti__selected-dial-code::after {
-  bottom: 9px;
 }
 .contact .contact-details .visit-us .h2 {
   margin-bottom: 32px;
@@ -27230,6 +27274,11 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
     width: 100% !important;
   }
 }
+@media (max-width: 767.98px) {
+  .international-students .about-details .about-img {
+    margin-bottom: 70px !important;
+  }
+}
 .international-students .about-details .apply-btn {
   position: absolute;
   bottom: -37%;
@@ -27239,10 +27288,9 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
 }
 @media (max-width: 767.98px) {
   .international-students .about-details .apply-btn {
-    inset-inline-start: 45% !important;
+    inset-inline-start: 50% !important;
     bottom: -12%;
-    width: 75px;
-    height: 75px;
+    transform: translate(-50%, 0) !important;
   }
   html[dir=rtl] .international-students .about-details .apply-btn {
     inset-inline-start: unset !important;
@@ -33229,6 +33277,115 @@ html[dir=rtl] #phone-input-sm {
   color: transparent !important;
 }
 
+.WelcomePage .headerDiv {
+  background-color: #011b70;
+  padding: 2vh;
+  text-align: center;
+}
+.WelcomePage .headerDiv img {
+  width: auto;
+  height: 6vh;
+}
+.WelcomePage .mainDiv .WebsiteViewBox {
+  position: relative;
+  width: 50%;
+  height: 60vh;
+  margin: 5vh auto;
+  overflow: hidden;
+  border-radius: 2.5vh;
+  box-shadow: 0 0 10px rgba(1, 27, 112, 0.5568627451), 0 0 20px rgba(1, 27, 112, 0.5568627451), 0 0 40px rgba(1, 27, 112, 0.5568627451), 0 0 60px rgba(1, 27, 112, 0.5568627451);
+  animation: neonPulse 2s ease-in-out infinite alternate;
+}
+@media only screen and (max-width: 575px) {
+  .WelcomePage .mainDiv .WebsiteViewBox {
+    width: 90%;
+    height: 70vh;
+  }
+}
+.WelcomePage .mainDiv .WebsiteViewBox img {
+  position: relative;
+  display: block;
+  width: calc(100% + 5px);
+  inset-inline-start: -5px;
+  height: auto;
+  transform: translateY(0);
+  transition: transform 10s linear;
+}
+.WelcomePage .mainDiv .WebsiteViewBox:hover img {
+  transform: translateY(var(--scroll-offset, 0));
+}
+.WelcomePage .mainDiv a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #f26522;
+  font-size: 1vw;
+  font-weight: 500;
+  border: 1px solid transparent;
+  padding: 1vh 2vw;
+  border-radius: 50vw;
+  color: #fff;
+  cursor: pointer;
+  width: -moz-fit-content;
+  width: fit-content;
+  margin: 0 auto;
+}
+@media only screen and (max-width: 575px) {
+  .WelcomePage .mainDiv a {
+    font-size: 3vw;
+    padding: 1vh 3vw;
+  }
+}
+.WelcomePage .mainDiv a .icon {
+  display: inline-block;
+  margin-inline-start: 0.6vw;
+  height: 2vh;
+  line-height: 0;
+  transition: transform 0.2s ease;
+  transform-origin: center;
+}
+.WelcomePage .mainDiv a:dir(rtl) .icon {
+  transform: scaleX(-1);
+}
+.WelcomePage .mainDiv a svg {
+  height: 100%;
+  display: block;
+}
+.WelcomePage .mainDiv a svg path {
+  transition: 0.3s all ease;
+}
+.WelcomePage .mainDiv a:hover {
+  background-color: #fff;
+  color: #f26522;
+  border-color: #f26522;
+}
+.WelcomePage .mainDiv a:hover svg path {
+  stroke: #f26522;
+}
+.WelcomePage .mainDiv a:hover .icon svg {
+  animation: arrow-wiggle 0.6s ease-in-out infinite alternate;
+}
+@keyframes arrow-wiggle {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(0.5vw);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes neonPulse {
+  from {
+    box-shadow: 0 0 10px rgba(1, 27, 112, 0.5568627451), 0 0 20px rgba(1, 27, 112, 0.5568627451);
+  }
+  to {
+    box-shadow: 0 0 20px rgba(1, 27, 112, 0.5568627451), 0 0 40px rgba(1, 27, 112, 0.5568627451);
+  }
+}
 .alert-primary {
   --bs-alert-color: var(--bs-primary-text);
   --bs-alert-bg: var(--bs-primary-bg-subtle);

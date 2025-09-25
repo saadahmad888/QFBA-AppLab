@@ -424,8 +424,8 @@
 }
 [dir="rtl"] .register-badge{
   direction: ltr;
-  inset-inline-start: -31px;
-  inset-inline-end: unset;
+  inset-inline-end: -15px !important;
+  inset-inline-start: unset;
   @media (max-width: 1440px) {
     inset-inline-start: -15px;
   }

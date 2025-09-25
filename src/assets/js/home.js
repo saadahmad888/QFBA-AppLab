@@ -1,49 +1,115 @@
 // for slick slider in hero section
+// const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
+
+// const sliderFor = $(".slider-for");
+// const sliderNav = $(".slider-nav");
+
+
+// const origFor = sliderFor.children().length;
+// const origNav = sliderNav.children().length;
+// const orig = Math.min(origFor || 0, origNav || 0);
+
+
+// const targetNav = Math.max(5, Math.ceil(Math.max(orig, 1) / 4) * 4);
+// const targetFor = targetNav;
+
+// function padClones($container, target) {
+//   if ($container.children().length >= target) return;
+//   const $base = $container.children().clone(true, true);
+
+//   while ($container.children().length < target) {
+
+//     $base.each(function () {
+//       $container.append($(this).clone(true, true));
+//       if ($container.children().length >= target) return false;
+//     });
+//   }
+// }
+
+// if (orig > 0) {
+//   padClones(sliderFor, targetFor);
+//   padClones(sliderNav, targetNav);
+// }
+
+
+// const autoplaySpeed = 3000;
+// const progressBar = $('<div class="progress"></div>');
+// $(".progress-bar").empty().append(progressBar);
+// function startProgress() {
+//   progressBar.css({ transition: "none", width: "0%" });
+//   void progressBar[0].offsetWidth;
+//   progressBar.css({ transition: `width ${autoplaySpeed}ms linear`, width: "100%" });
+// }
+
+
+// sliderFor.on("init", () => startProgress());
+// sliderFor.slick({
+//   rtl: isRTL,
+//   slidesToShow: 1,
+//   slidesToScroll: 1,
+//   arrows: false,
+//   fade: true,
+//   autoplay: true,
+//   autoplaySpeed,
+//   speed: 1000,
+//   infinite: true,
+//   pauseOnHover: false,
+//   asNavFor: sliderNav,
+// });
+
+// sliderFor.on("beforeChange", () => {
+//   progressBar.css({ transition: "none", width: "0%" });
+//   void progressBar[0].offsetWidth;
+// });
+// sliderFor.on("afterChange", () => startProgress());
+
+
+// function updateNavVisibleClasses() {
+//   if (!sliderNav.hasClass('slick-initialized')) return;
+//   const $slides = sliderNav.find(".slick-slide");
+//   $slides.removeClass("first-visible last-visible");
+//   const $visible = sliderNav.find(".slick-slide.slick-active");
+//   $visible.first().addClass("first-visible");
+//   $visible.last().addClass("last-visible");
+// }
+
+// sliderNav.on("init", updateNavVisibleClasses);
+// sliderNav.on("afterChange", updateNavVisibleClasses);
+
+// sliderNav.slick({
+//   rtl: isRTL,
+//   slidesToShow: 4,
+//   slidesToScroll: 1,
+//   arrows: true,
+//   dots: false,
+//   infinite: true,
+//   pauseOnHover: false,
+//   focusOnSelect: true,
+//   responsive: [
+//     { breakpoint: 1512, settings: { slidesToShow: 3 } },
+//     { breakpoint: 1100, settings: { slidesToShow: 2 } },
+//     { breakpoint: 745, settings: { slidesToShow: 1 } }
+//   ],
+//   asNavFor: sliderFor,
+// });
+
+
+
 const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
-
-const sliderFor = $(".slider-for");
-const sliderNav = $(".slider-nav");
-
-
-const origFor = sliderFor.children().length;
-const origNav = sliderNav.children().length;
-const orig = Math.min(origFor || 0, origNav || 0);
-
-
-const targetNav = Math.max(5, Math.ceil(Math.max(orig, 1) / 4) * 4);
-const targetFor = targetNav;
-
-function padClones($container, target) {
-  if ($container.children().length >= target) return;
-  const $base = $container.children().clone(true, true);
-
-  while ($container.children().length < target) {
-
-    $base.each(function () {
-      $container.append($(this).clone(true, true));
-      if ($container.children().length >= target) return false;
-    });
-  }
-}
-
-if (orig > 0) {
-  padClones(sliderFor, targetFor);
-  padClones(sliderNav, targetNav);
-}
-
-
 const autoplaySpeed = 3000;
-const progressBar = $('<div class="progress"></div>');
-$(".progress-bar").empty().append(progressBar);
+
+const $progressBar = $('<div class="progress"></div>');
+$(".progress-bar").empty().append($progressBar);
+
 function startProgress() {
-  progressBar.css({ transition: "none", width: "0%" });
-  void progressBar[0].offsetWidth;
-  progressBar.css({ transition: `width ${autoplaySpeed}ms linear`, width: "100%" });
+  $progressBar.css({ transition: "none", width: "0%" });
+  void $progressBar[0].offsetWidth; // force reflow
+  $progressBar.css({ transition: `width ${autoplaySpeed}ms linear`, width: "100%" });
 }
 
-
-sliderFor.on("init", () => startProgress());
-sliderFor.slick({
+// MAIN SLIDER
+const $sliderFor = $(".slider-for").on("init", startProgress);
+$sliderFor.slick({
   rtl: isRTL,
   slidesToShow: 1,
   slidesToScroll: 1,
@@ -54,29 +120,24 @@ sliderFor.slick({
   speed: 1000,
   infinite: true,
   pauseOnHover: false,
-  asNavFor: sliderNav,
-});
+  asNavFor: ".slider-nav"
+}).on("beforeChange", () => {
+  $progressBar.css({ transition: "none", width: "0%" });
+  void $progressBar[0].offsetWidth;
+}).on("afterChange", startProgress);
 
-sliderFor.on("beforeChange", () => {
-  progressBar.css({ transition: "none", width: "0%" });
-  void progressBar[0].offsetWidth;
-});
-sliderFor.on("afterChange", () => startProgress());
-
-
+// NAV SLIDER
+const $sliderNav = $(".slider-nav");
 function updateNavVisibleClasses() {
-  if (!sliderNav.hasClass('slick-initialized')) return;
-  const $slides = sliderNav.find(".slick-slide");
+  const $slides = $sliderNav.find(".slick-slide");
   $slides.removeClass("first-visible last-visible");
-  const $visible = sliderNav.find(".slick-slide.slick-active");
+  const $visible = $sliderNav.find(".slick-slide.slick-active");
   $visible.first().addClass("first-visible");
   $visible.last().addClass("last-visible");
 }
+$sliderNav.on("init afterChange", updateNavVisibleClasses);
 
-sliderNav.on("init", updateNavVisibleClasses);
-sliderNav.on("afterChange", updateNavVisibleClasses);
-
-sliderNav.slick({
+$sliderNav.slick({
   rtl: isRTL,
   slidesToShow: 4,
   slidesToScroll: 1,
@@ -85,13 +146,14 @@ sliderNav.slick({
   infinite: true,
   pauseOnHover: false,
   focusOnSelect: true,
+  asNavFor: ".slider-for",
   responsive: [
     { breakpoint: 1512, settings: { slidesToShow: 3 } },
     { breakpoint: 1100, settings: { slidesToShow: 2 } },
     { breakpoint: 745, settings: { slidesToShow: 1 } }
-  ],
-  asNavFor: sliderFor,
+  ]
 });
+
 
 
 

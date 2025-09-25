@@ -525,6 +525,14 @@ header {
 					}
 				}
 			}
+			.accordion-item:nth-of-type(2),
+			.accordion-item:last-child {
+				.accordion-button {
+					&:after {
+						display: none;
+					}
+				}
+			}
 		}
 
 		//   .search-bar,

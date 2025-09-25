@@ -121,6 +121,10 @@ ul {
                                 // line-height: 7px;
                                 color: $white;
                                 opacity: 90%;
+                                display: -webkit-box; 
+                                -webkit-box-orient: vertical; 
+                                -webkit-line-clamp: 2;
+                                overflow: hidden;
                                 @include media-breakpoint-down(xxl) {
                                     line-height: 18px;
                                     font-size: 20px;
@@ -140,6 +144,11 @@ ul {
                                 padding: 14px 0 20px 0;
                                 line-height: 23px;
                                 margin-bottom: 0;
+                                display: -webkit-box; 
+                                -webkit-box-orient: vertical; 
+                                -webkit-line-clamp: 2;
+                                overflow: hidden;
+                                height: 50px;
                                 @include media-breakpoint-down(lg) {
                                     padding: 12px 0;
                                 }
@@ -248,7 +257,7 @@ ul {
         justify-content: start;
         img {
             margin-inline-end: 8px;
-            &:dir(rtl){
+            &:dir(rtl) {
                 order: 2;
                 margin-inline-end: 0;
                 margin-inline-start: 8px;
@@ -965,6 +974,9 @@ ul {
         transform: translate(-50%, -50%) !important;
         @media only screen and (max-width: 690px) {
             inset-inline-start: 60% !important;
+        }
+        &:dir(rtl) {
+            inset-inline-start: 0% !important;
         }
     }
     .filters & {

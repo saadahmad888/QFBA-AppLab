@@ -42,6 +42,9 @@
             @include media-breakpoint-down(lg){
                 width: 100% !important;
             }
+            @include media-breakpoint-down(md){
+                margin-bottom: 70px !important;
+            }
         }
         .apply-btn{
             position: absolute;
@@ -50,10 +53,11 @@
             width: 115px;
             height: 115px;
             @include media-breakpoint-down(md){
-                inset-inline-start: 45% !important;
+                inset-inline-start: 50% !important;
                 bottom: -12%;
-                width: 75px;
-                height: 75px;
+                // width: 75px;
+                // height: 75px;
+                transform: translate(-50%, 0) !important;
                 html[dir="rtl"] & {
                     inset-inline-start: unset !important;
                     inset-inline-end: 54% !important;

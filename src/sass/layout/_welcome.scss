@@ -1,0 +1,166 @@
+.WelcomePage {
+    .headerDiv {
+        background-color: #011b70;
+        padding: 2vh;
+        text-align: center;
+        img {
+            width: auto;
+            height: 6vh;
+        }
+    }
+    .mainDiv {
+        .WebsiteViewBox {
+            position: relative;
+            width: 50%;
+            height: 60vh;
+            margin: 5vh auto;
+            overflow: hidden;
+            border-radius: 2.5vh;
+            box-shadow:
+                0 0 10px #011b708e,
+                0 0 20px #011b708e,
+                0 0 40px #011b708e,
+                0 0 60px #011b708e;
+            animation: neonPulse 2s ease-in-out infinite alternate;
+            @media only screen and (max-width: 575px){
+                width: 90%;
+                height: 70vh;
+            }
+            img {
+                position: relative;
+                display: block;
+                width: calc(100% + 5px);
+                inset-inline-start: -5px;
+                height: auto;
+                transform: translateY(0);
+                transition: transform 10s linear;
+            }
+            &:hover {
+                img {
+                    transform: translateY(var(--scroll-offset, 0));
+                }
+            }
+        }
+        // a {
+        //     display: flex;
+        //     justify-content: center;
+        //     align-items: center;
+        //     text-align: center;
+        //     background-color: #f26522;
+        //     font-size: 14px;
+        //     font-weight: 500;
+        //     border: 1px solid transparent;
+        //     padding: 8px 20px;
+        //     border-radius: 32px;
+        //     color: #fff;
+        //     cursor: pointer;
+        //     width: fit-content;
+        //     margin: 0 auto;
+        //     svg {
+        //         margin-inline-start: 8px;
+        //         height: 12px;
+        //         transition: transform 0.3s ease;
+        //         &:dir(rtl) {
+        //             transform: scale(-1);
+        //         }
+        //         path {
+        //             transition: 0.3s all ease;
+        //         }
+        //     }
+        //     &:hover {
+        //         background-color: #fff;
+        //         color: #f26522;
+        //         border-color: #f26522;
+        //         svg {
+        //             animation: arrow-wiggle-ltr 0.6s ease-in-out infinite alternate;
+        //             path {
+        //                 stroke: #f26522;
+        //             }
+        //         }
+        //         &:dir(rtl) svg {
+        //             transform: scale(-1);
+        //             animation: arrow-wiggle-rtl 0.6s ease-in-out infinite alternate;
+        //         }
+        //     }
+        // }
+        a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background-color: #f26522;
+            font-size: 1vw;
+            font-weight: 500;
+            border: 1px solid transparent;
+            padding: 1vh 2vw;
+            border-radius: 50vw;
+            color: #fff;
+            cursor: pointer;
+            width: fit-content;
+            margin: 0 auto;
+            @media only screen and (max-width: 575px){
+                font-size: 3vw;
+                padding: 1vh 3vw;
+            }
+            .icon {
+                display: inline-block;
+                margin-inline-start: 0.6vw;
+                height: 2vh;
+                line-height: 0;
+                transition: transform 0.2s ease; 
+                transform-origin: center;
+            }
+
+            &:dir(rtl) .icon {
+                transform: scaleX(-1);
+            }
+
+            svg {
+                height: 100%;
+                display: block;
+                path {
+                    transition: 0.3s all ease;
+                }
+            }
+
+            &:hover {
+                background-color: #fff;
+                color: #f26522;
+                border-color: #f26522;
+
+                svg path {
+                    stroke: #f26522;
+                }
+
+                .icon svg {
+                    animation: arrow-wiggle 0.6s ease-in-out infinite alternate;
+                }
+            }
+        }
+
+        @keyframes arrow-wiggle {
+            0% {
+                transform: translateX(0);
+            }
+            50% {
+                transform: translateX(0.5vw);
+            } 
+            100% {
+                transform: translateX(0);
+            }
+        }
+    }
+}
+@keyframes neonPulse {
+    from {
+        box-shadow:
+            0 0 10px #011b708e,
+            0 0 20px #011b708e;
+    }
+    to {
+        box-shadow:
+            0 0 20px #011b708e,
+            0 0 40px #011b708e;
+    }
+}
+

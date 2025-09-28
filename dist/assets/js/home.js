@@ -156,87 +156,155 @@
 // --- old code end ---
 
 // --- new code ---
-const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
-const autoplaySpeed = 3000;
 
-const $progressBar = $('<div class="progress"></div>');
-$(".progress-bar").empty().append($progressBar);
+(function () {
+  const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
+  const autoplaySpeed = 3000;
 
-function startProgress() {
-  $progressBar.css({ transition: "none", width: "0%" });
-  void $progressBar[0].offsetWidth; // force reflow
-  $progressBar.css({ transition: `width ${autoplaySpeed}ms linear`, width: "100%" });
-}
+  const $barHost = $(".progress-bar");
+  if ($barHost.length && !$barHost.data("wired")) {
+    $barHost.data("wired", true).empty().append('<div class="progress"></div>');
+  }
+  const $progressBar = $barHost.find(".progress");
 
-// MAIN SLIDER
-const $sliderFor = $(".slider-for").on("init", startProgress);
-$sliderFor.slick({
-  rtl: isRTL,
-  slidesToShow: 1,
-  slidesToScroll: 1,
-  arrows: false,
-  fade: true,
-  autoplay: true,
-  autoplaySpeed,
-  speed: 1000,
-  infinite: true,
-  pauseOnHover: false,
-  asNavFor: ".slider-nav"
-}).on("beforeChange", () => {
-  $progressBar.css({ transition: "none", width: "0%" });
-  void $progressBar[0].offsetWidth;
-}).on("afterChange", startProgress);
 
-// NAV SLIDER
-const $sliderNav = $(".slider-nav");
-$sliderNav.slick({
-  rtl: isRTL,
-  slidesToShow: 4,
-  slidesToScroll: 1,
-  arrows: true,
-  dots: false,
-  infinite: false, // default for desktop
-  pauseOnHover: false,
-  focusOnSelect: true,
-  responsive: [
-    { breakpoint: 1200, settings: { slidesToShow: 3, slidesToScroll: 1, infinite: true } },
-    { breakpoint: 992, settings: { slidesToShow: 2, slidesToScroll: 1, infinite: true } },
-    { breakpoint: 745, settings: { slidesToShow: 1, slidesToScroll: 1, infinite: true } }
-  ]
-});
+  function startProgress() {
+    if (!$progressBar.length) return;
 
-// Force nav click → main slider
-$sliderNav.on("click", ".slick-slide", function () {
-  const index = $(this).data("slick-index");
-  $sliderFor.slick("slickGoTo", index);
-});
 
-// Keep nav classes in sync
-function updateNavClasses(currentSlide) {
-  // custom current class
-  $sliderNav.find(".slick-slide").removeClass("slick-current-custom");
-  $sliderNav.find(`.slick-slide[data-slick-index="${currentSlide}"]`).addClass("slick-current-custom");
+    const isSmall = window.matchMedia("(max-width: 991.98px)").matches;
 
-  // first/last visible markers
-  const $slides = $sliderNav.find(".slick-slide");
-  $slides.removeClass("first-visible last-visible");
-  const $visible = $sliderNav.find(".slick-slide.slick-active");
-  $visible.first().addClass("first-visible");
-  $visible.last().addClass("last-visible");
-}
+    if (!isSmall) {
 
-$sliderFor.on("afterChange", function (event, slick, currentSlide) {
-  updateNavClasses(currentSlide);
-});
+      $progressBar.css({ transition: "none", width: "0%" });
+      return;
+    }
 
-// Also trigger once on nav init
-$sliderNav.on("init", function () {
-  const currentSlide = $sliderFor.slick("slickCurrentSlide");
-  updateNavClasses(currentSlide);
-});
 
+    $progressBar.css({ transition: "none", width: "0%" });
+    void $progressBar[0].offsetWidth;
+    $progressBar.css({ transition: `width ${autoplaySpeed}ms linear`, width: "100%" });
+  }
+
+
+  const $sliderNav = $(".slider-nav");
+  const $sliderFor = $(".slider-for");
+
+  if (!$sliderNav.length || !$sliderFor.length) return;
+
+  if ($sliderNav.hasClass("slick-initialized")) $sliderNav.slick("unslick");
+  if ($sliderFor.hasClass("slick-initialized")) $sliderFor.slick("unslick");
+
+
+  $sliderNav.slick({
+    rtl: isRTL,
+    mobileFirst: true,
+    slidesToShow: 1,
+    slidesToScroll: 1,
+    arrows: true,
+    dots: false,
+    infinite: false,
+    pauseOnHover: false,
+    focusOnSelect: true,
+    asNavFor: ".slider-for",
+    draggable: false, swipe: false, touchMove: false, swipeToSlide: false,
+    accessibility: true,
+    responsive: [
+      { breakpoint: 745, settings: { slidesToShow: 2 } },
+      { breakpoint: 992, settings: { slidesToShow: 3 } },
+      { breakpoint: 1200, settings: { slidesToShow: 4 } }
+    ]
+  });
+
+  $sliderNav.on("click", ".slick-slide a, .slick-slide button", function (e) {
+    e.preventDefault();
+    e.stopPropagation();
+    $(this).closest(".slick-slide").trigger("click");
+  });
+
+
+  $sliderFor.on("init", startProgress);
+  $sliderFor.slick({
+    rtl: isRTL,
+    slidesToShow: 1,
+    slidesToScroll: 1,
+    arrows: false,
+    fade: true,
+    autoplay: false,
+    autoplaySpeed,
+    speed: 1000,
+    infinite: true,
+    pauseOnHover: false,
+    draggable: false, swipe: false, touchMove: false, swipeToSlide: false,
+    asNavFor: ".slider-nav",
+    responsive: [
+
+      { breakpoint: 992, settings: { autoplay: true, slidesToShow: 1, slidesToScroll: 1 } }
+
+    ]
+  })
+    .on("beforeChange", () => {
+      if ($progressBar.length) {
+        $progressBar.css({ transition: "none", width: "0%" });
+        void $progressBar[0].offsetWidth;
+      }
+    })
+    .on("afterChange", function (_e, slick, current) {
+      startProgress();
+
+      const $nav = $sliderNav;
+      $nav.find(".slick-slide").removeClass("slick-current-custom");
+      $nav.find(`.slick-slide[data-slick-index="${current}"]`).addClass("slick-current-custom");
+
+      const $slides = $nav.find(".slick-slide");
+      $slides.removeClass("first-visible last-visible");
+      const $visible = $nav.find(".slick-slide.slick-active");
+      $visible.first().addClass("first-visible");
+      $visible.last().addClass("last-visible");
+    });
+
+  $sliderNav.on("click", ".slick-slide", function () {
+    const idx = parseInt($(this).attr("data-slick-index"), 10);
+    if (Number.isFinite(idx)) {
+      $sliderFor.slick("slickGoTo", idx);
+    }
+  });
+
+
+  window.addEventListener("load", function () {
+    if ($sliderFor.hasClass("slick-initialized")) $sliderFor.slick("setPosition");
+    if ($sliderNav.hasClass("slick-initialized")) {
+      $sliderNav.slick("setPosition").slick("resize");
+      if (window.matchMedia("(max-width: 744px)").matches) {
+        $sliderNav.slick('slickSetOption', 'slidesToShow', 1, true);
+        $sliderNav.slick("setPosition");
+      }
+    }
+  });
+
+
+  let t;
+  window.addEventListener("resize", rebalance, { passive: true });
+  window.addEventListener("orientationchange", rebalance, { passive: true });
+  function rebalance() {
+    clearTimeout(t);
+    t = setTimeout(() => {
+      if ($sliderNav.hasClass("slick-initialized")) {
+        $sliderNav.slick("resize");
+        if (window.matchMedia("(max-width: 744px)").matches) {
+          $sliderNav.slick('slickSetOption', 'slidesToShow', 1, true);
+        }
+        $sliderNav.slick("setPosition");
+      }
+      if ($sliderFor.hasClass("slick-initialized")) {
+        $sliderFor.slick("setPosition");
+      }
+    }, 120);
+  }
+})();
 
 // --- new code end ---
+
 
 
 

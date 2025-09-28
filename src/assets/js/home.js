@@ -181,7 +181,7 @@ $sliderFor.slick({
   speed: 1000,
   infinite: true,
   pauseOnHover: false,
-  asNavFor: ".slider-nav" // keep only here
+  asNavFor: ".slider-nav"
 }).on("beforeChange", () => {
   $progressBar.css({ transition: "none", width: "0%" });
   void $progressBar[0].offsetWidth;
@@ -195,18 +195,24 @@ $sliderNav.slick({
   slidesToScroll: 1,
   arrows: true,
   dots: false,
-  infinite: false,
+  infinite: false, // default for desktop
   pauseOnHover: false,
   focusOnSelect: true,
- 
-   responsive: [
-    { breakpoint: 1200, settings: { slidesToShow: 3, slidesToScroll: 1, infinite: true } }, 
-    { breakpoint: 992, settings: { slidesToShow: 2, slidesToScroll: 1, infinite: true } },  
-    { breakpoint: 745, settings: { slidesToShow: 1, slidesToScroll: 1, infinite: true } }  
+  responsive: [
+    { breakpoint: 1200, settings: { slidesToShow: 3, slidesToScroll: 1, infinite: true } },
+    { breakpoint: 992, settings: { slidesToShow: 2, slidesToScroll: 1, infinite: true } },
+    { breakpoint: 745, settings: { slidesToShow: 1, slidesToScroll: 1, infinite: true } }
   ]
 });
 
-$sliderFor.on("afterChange", function (event, slick, currentSlide) {
+// Force nav click → main slider
+$sliderNav.on("click", ".slick-slide", function () {
+  const index = $(this).data("slick-index");
+  $sliderFor.slick("slickGoTo", index);
+});
+
+// Keep nav classes in sync
+function updateNavClasses(currentSlide) {
   // custom current class
   $sliderNav.find(".slick-slide").removeClass("slick-current-custom");
   $sliderNav.find(`.slick-slide[data-slick-index="${currentSlide}"]`).addClass("slick-current-custom");
@@ -217,7 +223,19 @@ $sliderFor.on("afterChange", function (event, slick, currentSlide) {
   const $visible = $sliderNav.find(".slick-slide.slick-active");
   $visible.first().addClass("first-visible");
   $visible.last().addClass("last-visible");
+}
+
+$sliderFor.on("afterChange", function (event, slick, currentSlide) {
+  updateNavClasses(currentSlide);
 });
+
+// Also trigger once on nav init
+$sliderNav.on("init", function () {
+  const currentSlide = $sliderFor.slick("slickCurrentSlide");
+  updateNavClasses(currentSlide);
+});
+
+
 // --- new code end ---
 
 

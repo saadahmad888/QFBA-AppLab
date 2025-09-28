@@ -93,8 +93,69 @@
 //   asNavFor: sliderFor,
 // });
 
+// --- old code ---
+// const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
+// const autoplaySpeed = 3000;
 
+// const $progressBar = $('<div class="progress"></div>');
+// $(".progress-bar").empty().append($progressBar);
 
+// function startProgress() {
+//   $progressBar.css({ transition: "none", width: "0%" });
+//   void $progressBar[0].offsetWidth; // force reflow
+//   $progressBar.css({ transition: `width ${autoplaySpeed}ms linear`, width: "100%" });
+// }
+
+// // MAIN SLIDER
+// const $sliderFor = $(".slider-for").on("init", startProgress);
+// $sliderFor.slick({
+//   rtl: isRTL,
+//   slidesToShow: 1,
+//   slidesToScroll: 1,
+//   arrows: false,
+//   fade: true,
+//   autoplay: true,
+//   autoplaySpeed,
+//   speed: 1000,
+//   infinite: true,
+//   pauseOnHover: false,
+//   asNavFor: ".slider-nav"
+// }).on("beforeChange", () => {
+//   $progressBar.css({ transition: "none", width: "0%" });
+//   void $progressBar[0].offsetWidth;
+// }).on("afterChange", startProgress);
+
+// // NAV SLIDER
+// const $sliderNav = $(".slider-nav");
+// function updateNavVisibleClasses() {
+//   const $slides = $sliderNav.find(".slick-slide");
+//   $slides.removeClass("first-visible last-visible");
+//   const $visible = $sliderNav.find(".slick-slide.slick-active");
+//   $visible.first().addClass("first-visible");
+//   $visible.last().addClass("last-visible");
+// }
+// $sliderNav.on("init afterChange", updateNavVisibleClasses);
+
+// $sliderNav.slick({
+//   rtl: isRTL,
+//   slidesToShow: 4,
+//   slidesToScroll: 1,
+//   arrows: true,
+//   dots: false,
+//   infinite: true,
+//   pauseOnHover: false,
+//   focusOnSelect: true,
+//   asNavFor: ".slider-for",
+//   responsive: [
+//     { breakpoint: 1512, settings: { slidesToShow: 3 } },
+//     { breakpoint: 1100, settings: { slidesToShow: 2 } },
+//     { breakpoint: 745, settings: { slidesToShow: 1 } }
+//   ]
+// });
+
+// --- old code end ---
+
+// --- new code ---
 const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
 const autoplaySpeed = 3000;
 
@@ -120,7 +181,7 @@ $sliderFor.slick({
   speed: 1000,
   infinite: true,
   pauseOnHover: false,
-  asNavFor: ".slider-nav"
+  asNavFor: ".slider-nav" // keep only here
 }).on("beforeChange", () => {
   $progressBar.css({ transition: "none", width: "0%" });
   void $progressBar[0].offsetWidth;
@@ -128,33 +189,36 @@ $sliderFor.slick({
 
 // NAV SLIDER
 const $sliderNav = $(".slider-nav");
-function updateNavVisibleClasses() {
-  const $slides = $sliderNav.find(".slick-slide");
-  $slides.removeClass("first-visible last-visible");
-  const $visible = $sliderNav.find(".slick-slide.slick-active");
-  $visible.first().addClass("first-visible");
-  $visible.last().addClass("last-visible");
-}
-$sliderNav.on("init afterChange", updateNavVisibleClasses);
-
 $sliderNav.slick({
   rtl: isRTL,
   slidesToShow: 4,
   slidesToScroll: 1,
   arrows: true,
   dots: false,
-  infinite: true,
+  infinite: false,
   pauseOnHover: false,
   focusOnSelect: true,
-  asNavFor: ".slider-for",
-  responsive: [
-    { breakpoint: 1512, settings: { slidesToShow: 3 } },
-    { breakpoint: 1100, settings: { slidesToShow: 2 } },
-    { breakpoint: 745, settings: { slidesToShow: 1 } }
+ 
+   responsive: [
+    { breakpoint: 1200, settings: { slidesToShow: 3, slidesToScroll: 1, infinite: true } }, 
+    { breakpoint: 992, settings: { slidesToShow: 2, slidesToScroll: 1, infinite: true } },  
+    { breakpoint: 745, settings: { slidesToShow: 1, slidesToScroll: 1, infinite: true } }  
   ]
 });
 
+$sliderFor.on("afterChange", function (event, slick, currentSlide) {
+  // custom current class
+  $sliderNav.find(".slick-slide").removeClass("slick-current-custom");
+  $sliderNav.find(`.slick-slide[data-slick-index="${currentSlide}"]`).addClass("slick-current-custom");
 
+  // first/last visible markers
+  const $slides = $sliderNav.find(".slick-slide");
+  $slides.removeClass("first-visible last-visible");
+  const $visible = $sliderNav.find(".slick-slide.slick-active");
+  $visible.first().addClass("first-visible");
+  $visible.last().addClass("last-visible");
+});
+// --- new code end ---
 
 
 

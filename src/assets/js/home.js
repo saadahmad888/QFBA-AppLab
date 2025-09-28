@@ -167,25 +167,19 @@
   }
   const $progressBar = $barHost.find(".progress");
 
-
   function startProgress() {
     if (!$progressBar.length) return;
 
-
     const isSmall = window.matchMedia("(max-width: 991.98px)").matches;
-
     if (!isSmall) {
-
       $progressBar.css({ transition: "none", width: "0%" });
       return;
     }
-
 
     $progressBar.css({ transition: "none", width: "0%" });
     void $progressBar[0].offsetWidth;
     $progressBar.css({ transition: `width ${autoplaySpeed}ms linear`, width: "100%" });
   }
-
 
   const $sliderNav = $(".slider-nav");
   const $sliderFor = $(".slider-for");
@@ -195,7 +189,7 @@
   if ($sliderNav.hasClass("slick-initialized")) $sliderNav.slick("unslick");
   if ($sliderFor.hasClass("slick-initialized")) $sliderFor.slick("unslick");
 
-
+  // NAV
   $sliderNav.slick({
     rtl: isRTL,
     mobileFirst: true,
@@ -209,6 +203,7 @@
     asNavFor: ".slider-for",
     draggable: false, swipe: false, touchMove: false, swipeToSlide: false,
     accessibility: true,
+    initialSlide: 0,
     responsive: [
       { breakpoint: 745, settings: { slidesToShow: 2 } },
       { breakpoint: 992, settings: { slidesToShow: 3 } },
@@ -222,7 +217,7 @@
     $(this).closest(".slick-slide").trigger("click");
   });
 
-
+  // MAIN
   $sliderFor.on("init", startProgress);
   $sliderFor.slick({
     rtl: isRTL,
@@ -236,11 +231,11 @@
     infinite: true,
     pauseOnHover: false,
     draggable: false, swipe: false, touchMove: false, swipeToSlide: false,
+    waitForAnimate: false,
+    initialSlide: 0,
     asNavFor: ".slider-nav",
     responsive: [
-
       { breakpoint: 992, settings: { autoplay: true, slidesToShow: 1, slidesToScroll: 1 } }
-
     ]
   })
     .on("beforeChange", () => {
@@ -251,6 +246,12 @@
     })
     .on("afterChange", function (_e, slick, current) {
       startProgress();
+
+
+      if ($sliderNav.hasClass("slick-initialized")) {
+        $sliderNav.slick('slickGoTo', current, true);
+      }
+
 
       const $nav = $sliderNav;
       $nav.find(".slick-slide").removeClass("slick-current-custom");
@@ -270,7 +271,6 @@
     }
   });
 
-
   window.addEventListener("load", function () {
     if ($sliderFor.hasClass("slick-initialized")) $sliderFor.slick("setPosition");
     if ($sliderNav.hasClass("slick-initialized")) {
@@ -281,7 +281,6 @@
       }
     }
   });
-
 
   let t;
   window.addEventListener("resize", rebalance, { passive: true });
@@ -302,6 +301,7 @@
     }, 120);
   }
 })();
+
 
 // --- new code end ---
 

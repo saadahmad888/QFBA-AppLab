@@ -5751,25 +5751,21 @@ ul {
     line-height: 17px;
   }
 }
-.open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper .discription {
-  min-height: 96px;
-}
 .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper p {
   font-size: 16px;
   font-weight: 300;
   color: #F5F5EF;
-  padding: 14px 0 20px 0;
-  line-height: 23px;
-  margin-bottom: 0;
+  margin: 14px 0 20px 0;
+  line-height: 20px;
   display: -webkit-box;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
   overflow: hidden;
-  height: 50px;
+  height: 40px;
 }
 @media (max-width: 991.98px) {
   .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper p {
-    padding: 12px 0;
+    margin: 12px 0;
   }
 }
 @media (max-width: 767.98px) {
@@ -5978,7 +5974,7 @@ ul {
   height: 23px;
 }
 .training-programs .filters .search {
-  width: 456px;
+  width: 230px;
   height: 60px;
 }
 @media (min-width: 1300px) and (max-width: 1400px) {
@@ -5994,6 +5990,20 @@ ul {
 @media (min-width: 575.98px) and (max-width: 991.98px) {
   .training-programs .filters .search {
     flex: 1 1 100%;
+  }
+}
+@media (max-width: 575.98px) {
+  .training-programs .filters .search {
+    min-width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+}
+@media (max-width: 575.98px) {
+  .training-programs .filters .search .name-input-wrapper {
+    width: 100%;
   }
 }
 .training-programs .filters .search .name-input {
@@ -6464,6 +6474,50 @@ ul {
   inset-inline-start: 50% !important;
 }
 
+.filterCollapse {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filterCollapseBtn.Show,
+.filterCollapseBtn.Hide {
+  display: none;
+}
+
+@media (max-width: 575.98px) {
+  .filterCollapse {
+    display: none;
+  }
+  .filterCollapseBtn.Show {
+    display: block;
+  }
+  .filterCollapseBtn.Hide {
+    display: none;
+  }
+  .filterCollapseBtn.Show button {
+    background: rgba(239, 242, 255, 0.5019607843);
+    border: 1px solid rgba(1, 27, 112, 0.1019607843);
+    width: 43px;
+    height: 48px;
+    border-radius: 42px;
+    padding: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .filterCollapseBtn.Hide button {
+    background: rgba(239, 242, 255, 0.5);
+    padding: 10px 24px;
+    border-radius: 42px;
+    border-color: transparent;
+    font-weight: 400;
+    font-size: 16px;
+    color: #76787c;
+  }
+}
 .gray-label {
   font-size: 16px;
   color: #76787C;
@@ -9203,10 +9257,6 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
        column-gap: 16px;
   row-gap: 16px;
   padding-top: 32px;
-}
-.ndp-details .course-pre-requisite .accordion ul li,
-.ndp-details .course-pre-requisite .accordion ol li {
-  list-style-type: none !important;
 }
 
 [dir=rtl] .ndp-details .open-calendar-details .professional-banker .organizer__logo .logo__img .register-badge::before {
@@ -12233,7 +12283,7 @@ html[dir=rtl] .register .register-content .heading-wrapper .register-heading h2,
 .register .registration-form .form-container .input-name-wrapper {
   display: flex;
   align-items: start;
-  gap: 32px;
+  gap: 20px;
   position: relative;
   min-height: 120px;
 }
@@ -12250,6 +12300,9 @@ html[dir=rtl] .register .register-content .heading-wrapper .register-heading h2,
   .register .registration-form .form-container .input-name-wrapper .salutation {
     width: 120px;
   }
+}
+.register .registration-form .form-container .input-name-wrapper .salutation .form-select {
+  padding: 0.375rem 0.75rem 0.375rem 0.75rem;
 }
 .register .registration-form .form-container .input-name-wrapper .salutation .error {
   font-size: 9px;
@@ -21765,6 +21818,7 @@ footer .footer-content .social-icons .icon-style {
 }
 footer .footer-content .social-icons i {
   font-size: 19px;
+  color: #00125f;
 }
 footer .footer-content .news-form {
   background-image: url("../../assets/images/footer-form-bg.png");
@@ -22563,12 +22617,9 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper .h5 {
     font-size: 18px;
   }
-  .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper .discription {
-    min-height: 80px;
-  }
   .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper .discription p {
     font-size: 14px;
-    padding: 10px 0 14px 0;
+    margin: 10px 0 14px 0;
   }
   .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper .date-and-time {
     margin-top: 0;
@@ -23211,7 +23262,7 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   }
   footer .footer-content .news-form h5, footer .footer-content .news-form .h5,
   footer footer .footer-content .news-form .h5 {
-    font-size: 20px;
+    font-size: 16px;
     margin-bottom: 14px;
   }
   footer .footer-content .social-icons .icon-style {
@@ -25210,6 +25261,9 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   .sponser-logo-wrapper .academicabout .academic-slide {
     height: 100px !important;
   }
+  .training-programs .filters .language {
+    height: 40px;
+  }
   .open-calendar-courses p {
     font-size: 15px;
     line-height: 30px;
@@ -26400,6 +26454,7 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   }
   .register .registration-form .form-container .input-name-wrapper {
     min-height: 90px;
+    gap: 20px;
   }
   .register .register-content {
     min-height: 240px;
@@ -26676,6 +26731,23 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   }
   .blue-muted-badge {
     font-size: 12px !important;
+  }
+  footer .name-input .name-input-wrapper .name-input {
+    height: 40px;
+    font-size: 12px;
+    padding-inline-start: 40px;
+  }
+  footer .name-input .name-input-wrapper .name-icon {
+    top: 38%;
+    padding-inline-start: 15px;
+  }
+  footer .name-input .name-input-wrapper .name-icon img {
+    height: 14px;
+    width: auto;
+  }
+  footer .footer-content .news-form {
+    height: 252px;
+    margin-top: -165px;
   }
 }
 @media (min-width: 1400px) and (max-width: 1599px) {

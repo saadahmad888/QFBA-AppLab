@@ -63,10 +63,10 @@
         .slide-content
         .content-wrapper
         .discription {
-        min-height: 80px;
+        // min-height: 80px;
         p {
             font-size: 14px;
-            padding: 10px 0 14px 0;
+            margin: 10px 0 14px 0;
         }
     }
     .open-calendar-courses
@@ -788,7 +788,7 @@
         }
         .footer-content .news-form h5,
         footer .footer-content .news-form .h5 {
-            font-size: 20px;
+            font-size: 16px;
             margin-bottom: 14px;
         }
         .footer-content .social-icons .icon-style {

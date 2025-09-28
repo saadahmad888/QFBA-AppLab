@@ -31,6 +31,7 @@ footer {
             }
             i {
                 font-size: 19px;
+                color: #00125f;
             }
         }
         .news-form {
@@ -226,7 +227,7 @@ footer {
         rotate: 180deg;
     }
 }
-[dir="rtl"] .iti__country-list {
+[dir="rtl"] .footer-content .iti__country-list {
     left: 0;
 }
 

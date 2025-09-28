@@ -415,3 +415,22 @@
         background-position: left 0.75rem center;
     }
 }
+
+
+// Terms and condition page
+.terms-and-conditions{
+    .h2{
+        font-size: 20px
+    }
+    h5{
+        font-size: 16px;
+    }
+    p{
+        font-size: 12px;
+        margin-bottom: 12px;
+    }
+    ul{
+        padding-inline-start: 16px;
+        margin-bottom: 12px;
+    }
+}

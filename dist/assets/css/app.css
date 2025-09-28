@@ -3122,9 +3122,7 @@ html[dir=rtl] .hero .slider-content .slider-for .slide h1, html[dir=rtl] .hero .
 }
 .hero .slider-content .slider-nav .nav-item {
   cursor: pointer;
-  width: 326px !important;
   height: 94px;
-  padding: 40px;
   display: flex;
   justify-content: center;
   align-items: center;

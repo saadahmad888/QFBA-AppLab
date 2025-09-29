@@ -995,7 +995,8 @@ table {
 
 .label__icons {
     display: flex;
-    flex-wrap: wrap;
+    // flex-wrap: wrap;
+    flex-direction: column;
     margin-top: 32px;
 
     @include media-breakpoint-down(md) {
@@ -1004,7 +1005,7 @@ table {
     .label-wrapper {
         display: flex;
         align-items: center;
-        margin-bottom: 24px;
+        margin-bottom: 16px;
     }
     .circle__icon {
         display: inline-block;
@@ -1370,7 +1371,7 @@ table {
         &.secondary-btn {
             img {
                 margin-inline-start: 16px;
-                &:dir(rtl){
+                &:dir(rtl) {
                     transform: scale(-1);
                 }
             }
@@ -1506,7 +1507,7 @@ table {
                 border-radius: 0;
                 background-color: transparent;
             }
-            &::placeholder{
+            &::placeholder {
                 font-size: 10px !important;
                 font-weight: 600;
             }
@@ -1645,30 +1646,29 @@ table {
     }
 }
 
-
-.terms-block{
+.terms-block {
     padding-left: 0;
-    h5{
+    h5 {
         font-size: 14px;
         font-weight: 600;
     }
-    .heading{
+    .heading {
         font-size: 14px;
         font-weight: 600;
         margin-bottom: 10px;
     }
-    p{
+    p {
         font-size: 12px;
-        color: #76787C;
+        color: #76787c;
         margin-bottom: 8px;
-        a{
+        a {
             font-size: 12px;
         }
     }
-    .form-check-input{
+    .form-check-input {
         margin-inline-start: 10px;
     }
-    .p{
+    .p {
         font-size: 12px;
         margin-inline-start: 35px;
     }

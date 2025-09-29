@@ -156,153 +156,116 @@
 // --- old code end ---
 
 // --- new code ---
+const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
+const autoplaySpeed = 3000;
 
-(function () {
-  const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
-  const autoplaySpeed = 3000;
+// progress bar
+const $progressBar = $('<div class="progress"></div>');
+$(".progress-bar").empty().append($progressBar);
 
-  const $barHost = $(".progress-bar");
-  if ($barHost.length && !$barHost.data("wired")) {
-    $barHost.data("wired", true).empty().append('<div class="progress"></div>');
+function startProgress() {
+  $progressBar.css({ transition: "none", width: "0%" });
+  void $progressBar[0].offsetWidth; // force reflow
+  $progressBar.css({ transition: `width ${autoplaySpeed}ms linear`, width: "100%" });
+}
+
+// elements
+const $sliderFor = $(".slider-for");
+const $sliderNav = $(".slider-nav");
+const totalNavItems = $sliderNav.find(".nav-item").length;
+const navInfinite = totalNavItems > 4; // infinite only when more than 4
+
+// keep nav classes in sync
+function updateNavClasses(currentSlide) {
+  currentSlide = Number.isFinite(currentSlide) ? currentSlide : 0;
+
+  // remove all custom classes
+  $sliderNav.find(".slick-slide").removeClass("slick-current-custom first-visible last-visible");
+
+  // mark current (add to all clones that represent the slide)
+  $sliderNav.find(`.slick-slide[data-slick-index="${currentSlide}"]`).addClass("slick-current-custom");
+
+  // mark first/last visible (these are the items you round)
+  const $visible = $sliderNav.find(".slick-slide.slick-active");
+  if ($visible.length) {
+    $visible.first().addClass("first-visible");
+    $visible.last().addClass("last-visible");
   }
-  const $progressBar = $barHost.find(".progress");
+}
 
-  function startProgress() {
-    if (!$progressBar.length) return;
-
-    const isSmall = window.matchMedia("(max-width: 991.98px)").matches;
-    if (!isSmall) {
-      $progressBar.css({ transition: "none", width: "0%" });
-      return;
-    }
-
-    $progressBar.css({ transition: "none", width: "0%" });
-    void $progressBar[0].offsetWidth;
-    $progressBar.css({ transition: `width ${autoplaySpeed}ms linear`, width: "100%" });
+// register init/reInit/setPosition handlers BEFORE init so we don't miss the first paint
+$sliderNav.on("init reInit setPosition", function () {
+  if ($sliderFor.hasClass("slick-initialized")) {
+    // nav and for both ready — use rAF to ensure paint
+    requestAnimationFrame(() => updateNavClasses($sliderFor.slick("slickCurrentSlide")));
+  } else {
+    // sliderFor not ready yet — apply a safe default now and let sliderFor init correct it
+    requestAnimationFrame(() => updateNavClasses(0));
   }
+});
 
-  const $sliderNav = $(".slider-nav");
-  const $sliderFor = $(".slider-for");
+$sliderFor.on("init", function () {
+  startProgress();
+  // ensure nav classes update immediately after main slider init
+  requestAnimationFrame(() => updateNavClasses($sliderFor.slick("slickCurrentSlide")));
+});
 
-  if (!$sliderNav.length || !$sliderFor.length) return;
+// initialize nav then main slider (order doesn't matter much because handlers are set)
+$sliderNav.slick({
+  rtl: isRTL,
+  slidesToShow: 4,
+  slidesToScroll: 1,
+  arrows: true,
+  dots: false,
+  infinite: navInfinite,
+  pauseOnHover: false,
+  focusOnSelect: true,
+  responsive: [
+    { breakpoint: 1200, settings: { slidesToShow: 3, slidesToScroll: 1, infinite: navInfinite } },
+    { breakpoint: 992,  settings: { slidesToShow: 2, slidesToScroll: 1, infinite: navInfinite } },
+    { breakpoint: 745,  settings: { slidesToShow: 1, slidesToScroll: 1, infinite: navInfinite } }
+  ]
+});
 
-  if ($sliderNav.hasClass("slick-initialized")) $sliderNav.slick("unslick");
-  if ($sliderFor.hasClass("slick-initialized")) $sliderFor.slick("unslick");
+$sliderFor.slick({
+  rtl: isRTL,
+  slidesToShow: 1,
+  slidesToScroll: 1,
+  arrows: false,
+  fade: true,
+  autoplay: true,
+  autoplaySpeed,
+  speed: 1000,
+  infinite: true,
+  pauseOnHover: false,
+  asNavFor: ".slider-nav"
+});
 
-  // NAV
-  $sliderNav.slick({
-    rtl: isRTL,
-    mobileFirst: true,
-    slidesToShow: 1,
-    slidesToScroll: 1,
-    arrows: true,
-    dots: false,
-    infinite: false,
-    pauseOnHover: false,
-    focusOnSelect: true,
-    asNavFor: ".slider-for",
-    draggable: false, swipe: false, touchMove: false, swipeToSlide: false,
-    accessibility: true,
-    initialSlide: 0,
-    responsive: [
-      { breakpoint: 745, settings: { slidesToShow: 2 } },
-      { breakpoint: 992, settings: { slidesToShow: 3 } },
-      { breakpoint: 1200, settings: { slidesToShow: 4 } }
-    ]
-  });
+// keep nav classes in sync before the slide changes so radius appears instantly
+$sliderFor.on("beforeChange", function (event, slick, currentSlide, nextSlide) {
+  // reset progress
+  $progressBar.css({ transition: "none", width: "0%" });
+  void $progressBar[0].offsetWidth;
+  // update nav classes for the upcoming slide
+  updateNavClasses(nextSlide);
+});
 
-  $sliderNav.on("click", ".slick-slide a, .slick-slide button", function (e) {
-    e.preventDefault();
-    e.stopPropagation();
-    $(this).closest(".slick-slide").trigger("click");
-  });
+$sliderFor.on("afterChange", startProgress);
 
-  // MAIN
-  $sliderFor.on("init", startProgress);
-  $sliderFor.slick({
-    rtl: isRTL,
-    slidesToShow: 1,
-    slidesToScroll: 1,
-    arrows: false,
-    fade: true,
-    autoplay: false,
-    autoplaySpeed,
-    speed: 1000,
-    infinite: true,
-    pauseOnHover: false,
-    draggable: false, swipe: false, touchMove: false, swipeToSlide: false,
-    waitForAnimate: false,
-    initialSlide: 0,
-    asNavFor: ".slider-nav",
-    responsive: [
-      { breakpoint: 992, settings: { autoplay: true, slidesToShow: 1, slidesToScroll: 1 } }
-    ]
-  })
-    .on("beforeChange", () => {
-      if ($progressBar.length) {
-        $progressBar.css({ transition: "none", width: "0%" });
-        void $progressBar[0].offsetWidth;
-      }
-    })
-    .on("afterChange", function (_e, slick, current) {
-      startProgress();
-
-
-      if ($sliderNav.hasClass("slick-initialized")) {
-        $sliderNav.slick('slickGoTo', current, true);
-      }
-
-
-      const $nav = $sliderNav;
-      $nav.find(".slick-slide").removeClass("slick-current-custom");
-      $nav.find(`.slick-slide[data-slick-index="${current}"]`).addClass("slick-current-custom");
-
-      const $slides = $nav.find(".slick-slide");
-      $slides.removeClass("first-visible last-visible");
-      const $visible = $nav.find(".slick-slide.slick-active");
-      $visible.first().addClass("first-visible");
-      $visible.last().addClass("last-visible");
-    });
-
-  $sliderNav.on("click", ".slick-slide", function () {
-    const idx = parseInt($(this).attr("data-slick-index"), 10);
-    if (Number.isFinite(idx)) {
-      $sliderFor.slick("slickGoTo", idx);
-    }
-  });
-
-  window.addEventListener("load", function () {
-    if ($sliderFor.hasClass("slick-initialized")) $sliderFor.slick("setPosition");
-    if ($sliderNav.hasClass("slick-initialized")) {
-      $sliderNav.slick("setPosition").slick("resize");
-      if (window.matchMedia("(max-width: 744px)").matches) {
-        $sliderNav.slick('slickSetOption', 'slidesToShow', 1, true);
-        $sliderNav.slick("setPosition");
-      }
-    }
-  });
-
-  let t;
-  window.addEventListener("resize", rebalance, { passive: true });
-  window.addEventListener("orientationchange", rebalance, { passive: true });
-  function rebalance() {
-    clearTimeout(t);
-    t = setTimeout(() => {
-      if ($sliderNav.hasClass("slick-initialized")) {
-        $sliderNav.slick("resize");
-        if (window.matchMedia("(max-width: 744px)").matches) {
-          $sliderNav.slick('slickSetOption', 'slidesToShow', 1, true);
-        }
-        $sliderNav.slick("setPosition");
-      }
-      if ($sliderFor.hasClass("slick-initialized")) {
-        $sliderFor.slick("setPosition");
-      }
-    }, 120);
+// clicking nav slides main
+$sliderNav.on("click", ".slick-slide", function () {
+  const index = $(this).data("slick-index");
+  if (index !== undefined) {
+    $sliderFor.slick("slickGoTo", index);
   }
-})();
+});
 
-
+// also respond to window resize just in case
+$(window).on("resize", function () {
+  if ($sliderFor.hasClass("slick-initialized")) {
+    updateNavClasses($sliderFor.slick("slickCurrentSlide"));
+  }
+});
 // --- new code end ---
 
 

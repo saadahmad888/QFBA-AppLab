@@ -2788,6 +2788,7 @@
 
     .about-content {
         padding: 40px 0;
+        text-align: justify;
         @include media-breakpoint-down(xl) {
             padding: 40px;
         }

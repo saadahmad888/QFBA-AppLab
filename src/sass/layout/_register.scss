@@ -488,12 +488,15 @@
                 //   pointer-events: none;
                 //   border-style: dashed;
                 //   border-width: 2px;
+                &:dir(rtl){
+                    inset-inline-start: 9.5%;
+                }
             }
 
             .inner-circle-border {
                 position: absolute;
                 top: 19%;
-                inset-inline-start: 15%;
+                inset-inline-start: 14.5%;
                 width: 68%;
                 height: 68%;
                 // border: 0.82px dashed #4C5D87;
@@ -503,6 +506,9 @@
                 //     pointer-events: none;
                 //     border-style: dashed;
                 //   border-width: 2px;
+                &:dir(rtl){
+                    inset-inline-start: 17.5%;
+                }
             }
         }
 

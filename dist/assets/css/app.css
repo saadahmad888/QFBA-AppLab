@@ -12691,13 +12691,19 @@ html[dir=rtl] .register .register-content .heading-wrapper .register-heading h2,
   height: 78%;
   animation: rotate-clockwise 70s linear infinite alternate;
 }
+.register .registration-form .circle-img .circle-border:dir(rtl) {
+  inset-inline-start: 9.5%;
+}
 .register .registration-form .circle-img .inner-circle-border {
   position: absolute;
   top: 19%;
-  inset-inline-start: 15%;
+  inset-inline-start: 14.5%;
   width: 68%;
   height: 68%;
   animation: rotate-clockwise 70s linear infinite alternate;
+}
+.register .registration-form .circle-img .inner-circle-border:dir(rtl) {
+  inset-inline-start: 17.5%;
 }
 @keyframes rotate-clockwise {
   0% {

@@ -14934,12 +14934,12 @@ html[dir=rtl] .explore-courses .counting-wrapper .counting-content h3.h3, html[d
 @media only screen and (max-width: 767.98px) {
   .university-programs .awards .awards-content .awards-item {
     width: 49%;
+    border-radius: 32px;
   }
 }
 @media only screen and (max-width: 575.98px) {
   .university-programs .awards .awards-content .awards-item {
-    width: -moz-fit-content;
-    width: fit-content;
+    width: 200px;
     background-color: transparent;
     border-radius: 30px;
     margin: 0 auto;
@@ -19522,6 +19522,9 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
 }
 .ndp-details .ndp-content .ndp-content__details .tabs .nav-pills .nav-item #pills-info-tab {
   border-radius: 24px 0 0 24px;
+  white-space: nowrap;
+  width: -moz-fit-content;
+  width: fit-content;
 }
 @media (max-width: 575.98px) {
   .ndp-details .ndp-content .ndp-content__details .tabs .nav-pills .nav-item #pills-info-tab {

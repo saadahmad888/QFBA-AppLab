@@ -1,58 +1,58 @@
-.nu-international-stds{
-    .why-northumbria{
-        .why-northumbria-content{
+.nu-international-stds {
+    .why-northumbria {
+        .why-northumbria-content {
             padding: 0;
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 padding: 0 !important;
             }
-            .why-nu-wrapper{
+            .why-nu-wrapper {
                 padding-top: 25px;
             }
         }
     }
 }
-.international-students{
+.international-students {
     padding-top: 40px;
     padding-bottom: 22px;
     position: relative;
     z-index: 1;
-    @include media-breakpoint-down(lg){
+    @include media-breakpoint-down(lg) {
         padding-top: 20px;
     }
-    .left-bg{
+    .left-bg {
         position: absolute;
         top: 0;
         inset-inline-start: 0;
         z-index: 2;
         pointer-events: none;
     }
-    .right-bg{
+    .right-bg {
         position: absolute;
         bottom: -50px;
         inset-inline-end: 0;
         z-index: 2;
         pointer-events: none;
     }
-    .about-details{
-        .about-img{
+    .about-details {
+        .about-img {
             position: relative;
             z-index: 3;
             max-width: 588px;
             max-height: 286px;
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 width: 100% !important;
             }
-            @include media-breakpoint-down(md){
+            @include media-breakpoint-down(md) {
                 margin-bottom: 70px !important;
             }
         }
-        .apply-btn{
+        .apply-btn {
             position: absolute;
             bottom: -37%;
             inset-inline-end: 37%;
             width: 115px;
             height: 115px;
-            @include media-breakpoint-down(md){
+            @include media-breakpoint-down(md) {
                 inset-inline-start: 50% !important;
                 bottom: -12%;
                 // width: 75px;
@@ -68,60 +68,61 @@
 }
 
 //why qatar section
-.why-qatar{
+.why-qatar {
     background-color: $black;
     padding: 80px 0;
     margin-top: 64px;
 
-    @include media-breakpoint-down(lg){
+    @include media-breakpoint-down(lg) {
         margin-top: 18px;
         padding: 30px 0;
     }
-    .why-qatar-content{
-        .why-qatar-wrapper{
+    .why-qatar-content {
+        .why-qatar-wrapper {
             display: flex;
             padding-top: 28px;
             flex-wrap: wrap;
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 padding-top: 18px;
                 gap: 12px;
             }
-            .why-qatar-item{
+            .why-qatar-item {
                 width: calc(100% / 6);
                 display: flex;
                 justify-content: center;
                 align-items: center;
                 flex-direction: column;
-                .p{
+                .p {
                     font-size: 17px;
-                    @include media-breakpoint-down(lg){
+                    @include media-breakpoint-down(lg) {
                         font-size: 16px;
                     }
-                    @include media-breakpoint-down(md){
+                    @include media-breakpoint-down(md) {
                         font-size: 14px;
                     }
                 }
-                .item-icon{
-                    svg, img{
+                .item-icon {
+                    svg,
+                    img {
                         width: 80px;
                         height: 80px;
 
-                        @include media-breakpoint-down(lg){
+                        @include media-breakpoint-down(lg) {
                             width: 50px;
                             height: 50px;
                         }
                     }
                 }
-                @include media-breakpoint-down(xl){
-                    width: calc(100%/3);
+                @include media-breakpoint-down(xl) {
+                    width: calc(100% / 3);
                 }
-                @include media-breakpoint-down(lg){
+                @include media-breakpoint-down(lg) {
                     width: 48%;
                     padding: 10px;
                     border-radius: 8px;
                     border: 1px solid rgba(187, 190, 196, 0.25);
                 }
-                @include media-breakpoint-down(sm){
+                @include media-breakpoint-down(sm) {
                     width: 47%;
                     height: 135px;
                 }
@@ -131,78 +132,81 @@
 }
 
 //faqs section
-.faqs{
+.faqs {
     padding: 64px 0 194px 0;
     background-image: url("../../assets/images/counting-bg.png");
     background-repeat: no-repeat;
     background-size: inherit;
-    @include media-breakpoint-down(lg){
+    @include media-breakpoint-down(lg) {
         padding: 20px 0 64px 0;
     }
-    .faqs-content{
-        .faqs-heading{
+    .faqs-content {
+        .faqs-heading {
             width: 100%;
             max-width: 955px;
             margin: 0 auto;
-            .h4{
+            .h4 {
                 color: $orange;
             }
             margin-bottom: 64px;
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 margin-bottom: 32px;
             }
-            .p{
+            .p {
                 font-weight: 500;
                 color: $gray;
             }
         }
-        .faqs-accordion{
+        .faqs-accordion {
             background-color: $light;
             border-radius: 8px;
             padding: 24px 32px;
-            .accordion{
+            .accordion {
                 --bs-accordion-bg: $light;
-                .accordion-item{
+                .accordion-item {
                     border: 0;
                     background-color: $light;
-                    .p{
+                    .p {
                         border-bottom: 1px solid #dee2e6;
-                        button{
+                        button {
                             font-weight: 500;
                             display: flex;
                             justify-content: space-between;
                             align-items: center;
                             color: $black;
-                            i{
-                                font-size: 14px;
-                                transition:transform 500ms ease;
+                            &:dir(rtl) {
+                                text-align: right;
                             }
-                            &::after{
+                            i {
+                                font-size: 14px;
+                                transition: transform 500ms ease;
+                            }
+                            &::after {
                                 display: none;
                             }
                         }
                     }
-                    .accordion-body{
+                    .accordion-body {
                         color: $gray;
                         font-size: 18px;
                         font-weight: 500;
-                        @include media-breakpoint-down(lg){
+                        @include media-breakpoint-down(lg) {
                             font-size: 16px;
                         }
-                        @include media-breakpoint-down(md){
+                        @include media-breakpoint-down(md) {
                             font-size: 14px;
                         }
                     }
                 }
             }
         }
-        .accordion-button:not(.collapsed){
+        .accordion-button:not(.collapsed) {
             background-color: transparent !important;
-            i{
+            i {
                 transform: rotate(-180deg);
             }
         }
-        .accordion-button:focus{
+        .accordion-button:focus {
             box-shadow: none;
         }
     }
@@ -212,7 +216,7 @@
         &.fs--light-white {
             opacity: 1;
 
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 line-height: inherit;
                 margin-bottom: 0;
                 font-size: 14px;

@@ -3195,6 +3195,9 @@
                         img {
                             height: 12px;
                             width: auto;
+                            &:dir(rtl){
+                                transform: scaleX(-1);
+                            }
                         }
                     }
                 }

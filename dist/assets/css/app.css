@@ -2068,6 +2068,8 @@ header .header-content .logo img {
   height: 75px;
   -o-object-fit: contain;
      object-fit: contain;
+  position: relative;
+  top: 4px;
 }
 @media (max-width: 1399.98px) {
   header .header-content .logo img {
@@ -2153,16 +2155,18 @@ header .header-content .nav-toggler i {
   border-radius: 43px;
   border: 0.5px solid rgba(1, 27, 112, 0.1);
   background: rgba(239, 242, 255, 0.5019607843);
-  font-size: 17px;
+  font-size: 14px;
   font-weight: 500;
   height: 56px;
   font-style: normal;
 }
 .search-bar .search-input-wrapper .search-input::-moz-placeholder {
   color: #888;
+  font-size: 14px;
 }
 .search-bar .search-input-wrapper .search-input::placeholder {
   color: #888;
+  font-size: 14px;
 }
 .search-bar .search-input-wrapper .search-input:focus-visible {
   outline: none;
@@ -2207,6 +2211,7 @@ header .header-content .nav-toggler i {
 }
 .users ul li:last-child {
   margin-inline-end: 0px;
+  cursor: pointer;
 }
 .users ul li:last-child img {
   width: 46px;
@@ -5655,6 +5660,9 @@ html[dir=rtl] .explore-courses .counting-wrapper .counting-content h3.h3, html[d
 .home-latest-news .latest-news .news-items.forLessCards .news-item .news-detail .sci .read-attend .read-more img {
   height: 12px;
   width: auto;
+}
+.home-latest-news .latest-news .news-items.forLessCards .news-item .news-detail .sci .read-attend .read-more img:dir(rtl) {
+  transform: scaleX(-1);
 }
 .home-latest-news .latest-news .news-items.forLessCards .news-item:hover .sci {
   transform: translateY(0);
@@ -10672,13 +10680,17 @@ html[dir=rtl] .design .design-details .design-content h4, html[dir=rtl] .design 
   margin: 0 10px;
   border: 1px solid rgba(35, 64, 142, 0.2);
   flex-shrink: 0;
+  height: 85px;
+  width: 100%;
+  overflow: hidden;
 }
 .our-clients .clients-slider .client img {
   width: 100%;
-  height: 90px;
+  height: 100%;
   -o-object-fit: contain;
      object-fit: contain;
   border-radius: 12px;
+  max-height: 100%;
 }
 .our-clients .our-clients-content .our-clients-heading p {
   font-weight: 300;
@@ -11835,7 +11847,7 @@ html[dir=rtl] .design .design-details .design-content h4, html[dir=rtl] .design 
   }
 }
 .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item .event-detail .card-img img {
-  min-height: 292px;
+  height: 292px;
   min-width: 466px;
   width: 100%;
   -o-object-fit: cover;
@@ -11846,6 +11858,7 @@ html[dir=rtl] .design .design-details .design-content h4, html[dir=rtl] .design 
 @media (max-width: 575.98px) {
   .all-events .all-events-content .tab-content .upcoming-events .events-list .event-item .event-detail .card-img img {
     min-width: 100%;
+    height: 240px;
   }
 }
 @media only screen and (max-width: 640px) {
@@ -15014,7 +15027,7 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
 }
 @media (max-width: 991.98px) {
   .northumbria-university .nu-hero {
-    padding: 120px 0 40px 0;
+    padding: 40px 0 40px 0;
   }
 }
 .northumbria-university .nu-hero .nu-content .h2 {
@@ -16317,6 +16330,9 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
   height: 12px;
   width: auto;
 }
+.NUEventsSec .latest-news .news-items.forLessCards .news-item .news-detail .sci .read-attend .read-more img:dir(rtl) {
+  transform: scaleX(-1);
+}
 .NUEventsSec .latest-news .news-items.forLessCards .news-item:hover .sci {
   transform: translateY(0);
 }
@@ -16445,12 +16461,14 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
     font-size: 14px;
   }
 }
-.why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .item-icon svg, .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .item-icon img {
+.why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .item-icon svg,
+.why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .item-icon img {
   width: 80px;
   height: 80px;
 }
 @media (max-width: 991.98px) {
-  .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .item-icon svg, .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .item-icon img {
+  .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .item-icon svg,
+  .why-qatar .why-qatar-content .why-qatar-wrapper .why-qatar-item .item-icon img {
     width: 50px;
     height: 50px;
   }
@@ -16525,6 +16543,9 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
   justify-content: space-between;
   align-items: center;
   color: #000;
+}
+.faqs .faqs-content .faqs-accordion .accordion .accordion-item .p button:dir(rtl) {
+  text-align: right;
 }
 .faqs .faqs-content .faqs-accordion .accordion .accordion-item .p button i {
   font-size: 14px;
@@ -18857,6 +18878,11 @@ html[dir=rtl] .student-life .educate-student .donate-to-qatar-bar .dtq-cta a img
 .academic-details .ac-top-sec .academic-content-wrapper .academic-img img {
   width: 100%;
 }
+@media (max-width: 575.98px) {
+  .academic-details .ac-top-sec .academic-content-wrapper .academic-img img {
+    margin-top: 15px;
+  }
+}
 .academic-details .ac-top-sec .academic-content-wrapper .academic-img::before {
   content: "";
   position: absolute;
@@ -18866,6 +18892,11 @@ html[dir=rtl] .student-life .educate-student .donate-to-qatar-bar .dtq-cta a img
   border-inline-start: 5px solid #f26522;
   inset-inline-start: -15px;
   top: -15px;
+}
+@media (max-width: 575.98px) {
+  .academic-details .ac-top-sec .academic-content-wrapper .academic-img::before {
+    top: 0;
+  }
 }
 .academic-details .ac-top-sec .academic-content-wrapper .academic-img .right-line {
   content: "";
@@ -21854,7 +21885,7 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
   height: 100%;
   border-radius: inherit;
   padding: 1px;
-  background: linear-gradient(146.99deg, #FFFFFF -31.85%, rgba(255, 255, 255, 0) 94.91%);
+  background: linear-gradient(146.99deg, #ffffff -31.85%, rgba(255, 255, 255, 0) 94.91%);
   -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: destination-out;
   mask-composite: exclude;
@@ -25173,13 +25204,14 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   .search-bar .search-input-wrapper .search-input {
     height: 40px;
     padding-inline-start: 50px;
+    font-size: 12px;
   }
   .search-bar .search-input-wrapper .search-input::-moz-placeholder {
-    font-size: 14px;
+    font-size: 12px;
     font-weight: 500;
   }
   .search-bar .search-input-wrapper .search-input::placeholder {
-    font-size: 14px;
+    font-size: 12px;
     font-weight: 500;
   }
   .search-bar .search-input-wrapper .search-icon {
@@ -25801,8 +25833,8 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   .our-clients .clients-slider .client img {
     width: 100%;
     height: 100%;
-    -o-object-fit: cover;
-       object-fit: cover;
+    -o-object-fit: contain;
+       object-fit: contain;
     -o-object-position: center center;
        object-position: center center;
   }
@@ -25856,6 +25888,7 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   }
   .tab-content .cards-wrapper .card .card-content .h3 {
     font-size: 16px;
+    height: 40px;
   }
   .tab-content .cards-wrapper .card .card-content .card-description {
     font-size: 12px;

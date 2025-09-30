@@ -1,4 +1,4 @@
-.sticky-menu{
+.sticky-menu {
     position: fixed;
     bottom: 30px;
     // opacity: 1;
@@ -11,12 +11,14 @@
     border-radius: 16px;
     padding: 10px 10.22px 10px 10px;
     transition: height 0.5s ease-in-out;
-    transition: max-width 0.5s ease-in-out, transform 0.5s ease-in-out;
+    transition:
+        max-width 0.5s ease-in-out,
+        transform 0.5s ease-in-out;
 
-    @include media-breakpoint-down(lg){
+    @include media-breakpoint-down(lg) {
         display: none;
     }
-    .menu-wrapper{
+    .menu-wrapper {
         display: flex;
         align-items: center;
         flex-wrap: wrap;
@@ -27,10 +29,10 @@
 
         // @media (min-width: 1100px) and (max-width: 1400px) {
         //     gap: 6px;
-        // }    
+        // }
     }
-    .menu-item{
-        a{
+    .menu-item {
+        a {
             color: $white;
             font-size: 18px;
             padding: 14px;
@@ -39,7 +41,7 @@
                 font-size: 15px;
                 padding: 10px;
             }
-            @include media-breakpoint-down(lg){
+            @include media-breakpoint-down(lg) {
                 font-size: 14px;
             }
         }
@@ -57,44 +59,49 @@
             height: 60px;
 
             border-radius: 12px; // Rounded corners
-            background: rgba(187, 190, 196, 0.30); // Background color if needed
+            background: rgba(187, 190, 196, 0.3); // Background color if needed
             padding: 10px 16px;
             border: 1px solid transparent; // Transparent border to avoid conflicts
             background-clip: padding-box; // Makes sure the background follows the border radius
-          
+
             position: relative; // Needed for the pseudo-element
-            transition: background 0.5s ease, transform 0.5s ease;
+            transition:
+                background 0.5s ease,
+                transform 0.5s ease;
             transform: scale(1.05);
 
             @media (min-width: 1100px) and (max-width: 1400px) {
                 min-width: 110px;
                 padding: 10px 6px;
             }
-          
+
             &::before {
-              content: "";
-              position: absolute;
-              top: 0;
-              inset-inline-start: 0;
-              width: 100%;
-              height: 100%;
-              border-radius: inherit; // Inherits parent border radius
-              padding: 1px; // Thickness of the gradient border
-              background: linear-gradient(146.99deg, #FFFFFF -31.85%, rgba(255, 255, 255, 0) 94.91%);
-              -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0); // Mask to apply the gradient on the border only
-              -webkit-mask-composite: destination-out;
-              mask-composite: exclude;
-              pointer-events: none; // Prevent interaction
+                content: "";
+                position: absolute;
+                top: 0;
+                inset-inline-start: 0;
+                width: 100%;
+                height: 100%;
+                border-radius: inherit; // Inherits parent border radius
+                padding: 1px; // Thickness of the gradient border
+                background: linear-gradient(146.99deg, #ffffff -31.85%, rgba(255, 255, 255, 0) 94.91%);
+                -webkit-mask:
+                    linear-gradient(#fff 0 0) content-box,
+                    linear-gradient(#fff 0 0); // Mask to apply the gradient on the border only
+                -webkit-mask-composite: destination-out;
+                mask-composite: exclude;
+                pointer-events: none; // Prevent interaction
             }
-          
+
             a {
-              font-weight: 500;
-              position: relative; // Keep text above gradient
-              z-index: 1; 
+                font-weight: 500;
+                position: relative; // Keep text above gradient
+                z-index: 1;
             }
-          }
-          
-        &.close, &.hamburger{
+        }
+
+        &.close,
+        &.hamburger {
             border-radius: 12px;
             width: 68px;
             height: 60px;
@@ -102,41 +109,41 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            a{
+            a {
                 font-size: 19.28px;
             }
         }
     }
-    .small-menu{
+    .small-menu {
         display: flex;
         transition: opacity 0.5s ease-in-out;
         align-items: center;
         justify-content: center;
         flex-wrap: wrap;
         gap: 10px;
-        .msg-wrapper{
-            .msg-icon{
+        .msg-wrapper {
+            .msg-icon {
                 margin: 0 24px;
             }
-            .msg-input{
-                input{
+            .msg-input {
+                input {
                     background-color: transparent;
                     border: none;
-                    &::placeholder{
+                    &::placeholder {
                         color: $white;
                         opacity: 40%;
                         font-size: 18px;
                         font-weight: 400;
                     }
-                    &:focus-visible{
+                    &:focus-visible {
                         outline: none;
                     }
                 }
             }
         }
-        .menu-item{
-            a{
-                &.dark-btn{
+        .menu-item {
+            a {
+                &.dark-btn {
                     width: 150px;
                     height: 60px;
                     border-radius: 12px;
@@ -148,10 +155,10 @@
     &.collapsed {
         max-width: 1400px;
         ul.menu-wrapper {
-          display: flex;
+            display: flex;
         }
         .small-menu {
-          display: none;
+            display: none;
         }
     }
 }

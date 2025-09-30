@@ -114,6 +114,9 @@
                 }
                 img {
                     width: 100%;
+                    @include media-breakpoint-down(sm) {
+                        margin-top: 15px;
+                    }
                 }
 
                 &::before {
@@ -125,6 +128,9 @@
                     border-inline-start: 5px solid #f26522;
                     inset-inline-start: -15px;
                     top: -15px;
+                    @include media-breakpoint-down(sm) {
+                        top: 0;
+                    }
                 }
                 .right-line {
                     content: "";

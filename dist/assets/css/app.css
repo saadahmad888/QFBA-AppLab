@@ -21758,6 +21758,7 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
   font-size: 15px;
   font-weight: 300;
   padding: 12px;
+  white-space: nowrap;
 }
 .inquire-card .inquire-btn .secondary-btn.btn-dark {
   background-color: #000;
@@ -25866,10 +25867,6 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   .inquire-card .inquire-card__image {
     margin-bottom: 30px;
     margin-inline-end: 0;
-  }
-  .inquire-card .inquire-btn {
-    width: 150px;
-    height: 45px;
   }
   .area-of-focus .area-of-focus-details .area-of-focus-heading h2,
   .area-of-focus .area-of-focus-details .area-of-focus-heading .h2 {

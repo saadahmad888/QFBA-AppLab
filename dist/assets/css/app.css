@@ -7222,6 +7222,11 @@ html[dir=rtl] .closed-badge {
   line-height: 23px;
   color: #F5F5EF;
 }
+.examination .examintaion-content a {
+  font-size: 16px;
+  line-height: 23px;
+  color: #F5F5EF;
+}
 .examination .examintaion-content h6, .examination .examintaion-content .h6 {
   color: #fff;
   font-size: 18px;

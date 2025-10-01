@@ -27331,7 +27331,6 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
 }
 .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-counter #testimonialCounter span {
   color: rgb(217, 217, 217);
-  margin-inline-start: 5px;
 }
 .northumbria-university .student-testimonial .student-testimonial-details .student-testimonial-counter span {
   color: #fff;
@@ -28653,9 +28652,6 @@ html[dir=rtl] .nu-about .about-us .about-details .apply-btn {
 .student-life .internship-opportunities .heading-btn .dark-btn img {
   margin-inline-end: 10px;
 }
-.student-life .internship-opportunities .heading-btn .dark-btn img:dir(rtl) {
-  transform: scale(-1);
-}
 @media (max-width: 575.98px) {
   .student-life .internship-opportunities .heading-btn h2 + .dark-btn, .student-life .internship-opportunities .heading-btn .h2 + .dark-btn {
     display: none !important;
@@ -29112,7 +29108,7 @@ html[dir=rtl] .student-life .educate-student .donate-to-qatar-bar .dtq-cta a img
 }
 @media (max-width: 1399.98px) {
   .student-life .our-alumni .alumni-gallary .board .boar-wrapper .member .member-img {
-    max-height: 170px;
+    max-height: 250px;
   }
 }
 .student-life .our-alumni .alumni-gallary .board .boar-wrapper .member .member-img img {
@@ -29122,7 +29118,7 @@ html[dir=rtl] .student-life .educate-student .donate-to-qatar-bar .dtq-cta a img
 }
 @media (max-width: 1399.98px) {
   .student-life .our-alumni .alumni-gallary .board .boar-wrapper .member .member-img img {
-    min-height: 170px;
+    min-height: 250px;
   }
 }
 @media (max-width: 767.98px) {

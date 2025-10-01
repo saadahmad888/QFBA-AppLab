@@ -291,9 +291,9 @@
                 min-width: 180px;
                 img {
                     margin-inline-end: 10px;
-                    &:dir(rtl){
-                        transform: scale(-1);
-                    }
+                    // &:dir(rtl){
+                    //     transform: scale(-1);
+                    // }
                 }
             }
             h2 + .dark-btn {
@@ -709,14 +709,14 @@
                             border-radius: 8px;
                             overflow: hidden;
                             @include media-breakpoint-down(xxl) {
-                                max-height: 170px;
+                                max-height: 250px;
                             }
                             img {
                                 min-height: 223px;
                                 transition: transform 500ms ease;
                                 transform: translateZ(0);
                                 @include media-breakpoint-down(xxl) {
-                                    min-height: 170px;
+                                    min-height: 250px;
                                 }
                                 @include media-breakpoint-down(md) {
                                     min-height: 100%;

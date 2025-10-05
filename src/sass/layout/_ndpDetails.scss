@@ -1508,13 +1508,15 @@ table {
             border: 0;
             border-radius: 0;
             background-color: transparent;
+            font-size: 12px !important;
+            font-weight: 500 !important;
             &:hover {
                 border: 0;
                 border-radius: 0;
                 background-color: transparent;
             }
             &::placeholder {
-                font-size: 10px !important;
+                font-size: 11px !important;
                 font-weight: 600;
             }
         }

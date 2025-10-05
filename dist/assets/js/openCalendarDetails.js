@@ -29,41 +29,82 @@ document.addEventListener("DOMContentLoaded", function () {
   
   //video slider
   $(document).ready(function () {
-    //if ($('.video-slider .video-slide').length > 2) {
-      $('.video-slider').slick({
-        rtl: isRTL,
-        slidesToShow: 2,
-        slidesToScroll: 1,
-        arrows: true,
-        autoplay: false,
-        infinite:true,
-        // autoplaySpeed: 3000,
-        responsive: [
-          {
-            breakpoint: 1200,
-            settings:{
-              slidesToShow: 3,
-            }
-          },
-          {
-            breakpoint: 1024,
-            settings:{
-              slidesToShow: 2,
-            }
+  const $slider = $('.video-slider');
+  const slideCount = $slider.find('.video-slide').length;
 
-          },
-          {
-            breakpoint: 600,
-            settings: {
-              slidesToShow: 1,
-              arrows: false,
-              dots: true,
-            },
-          },
-        ],
-      });
-    //}
+  $slider.slick({
+    rtl: isRTL,
+    slidesToShow: 2,
+    slidesToScroll: 1,
+    arrows: true,
+    autoplay: false,
+    infinite: slideCount > 1, // disable infinite for single item
+    responsive: [
+      {
+        breakpoint: 1200,
+        settings: {
+          slidesToShow: 3,
+        },
+      },
+      {
+        breakpoint: 1024,
+        settings: {
+          slidesToShow: 2,
+        },
+      },
+      {
+        breakpoint: 600,
+        settings: {
+          slidesToShow: 1,
+          arrows: false,
+          dots: true,
+        },
+      },
+    ],
   });
+
+  // Add a class when only one slide exists
+  if (slideCount === 1) {
+    $slider.addClass('single-slide');
+  }
+});
+
+  // $(document).ready(function () {
+  //   //if ($('.video-slider .video-slide').length > 2) {
+  //     $('.video-slider').slick({
+  //       rtl: isRTL,
+  //       slidesToShow: 2,
+  //       slidesToScroll: 1,
+  //       arrows: true,
+  //       autoplay: false,
+  //       infinite:true,
+  //       // autoplaySpeed: 3000,
+  //       responsive: [
+  //         {
+  //           breakpoint: 1200,
+  //           settings:{
+  //             slidesToShow: 3,
+  //           }
+  //         },
+  //         {
+  //           breakpoint: 1024,
+  //           settings:{
+  //             slidesToShow: 2,
+  //           }
+
+  //         },
+  //         {
+  //           breakpoint: 600,
+  //           settings: {
+  //             slidesToShow: 1,
+  //             arrows: false,
+  //             dots: true,
+  //           },
+  //         },
+  //       ],
+  //     });
+  //   //}
+  // });
    
   
 

@@ -966,6 +966,9 @@
         .video-slide {
             text-align: center;
             margin-right: 30px;
+            @media only screen and (max-width: 590px) {
+                margin-right: 0px;
+            }
             .video-wrapper {
                 position: relative;
                 border-radius: 10px;
@@ -1010,6 +1013,9 @@
                 font-size: 19px;
                 font-weight: 500;
                 color: #293238;
+                @media only screen and (max-width: 590px) {
+                    max-width: 100%;
+                }
             }
         }
         .video-wrapper {
@@ -1537,4 +1543,15 @@
         min-height: auto;
         height: auto;
     }
+}
+
+.video-slider.single-slide .slick-track {
+    display: flex;
+    justify-content: flex-start; /* align left */
+    margin-left: 0;
+    margin-inline-start: 0;
+}
+
+.video-slider.single-slide .slick-slide {
+    width: 100% !important; /* force half width */
 }

@@ -7671,6 +7671,11 @@ html[dir=rtl] .closed-badge {
   text-align: center;
   margin-right: 30px;
 }
+@media only screen and (max-width: 590px) {
+  .client-testimonials .video-slider .video-slide {
+    margin-right: 0px;
+  }
+}
 .client-testimonials .video-slider .video-slide .video-wrapper {
   position: relative;
   border-radius: 10px;
@@ -7709,6 +7714,11 @@ html[dir=rtl] .closed-badge {
   font-size: 19px;
   font-weight: 500;
   color: #293238;
+}
+@media only screen and (max-width: 590px) {
+  .client-testimonials .video-slider .video-slide .video-title {
+    max-width: 100%;
+  }
 }
 .client-testimonials .video-slider .video-wrapper {
   position: relative;

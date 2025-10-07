@@ -386,10 +386,25 @@ document.addEventListener('DOMContentLoaded', () => {
 
 //select 2
 document.addEventListener("DOMContentLoaded", function () {
-    $('.select2-multiple').select2({
-      placeholder: "Select Options",
-      allowClear: false,
-      width: '100%'
-    });
+  const $select = $('.select2-multiple');
+
+  $select.select2({
+    placeholder: "Select all that apply",
+    allowClear: false,
+    width: '100%',
   });
+
+  // On change, check if anything is selected
+  $select.on('change', function () {
+    const hasValue = $(this).val() && $(this).val().length > 0;
+    const $selectContainer = $(this).closest('.custom-select2');
+
+    if (hasValue) {
+      $selectContainer.addClass('has-selection');
+    } else {
+      $selectContainer.removeClass('has-selection');
+    }
+  });
+});
+
   

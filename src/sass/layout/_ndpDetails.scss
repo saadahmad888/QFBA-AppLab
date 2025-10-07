@@ -1502,7 +1502,7 @@ table {
         display: flex;
         align-items: center;
         margin-bottom: 0px;
-        width: fit-content;
+        width: -webkit-fill-available;
         .select2-search__field {
             width: 100%;
             border: 0;
@@ -1519,6 +1519,11 @@ table {
                 font-size: 11px !important;
                 font-weight: 600;
             }
+        }
+    }
+    &.has-selection{
+        .select2-search{
+            width: fit-content;
         }
     }
     &:dir(rtl) {

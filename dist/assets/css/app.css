@@ -5698,11 +5698,39 @@ ul {
 }
 @media (max-width: 767.98px) {
   .open-calendar-courses p {
+    font-size: 16px;
+    line-height: 28px;
+    margin-bottom: 16px;
+    font-weight: 500 !important;
+    color: #3b3c3f;
+  }
+}
+@media (max-width: 767.98px) {
+  .open-calendar-courses p.blackParagrph {
     font-size: 15px;
+    line-height: 28px;
+    margin-bottom: 16px;
+    font-weight: 500 !important;
+    color: #000;
+  }
+}
+@media (max-width: 767.98px) {
+  .open-calendar-courses p.BoldBigger {
+    font-size: 16px;
     line-height: 28px;
     margin-bottom: 16px;
     font-weight: 600 !important;
     color: #3b3c3f;
+  }
+}
+@media (max-width: 767.98px) {
+  .open-calendar-courses p.devSuggestion {
+    font-size: 14px;
+    line-height: 22px;
+    margin-bottom: 16px;
+    font-weight: 500 !important;
+    color: #383d4c;
+    letter-spacing: 0.3px;
   }
 }
 .open-calendar-courses .oc-wrapper {

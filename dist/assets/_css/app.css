@@ -12004,47 +12004,43 @@ textarea.form-control-lg {
 /*b5 end ---------------------------------------------------------------------------------------------------------------------*/
 @font-face {
   font-family: "Paralucent";
-  src: url("../../assets/fonts/Paralucent-Bold.ttf");
-  src: url("../../assets/fonts/Paralucent-Bold.otf") format("otf");
+  src: url("../fonts/Paralucent-Bold.ttf"), url("../fonts/Paralucent-Bold.otf") format("otf"), url("../fonts/Paralucent-Bold.woff2") format("woff2"), url("../fonts/Paralucent-Bold.woff") format("woff"), url("../fonts/Paralucent-Bold.eot") format("eot"), url("../fonts/Paralucent-Bold.svg") format("svg");
   font-weight: 600; /* Bold weight */
   font-style: normal;
 }
 @font-face {
   font-family: "Paralucent";
-  src: url("../../assets/fonts/Paralucent-Light.ttf");
-  src: url("../../assets/fonts/Paralucent-Light.otf") format("otf");
+  src: url("../fonts/Paralucent-Light.ttf"), url("../fonts/Paralucent-Light.otf") format("otf"), url("../fonts/Paralucent-Light.woff2") format("woff2"), url("../fonts/Paralucent-Light.woff") format("woff"), url("../fonts/Paralucent-Light.eot") format("eot"), url("../fonts/Paralucent-Light.svg") format("svg");
   font-weight: 300;
   font-style: normal;
 }
 @font-face {
   font-family: "Paralucent";
-  src: url("../../assets/fonts/Paralucent-ExtraLight.ttf");
+  src: url("../fonts/Paralucent-ExtraLight.ttf"), url("../fonts/Paralucent-ExtraLight.otf") format("otf"), url("../fonts/Paralucent-ExtraLight.woff2") format("woff2"), url("../fonts/Paralucent-ExtraLight.woff") format("woff"), url("../fonts/Paralucent-ExtraLight.eot") format("eot"), url("../fonts/Paralucent-ExtraLight.svg") format("svg");
   font-weight: 200;
   font-style: normal;
 }
 @font-face {
   font-family: "Paralucent";
-  src: url("../../assets/fonts/Paralucent-Medium.ttf");
-  src: url("../../assets/fonts/Paralucent-Medium.otf") format("otf");
+  src: url("../fonts/Paralucent-Medium.ttf"), url("../fonts/Paralucent-Medium.otf") format("otf"), url("../fonts/Paralucent-Medium.woff2") format("woff2"), url("../fonts/Paralucent-Medium.woff") format("woff"), url("../fonts/Paralucent-Medium.eot") format("eot"), url("../fonts/Paralucent-Medium.svg") format("svg");
   font-weight: 500;
   font-style: normal;
 }
 @font-face {
   font-family: "Paralucent";
-  src: url("../../assets/fonts/ParalucentText-Book.ttf");
-  src: url("../../assets/fonts/ParalucentText-Book.otf") format("otf");
+  src: url("../fonts/ParalucentText-Book.ttf"), url("../fonts/ParalucentText-Book.otf") format("otf"), url("../fonts/ParalucentText-Book.woff2") format("woff2"), url("../fonts/ParalucentText-Book.woff") format("woff"), url("../fonts/ParalucentText-Book.eot") format("eot"), url("../fonts/ParalucentText-Book.svg") format("svg");
   font-weight: 400;
   font-style: normal;
 }
 @font-face {
   font-family: "Paralucent-demibold";
-  src: url("../../assets/fonts/Paralucent-DemiBold.ttf");
+  src: url("../fonts/Paralucent-DemiBold.ttf"), url("../fonts/Paralucent-DemiBold.woff2") format("woff2"), url("../fonts/Paralucent-DemiBold.woff") format("woff"), url("../fonts/Paralucent-DemiBold.eot") format("eot"), url("../fonts/Paralucent-DemiBold.svg") format("svg");
   font-weight: 400;
   font-style: normal;
 }
 @font-face {
   font-family: "Paralucent-medium";
-  src: url("../../assets/fonts/Paralucent-Medium.ttf");
+  src: url("../fonts/Paralucent-Medium.ttf"), url("../fonts/Paralucent-Medium.woff2") format("woff2"), url("../fonts/Paralucent-Medium.woff") format("woff"), url("../fonts/Paralucent-Medium.eot") format("eot"), url("../fonts/Paralucent-Medium.svg") format("svg");
   font-weight: 400;
   font-style: normal;
 }
@@ -12111,7 +12107,7 @@ textarea.form-control-lg {
 }
 :root {
   --primary-font: "Paralucent", sans-serif;
-  --secondary-font:"spaceGrotesk", sans-serif;
+  --secondary-font: "spaceGrotesk", sans-serif;
   --arabic-font: "Beiruti", sans-serif;
 }
 

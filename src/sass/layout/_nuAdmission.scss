@@ -39,3 +39,25 @@
             }
         }
 }
+
+//flat picker
+.flatpickr-month {
+    height: 65px !important;
+}
+.flatpickr-current-month {
+    height: 100% !important;
+}
+.flatpickr-input{
+    height: 54px;
+}
+.flatpickr-monthDropdown-months {
+    margin-inline-end: 5px !important;
+    font-size: 12px !important;
+    color: #000 !important;
+}
+.flatpickr-current-month .flatpickr-monthDropdown-months, .flatpickr-current-month input.cur-year{
+    background-color: rgba(9, 17, 38, 0.02);
+    border-radius: 10px;
+    border: 1px solid rgba(9, 17, 38, 0.15);
+    height: 42px;
+}       

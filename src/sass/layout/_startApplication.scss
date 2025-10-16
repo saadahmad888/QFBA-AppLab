@@ -369,6 +369,7 @@
                         background-color: #09112605;
                         margin-bottom: 0;
                         border-radius: 10px;
+                        
                         .attachIcon{
                             position: absolute;
                             top: 25px;
@@ -380,6 +381,12 @@
                         }
                         .placeholder-text{
                             color: #76787C;
+                            display: inline-block;
+                            max-width: 30ch;       /* roughly 10 characters */
+                            overflow: hidden;
+                            white-space: nowrap;
+                            text-overflow: ellipsis;
+                            vertical-align: middle;
                         }
 
                     }
@@ -444,6 +451,7 @@ input[type="radio"]:checked {
         background-repeat: no-repeat;
         background-size: contain;
         margin-bottom: 25px;
+        cursor: pointer;
         .custom-badge {
             width: 100%;
             max-width: 243px;
@@ -516,6 +524,14 @@ input[type="radio"]:checked {
             width: 32px;
             height: 32px;
         }
+      }
+      .badge-wrapper{
+        display: inline-block;
+        max-width: 15ch;
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        vertical-align: middle;
       }
       .badge-label {
         font-size: 14px;

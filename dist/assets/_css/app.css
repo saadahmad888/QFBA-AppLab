@@ -31866,6 +31866,12 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
 }
 .start-application-page .inputs-wrapper .input .academic-documents-label .upload-file .placeholder-text {
   color: #76787C;
+  display: inline-block;
+  max-width: 30ch; /* roughly 10 characters */
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  vertical-align: middle;
 }
 .start-application-page .inputs-wrapper.graduate {
   margin-bottom: 0;
@@ -31928,6 +31934,7 @@ input[type=radio]:checked::after {
   background-repeat: no-repeat;
   background-size: contain;
   margin-bottom: 25px;
+  cursor: pointer;
 }
 .badge-container.completed .custom-badge {
   width: 100%;
@@ -32003,6 +32010,14 @@ input[type=radio]:checked::after {
     width: 32px;
     height: 32px;
   }
+}
+.badge-container .custom-badge .badge-wrapper {
+  display: inline-block;
+  max-width: 15ch;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  vertical-align: middle;
 }
 .badge-container .custom-badge .badge-label {
   font-size: 14px;
@@ -35414,7 +35429,7 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     margin-bottom: 5px;
   }
   .start-application-page .start-application .application-details .application-content .application-heading .p {
-    font-size: 12px;
+    font-size: 13px;
     line-height: normal;
   }
   .start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card .title p {
@@ -35435,7 +35450,7 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     height: 20px;
   }
   .action-btn a {
-    font-size: 14px;
+    font-size: 12px;
   }
   .application-details .action-btn .btn-gray,
   .application-details .action-btn .prev-btn,
@@ -35486,6 +35501,9 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     padding-top: 20px;
   }
   .badge-container .custom-badge .badge-label {
+    font-size: 12px;
+  }
+  .start-application-page .inputs-wrapper .input label {
     font-size: 12px;
   }
   .start-application-page .inputs-wrapper .input .academic-documents-label p {

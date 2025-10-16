@@ -1913,7 +1913,7 @@
             margin-bottom: 5px;
         }
         .p {
-            font-size: 12px;
+            font-size: 13px;
             line-height: normal;
         }
     }
@@ -1942,7 +1942,7 @@
         }
     }
     .action-btn a {
-        font-size: 14px;
+        font-size: 12px;
     }
     .application-details .action-btn .btn-gray,
     .application-details .action-btn .prev-btn,
@@ -1996,6 +1996,9 @@
         padding-top: 20px;
     }
     .badge-container .custom-badge .badge-label {
+        font-size: 12px;
+    }
+    .start-application-page .inputs-wrapper .input label{
         font-size: 12px;
     }
     .start-application-page .inputs-wrapper .input .academic-documents-label {

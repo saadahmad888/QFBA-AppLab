@@ -31960,6 +31960,11 @@ input[type=radio]:checked::after {
 }
 .badge-container.completed .custom-badge .badge-label.orange {
   color: #F26522;
+  max-width: 20ch;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  vertical-align: middle;
 }
 @media (max-width: 1199.98px) {
   .badge-container.completed {
@@ -32011,17 +32016,14 @@ input[type=radio]:checked::after {
     height: 32px;
   }
 }
-.badge-container .custom-badge .badge-wrapper {
-  display: inline-block;
-  max-width: 15ch;
+.badge-container .custom-badge .badge-label {
+  font-size: 14px;
+  display: block;
+  max-width: 16ch;
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
   vertical-align: middle;
-}
-.badge-container .custom-badge .badge-label {
-  font-size: 14px;
-  white-space: nowrap;
 }
 
 .pagination {

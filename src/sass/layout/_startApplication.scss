@@ -476,6 +476,12 @@ input[type="radio"]:checked {
             .badge-label {
                 &.orange{
                     color: $orange;
+                    // display: inline-block;
+                    max-width: 20ch;
+                    overflow: hidden;
+                    white-space: nowrap;
+                    text-overflow: ellipsis;
+                    vertical-align: middle;
                 }
               }
         }
@@ -525,17 +531,22 @@ input[type="radio"]:checked {
             height: 32px;
         }
       }
-      .badge-wrapper{
-        display: inline-block;
-        max-width: 15ch;
+    //   .badge-wrapper{
+    //     display: inline-block;
+    //     max-width: 15ch;
+    //     overflow: hidden;
+    //     white-space: nowrap;
+    //     text-overflow: ellipsis;
+    //     vertical-align: middle;
+    //   }
+      .badge-label {
+        font-size: 14px;
+        display: block;
+        max-width: 16ch;
         overflow: hidden;
         white-space: nowrap;
         text-overflow: ellipsis;
         vertical-align: middle;
-      }
-      .badge-label {
-        font-size: 14px;
-        white-space: nowrap;
       }
     }
   }

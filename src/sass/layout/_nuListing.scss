@@ -12,6 +12,9 @@
         @include media-breakpoint-down(lg) {
             padding: 40px 0 40px 0;
         }
+        @include media-breakpoint-down(md) {
+            padding: 94px 0 40px 0;
+        }
         .nu-content {
             .h2 {
                 font-size: 56px;

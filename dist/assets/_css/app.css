@@ -24798,6 +24798,7 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
   justify-content: center;
   align-items: center;
   overflow: hidden;
+  z-index: 10;
 }
 @media (max-width: 991.98px) {
   .about-us .our-mission {
@@ -24957,7 +24958,7 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
     font-size: 19px;
   }
 }
-.about-us .our-mission .mission-vision .p {
+.about-us .our-mission .mission-vision .p, .about-us .our-mission .mission-vision p {
   margin-top: 27.16px;
   font-size: 18px;
   color: #fff;
@@ -24965,12 +24966,12 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
   line-height: 25px;
 }
 @media (max-width: 991.98px) {
-  .about-us .our-mission .mission-vision .p {
+  .about-us .our-mission .mission-vision .p, .about-us .our-mission .mission-vision p {
     font-size: 16px;
   }
 }
 @media (max-width: 767.98px) {
-  .about-us .our-mission .mission-vision .p {
+  .about-us .our-mission .mission-vision .p, .about-us .our-mission .mission-vision p {
     margin-top: 20.16px;
     font-size: 14px;
   }
@@ -25031,6 +25032,7 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
   height: 260px;
   width: 216px;
   border-radius: 0 0 100px 100px;
+  z-index: -1;
 }
 @media (max-width: 991.98px) {
   .about-us .our-mission .mission-top {
@@ -25048,6 +25050,7 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
   height: 260px;
   width: 216px;
   border-radius: 100px 100px 0 0;
+  z-index: -1;
 }
 @media (max-width: 991.98px) {
   .about-us .our-mission .mission-bottom {
@@ -25219,9 +25222,14 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
     font-size: 18px;
   }
 }
-@media (max-width: 991.98px) {
+@media (max-width: 1199.98px) {
   .about-us .ceo-msg .ceo-text .p {
-    font-size: 17px;
+    font-size: 16px;
+  }
+}
+@media (max-width: 767.98px) {
+  .about-us .ceo-msg .ceo-text .p {
+    font-size: 14px;
   }
 }
 .about-us .ceo-msg .h4 {
@@ -25864,6 +25872,11 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
 @media (max-width: 991.98px) {
   .northumbria-university .nu-hero {
     padding: 40px 0 40px 0;
+  }
+}
+@media (max-width: 767.98px) {
+  .northumbria-university .nu-hero {
+    padding: 94px 0 40px 0;
   }
 }
 .northumbria-university .nu-hero .nu-content .h2 {
@@ -32885,6 +32898,16 @@ footer .footer-content .quick-links ul li a {
   font-size: 18px;
   font-weight: 300;
   font-style: normal;
+}
+@media (max-width: 1199.98px) {
+  footer .footer-content .quick-links ul li a {
+    font-size: 16px;
+  }
+}
+@media (max-width: 767.98px) {
+  footer .footer-content .quick-links ul li a {
+    font-size: 14px;
+  }
 }
 footer .footer-content .map-content .location-details {
   width: 100%;

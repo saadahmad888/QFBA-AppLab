@@ -333,6 +333,39 @@
             @include media-breakpoint-down(sm){
                 flex-direction: column;
             }
+            .input-title{
+                width: 20%;
+                label{
+                    margin-bottom: 8px;
+                    display: block;
+                    font-size: 14px;
+                    font-weight: 500;
+                    color: #000000B2;
+                    span{
+                        color: $orange;
+                    }
+                    
+                }
+            }
+            .input-firstName, .input-lastName, .input-officialName{
+                width: 36%;
+                label{
+                    margin-bottom: 8px;
+                    display: block;
+                    font-size: 14px;
+                    font-weight: 500;
+                    color: #000000B2;
+                    span{
+                        color: $orange;
+                    }
+                    
+                }
+            }
+            .input-officialName{
+                input{
+                    max-width: 96% !important;
+                }
+            }
             .input{
                 width: 100%;
                 flex: 1 1 calc(50% - 26px); 

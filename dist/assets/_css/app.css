@@ -31828,6 +31828,35 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
     flex-direction: column;
   }
 }
+.start-application-page .inputs-wrapper .input-title {
+  width: 20%;
+}
+.start-application-page .inputs-wrapper .input-title label {
+  margin-bottom: 8px;
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.6980392157);
+}
+.start-application-page .inputs-wrapper .input-title label span {
+  color: #F26522;
+}
+.start-application-page .inputs-wrapper .input-firstName, .start-application-page .inputs-wrapper .input-lastName, .start-application-page .inputs-wrapper .input-officialName {
+  width: 36%;
+}
+.start-application-page .inputs-wrapper .input-firstName label, .start-application-page .inputs-wrapper .input-lastName label, .start-application-page .inputs-wrapper .input-officialName label {
+  margin-bottom: 8px;
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.6980392157);
+}
+.start-application-page .inputs-wrapper .input-firstName label span, .start-application-page .inputs-wrapper .input-lastName label span, .start-application-page .inputs-wrapper .input-officialName label span {
+  color: #F26522;
+}
+.start-application-page .inputs-wrapper .input-officialName input {
+  max-width: 96% !important;
+}
 .start-application-page .inputs-wrapper .input {
   width: 100%;
   flex: 1 1 calc(50% - 26px);

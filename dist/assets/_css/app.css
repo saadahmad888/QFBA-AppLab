@@ -31829,7 +31829,8 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
   }
 }
 .start-application-page .inputs-wrapper .input-title {
-  width: 20%;
+  width: 100%;
+  max-width: calc(22% - 32px);
 }
 .start-application-page .inputs-wrapper .input-title label {
   margin-bottom: 8px;
@@ -31841,8 +31842,19 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
 .start-application-page .inputs-wrapper .input-title label span {
   color: #F26522;
 }
+@media (max-width: 1600px) {
+  .start-application-page .inputs-wrapper .input-title {
+    max-width: calc(23% - 32px);
+  }
+}
+@media (max-width: 575.98px) {
+  .start-application-page .inputs-wrapper .input-title {
+    max-width: 100%;
+  }
+}
 .start-application-page .inputs-wrapper .input-firstName, .start-application-page .inputs-wrapper .input-lastName, .start-application-page .inputs-wrapper .input-officialName {
-  width: 36%;
+  width: 100%;
+  max-width: calc(39% - 32px);
 }
 .start-application-page .inputs-wrapper .input-firstName label, .start-application-page .inputs-wrapper .input-lastName label, .start-application-page .inputs-wrapper .input-officialName label {
   margin-bottom: 8px;
@@ -31854,8 +31866,26 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
 .start-application-page .inputs-wrapper .input-firstName label span, .start-application-page .inputs-wrapper .input-lastName label span, .start-application-page .inputs-wrapper .input-officialName label span {
   color: #F26522;
 }
+@media (max-width: 575.98px) {
+  .start-application-page .inputs-wrapper .input-firstName, .start-application-page .inputs-wrapper .input-lastName, .start-application-page .inputs-wrapper .input-officialName {
+    max-width: 100%;
+  }
+}
+.start-application-page .inputs-wrapper .input-officialName {
+  max-width: calc(98% - 32px);
+}
 .start-application-page .inputs-wrapper .input-officialName input {
-  max-width: 96% !important;
+  max-width: 100% !important;
+}
+@media (max-width: 575.98px) {
+  .start-application-page .inputs-wrapper .input-officialName input {
+    max-width: 459.5px !important;
+  }
+}
+@media (max-width: 575.98px) {
+  .start-application-page .inputs-wrapper .input-officialName {
+    max-width: 100%;
+  }
 }
 .start-application-page .inputs-wrapper .input {
   width: 100%;
@@ -35558,6 +35588,12 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     font-size: 12px;
   }
   .start-application-page .inputs-wrapper .input label {
+    font-size: 12px;
+  }
+  .start-application-page .inputs-wrapper .input-title label {
+    font-size: 12px;
+  }
+  .start-application-page .inputs-wrapper .input-firstName label, .start-application-page .inputs-wrapper .input-lastName label, .start-application-page .inputs-wrapper .input-officialName label {
     font-size: 12px;
   }
   .start-application-page .inputs-wrapper .input .academic-documents-label p {

@@ -31717,6 +31717,9 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
     justify-content: space-between;
     width: 100%;
   }
+  .start-application-page .start-application .application-details .content-box-wrapper .application-btns-wrapper .action-btn.mobile-btn {
+    width: auto;
+  }
   .start-application-page .start-application .application-details .content-box-wrapper .application-btns-wrapper .action-btn a {
     text-align: center;
     width: 165px;
@@ -31758,6 +31761,9 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
 }
 .start-application-page .start-application .application-details .content-box-wrapper #graduationDetails {
   margin-top: 32px;
+}
+.start-application-page .start-application .progress-bar {
+  width: 90%;
 }
 .start-application-page .start-application .progress-bar .heading {
   display: flex;
@@ -31815,6 +31821,20 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
 }
 .start-application-page .start-application .progress-bar.percent-100 .progress-moved .progress-bar2 {
   width: 100%;
+}
+.start-application-page .start-application .discard-btn {
+  border: 1px solid #000;
+  border-radius: 3px;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.start-application-page .start-application .discard-btn a {
+  color: #F26522;
+  font-weight: 500;
+  font-size: 17px;
 }
 .start-application-page .inputs-wrapper {
   display: flex;
@@ -31947,6 +31967,32 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
 }
 .start-application-page .inputs-wrapper.graduate {
   margin-bottom: 0;
+}
+.start-application-page .file-icon {
+  cursor: pointer;
+}
+.start-application-page .light-btn {
+  border: 1px solid #000;
+  background-color: #fff;
+  color: #000;
+  font-weight: 500;
+}
+.start-application-page .light-btn i {
+  margin-inline-end: 12px;
+}
+.start-application-page .btn-dark {
+  background-color: #000;
+  color: #fff;
+  font-weight: 500;
+}
+.start-application-page .btn-dark i {
+  margin-inline-start: 12px;
+}
+.start-application-page .draft-btn {
+  background-color: #fff;
+  border: 1px solid #F26522;
+  color: #F26522;
+  font-weight: 500;
 }
 
 .step9 .upload-file, .step9 select {
@@ -32096,6 +32142,47 @@ input[type=radio]:checked::after {
   white-space: nowrap;
   text-overflow: ellipsis;
   vertical-align: middle;
+}
+
+.file-preview-modal .modal-content {
+  width: 799px;
+  height: 1015px;
+  padding: 24px;
+}
+@media (max-width: 991.98px) {
+  .file-preview-modal .modal-content {
+    padding: 12px;
+    width: 100%;
+    height: 730px;
+  }
+}
+.file-preview-modal .modal-content .modal-header {
+  padding: 0;
+  border: none;
+}
+.file-preview-modal .modal-content .modal-body {
+  padding: 20px 0 0 0;
+  overflow: hidden;
+}
+.file-preview-modal .modal-content .modal-body .file-preview-content {
+  width: 662px;
+  height: 903px;
+}
+@media (max-width: 991.98px) {
+  .file-preview-modal .modal-content .modal-body .file-preview-content {
+    width: 100%;
+    height: 650px;
+  }
+}
+.file-preview-modal .modal-content .modal-body .file-preview-content img {
+  aspect-ratio: 662/903;
+  object-fit: cover;
+}
+@media (max-width: 991.98px) {
+  .file-preview-modal .modal-content .modal-body .file-preview-content img {
+    width: 100%;
+    height: 650px;
+  }
 }
 
 .pagination {

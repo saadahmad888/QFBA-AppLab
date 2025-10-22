@@ -28,7 +28,7 @@ html(lang="en")
     body
         include ../partials/_header
         .main 
-           .start-application-page
+            .start-application-page
                 .container
                     .bread-crumb
                         ul               
@@ -152,9 +152,12 @@ html(lang="en")
                                                                 img.addIcon(src="assets/images/add-icon.png", alt="")
                                                                 input#fileUpload(type="file")
                                                     .input
-                                                        label.academic-documents-label 
-                                                            p College Transcript
-                                                                span *
+                                                        label.academic-documents-label
+                                                            .d-flex.justify-content-between.align-items-center
+                                                                p College Transcript
+                                                                    span *
+                                                                a(data-bs-toggle='modal' data-bs-target='#share').file-icon  
+                                                                    img(src="assets/images/file.png", alt="file icon")
                                                             .upload-file
                                                                 img.attachIcon(src="assets/images/attach-icon.png", alt="")
                                                                 span.placeholder-text#fileName-02 Upload File
@@ -233,8 +236,19 @@ html(lang="en")
                                                 a(href="start-application-step8.html").prev-btn Previous
                                                 a(href="start-application-summary.html").next-btn Next
 
-                                            
-                                                
+            .modal.file-preview-modal.fade(id="share" tabindex="-1" aria-labelledby="shareLabel" aria-hidden="true")
+                .modal-dialog.modal-lg.modal-dialog-centered
+                    .modal-content
+                        .modal-header-wrapper
+                            .modal-header
+                                h3.h3.mb-0 Share 
+                                button.btn-close(data-bs-dismiss="modal" aria-label="Close")
+                            //- .header-content 
+                            //-     h3.h3 Register an Inquiry
+                        .modal-body
+                            .file-preview-content
+                                img(src="assets/images/open-file.png", alt="open file")                                
+                                        
                                                                 
         
         include ../partials/_footer

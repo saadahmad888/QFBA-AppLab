@@ -394,8 +394,10 @@
                             </label>
                           </div>
                           <div class="input">
-                            <label class="academic-documents-label"> 
-                              <p>College Transcript<span>*</span></p>
+                            <label class="academic-documents-label">
+                              <div class="d-flex justify-content-between align-items-center">
+                                <p>College Transcript<span>*</span></p><a class="file-icon" data-bs-toggle="modal" data-bs-target="#share"> <img src="assets/images/file.png" alt="file icon"></a>
+                              </div>
                               <div class="upload-file"><img class="attachIcon" src="assets/images/attach-icon.png" alt=""><span class="placeholder-text" id="fileName-02">Upload File</span><img class="addIcon" src="assets/images/orange-eye.svg" alt="">
                                 <input id="fileUpload-02" type="file">
                               </div>
@@ -477,6 +479,21 @@
             </div>
           </div>
         </section>
+      </div>
+      <div class="modal file-preview-modal fade" id="share" tabindex="-1" aria-labelledby="shareLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header-wrapper">
+              <div class="modal-header">
+                <h3 class="h3 mb-0">Share </h3>
+                <button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+            </div>
+            <div class="modal-body">
+              <div class="file-preview-content"><img src="assets/images/open-file.png" alt="open file"></div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
     <footer>

@@ -202,6 +202,9 @@
                             margin-top: 20px;
                             justify-content: space-between;
                             width: 100%;
+                            &.mobile-btn{
+                                width: auto;
+                            }
                             a{
                                 text-align: center;
                                 width: 165px;
@@ -247,6 +250,7 @@
             }
         }
         .progress-bar{
+            width: 90%;
             .heading{
                 display: flex;
                 justify-content: end;
@@ -321,6 +325,20 @@
                 .progress-moved .progress-bar2 {
                     width: 100%; 
                 }
+            }
+        }
+        .discard-btn{
+            border: 1px solid #000;
+            border-radius: 3px;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            a{
+                color: $orange;
+                font-weight: 500;
+                font-size: 17px;
             }
         }
     }
@@ -446,7 +464,34 @@
             &.graduate{
                 margin-bottom: 0;
             }
+    }
+    .file-icon{
+        cursor: pointer;
+    }
+    .light-btn{
+        border: 1px solid $black;
+        background-color: $white;
+        color: $black;
+        font-weight: 500;
+        
+        i{
+            margin-inline-end: 12px;
         }
+    }
+    .btn-dark{
+        background-color: $black;
+        color: $white;
+        font-weight: 500;
+        i{
+            margin-inline-start: 12px;
+        }
+    }
+    .draft-btn{
+        background-color: $white;
+        border: 1px solid $orange;
+        color: $orange;
+        font-weight: 500;
+    }
 }
 
 //step 9
@@ -602,4 +647,45 @@ input[type="radio"]:checked {
     }
   }
   
-  
+  // file preview modal    
+.file-preview-modal {
+    .modal-content {
+        width: 799px;
+        height: 1015px;
+        padding: 24px;
+        @include media-breakpoint-down(lg) {
+            padding: 12px;
+            width: 100%;
+            height: 730px;
+        }
+        .modal-header {
+            padding: 0;
+            border: none;
+        }
+        .modal-body {
+            padding: 20px 0 0 0;
+            overflow: hidden;
+            
+            .file-preview-content{
+                width: 662px;
+                height: 903px;
+                @include media-breakpoint-down(lg) {
+                    width: 100%;
+                    height: 650px;
+                }
+                img{
+                    aspect-ratio: 662 / 903;
+                    object-fit: cover;
+                    @include media-breakpoint-down(lg){
+                        width: 100%;
+                        height: 650px;
+                    }
+                }
+                // @include media-breakpoint-down(lg){
+                //     width: 100%;
+                //     height: 400px;
+                // }
+            }
+        }
+    }
+}

@@ -661,9 +661,11 @@ input[type="radio"]:checked {
   
   // file preview modal    
 .file-preview-modal {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    .modal-dialog{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
     .modal-content {
         width: 799px;
         height: 1015px;

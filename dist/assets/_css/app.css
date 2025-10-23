@@ -32154,7 +32154,7 @@ input[type=radio]:checked::after {
   vertical-align: middle;
 }
 
-.file-preview-modal {
+.file-preview-modal .modal-dialog {
   display: flex;
   justify-content: center;
   align-items: center;

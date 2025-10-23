@@ -32154,6 +32154,11 @@ input[type=radio]:checked::after {
   vertical-align: middle;
 }
 
+.file-preview-modal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 .file-preview-modal .modal-content {
   width: 799px;
   height: 1015px;
@@ -32175,6 +32180,11 @@ input[type=radio]:checked::after {
 @media (max-width: 575.98px) {
   .file-preview-modal .modal-content {
     height: 560px;
+  }
+}
+@media (max-width: 440px) {
+  .file-preview-modal .modal-content {
+    height: 520px;
   }
 }
 .file-preview-modal .modal-content .modal-header {

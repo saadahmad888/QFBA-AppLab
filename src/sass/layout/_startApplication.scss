@@ -661,6 +661,9 @@ input[type="radio"]:checked {
   
   // file preview modal    
 .file-preview-modal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     .modal-content {
         width: 799px;
         height: 1015px;
@@ -676,6 +679,9 @@ input[type="radio"]:checked {
         }
         @include media-breakpoint-down(sm) {
             height: 560px;
+        }
+        @media (max-width: 440px) {
+            height: 520px;
         }
         .modal-header {
             padding: 0;

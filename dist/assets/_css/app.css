@@ -15900,17 +15900,16 @@ ul {
 }
 @media (max-width: 991.98px) {
   .open-calendar-courses p {
-    font-size: 16px;
+    font-size: 14px;
     margin-bottom: 22px;
   }
 }
 @media (max-width: 767.98px) {
   .open-calendar-courses p {
-    font-size: 16px;
+    font-size: 12px;
     line-height: 28px;
     margin-bottom: 16px;
     font-weight: 500 !important;
-    color: #3b3c3f;
   }
 }
 @media (max-width: 767.98px) {
@@ -23154,7 +23153,6 @@ html[dir=rtl] .register .register-content .heading-wrapper .register-heading h2,
   display: flex;
   align-items: start;
   justify-content: space-between;
-  gap: 15px;
 }
 .register .registration-form .form-container .input-wrapper.mail .extraDiv {
   position: relative;
@@ -31835,6 +31833,9 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
   color: #F26522;
   font-weight: 500;
   font-size: 17px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 .start-application-page .inputs-wrapper {
   display: flex;
@@ -31976,6 +31977,9 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
   background-color: #fff;
   color: #000;
   font-weight: 500;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 .start-application-page .light-btn i {
   margin-inline-end: 12px;
@@ -31984,6 +31988,9 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
   background-color: #000;
   color: #fff;
   font-weight: 500;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 .start-application-page .btn-dark i {
   margin-inline-start: 12px;
@@ -31993,6 +32000,9 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
   border: 1px solid #F26522;
   color: #F26522;
   font-weight: 500;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .step9 .upload-file, .step9 select {
@@ -32156,6 +32166,17 @@ input[type=radio]:checked::after {
     height: 730px;
   }
 }
+@media (max-width: 767.98px) {
+  .file-preview-modal .modal-content {
+    width: 90%;
+    height: 650px;
+  }
+}
+@media (max-width: 575.98px) {
+  .file-preview-modal .modal-content {
+    height: 560px;
+  }
+}
 .file-preview-modal .modal-content .modal-header {
   padding: 0;
   border: none;
@@ -32171,17 +32192,17 @@ input[type=radio]:checked::after {
 @media (max-width: 991.98px) {
   .file-preview-modal .modal-content .modal-body .file-preview-content {
     width: 100%;
-    height: 650px;
+    height: auto;
   }
 }
 .file-preview-modal .modal-content .modal-body .file-preview-content img {
   aspect-ratio: 662/903;
-  object-fit: cover;
+  object-fit: contain;
 }
 @media (max-width: 991.98px) {
   .file-preview-modal .modal-content .modal-body .file-preview-content img {
     width: 100%;
-    height: 650px;
+    height: auto;
   }
 }
 

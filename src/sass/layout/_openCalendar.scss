@@ -3,53 +3,59 @@ ul {
     list-style: none !important;
 }
 .open-calendar-courses {
-    p {
-        color: $gray;
-        font-size: 18px;
+    .p {
+        line-height: 32px;
         opacity: 90%;
         font-weight: 300;
-        line-height: 32px;
-        margin-bottom: 32px;
-        @include media-breakpoint-down(lg) {
-            font-size: 14px;
-            margin-bottom: 22px;
-        }
-        @include media-breakpoint-down(md) {
-            font-size: 12px;
-            line-height: 28px;
-            margin-bottom: 16px;
-            font-weight: 500 !important;
-            // color: #3b3c3f;
-        }
-        &.blackParagrph {
-            @include media-breakpoint-down(md) {
-                font-size: 15px;
-                line-height: 28px;
-                margin-bottom: 16px;
-                font-weight: 500 !important;
-                color: #000;
-            }
-        }
-        &.BoldBigger {
-            @include media-breakpoint-down(md) {
-                font-size: 16px;
-                line-height: 28px;
-                margin-bottom: 16px;
-                font-weight: 600 !important;
-                color: #3b3c3f;
-            }
-        }
-        &.devSuggestion {
-            @include media-breakpoint-down(md) {
-                font-size: 14px;
-                line-height: 22px;
-                margin-bottom: 16px;
-                font-weight: 500 !important;
-                color: #383d4c;
-                letter-spacing: 0.3px;
-            }
-        }
+        color: $gray;
     }
+    // p {
+    //     color: $gray;
+    //     font-size: 18px;
+    //     opacity: 90%;
+    //     font-weight: 300;
+    //     line-height: 32px;
+    //     margin-bottom: 32px;
+    //     @include media-breakpoint-down(lg) {
+    //         font-size: 14px;
+    //         margin-bottom: 22px;
+    //     }
+    //     @include media-breakpoint-down(md) {
+    //         font-size: 12px;
+    //         line-height: 28px;
+    //         margin-bottom: 16px;
+    //         font-weight: 500 !important;
+    //         // color: #3b3c3f;
+    //     }
+    //     &.blackParagrph {
+    //         @include media-breakpoint-down(md) {
+    //             font-size: 15px;
+    //             line-height: 28px;
+    //             margin-bottom: 16px;
+    //             font-weight: 500 !important;
+    //             color: #000;
+    //         }
+    //     }
+    //     &.BoldBigger {
+    //         @include media-breakpoint-down(md) {
+    //             font-size: 16px;
+    //             line-height: 28px;
+    //             margin-bottom: 16px;
+    //             font-weight: 600 !important;
+    //             color: #3b3c3f;
+    //         }
+    //     }
+    //     &.devSuggestion {
+    //         @include media-breakpoint-down(md) {
+    //             font-size: 14px;
+    //             line-height: 22px;
+    //             margin-bottom: 16px;
+    //             font-weight: 500 !important;
+    //             color: #383d4c;
+    //             letter-spacing: 0.3px;
+    //         }
+    //     }
+    // }
     .oc-wrapper {
         display: flex;
         column-gap: 24px;

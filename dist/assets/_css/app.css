@@ -15890,55 +15890,11 @@ ul {
   list-style: none !important;
 }
 
-.open-calendar-courses p {
-  color: #76787C;
-  font-size: 18px;
+.open-calendar-courses .p {
+  line-height: 32px;
   opacity: 90%;
   font-weight: 300;
-  line-height: 32px;
-  margin-bottom: 32px;
-}
-@media (max-width: 991.98px) {
-  .open-calendar-courses p {
-    font-size: 14px;
-    margin-bottom: 22px;
-  }
-}
-@media (max-width: 767.98px) {
-  .open-calendar-courses p {
-    font-size: 12px;
-    line-height: 28px;
-    margin-bottom: 16px;
-    font-weight: 500 !important;
-  }
-}
-@media (max-width: 767.98px) {
-  .open-calendar-courses p.blackParagrph {
-    font-size: 15px;
-    line-height: 28px;
-    margin-bottom: 16px;
-    font-weight: 500 !important;
-    color: #000;
-  }
-}
-@media (max-width: 767.98px) {
-  .open-calendar-courses p.BoldBigger {
-    font-size: 16px;
-    line-height: 28px;
-    margin-bottom: 16px;
-    font-weight: 600 !important;
-    color: #3b3c3f;
-  }
-}
-@media (max-width: 767.98px) {
-  .open-calendar-courses p.devSuggestion {
-    font-size: 14px;
-    line-height: 22px;
-    margin-bottom: 16px;
-    font-weight: 500 !important;
-    color: #383d4c;
-    letter-spacing: 0.3px;
-  }
+  color: #76787C;
 }
 .open-calendar-courses .oc-wrapper {
   display: flex;
@@ -31669,7 +31625,7 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
   justify-content: space-between;
   border-radius: 10px;
   border-width: 0.5px;
-  padding: 16px;
+  padding: 16px 32px 16px 16px;
 }
 .start-application-page .start-application .application-details .application-content.content-box .disable-input:focus-visible {
   outline: none;

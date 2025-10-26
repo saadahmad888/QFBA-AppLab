@@ -667,46 +667,45 @@ input[type="radio"]:checked {
         align-items: center;
     }
     .modal-content {
-        width: 799px;
-        height: 1015px;
-        padding: 24px;
-        @include media-breakpoint-down(lg) {
-            padding: 12px;
-            width: 100%;
-            height: 730px;
-        }
-        @include media-breakpoint-down(md) {
-            width: 90%;
-            height: 650px;
-        }
-        @include media-breakpoint-down(sm) {
-            height: 560px;
-        }
+        width: 372px;
+        height: 561px;
+        padding: 12px;
+        // @include media-breakpoint-down(lg) {
+        //     padding: 12px;
+        //     width: 100%;
+        //     height: 730px;
+        // }
+        // @include media-breakpoint-down(md) {
+        //     width: 90%;
+        //     height: 650px;
+        // }
+        // @include media-breakpoint-down(sm) {
+        //     height: 560px;
+        // }
         @media (max-width: 440px) {
             height: 520px;
         }
         .modal-header {
             padding: 0;
             border: none;
+            .h3{
+                font-size: 18px;
+                @include media-breakpoint-down(lg){
+                    font-size: 16px;
+                }
+            }
         }
         .modal-body {
-            padding: 20px 0 0 0;
+            padding: 10px 0;
             overflow: hidden;
             
             .file-preview-content{
-                width: 662px;
-                height: 903px;
-                @include media-breakpoint-down(lg) {
-                    width: 100%;
-                    height: auto;
-                }
+                width: 347px;
+                height: 501px;
                 img{
-                    aspect-ratio: 662 / 903;
+                    width: 100%;
+                    aspect-ratio: 347 / 501;
                     object-fit: contain;
-                    @include media-breakpoint-down(lg){
-                        width: 100%;
-                        height: auto;
-                    }
                 }
                 // @include media-breakpoint-down(lg){
                 //     width: 100%;

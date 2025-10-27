@@ -32328,13 +32328,19 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
 }
 .card .card-content .card-description {
   font-size: 18px;
-  color: #091126;
-  font-weight: 300;
+  font-weight: 400;
+  color: #76787C;
   line-height: 26px;
+  opacity: 90%;
+}
+@media (max-width: 1399.98px) {
+  .card .card-content .card-description {
+    font-size: 16px;
+  }
 }
 @media (max-width: 991.98px) {
   .card .card-content .card-description {
-    font-size: 16px;
+    font-size: 14px;
   }
 }
 

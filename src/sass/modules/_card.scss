@@ -122,15 +122,11 @@
         }
         .card-description {
             font-size: 18px;
-            font-weight: 400;
-            color: $gray;
+            color: #091126;
+            font-weight: 300;
             line-height: 26px;
-            opacity: 90%;
-            @include media-breakpoint-down(xxl) {
-                font-size: 16px;
-            }
             @include media-breakpoint-down(lg) {
-                font-size: 14px;
+                font-size: 16px;
             }
         }
         // .primary-btn{

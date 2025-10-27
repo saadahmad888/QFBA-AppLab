@@ -17254,6 +17254,7 @@ html[dir=rtl] .closed-badge {
   font-size: 18px;
   font-weight: 400;
   line-height: 30px;
+  color: #091126 !important;
 }
 .p.fs--m {
   font-weight: 500;
@@ -17283,7 +17284,7 @@ html[dir=rtl] .closed-badge {
     font-size: 16px;
   }
 }
-@media (max-width: 991.98px) {
+@media (max-width: 575.98px) {
   .p {
     font-size: 14px;
   }
@@ -32328,19 +32329,13 @@ html[dir=rtl] .pagination .back-btn i, html[dir=rtl] .pagination .next-btn i {
 }
 .card .card-content .card-description {
   font-size: 18px;
-  font-weight: 400;
-  color: #76787C;
+  color: #091126;
+  font-weight: 300;
   line-height: 26px;
-  opacity: 90%;
-}
-@media (max-width: 1399.98px) {
-  .card .card-content .card-description {
-    font-size: 16px;
-  }
 }
 @media (max-width: 991.98px) {
   .card .card-content .card-description {
-    font-size: 14px;
+    font-size: 16px;
   }
 }
 

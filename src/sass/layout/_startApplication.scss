@@ -356,7 +356,7 @@
             }
             .input-title{
                 width: 100%;
-                max-width: calc(22% - 32px);
+                max-width: calc(14% - 32px);
                 label{
                     margin-bottom: 8px;
                     display: block;
@@ -369,7 +369,7 @@
                     
                 }
                 @media (max-width: 1600px) {
-                    max-width: calc(23% - 32px);
+                    max-width: calc(15% - 32px);
                 }
                 @include media-breakpoint-down(sm) { 
                     max-width: 100%;
@@ -377,7 +377,7 @@
             }
             .input-firstName, .input-lastName, .input-officialName{
                 width: 100%;
-                max-width: calc(39% - 32px);
+                max-width: calc(43.2% - 32px);
                 label{
                     margin-bottom: 8px;
                     display: block;

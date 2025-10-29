@@ -31662,23 +31662,6 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
     padding-inline-start: 0;
   }
 }
-@media (max-width: 991.98px) {
-  .start-application-page .start-application .application-details .content-box-wrapper .application-btns-wrapper {
-    flex-direction: column;
-  }
-  .start-application-page .start-application .application-details .content-box-wrapper .application-btns-wrapper .action-btn {
-    margin-top: 20px;
-    justify-content: space-between;
-    width: 100%;
-  }
-  .start-application-page .start-application .application-details .content-box-wrapper .application-btns-wrapper .action-btn.mobile-btn {
-    width: auto;
-  }
-  .start-application-page .start-application .application-details .content-box-wrapper .application-btns-wrapper .action-btn a {
-    text-align: center;
-    width: 165px;
-  }
-}
 .start-application-page .start-application .application-details .content-box-wrapper .btns-wrapper {
   display: flex;
   justify-content: space-between;
@@ -31715,6 +31698,23 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
 }
 .start-application-page .start-application .application-details .content-box-wrapper #graduationDetails {
   margin-top: 32px;
+}
+@media (max-width: 991.98px) {
+  .start-application-page .start-application .application-details .application-btns-wrapper {
+    flex-direction: column;
+  }
+  .start-application-page .start-application .application-details .application-btns-wrapper .action-btn {
+    margin-top: 20px;
+    justify-content: space-between;
+    width: 100%;
+  }
+  .start-application-page .start-application .application-details .application-btns-wrapper .action-btn.mobile-btn {
+    width: auto;
+  }
+  .start-application-page .start-application .application-details .application-btns-wrapper .action-btn a {
+    text-align: center;
+    width: 165px;
+  }
 }
 .start-application-page .start-application .progress-bar {
   width: 90%;

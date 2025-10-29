@@ -195,23 +195,6 @@
                 @include media-breakpoint-down(md){
                     padding-inline-start: 0;
                 }
-                .application-btns-wrapper{
-                    @include media-breakpoint-down(lg){
-                        flex-direction: column;
-                        .action-btn{
-                            margin-top: 20px;
-                            justify-content: space-between;
-                            width: 100%;
-                            &.mobile-btn{
-                                width: auto;
-                            }
-                            a{
-                                text-align: center;
-                                width: 165px;
-                            }
-                        }
-                    }
-                }
                 .btns-wrapper{
                     display: flex;
                     justify-content: space-between;
@@ -246,6 +229,23 @@
                 //graduation details
                 #graduationDetails{
                     margin-top: 32px;
+                }
+            }
+            .application-btns-wrapper{
+                @include media-breakpoint-down(lg){
+                    flex-direction: column;
+                    .action-btn{
+                        margin-top: 20px;
+                        justify-content: space-between;
+                        width: 100%;
+                        &.mobile-btn{
+                            width: auto;
+                        }
+                        a{
+                            text-align: center;
+                            width: 165px;
+                        }
+                    }
                 }
             }
         }

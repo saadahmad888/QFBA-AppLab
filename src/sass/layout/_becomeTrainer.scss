@@ -67,10 +67,18 @@
                         font-weight: 500;
                         color: $gray;
                         margin-inline-start: 3px;
+                        @include media-breakpoint-down(md){
+                            color: #091126;
+                            font-weight: 300;
+                        }
                     }
                     &::marker{
                         font-weight: 500;
                         color: $gray;
+                        @include media-breakpoint-down(md){
+                            color: #091126;
+                            font-weight: 300;
+                        }
                     }
                 }
             }

@@ -89,8 +89,9 @@
             @include media-breakpoint-down(lg) {
                 font-size: 16px;
             }
-            @include media-breakpoint-down(md) {
-                font-size: 14px;
+            @include media-breakpoint-down(md){
+                color: #091126;
+                font-weight: 300;
             }
         }
         .inner-content {

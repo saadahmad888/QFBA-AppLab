@@ -8,6 +8,10 @@ ul {
         opacity: 90%;
         font-weight: 300;
         color: $gray;
+        @include media-breakpoint-down(md){
+            color: #091126;
+            font-weight: 300;
+        }
     }
     // p {
     //     color: $gray;
@@ -752,6 +756,10 @@ ul {
         p {
             color: $gray;
             opacity: 90%;
+            @include media-breakpoint-down(md){
+                color: #091126;
+                font-weight: 300;
+            }
         }
     }
     margin: 32px 0 205px 0;

@@ -155,6 +155,9 @@
             .p {
                 font-weight: 500;
                 color: $gray;
+                @include media-breakpoint-down(md){
+                    color: #091126;
+                }
             }
         }
         .faqs-accordion {
@@ -194,7 +197,8 @@
                             font-size: 16px;
                         }
                         @include media-breakpoint-down(md) {
-                            font-size: 14px;
+                            font-size: 15px;
+                            color: #091126;
                         }
                     }
                 }

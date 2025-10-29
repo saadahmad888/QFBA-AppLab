@@ -265,6 +265,9 @@
                 }
                 .p {
                     color: $gray;
+                    @include media-breakpoint-down(md){
+                        color: #091126;
+                    }
                 }
                 .social-icons-list {
                     display: flex;

@@ -8,6 +8,9 @@
 
         p {
             font-weight: 300;
+            @include media-breakpoint-down(md){
+                color: #091126;
+            }
         }
     }
 }
@@ -142,6 +145,10 @@
                         color: $gray;
                         transition: all 0.3s ease-in-out;
                         line-height: 22.58px;
+                        @include media-breakpoint-down(md){
+                            color: #091126;
+                            font-weight: 300;
+                        }
                     }
                 }
 
@@ -356,6 +363,10 @@
 
             p {
                 opacity: 80%;
+                @include media-breakpoint-down(md){
+                    color: #091126;
+                    font-weight: 300;
+                }
             }
 
             @include media-breakpoint-down(sm) {
@@ -541,6 +552,9 @@
         .our-clients-heading {
             p {
                 font-weight: 300;
+                @include media-breakpoint-down(md){
+                    color: #091126;
+                }
             }
         }
     }
@@ -568,6 +582,10 @@
 
                 @include media-breakpoint-down(lg) {
                     margin-bottom: 16px;
+                }
+                @include media-breakpoint-down(md){
+                    color: #091126;
+                    font-weight: 300;
                 }
             }
         }

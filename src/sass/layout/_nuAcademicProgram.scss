@@ -26,6 +26,10 @@
             }
             p {
                 opacity: 0.9;
+                @include media-breakpoint-down(md){
+                    color: #091126;
+                    font-weight: 300;
+                }
             }
             .academic-content-wrapper {
                 @include media-breakpoint-down(md) {
@@ -60,6 +64,9 @@
         }
         p {
             opacity: 0.8;
+            @include media-breakpoint-down(md){
+                color: #091126;
+            }
         }
         h2 {
             margin-bottom: 45px;
@@ -512,6 +519,10 @@
                             line-height: 25px;
                             color: #76787c;
                             margin: 0;
+                            @include media-breakpoint-down(md){
+                                color: #091126;
+                                font-weight: 300;
+                            }
                         }
                         a {
                             color: #f26522;
@@ -637,6 +648,10 @@
                         font-size: 16px;
                         margin: 40px 0;
                         line-height: 22px;
+                        @include media-breakpoint-down(md){
+                            color: #091126;
+                            font-weight: 300;
+                        }
                         @include media-breakpoint-down(sm) {
                             font-size: 12px;
                             margin: 15px 0;
@@ -736,7 +751,9 @@
                     @include media-breakpoint-down(sm) {
                         position: relative;
                     }
-                    @include media-breakpoint-down(md) {
+                    @include media-breakpoint-down(md){
+                        color: #091126;
+                        font-weight: 300;
                         font-size: 16px;
                     }
                     img {
@@ -1004,7 +1021,7 @@
                     display: flex;
                     justify-content: center;
                     align-items: center;
-                    color: $white;
+                    color: $white !important;
                     font-size: 16px;
                     font-weight: 400;
                     line-height: 28px;
@@ -1207,7 +1224,10 @@
                             font-size: 14px;
                             margin: 0;
                             min-height: auto;
+                            color: #091126;
+                            font-weight: 300;
                         }
+                        
                     }
                 }
             }

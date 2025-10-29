@@ -159,6 +159,9 @@
         .light {
             // opacity: 0.8;
             color: $gray;
+            @include media-breakpoint-down(md) {
+                color: #091126;
+            }
         }
     }
 
@@ -305,6 +308,9 @@
         p {
             &.light {
                 color: $gray;
+                @include media-breakpoint-down(md) {
+                    color: #091126;
+                }
             }
         }
         .filters {
@@ -468,6 +474,9 @@
             font-weight: 400;
             color: #4f4f4f;
             // opacity: 90%;
+            @include media-breakpoint-down(md) {
+                color: #091126;
+            }
         }
         .donate-to-qatar-bar {
             border-radius: 25px;
@@ -1262,6 +1271,10 @@
     p {
         color: $gray;
         font-weight: 500;
+        @include media-breakpoint-down(md) {
+            font-weight: 400;
+            color: #091126;
+        }
     }
 }
 .sa-row-content {
@@ -1457,4 +1470,7 @@
 .sc-row-content p {
     font-weight: 500;
     color: #76787c;
+    @include media-breakpoint-down(md) {
+        color: #091126;
+    }
 }

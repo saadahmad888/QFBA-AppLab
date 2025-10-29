@@ -153,6 +153,9 @@
                     @include media-breakpoint-down(lg) {
                         margin-bottom: 20px;
                     }
+                    @include media-breakpoint-down(md){
+                        color: #091126;
+                    }
                 }
                 .logo-wrapper {
                     width: 548.42px;
@@ -478,6 +481,9 @@
                             overflow: hidden;
                             color: $gray;
                             font-weight: 400;
+                            @include media-breakpoint-down(md){
+                                color: #091126;
+                            }
                         }
                     }
                     &:hover {
@@ -975,7 +981,7 @@
                     display: flex;
                     justify-content: center;
                     align-items: center;
-                    color: $white;
+                    color: $white !important;
                     font-size: 18px;
                     font-weight: 400;
                     line-height: 28px;
@@ -1126,6 +1132,9 @@
         color: $gray;
         font-weight: 500;
         opacity: 0.9;
+        @include media-breakpoint-down(md){
+            color: #091126;
+        }
     }
 }
 

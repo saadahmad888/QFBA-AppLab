@@ -165,6 +165,11 @@
         position: relative;
         z-index: 333;
         .programs-heading {
+            p{
+                @include media-breakpoint-down(md){
+                    color: #091126;
+                }
+            }
             @include media-breakpoint-down(md) {
                 padding-top: 100px;
             }

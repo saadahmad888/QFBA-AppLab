@@ -21,6 +21,10 @@
         line-height: 30px;
         font-weight: 500;
         opacity: 85%;
+        @include media-breakpoint-down(md){
+            color: #091126;
+            font-weight: 300;
+        }
     }
     .virtual-event {
         background-color: $primary;

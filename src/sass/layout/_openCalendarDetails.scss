@@ -278,6 +278,10 @@
     &.fs--gray {
         color: $gray;
         opacity: 90%;
+        @include media-breakpoint-down(md){
+            color: #091126;
+            font-weight: 300;
+        }
     }
     &.fs--dark {
         color: $dark;
@@ -288,9 +292,9 @@
     @include media-breakpoint-down(xxl) {
         font-size: 16px;
     }
-    @include media-breakpoint-down(lg) {
-        font-size: 14px;
-    }
+    // @include media-breakpoint-down(lg) {
+    //     font-size: 14px;
+    // }
 }
 .open-calendar-details {
     position: relative;
@@ -335,9 +339,9 @@
                 @include media-breakpoint-down(lg) {
                     font-size: 16px;
                 }
-                @include media-breakpoint-down(md) {
-                    font-size: 14px;
-                }
+                // @include media-breakpoint-down(md) {
+                //     font-size: 14px;
+                // }
             }
             &.cp-content {
                 min-height: 230px;
@@ -675,7 +679,11 @@
                 line-height: 29px;
                 color: $gray;
                 @include media-breakpoint-down(lg) {
-                    font-size: 14px;
+                    font-size: 16px;
+                }
+                @include media-breakpoint-down(md){
+                    color: #091126;
+                    font-weight: 300;
                 }
             }
         }
@@ -686,7 +694,11 @@
             line-height: 30px;
             color: $gray;
             @include media-breakpoint-down(lg) {
-                font-size: 14px;
+                font-size: 16px;
+            }
+            @include media-breakpoint-down(md){
+                color: #091126;
+                font-weight: 300;
             }
         }
 
@@ -729,7 +741,7 @@
             background-color: transparent;
             border: none;
             @include media-breakpoint-down(lg) {
-                font-size: 14px;
+                font-size: 16px;
             }
         }
         .extra-item {

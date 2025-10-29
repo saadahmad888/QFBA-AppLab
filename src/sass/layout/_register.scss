@@ -91,6 +91,9 @@
                 @include media-breakpoint-down(lg) {
                     margin-bottom: 23px;
                 }
+                @include media-breakpoint-down(md){
+                    color: #091126;
+                }
             }
         }
 

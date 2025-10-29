@@ -23,6 +23,10 @@
                 opacity: 97%;
                 color: $gray;
                 font-weight: 400;
+                @include media-breakpoint-down(md){
+                    color: #091126;
+                    font-weight: 300;
+                }
             }
         }
         .about-video {
@@ -452,7 +456,8 @@
                     font-size: 16px;
                 }
                 @include media-breakpoint-down(md) {
-                    font-size: 14px;
+                    color: #091126;
+                    font-weight: 300;
                 }
             }
         }
@@ -940,6 +945,8 @@
                 margin-bottom: 32px;
                 @include media-breakpoint-down(lg) {
                     margin-bottom: 16px;
+                    color: #091126;
+                    font-weight: 300;
                 }
             }
             .secondary-btn {

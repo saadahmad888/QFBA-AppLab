@@ -17429,14 +17429,17 @@ html[dir=rtl] .closed-badge {
     width: 100%;
   }
 }
+.target-audience .target-content .accounts ul,
+.target-audience .target-content .finance ul {
+  padding-inline-start: 30px;
+}
 .target-audience .target-content .accounts ul li,
 .target-audience .target-content .finance ul li {
   font-size: 16px;
   font-weight: 300;
   color: #fff;
   list-style: disc;
-  list-style-position: inside;
-  padding-inline-start: 16px;
+  list-style-position: outside;
   opacity: 90%;
 }
 .target-audience .member {
@@ -17477,7 +17480,7 @@ html[dir=rtl] .closed-badge {
   }
 }
 .objective-gain .objective-content .p {
-  font-weight: 500;
+  font-weight: 400;
   line-height: 28px;
   opacity: 83%;
 }
@@ -17814,6 +17817,11 @@ html[dir=rtl] .closed-badge {
 }
 @media (max-width: 575.98px) {
   .other-timings.form-schedule .other-timings-content .schedule .date-time .gray-label span {
+    display: block;
+  }
+}
+@media (max-width: 575.98px) {
+  .other-timings.form-schedule .other-timings-content .schedule .date-time .dark-label span {
     display: block;
   }
 }

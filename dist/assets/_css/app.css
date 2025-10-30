@@ -14657,11 +14657,6 @@ html[dir=rtl] .explore-courses .counting-wrapper .counting-content h3.h3, html[d
     font-size: 16px;
   }
 }
-@media (max-width: 767.98px) {
-  .university-programs .together-content p {
-    font-size: 14px;
-  }
-}
 .university-programs .together-content .get-in-touch-btn {
   border-radius: 32px;
   background-color: #fff;
@@ -15133,11 +15128,6 @@ html[dir=rtl] .explore-courses .counting-wrapper .counting-content h3.h3, html[d
     font-size: 16px;
   }
 }
-@media (max-width: 767.98px) {
-  .see-all a {
-    font-size: 14px;
-  }
-}
 @media (max-width: 575.98px) {
   .see-all a {
     margin-inline-end: 7px;
@@ -15222,11 +15212,6 @@ html[dir=rtl] .explore-courses .counting-wrapper .counting-content h3.h3, html[d
 @media (max-width: 991.98px) {
   .upcoming-events .upcoming-events-content .upcoming-events-heading p {
     font-size: 16px;
-  }
-}
-@media (max-width: 767.98px) {
-  .upcoming-events .upcoming-events-content .upcoming-events-heading p {
-    font-size: 14px;
   }
 }
 @media (max-width: 575.98px) {
@@ -16054,11 +16039,6 @@ ul {
 @media (max-width: 991.98px) {
   .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper p {
     margin: 12px 0;
-  }
-}
-@media (max-width: 767.98px) {
-  .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper p {
-    font-size: 14px;
   }
 }
 .open-calendar-courses .oc-wrapper .oc-slider .slider-container .slide .slide-content .content-wrapper .date-and-time {
@@ -17417,7 +17397,7 @@ html[dir=rtl] .closed-badge {
   }
 }
 .target-audience .p {
-  font-size: 14px;
+  font-size: 16px;
   line-height: 22px;
 }
 .target-audience .target-content {
@@ -17459,12 +17439,6 @@ html[dir=rtl] .closed-badge {
   padding-inline-start: 16px;
   opacity: 90%;
 }
-@media (max-width: 767.98px) {
-  .target-audience .target-content .accounts ul li,
-  .target-audience .target-content .finance ul li {
-    font-size: 14px;
-  }
-}
 .target-audience .member {
   background-color: #23408E;
   width: 100%;
@@ -17482,11 +17456,6 @@ html[dir=rtl] .closed-badge {
   color: #fff;
   opacity: 90%;
 }
-@media (max-width: 767.98px) {
-  .target-audience .member.custom-member p {
-    font-size: 14px;
-  }
-}
 .target-audience .member ul {
   padding-inline-start: 30px;
 }
@@ -17497,11 +17466,6 @@ html[dir=rtl] .closed-badge {
   list-style: disc;
   list-style-position: outside;
   opacity: 90%;
-}
-@media (max-width: 767.98px) {
-  .target-audience .member ul li {
-    font-size: 14px;
-  }
 }
 
 .objective-gain {
@@ -19385,15 +19349,10 @@ html[dir=rtl] .ndp-listing .ndp-details .ndp-gallery .gallery-wrapper .gallery-i
   margin-top: 22px;
 }
 .ndp-details .ndp-content .target-audience .target-content .p {
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 300;
   margin-bottom: 0;
   line-height: 30px;
-}
-@media (max-width: 991.98px) {
-  .ndp-details .ndp-content .target-audience .target-content .p {
-    font-size: 14px;
-  }
 }
 .ndp-details .ndp-content .target-audience .target-content .audience-details-wrapper {
   display: flex;
@@ -20998,7 +20957,7 @@ table tbody td.not-available::after {
 }
 @media (max-width: 1199.98px) {
   .service .service-details .service-content .service-item .item-content h4, .service .service-details .service-content .service-item .item-content .h4 {
-    font-size: 16px;
+    font-size: 17px;
   }
 }
 .service .service-details .service-content .service-item .item-content p {
@@ -23715,11 +23674,6 @@ html[dir=rtl] .contact .contact-details .contact-content .contact-wrapper .conta
   font-weight: 300;
   color: rgba(0, 0, 0, 0.6);
 }
-@media (max-width: 991.98px) {
-  .contact .contact-details .contact-content .contact-wrapper .contact-info .contact-info-list .info-item .info-content .p {
-    font-size: 14px;
-  }
-}
 .contact .contact-details .contact-content .contact-wrapper .contact-info .contact-info-list .info-item .info-content .h6 {
   font-size: 18px;
   font-weight: 500;
@@ -25046,7 +25000,6 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
 @media (max-width: 767.98px) {
   .about-us .our-mission .mission-vision .p, .about-us .our-mission .mission-vision p {
     margin-top: 20.16px;
-    font-size: 14px;
   }
 }
 .about-us .our-mission .mission-vision .vision-content .mission-heading img:dir(rtl) {
@@ -25801,7 +25754,7 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
 }
 @media only screen and (max-width: 575.98px) {
   .about-us .committee .committe-wrapper .committe-member h5, .about-us .committee .committe-wrapper .committe-member .h5 {
-    font-size: 14px;
+    font-size: 16px;
   }
 }
 .about-us .committee .committe-wrapper .committe-member p {
@@ -25812,7 +25765,7 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
 }
 @media only screen and (max-width: 575.98px) {
   .about-us .committee .committe-wrapper .committe-member p {
-    font-size: 12px;
+    font-size: 14px;
   }
 }
 @media (max-width: 991.98px) {
@@ -26481,7 +26434,6 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
 }
 @media (max-width: 767.98px) {
   .northumbria-university .academic-program .tab-content .card-wrapper .card .card-content p {
-    font-size: 14px;
     margin-bottom: 10px;
   }
 }
@@ -26532,11 +26484,6 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
   font-size: 16px;
   line-height: 24px;
   margin-top: 24px;
-}
-@media (max-width: 767.98px) {
-  .northumbria-university .ranking .p {
-    font-size: 14px;
-  }
 }
 .northumbria-university .ranking .ranking-content {
   margin: 0 auto;
@@ -26744,7 +26691,6 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
 }
 @media (max-width: 767.98px) {
   .northumbria-university .why-northumbria .why-nu-wrapper .why-nu-box .why-nu-content .p {
-    font-size: 14px;
     margin: 0;
     min-height: auto;
   }
@@ -28307,7 +28253,7 @@ html[dir=rtl] .nu-about .about-us .about-details .apply-btn {
 }
 @media (max-width: 767.98px) {
   .student-life .sl-tabs-wrap .nav-link {
-    font-size: 14px;
+    font-size: 16px;
   }
 }
 .student-life .sl-tabs-wrap .nav-link.active {
@@ -28437,7 +28383,7 @@ html[dir=rtl] .nu-about .about-us .about-details .apply-btn {
     margin-bottom: 15px;
   }
   .student-life .facilities-grid .facilities-grid-item p {
-    font-size: 12px;
+    font-size: 14px;
     line-height: 15px;
     min-height: 60px;
   }
@@ -29212,6 +29158,11 @@ html[dir=rtl] .student-life .educate-student .donate-to-qatar-bar .dtq-cta a img
   font-weight: 500;
   color: #76787C;
 }
+@media (max-width: 767.98px) {
+  .student-life .student-club .pedal-club .col-md-6.p-custom .p {
+    color: #091126;
+  }
+}
 .student-life .student-club .pedal-club .col-md-6.p-custom .d-inline {
   margin-inline-end: 15px;
 }
@@ -29725,7 +29676,7 @@ html[dir=rtl] .student-life .educate-student .donate-to-qatar-bar .dtq-cta a img
 }
 @media (max-width: 767.98px) {
   .academic-details .ac-top-sec.dark-bg p {
-    color: #091126;
+    color: #fff;
     font-weight: 300;
   }
 }
@@ -31074,7 +31025,6 @@ html[dir=rtl] .academic-details .student-testimonial-academic .student-testimoni
 }
 @media (max-width: 767.98px) {
   .academic-details .why-northumbria .why-nu-wrapper .why-nu-box .why-nu-content .p {
-    font-size: 14px;
     margin: 0;
     min-height: auto;
     color: #091126;
@@ -33239,11 +33189,6 @@ footer .footer-content .quick-links ul li a {
     font-size: 16px;
   }
 }
-@media (max-width: 767.98px) {
-  footer .footer-content .quick-links ul li a {
-    font-size: 14px;
-  }
-}
 footer .footer-content .map-content .location-details {
   width: 100%;
   max-width: 785px;
@@ -33327,7 +33272,6 @@ footer .footer-content .map-content .map .iframe-map .po-box {
   footer .footer-content .map-content .map .iframe-map .po-box {
     width: 100%;
     padding: 0 14px;
-    font-size: 14px;
   }
 }
 footer .footer-content .map-content .map .iframe-map .po-box img {

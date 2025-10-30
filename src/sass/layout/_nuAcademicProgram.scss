@@ -27,7 +27,7 @@
             p {
                 opacity: 0.9;
                 @include media-breakpoint-down(md){
-                    color: #091126;
+                    color: #fff;
                     font-weight: 300;
                 }
             }
@@ -1221,7 +1221,7 @@
                         line-height: 24px;
                         margin: 24px 0 0 0;
                         @include media-breakpoint-down(md) {
-                            font-size: 14px;
+                            // font-size: 14px;
                             margin: 0;
                             min-height: auto;
                             color: #091126;

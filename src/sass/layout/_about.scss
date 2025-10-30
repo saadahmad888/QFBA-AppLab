@@ -190,7 +190,7 @@
                 }
                 @include media-breakpoint-down(md) {
                     margin-top: 20.16px;
-                    font-size: 14px;
+                    // font-size: 14px;
                 }
             }
             .vision-content {
@@ -901,7 +901,7 @@
                     opacity: 90%;
                     margin-top: 10px;
                     @media only screen and (max-width: 575.98px) {
-                        font-size: 14px;
+                        font-size: 16px;
                     }
                 }
                 p {
@@ -910,7 +910,7 @@
                     color: $grayLight;
                     opacity: 90%;
                     @media only screen and (max-width: 575.98px) {
-                        font-size: 12px;
+                        font-size: 14px;
                     }
                 }
             }

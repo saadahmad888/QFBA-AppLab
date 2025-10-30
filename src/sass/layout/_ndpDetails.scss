@@ -291,13 +291,13 @@
                 margin-top: 22px;
                 .p {
                     // color: $white;
-                    font-size: 15px;
+                    font-size: 16px;
                     font-weight: 300;
                     margin-bottom: 0;
                     line-height: 30px;
-                    @include media-breakpoint-down(lg) {
-                        font-size: 14px;
-                    }
+                    // @include media-breakpoint-down(lg) {
+                    //     font-size: 14px;
+                    // }
                 }
                 .audience-details-wrapper {
                     display: flex;

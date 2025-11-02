@@ -31692,7 +31692,7 @@ html[dir=rtl] .nu-calendar .nu-academic-calendar .h4 {
 }
 .start-application-page .start-application .application-details .application-content .application-heading .p {
   font-weight: 500;
-  color: #6F6C90;
+  color: #6f6c90;
 }
 .start-application-page .start-application .application-details .application-content .h3 {
   color: #000;
@@ -31740,24 +31740,58 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
     max-width: 100%;
   }
 }
+@media only screen and (max-width: 991.98px) {
+  .start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card {
+    height: 85px;
+    padding: 20px 26.61px 20px 26.61px;
+  }
+}
 .start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card .icon {
   display: flex;
   justify-content: center;
   align-items: center;
+  min-width: 68px;
+  min-height: 68px;
   width: 68px;
   height: 68px;
   background-color: rgba(1, 27, 112, 0.3490196078);
   border-radius: 50%;
   overflow: hidden;
 }
-.start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card .icon img, .start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card .icon svg {
+.start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card .icon img,
+.start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card .icon svg {
   width: 33px;
   height: 33px;
 }
+@media only screen and (max-width: 991.98px) {
+  .start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card .icon {
+    min-width: 40px;
+    min-height: 40px;
+    width: 40px;
+    height: 40px;
+  }
+  .start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card .icon img,
+  .start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card .icon svg {
+    width: 25px;
+    height: 25px;
+  }
+}
 .start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card .title p {
   margin-bottom: 0;
-  color: #170F49;
+  color: #170f49;
   font-weight: 500;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+@media only screen and (max-width: 991.98px) {
+  .start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card .title p {
+    font-size: 14px;
+    line-height: 22px;
+    -webkit-line-clamp: 2;
+  }
 }
 .start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card:hover {
   border: 2px solid rgba(242, 101, 34, 0.3019607843);
@@ -31785,7 +31819,7 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
   margin-bottom: 14px;
 }
 .start-application-page .start-application .application-details .application-content.content-box .content-details .radio-btns .label-text {
-  color: #2C2C2E;
+  color: #2c2c2e;
   font-size: 12px;
   font-weight: 500;
 }
@@ -31843,7 +31877,8 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
   align-items: center;
   padding-top: 32px;
 }
-.start-application-page .start-application .application-details .content-box-wrapper .btns-wrapper .prev-btn, .start-application-page .start-application .application-details .content-box-wrapper .btns-wrapper .next-btn {
+.start-application-page .start-application .application-details .content-box-wrapper .btns-wrapper .prev-btn,
+.start-application-page .start-application .application-details .content-box-wrapper .btns-wrapper .next-btn {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -31856,13 +31891,15 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
   font-weight: 500;
 }
 @media (max-width: 991.98px) {
-  .start-application-page .start-application .application-details .content-box-wrapper .btns-wrapper .prev-btn, .start-application-page .start-application .application-details .content-box-wrapper .btns-wrapper .next-btn {
+  .start-application-page .start-application .application-details .content-box-wrapper .btns-wrapper .prev-btn,
+  .start-application-page .start-application .application-details .content-box-wrapper .btns-wrapper .next-btn {
     width: 150px;
     font-size: 20px;
   }
 }
 @media (max-width: 767.98px) {
-  .start-application-page .start-application .application-details .content-box-wrapper .btns-wrapper .prev-btn, .start-application-page .start-application .application-details .content-box-wrapper .btns-wrapper .next-btn {
+  .start-application-page .start-application .application-details .content-box-wrapper .btns-wrapper .prev-btn,
+  .start-application-page .start-application .application-details .content-box-wrapper .btns-wrapper .next-btn {
     width: 130px;
     height: 48px;
     font-size: 18px;
@@ -32004,22 +32041,30 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
     max-width: 100%;
   }
 }
-.start-application-page .inputs-wrapper .input-firstName, .start-application-page .inputs-wrapper .input-lastName, .start-application-page .inputs-wrapper .input-officialName {
+.start-application-page .inputs-wrapper .input-firstName,
+.start-application-page .inputs-wrapper .input-lastName,
+.start-application-page .inputs-wrapper .input-officialName {
   width: 100%;
   max-width: calc(43.2% - 32px);
 }
-.start-application-page .inputs-wrapper .input-firstName label, .start-application-page .inputs-wrapper .input-lastName label, .start-application-page .inputs-wrapper .input-officialName label {
+.start-application-page .inputs-wrapper .input-firstName label,
+.start-application-page .inputs-wrapper .input-lastName label,
+.start-application-page .inputs-wrapper .input-officialName label {
   margin-bottom: 8px;
   display: block;
   font-size: 14px;
   font-weight: 500;
   color: rgba(0, 0, 0, 0.6980392157);
 }
-.start-application-page .inputs-wrapper .input-firstName label span, .start-application-page .inputs-wrapper .input-lastName label span, .start-application-page .inputs-wrapper .input-officialName label span {
+.start-application-page .inputs-wrapper .input-firstName label span,
+.start-application-page .inputs-wrapper .input-lastName label span,
+.start-application-page .inputs-wrapper .input-officialName label span {
   color: #F26522;
 }
 @media (max-width: 575.98px) {
-  .start-application-page .inputs-wrapper .input-firstName, .start-application-page .inputs-wrapper .input-lastName, .start-application-page .inputs-wrapper .input-officialName {
+  .start-application-page .inputs-wrapper .input-firstName,
+  .start-application-page .inputs-wrapper .input-lastName,
+  .start-application-page .inputs-wrapper .input-officialName {
     max-width: 100%;
   }
 }
@@ -32089,7 +32134,7 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
   inset-inline-end: 26px;
 }
 .start-application-page .inputs-wrapper .input .academic-documents-label .upload-file .placeholder-text {
-  color: #76787C;
+  color: #76787c;
   display: inline-block;
   max-width: 30ch; /* roughly 10 characters */
   overflow: hidden;
@@ -32136,11 +32181,13 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
   align-items: center;
 }
 
-.step9 .upload-file, .step9 select {
+.step9 .upload-file,
+.step9 select {
   height: 69px;
 }
 @media (max-width: 575.98px) {
-  .step9 .upload-file, .step9 select {
+  .step9 .upload-file,
+  .step9 select {
     width: 100% !important;
     max-width: 100% !important;
   }
@@ -32150,7 +32197,7 @@ input[type=radio] {
   appearance: none;
   width: 20px;
   height: 20px;
-  border: 2px solid #D1D1D6;
+  border: 2px solid #d1d1d6;
   border-radius: 50%;
   margin-inline-end: 10px;
   position: relative;
@@ -35746,6 +35793,8 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
   }
   .start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card .title p {
     font-size: 14px;
+    line-height: 22px;
+    -webkit-line-clamp: 2;
   }
   .start-application-page .start-application .application-details .application-content .icon-card-wrapper {
     gap: 20px;
@@ -35754,6 +35803,8 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     height: 70px;
   }
   .start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card .icon {
+    min-width: 40px;
+    min-height: 40px;
     width: 40px;
     height: 40px;
   }

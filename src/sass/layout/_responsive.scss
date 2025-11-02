@@ -1926,6 +1926,9 @@
         .title
         p {
         font-size: 14px;
+        line-height: 22px;
+        -webkit-line-clamp: 2; 
+
     }
     .start-application-page .start-application .application-details .application-content .icon-card-wrapper {
         gap: 20px;
@@ -1933,6 +1936,8 @@
     .start-application-page .start-application .application-details .application-content .icon-card-wrapper .icon-card {
         height: 70px;
         .icon {
+            min-width: 40px;
+            min-height: 40px;
             width: 40px;
             height: 40px;
             svg {

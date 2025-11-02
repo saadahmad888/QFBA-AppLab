@@ -1,43 +1,46 @@
-.available-courses{
+.available-courses {
     padding: 64px 0 194px 0;
-    @include media-breakpoint-down(lg){
+    @include media-breakpoint-down(lg) {
         padding: 64px 0;
     }
-    
-    .northumbria-university{
-        .academic-program{
+
+    .northumbria-university {
+        .academic-program {
             background-color: $white;
         }
-        .card{
+        .card {
             box-shadow: none;
-            @include media-breakpoint-down(sm){
-                margin-bottom: 20px;
+            &:hover {
+                border: 1px solid #76787c33;
             }
-            .card-content{
+            @include media-breakpoint-down(sm) {
+                margin-bottom: 10px;
+                border: 0;
+                // height: fit-content;
+                border: 1px solid #76787c33;
+            }
+            .card-content {
                 background-color: $white !important;
-                .h3{
+                .h3 {
                     color: $dark;
                 }
-                .primary-btn{
+                .primary-btn {
                     background-color: $dark;
                 }
-            }
-            &:hover{
-                border: 1px solid #76787C33;
             }
         }
     }
 }
-.arf-heading{
-        .h2{
-            font-weight: 500 !important;
-            img{
-                margin-inline-end: 24px;
-                @include media-breakpoint-down(lg){
-                    margin-inline-end: 12px;
-                }
+.arf-heading {
+    .h2 {
+        font-weight: 500 !important;
+        img {
+            margin-inline-end: 24px;
+            @include media-breakpoint-down(lg) {
+                margin-inline-end: 12px;
             }
         }
+    }
 }
 
 //flat picker
@@ -47,7 +50,7 @@
 .flatpickr-current-month {
     height: 100% !important;
 }
-.flatpickr-input{
+.flatpickr-input {
     height: 54px;
 }
 .flatpickr-monthDropdown-months {
@@ -55,9 +58,10 @@
     font-size: 12px !important;
     color: #000 !important;
 }
-.flatpickr-current-month .flatpickr-monthDropdown-months, .flatpickr-current-month input.cur-year{
+.flatpickr-current-month .flatpickr-monthDropdown-months,
+.flatpickr-current-month input.cur-year {
     background-color: rgba(9, 17, 38, 0.02);
     border-radius: 10px;
     border: 1px solid rgba(9, 17, 38, 0.15);
     height: 42px;
-}       
+}

@@ -3539,12 +3539,9 @@ html[dir=rtl] .explore-courses .counting-wrapper .counting-content h3.h3, html[d
     transform: translateY(-12px);
   }
 }
-<<<<<<< HEAD
-=======
 .freature-training .slider {
   margin: 0px auto 50px;
 }
->>>>>>> b859f184c20898fa071f2b66424da13545a0b096
 .freature-training .image {
   padding: 10px;
 }
@@ -14016,6 +14013,18 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
 .become-trainer .cp-request-course .cp-form .form-step .input-wrapper input, .become-trainer .cp-request-course .cp-form .form-step .input-wrapper select, .become-trainer .cp-request-course .cp-form .form-step .input-wrapper textarea {
   border: 1px solid rgba(9, 17, 38, 0.3019607843);
 }
+@media (max-width: 1399.98px) {
+  .become-trainer .cp-request-course .cp-form small, .become-trainer .cp-request-course .cp-form .small {
+    display: block;
+    margin-top: 18px;
+  }
+}
+@media (max-width: 991.98px) {
+  .become-trainer .cp-request-course .cp-form small, .become-trainer .cp-request-course .cp-form .small {
+    display: block;
+    margin-top: 14px;
+  }
+}
 
 .about-us {
   padding-top: 50px;
@@ -18272,6 +18281,7 @@ html[dir=rtl] .student-life .educate-student .donate-to-qatar-bar .dtq-cta a img
 }
 .student-life .student-club p {
   opacity: 0.8;
+  text-align: justify;
 }
 .student-life .student-club .sc-row-vid video {
   width: 100%;
@@ -18408,6 +18418,7 @@ html[dir=rtl] .student-life .educate-student .donate-to-qatar-bar .dtq-cta a img
 .student-life .student-club .pedal-club .col-md-6.p-custom .p {
   font-weight: 500;
   color: #76787C;
+  text-align: justify;
 }
 @media (max-width: 767.98px) {
   .student-life .student-club .pedal-club .col-md-6.p-custom .p {
@@ -18691,6 +18702,7 @@ html[dir=rtl] .student-life .educate-student .donate-to-qatar-bar .dtq-cta a img
 .alumni-grades p {
   color: #76787C;
   font-weight: 500;
+  text-align: justify;
 }
 @media (max-width: 767.98px) {
   .alumni-grades p {
@@ -18711,6 +18723,7 @@ html[dir=rtl] .student-life .educate-student .donate-to-qatar-bar .dtq-cta a img
   opacity: 1 !important;
   color: #000;
   font-weight: 300;
+  text-align: justify;
 }
 
 #cvUploadModal .acf_ModalBody {
@@ -20327,11 +20340,6 @@ html[dir=rtl] .academic-details .student-testimonial-academic .student-testimoni
 .available-courses .northumbria-university .card {
   box-shadow: none;
 }
-<<<<<<< HEAD
-@media (max-width: 575.98px) {
-  .available-courses .northumbria-university .card {
-    margin-bottom: 20px;
-=======
 .available-courses .northumbria-university .card:hover {
   border: 1px solid rgba(118, 120, 124, 0.2);
 }
@@ -20340,7 +20348,6 @@ html[dir=rtl] .academic-details .student-testimonial-academic .student-testimoni
     margin-bottom: 10px;
     border: 0;
     border: 1px solid rgba(118, 120, 124, 0.2);
->>>>>>> b859f184c20898fa071f2b66424da13545a0b096
   }
 }
 .available-courses .northumbria-university .card .card-content {
@@ -20352,12 +20359,6 @@ html[dir=rtl] .academic-details .student-testimonial-academic .student-testimoni
 .available-courses .northumbria-university .card .card-content .primary-btn {
   background-color: #091126;
 }
-<<<<<<< HEAD
-.available-courses .northumbria-university .card:hover {
-  border: 1px solid rgba(118, 120, 124, 0.2);
-}
-=======
->>>>>>> b859f184c20898fa071f2b66424da13545a0b096
 
 .arf-heading .h2 {
   font-weight: 500 !important;
@@ -20690,27 +20691,21 @@ html[dir=rtl] .nu-calendar .nu-academic-calendar .h4 {
   color: #091126;
   margin-bottom: 3px;
 }
-<<<<<<< HEAD
 @media (max-width: 575.98px) {
   .nu-admission-summary-accordion .courses-wrapper .course .course-name .program-title {
     font-size: 16px;
   }
 }
-=======
->>>>>>> b859f184c20898fa071f2b66424da13545a0b096
 .nu-admission-summary-accordion .courses-wrapper .course .course-name .program-name {
   color: #76787C;
   font-size: 16px;
   margin-bottom: 0;
 }
-<<<<<<< HEAD
 @media (max-width: 575.98px) {
   .nu-admission-summary-accordion .courses-wrapper .course .course-name .program-name {
     font-size: 14px;
   }
 }
-=======
->>>>>>> b859f184c20898fa071f2b66424da13545a0b096
 .nu-admission-summary-accordion .courses-wrapper .course:last-child {
   margin-bottom: 0;
 }
@@ -20731,14 +20726,11 @@ html[dir=rtl] .nu-calendar .nu-academic-calendar .h4 {
 .edit-btn.accordion-edit {
   margin-inline-end: 20px;
 }
-<<<<<<< HEAD
 @media (max-width: 575.98px) {
   .edit-btn.accordion-edit {
     margin-inline-end: 10px;
   }
 }
-=======
->>>>>>> b859f184c20898fa071f2b66424da13545a0b096
 .edit-btn .edit-icon-wrapper {
   display: flex;
   align-items: center;
@@ -20748,14 +20740,11 @@ html[dir=rtl] .nu-calendar .nu-academic-calendar .h4 {
   border-radius: 50%;
   background-color: #F4F4F4;
 }
-<<<<<<< HEAD
 @media (max-width: 575.98px) {
   .edit-btn {
     font-size: 14px;
   }
 }
-=======
->>>>>>> b859f184c20898fa071f2b66424da13545a0b096
 
 .nu-admission-summary-accordion .accordion-item {
   margin-bottom: 32px;
@@ -20780,7 +20769,6 @@ html[dir=rtl] .nu-calendar .nu-academic-calendar .h4 {
   background-color: #F4F4F4;
   line-height: 24px;
 }
-<<<<<<< HEAD
 @media (max-width: 991.98px) {
   .nu-admission-summary-accordion .accordion-item .accordion-header .accordion-button {
     font-size: 20px;
@@ -20789,10 +20777,6 @@ html[dir=rtl] .nu-calendar .nu-academic-calendar .h4 {
 @media (max-width: 575.98px) {
   .nu-admission-summary-accordion .accordion-item .accordion-header .accordion-button {
     font-size: 18px;
-=======
-@media (max-width: 575.98px) {
-  .nu-admission-summary-accordion .accordion-item .accordion-header .accordion-button {
->>>>>>> b859f184c20898fa071f2b66424da13545a0b096
     padding: 16px;
   }
 }
@@ -20849,7 +20833,6 @@ html[dir=rtl] .nu-calendar .nu-academic-calendar .h4 {
   font-size: 36px;
   font-weight: bold;
 }
-<<<<<<< HEAD
 @media (max-width: 991.98px) {
   .nu-admission-summary-accordion .payment-section h2, .nu-admission-summary-accordion .payment-section .h2 {
     font-size: 28px;
@@ -20858,11 +20841,6 @@ html[dir=rtl] .nu-calendar .nu-academic-calendar .h4 {
 @media (max-width: 575.98px) {
   .nu-admission-summary-accordion .payment-section h2, .nu-admission-summary-accordion .payment-section .h2 {
     font-size: 22px;
-=======
-@media (max-width: 575.98px) {
-  .nu-admission-summary-accordion .payment-section h2, .nu-admission-summary-accordion .payment-section .h2 {
-    font-size: 28px;
->>>>>>> b859f184c20898fa071f2b66424da13545a0b096
   }
 }
 .nu-admission-summary-accordion .payment-section > p {
@@ -20933,15 +20911,12 @@ html[dir=rtl] .nu-calendar .nu-academic-calendar .h4 {
   color: #fff;
   border-radius: 35px;
 }
-<<<<<<< HEAD
 @media (max-width: 575.98px) {
   .nu-admission-summary-accordion .payment-section .pay-btn {
     padding: 15px;
     max-width: 245px;
   }
 }
-=======
->>>>>>> b859f184c20898fa071f2b66424da13545a0b096
 
 .start-application-page {
   background-image: url("../../assets/images/counting-bg.png");
@@ -21233,15 +21208,12 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
     width: 165px;
   }
 }
-<<<<<<< HEAD
 @media (max-width: 575.98px) {
   .start-application-page .start-application .application-details .application-btns-wrapper .action-btn a {
     text-align: center;
     width: 159px;
   }
 }
-=======
->>>>>>> b859f184c20898fa071f2b66424da13545a0b096
 .start-application-page .start-application .progress-bar {
   width: 90%;
 }
@@ -21456,14 +21428,11 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
   text-overflow: ellipsis;
   vertical-align: middle;
 }
-<<<<<<< HEAD
 @media (max-width: 767.98px) {
   .start-application-page .inputs-wrapper .input .academic-documents-label .upload-file .placeholder-text {
     max-width: 20ch;
   }
 }
-=======
->>>>>>> b859f184c20898fa071f2b66424da13545a0b096
 .start-application-page .inputs-wrapper.graduate {
   margin-bottom: 0;
 }

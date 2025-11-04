@@ -870,6 +870,7 @@
     .student-club {
         p {
             opacity: 0.8;
+            text-align: justify;
         }
         .sc-row-vid {
             video {
@@ -997,6 +998,7 @@
                 .p {
                     font-weight: 500;
                     color: $gray;
+                    text-align: justify;
                     @include media-breakpoint-down(md){
                         color: #091126;
                     }
@@ -1274,6 +1276,7 @@
     p {
         color: $gray;
         font-weight: 500;
+        text-align: justify;
         @include media-breakpoint-down(md) {
             font-weight: 400;
             color: #091126;
@@ -1292,6 +1295,7 @@
         opacity: 1 !important;
         color: $black;
         font-weight: 300;
+        text-align: justify;
     }
 }
 

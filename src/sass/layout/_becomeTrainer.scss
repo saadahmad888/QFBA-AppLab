@@ -119,6 +119,16 @@
                     }
                 }
             }
+            small{
+                @include media-breakpoint-down(xxl){
+                    display: block;
+                    margin-top: 18px;
+                }
+                @include media-breakpoint-down(lg){
+                    display: block;
+                    margin-top: 14px;
+                }
+            }
         }
     }
 }

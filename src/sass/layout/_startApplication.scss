@@ -276,6 +276,14 @@
                         }
                     }
                 }
+                @include media-breakpoint-down(sm) {
+                    .action-btn {
+                        a {
+                            text-align: center;
+                            width: 159px;
+                        }
+                    }
+                }
             }
         }
         .progress-bar {
@@ -487,6 +495,9 @@
                         white-space: nowrap;
                         text-overflow: ellipsis;
                         vertical-align: middle;
+                        @include media-breakpoint-down(md){
+                            max-width: 20ch;
+                        }
                     }
                 }
             }

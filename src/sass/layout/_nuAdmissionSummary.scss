@@ -33,11 +33,17 @@
                 font-weight: 500;
                 color: #091126;
                 margin-bottom: 3px;
+                @include media-breakpoint-down(sm){
+                    font-size:16px;
+                }
             }
             .program-name{
                 color: #76787C;
                 font-size:16px;
                 margin-bottom: 0;
+                @include media-breakpoint-down(sm){
+                    font-size:14px;
+                }
             }
         }
     }
@@ -61,6 +67,9 @@
         font-weight: normal;
         &.accordion-edit{
             margin-inline-end: 20px;
+            @include media-breakpoint-down(sm){
+                margin-inline-end: 10px;
+            }
         }
         .edit-icon-wrapper{
             display: flex;
@@ -70,6 +79,9 @@
             height: 32px;
             border-radius: 50%;
             background-color: #F4F4F4;
+        }
+        @include media-breakpoint-down(sm){
+            font-size: 14px;
         }
     }
 
@@ -93,8 +105,11 @@
                 padding: 30px;
                 background-color: #F4F4F4;
                 line-height: 24px;
-
+                @include media-breakpoint-down(lg){
+                    font-size: 20px;
+                }
                 @include media-breakpoint-down(sm){
+                    font-size: 18px;
                     padding: 16px;
                 }
 
@@ -156,8 +171,11 @@
         h2{
             font-size: 36px;
             font-weight: bold;
-            @include media-breakpoint-down(sm){
+            @include media-breakpoint-down(lg){
                 font-size: 28px;
+            }
+            @include media-breakpoint-down(sm){
+                font-size: 22px;
             }
         }
         >p{
@@ -222,6 +240,10 @@
             max-width: 297px;
             color: #fff;
             border-radius: 35px;
+            @include media-breakpoint-down(sm){
+                padding: 15px;
+                max-width: 245px;
+            }
         }
         
     } 

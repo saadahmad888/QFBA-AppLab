@@ -401,7 +401,7 @@
                         </div>
                       </div>
                     </div>
-                    <div class="common-slider mt-3 d-block d-sm-none">
+                    <div class="nuAdmission-slider mt-3 d-block d-sm-none">
                       <div> 
                         <div class="card">
                           <div class="card-details">
@@ -638,6 +638,52 @@
       $(function(){
           $('[data-bs-toggle="tooltip"]').tooltip();
       })
+    </script>
+    <script>
+        //Nu Admission Slider
+      document.addEventListener("DOMContentLoaded", function () {
+      const isRTL = document.documentElement.getAttribute('dir') === 'rtl';
+      
+      if (window.innerWidth < 576) {
+          const sliders = document.querySelectorAll('.nuAdmission-slider');
+      
+          sliders.forEach((slider) => {
+          if (!$(slider).hasClass('slick-initialized')) {
+              $(slider).slick({
+              rtl: isRTL,
+              slidesToShow: 1,
+              arrows: false,
+              dots: true,
+              infinite: true
+              });
+          }
+          });
+      }
+      });
+      
+      
+      $(document).ready(function () {
+          $(".nuAdmission-slider").slick({
+              rtl: isRTL,
+              slidesToShow: 1,
+              slidesToScroll: 1,
+              dots: true,
+              infinite: true,
+              arrows: true,
+              autoplay: true,
+              autoplaySpeed: 3000,
+              responsive: [
+              {
+                  breakpoint: 641,
+                  settings: {
+                  // slidesToShow: 2,
+                  dots: true,
+                  arrows: false,
+                  },
+              },
+              ],
+          });
+      });
     </script>
   </body>
 </html>

@@ -26,7 +26,7 @@
             }
             p {
                 opacity: 0.9;
-                @include media-breakpoint-down(md){
+                @include media-breakpoint-down(md) {
                     color: #fff;
                     font-weight: 300;
                 }
@@ -64,7 +64,7 @@
         }
         p {
             opacity: 0.8;
-            @include media-breakpoint-down(md){
+            @include media-breakpoint-down(md) {
                 color: #091126;
             }
         }
@@ -519,7 +519,7 @@
                             line-height: 25px;
                             color: #76787c;
                             margin: 0;
-                            @include media-breakpoint-down(md){
+                            @include media-breakpoint-down(md) {
                                 color: #091126;
                                 font-weight: 300;
                             }
@@ -648,7 +648,7 @@
                         font-size: 16px;
                         margin: 40px 0;
                         line-height: 22px;
-                        @include media-breakpoint-down(md){
+                        @include media-breakpoint-down(md) {
                             color: #091126;
                             font-weight: 300;
                         }
@@ -751,7 +751,7 @@
                     @include media-breakpoint-down(sm) {
                         position: relative;
                     }
-                    @include media-breakpoint-down(md){
+                    @include media-breakpoint-down(md) {
                         color: #091126;
                         font-weight: 300;
                         font-size: 16px;
@@ -1227,7 +1227,6 @@
                             color: #091126;
                             font-weight: 300;
                         }
-                        
                     }
                 }
             }

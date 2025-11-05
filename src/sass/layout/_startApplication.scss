@@ -54,6 +54,9 @@
                     span {
                         color: $orange;
                     }
+                    @include media-breakpoint-down(md) {
+                        font-size: 18px;
+                    }
                 }
                 .subheading {
                     .h3 {

@@ -222,6 +222,7 @@
                     .extraDiv {
                         position: relative;
                         width: 100%;
+                        margin-inline-end: 15px;
                         .verified {
                             position: absolute;
                             inset-inline-end: 15px;
@@ -244,6 +245,12 @@
                             background-color: #23408e;
                             color: #fff;
                         }
+                        @include media-breakpoint-down(sm){
+                            margin: 18px 0;
+                        }
+                    }
+                    @include media-breakpoint-down(sm){
+                        flex-direction: column;
                     }
                 }
 

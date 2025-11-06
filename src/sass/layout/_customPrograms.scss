@@ -936,6 +936,13 @@
     color: $orange;
 }
 .request-course-wrapper {
+    @include media-breakpoint-down(xl) {
+        .form-img {
+            img {
+                width: 100%;
+            }
+        }
+    }
     @include media-breakpoint-down(md) {
         .right-content {
             max-width: 100%;

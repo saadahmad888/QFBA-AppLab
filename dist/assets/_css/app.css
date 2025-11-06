@@ -21978,6 +21978,11 @@ html[dir=rtl] .design .design-details .design-content h4, html[dir=rtl] .design 
   color: #F26522;
 }
 
+@media (max-width: 1199.98px) {
+  .request-course-wrapper .form-img img {
+    width: 100%;
+  }
+}
 @media (max-width: 767.98px) {
   .request-course-wrapper .right-content {
     max-width: 100%;
@@ -23524,6 +23529,7 @@ html[dir=rtl] .register .register-content .heading-wrapper .register-heading h2,
 .register .registration-form .form-container .input-wrapper.mail .extraDiv {
   position: relative;
   width: 100%;
+  margin-inline-end: 15px;
 }
 .register .registration-form .form-container .input-wrapper.mail .extraDiv .verified {
   position: absolute;
@@ -23547,6 +23553,16 @@ html[dir=rtl] .register .register-content .heading-wrapper .register-heading h2,
 .register .registration-form .form-container .input-wrapper.mail .sendCode:hover {
   background-color: #23408e;
   color: #fff;
+}
+@media (max-width: 575.98px) {
+  .register .registration-form .form-container .input-wrapper.mail .sendCode {
+    margin: 18px 0;
+  }
+}
+@media (max-width: 575.98px) {
+  .register .registration-form .form-container .input-wrapper.mail {
+    flex-direction: column;
+  }
 }
 .register .registration-form .form-container .input-wrapper.verifiedButtons {
   display: flex;
@@ -24451,7 +24467,7 @@ html[dir=rtl] .contact .contact-details .visit-us .visit-us-content .map .iframe
 }
 .oc-buy-now .professional-banker .p {
   color: #fff !important;
-  opacity: 90%;
+  opacity: 90% !important;
 }
 .oc-buy-now .professional-banker .blue-muted-badge {
   opacity: 90%;

@@ -105,7 +105,7 @@
         @include media-breakpoint-down(sm) {
             max-width: 100%;
         }
-        min-height: 732px;
+        min-height: auto;
         @media only screen and (min-width: 575.98px) and (max-width: 1199.98px) {
             max-width: 100%;
             width: 100%;
@@ -1262,6 +1262,9 @@
     justify-content: center;
     align-items: center;
     height: 42px;
+    &.orange-badge {
+        background-color: $orange;
+    }
     strong {
         margin: 0 5px;
     }
@@ -1275,7 +1278,7 @@
     }
     @include media-breakpoint-down(md) {
         font-size: 14px;
-    }
+    } 
 }
 
 // inquiry modal

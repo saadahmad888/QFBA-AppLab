@@ -63,9 +63,12 @@ html(lang="en")
                                         strong 
                                             |30 
                                         | Sessions
-                                    span.blue-muted-badge
-                                        img.img-fluid(src="assets/images/clock-icon.svg", alt="clock")
-                                        |3 Hour session
+                                    //- span.blue-muted-badge
+                                    //-     img.img-fluid(src="assets/images/clock-icon.svg", alt="clock")
+                                    //-     |3 Hour session
+                                    span.blue-muted-badge.orange-badge
+                                        img.img-fluid(src="assets/images/study-icon.svg", alt="clock")
+                                        |Self Study Course
                     .page-content-wrapper.d-flex
                         .left-content
                             .course-info 
@@ -319,42 +322,57 @@ html(lang="en")
                                 .form-img 
                                     img.img-fluid(src="assets/images/banker1.jpg", alt="banker")
                                 .form-content 
-                                    span.gray-label Schedule 3:
-                                    h5 Saturday 9:00am - 12:00pm
-                                    .schedule-timing.d-flex.justify-content-between.align-items-center
-                                        .date-time 
-                                            img(src="assets/images/blue-calendar.svg", alt="calendar")
-                                            span.gray-label Date: 
-                                                span 20 Nov 2024 - 22 Nov 2024
-                                        .language 
-                                            span.gray-label Language: English
+                                    //- span.gray-label Schedule 3:
+                                    //- h5 Saturday 9:00am - 12:00pm
+                                    //- .schedule-timing.d-flex.justify-content-between.align-items-center
+                                    //-     .date-time 
+                                    //-         img(src="assets/images/blue-calendar.svg", alt="calendar")
+                                    //-         span.gray-label Date: 
+                                    //-             span 20 Nov 2024 - 22 Nov 2024
+                                    //-     .language 
+                                    //-         span.gray-label Language: English
+                                    //- .other-timings.form-schedule
+                                    //-     .other-timings-content.bg-light-dark
+                                    //-         .schedule
+                                    //-             .schedule-time 
+                                    //-                 .d-flex.justify-content-between.align-items-center.mb-1
+                                    //-                     span.gray-label.sm.mb-0 Early Registration:
+                                    //-                     span.closed-badge Closed
+                                    //-             .d-flex.justify-content-between.align-items-center
+                                    //-                 .date-time 
+                                    //-                     img(src="assets/images/blue-calendar.svg", alt="calendar")
+                                    //-                     span.gray-label Date: 
+                                    //-                         span 20 Nov 2024 - 22 Nov 2024
+                                    //-                 .pricing.closed 
+                                    //-                     h5.gray-label 6,950 
+                                    //-                         span QAR
+                                    //-         span.divider
+                                    //-         .schedule
+                                    //-             .schedule-time 
+                                    //-                 span.gray-label.sm Regular Registration:
+                                    //-             .d-flex.justify-content-between.align-items-center
+                                    //-                 .date-time 
+                                    //-                     img(src="assets/images/blue-calendar.svg", alt="calendar")
+                                    //-                     span.dark-label Date:
+                                    //-                         span 20 Nov 2024 - 22 Nov 2024
+                                    //-                 .pricing 
+                                    //-                     h5 6,950 
+                                    //-                         span QAR
                                     .other-timings.form-schedule
                                         .other-timings-content.bg-light-dark
                                             .schedule
                                                 .schedule-time 
                                                     .d-flex.justify-content-between.align-items-center.mb-1
-                                                        span.gray-label.sm.mb-0 Early Registration:
-                                                        span.closed-badge Closed
+                                                        span.gray-label.sm.mb-0 Language: English
                                                 .d-flex.justify-content-between.align-items-center
                                                     .date-time 
-                                                        img(src="assets/images/blue-calendar.svg", alt="calendar")
-                                                        span.gray-label Date: 
-                                                            span 20 Nov 2024 - 22 Nov 2024
-                                                    .pricing.closed 
-                                                        h5.gray-label 6,950 
-                                                            span QAR
-                                            span.divider
-                                            .schedule
-                                                .schedule-time 
-                                                    span.gray-label.sm Regular Registration:
-                                                .d-flex.justify-content-between.align-items-center
-                                                    .date-time 
-                                                        img(src="assets/images/blue-calendar.svg", alt="calendar")
-                                                        span.dark-label Date:
-                                                            span 20 Nov 2024 - 22 Nov 2024
+                                                        img(src="assets/images/cost-icon.svg", alt="calendar")
+                                                        span.gray-label Total Cost
                                                     .pricing 
                                                         h5 6,950 
                                                             span QAR
+                                            span.divider 
+
                                     .appointment-btns
                                         .d-flex.align-items-center.outline-btns 
                                             a(href="#" data-bs-toggle='modal' data-bs-target='#inquireNow').secondary-outline-btn

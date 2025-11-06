@@ -6588,6 +6588,41 @@ ul {
     color: #76787c;
   }
 }
+.self-study-badge {
+  background-color: #F26522;
+  color: #fff;
+  font-weight: 400;
+  padding: 5px 11px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  position: absolute;
+  top: 24px;
+  inset-inline-end: 24px;
+}
+.self-study-badge .study-icon {
+  margin-inline-end: 6px;
+}
+.self-study-badge .study-icon svg path {
+  stroke: #fff;
+}
+.self-study-badge .studdy-text p {
+  font-size: 12px;
+}
+.self-study-badge.light {
+  position: unset;
+  display: inline-flex;
+  background-color: rgb(255, 245, 240);
+  border: 1px solid rgb(255, 237, 228);
+  color: #F26522;
+}
+.self-study-badge.light .study-icon {
+  margin-inline-end: 6px;
+}
+.self-study-badge.light .study-icon svg path {
+  stroke: #F26522;
+}
+
 .gray-label {
   font-size: 16px;
   color: #76787C;
@@ -6601,25 +6636,6 @@ ul {
   .gray-label {
     font-size: 14px;
   }
-}
-
-.closed-badge {
-  background-color: rgba(242, 101, 34, 0.15);
-  min-width: 54px;
-  height: 20px;
-  border-radius: 40px;
-  padding: 6px;
-  color: #F26522;
-  font-size: 13px;
-  font-weight: 400;
-  font-family: "Paralucent-medium";
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-html[dir=rtl] .closed-badge {
-  font-family: var(--arabic-font);
-  font-weight: 500;
 }
 
 .page-content-wrapper {
@@ -6704,7 +6720,7 @@ html[dir=rtl] .closed-badge {
   box-shadow: 0px 4px 16px 0px rgba(0, 0, 0, 0.0392156863);
   width: 100%;
   max-width: 542px;
-  min-height: 732px;
+  min-height: auto;
   border-radius: 12px;
   padding: 32px;
 }
@@ -7472,11 +7488,6 @@ html[dir=rtl] .closed-badge {
     display: block;
   }
 }
-@media (max-width: 575.98px) {
-  .other-timings.form-schedule .other-timings-content .schedule .date-time .dark-label span {
-    display: block;
-  }
-}
 .other-timings.form-schedule .other-timings-content .schedule .date-time span {
   font-size: 14px;
   font-weight: 500;
@@ -7508,15 +7519,8 @@ html[dir=rtl] .closed-badge {
 .other-timings.form-schedule .other-timings-content .schedule .pricing h5 span:dir(rtl), .other-timings.form-schedule .other-timings-content .schedule .pricing .h5 span:dir(rtl) {
   font-family: var(--arabic-font);
 }
-.other-timings.form-schedule .other-timings-content .schedule .pricing.closed h5, .other-timings.form-schedule .other-timings-content .schedule .pricing.closed .h5 {
-  color: #76787c;
-}
 .other-timings.form-schedule .other-timings-content .schedule .gray-label {
   color: #76787c;
-}
-.other-timings.form-schedule .other-timings-content .schedule .closed-badge {
-  background-color: rgba(118, 120, 124, 0.2901960784);
-  color: #000;
 }
 .other-timings .other-timings-heading {
   margin-bottom: 32px;
@@ -7921,6 +7925,9 @@ html[dir=rtl] .closed-badge {
   align-items: center;
   height: 42px;
 }
+.blue-muted-badge.orange-badge {
+  background-color: #F26522;
+}
 .blue-muted-badge strong {
   margin: 0 5px;
 }
@@ -8152,22 +8159,6 @@ html[dir=rtl] .closed-badge {
 
 #videoModal .modal-title {
   border: none;
-}
-
-@media (max-width: 575.98px) {
-  .schedule-timing .date-time {
-    display: flex;
-  }
-}
-@media (max-width: 575.98px) {
-  .schedule-timing .date-time .gray-label {
-    margin: 0;
-  }
-}
-@media (max-width: 575.98px) {
-  .schedule-timing .date-time .gray-label span {
-    display: block;
-  }
 }
 
 .courses-slider .slick-dots,
@@ -20985,6 +20976,11 @@ html[dir=rtl] .start-application-page .start-application .application-details .a
 .start-application-page .start-application .application-details .application-content .h3 span {
   color: #F26522;
 }
+@media (max-width: 767.98px) {
+  .start-application-page .start-application .application-details .application-content .h3 {
+    font-size: 18px;
+  }
+}
 .start-application-page .start-application .application-details .application-content .subheading .h3 {
   font-size: 20px;
 }
@@ -26090,10 +26086,6 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   }
   .gray-label.sm {
     font-size: 11px;
-  }
-  .closed-badge {
-    font-size: 12px;
-    height: 17px;
   }
   .other-timings.form-schedule .other-timings-content .schedule .pricing h5,
   .other-timings.form-schedule .other-timings-content .schedule .pricing .h5 {

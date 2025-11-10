@@ -195,7 +195,13 @@ header {
 	.font-sizes {
 		background-color: transparent;
 		border: none;
-		inset: 0px -55px auto auto !important;
+		// inset: 0px -55px auto auto !important;
+
+		transform: none !important;
+		inset: auto !important;
+		inset-inline-start: -55px !important;
+		inset-inline-end: auto !important;
+
 		.font-minus {
 			margin-inline-end: 26px;
 		}

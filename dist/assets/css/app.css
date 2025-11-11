@@ -14023,6 +14023,10 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
 .become-trainer .cp-request-course .cp-form .form-step .input-wrapper input, .become-trainer .cp-request-course .cp-form .form-step .input-wrapper select, .become-trainer .cp-request-course .cp-form .form-step .input-wrapper textarea {
   border: 1px solid rgba(9, 17, 38, 0.3019607843);
 }
+.become-trainer .cp-request-course .cp-form small, .become-trainer .cp-request-course .cp-form .small {
+  font-weight: 500;
+  color: #76787C;
+}
 @media (max-width: 1399.98px) {
   .become-trainer .cp-request-course .cp-form small, .become-trainer .cp-request-course .cp-form .small {
     display: block;
@@ -25704,9 +25708,6 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     align-items: center;
     justify-content: center;
     margin-inline-end: 10px;
-  }
-  .font-sizing .font-sizes {
-    inset: 0px -70px auto auto !important;
   }
   .font-sizing .font-sizes .font-minus {
     margin-inline-end: 10px;

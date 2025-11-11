@@ -25160,6 +25160,10 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
 .become-trainer .cp-request-course .cp-form .form-step .input-wrapper .iti__flag-container .iti__selected-flag {
   border-radius: 32px;
 }
+.become-trainer .cp-request-course .cp-form small, .become-trainer .cp-request-course .cp-form .small {
+  font-weight: 500;
+  color: #76787C;
+}
 @media (max-width: 1399.98px) {
   .become-trainer .cp-request-course .cp-form small, .become-trainer .cp-request-course .cp-form .small {
     display: block;
@@ -37284,9 +37288,6 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
     align-items: center;
     justify-content: center;
     margin-inline-end: 10px;
-  }
-  .font-sizing .font-sizes {
-    inset: 0px -70px auto auto !important;
   }
   .font-sizing .font-sizes .font-minus {
     margin-inline-end: 10px;

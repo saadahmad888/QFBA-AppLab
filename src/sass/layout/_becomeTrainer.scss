@@ -120,6 +120,8 @@
                 }
             }
             small{
+                font-weight: 500;
+                color: #76787C;
                 @include media-breakpoint-down(xxl){
                     display: block;
                     margin-top: 18px;

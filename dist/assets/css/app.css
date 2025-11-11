@@ -3017,7 +3017,7 @@ html[dir=rtl] .hero .slider-content .slider-for .slide h1, html[dir=rtl] .hero .
   }
 }
 .hero .slider-content .slider-for .slide .hero-btn {
-  width: 264px;
+  min-width: 264px;
   height: 62px;
   padding: 16px 23px;
   font-size: 20px;
@@ -22914,7 +22914,9 @@ html[dir=rtl] #phone-input-sm {
 }
 
 .primary-btn {
-  display: inline-block;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
   text-align: center;
   background-color: #011B70;
   border: none;

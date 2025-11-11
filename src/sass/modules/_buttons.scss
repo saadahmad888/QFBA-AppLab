@@ -1,5 +1,7 @@
 .primary-btn{
-        display: inline-block;
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
         text-align: center;
         background-color: $primary;
         border: none;

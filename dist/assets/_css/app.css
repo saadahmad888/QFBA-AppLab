@@ -23648,6 +23648,8 @@ html[dir=rtl] .register .register-content .heading-wrapper .register-heading h2,
 .register .registration-form .form-container .input-wrapper .iti__flag-container {
   top: 8px;
   inset-inline-start: 8px !important;
+  max-width: -moz-fit-content;
+  max-width: fit-content;
 }
 .register .registration-form .form-container .input-wrapper .iti__flag-container .iti__selected-flag {
   border-radius: 32px;

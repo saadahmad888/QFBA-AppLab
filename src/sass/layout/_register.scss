@@ -330,7 +330,7 @@
                 .iti__flag-container {
                     top: 8px;
                     inset-inline-start: 8px !important;
-
+                    max-width: fit-content;
                     .iti__selected-flag {
                         border-radius: 32px;
                     }

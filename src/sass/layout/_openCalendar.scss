@@ -330,6 +330,7 @@ ul {
     }
     .filters {
         display: flex;
+        align-items: center;
         column-gap: 8px;
         row-gap: 8px;
         margin-bottom: 32px;
@@ -395,10 +396,13 @@ ul {
             height: 23px;
         }
         .search {
-            // width: 456px;
-            width: 230px;
+            width: 451px;
+            // width: 230px;
             height: 60px;
 
+            @media (max-width: 1600px) {
+                width: 230px;
+            }
             @media (min-width: 1300px) and (max-width: 1400px) {
                 width: 300px;
             }
@@ -406,7 +410,7 @@ ul {
                 width: 100%;
             }
 
-            @media (min-width: 575.98px) and (max-width: 991.98px) {
+            @media (min-width: 575.98px) and (max-width: 1199.98px) {
                 flex: 1 1 100%;
             }
             @include media-breakpoint-down(sm) {

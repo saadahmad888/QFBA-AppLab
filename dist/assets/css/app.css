@@ -5973,6 +5973,7 @@ ul {
 }
 .training-programs .filters {
   display: flex;
+  align-items: center;
   -moz-column-gap: 8px;
        column-gap: 8px;
   row-gap: 8px;
@@ -6041,8 +6042,13 @@ ul {
   height: 23px;
 }
 .training-programs .filters .search {
-  width: 230px;
+  width: 451px;
   height: 60px;
+}
+@media (max-width: 1600px) {
+  .training-programs .filters .search {
+    width: 230px;
+  }
 }
 @media (min-width: 1300px) and (max-width: 1400px) {
   .training-programs .filters .search {
@@ -6054,7 +6060,7 @@ ul {
     width: 100%;
   }
 }
-@media (min-width: 575.98px) and (max-width: 991.98px) {
+@media (min-width: 575.98px) and (max-width: 1199.98px) {
   .training-programs .filters .search {
     flex: 1 1 100%;
   }
@@ -23299,6 +23305,9 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   .training-programs {
     padding: 32px 0;
   }
+  .training-programs .filters .search {
+    height: 52px;
+  }
   .training-programs .filters .search .name-input,
   .training-programs .filters .calendar .name-input {
     height: 52px;
@@ -26007,7 +26016,7 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     transform: scale(0.8);
   }
   .training-programs .filters {
-    margin-bottom: 0;
+    margin-bottom: 12px;
     justify-content: space-between;
   }
   .training-programs .filters .search {

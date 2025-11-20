@@ -239,6 +239,18 @@
             }
         }
     }
+    &.without-description{
+        margin-top: -12rem;
+        @media (max-width: 1599.99px) {
+            margin-top: -10rem;
+        }
+        @include media-breakpoint-down(xxl) {
+            margin-top: -8rem !important;
+        }
+        @include media-breakpoint-down(xl) {
+            margin-top: 1.2rem !important;
+        }
+    }
 }
 .heading-icon {
     background-color: #f4f5f9;
@@ -361,6 +373,9 @@
                 width: 100%;
             }
         }
+    }
+    &.without-discription{
+        min-height: auto;
     }
 }
 //course informatiion

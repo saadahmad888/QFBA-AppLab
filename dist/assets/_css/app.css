@@ -17505,6 +17505,24 @@ html[dir=rtl] .closed-badge {
     inset-inline-end: 38px;
   }
 }
+.right-content.without-description {
+  margin-top: -12rem;
+}
+@media (max-width: 1599.99px) {
+  .right-content.without-description {
+    margin-top: -10rem;
+  }
+}
+@media (max-width: 1399.98px) {
+  .right-content.without-description {
+    margin-top: -8rem !important;
+  }
+}
+@media (max-width: 1199.98px) {
+  .right-content.without-description {
+    margin-top: 1.2rem !important;
+  }
+}
 
 .heading-icon {
   background-color: #f4f5f9;
@@ -17637,6 +17655,9 @@ html[dir=rtl] .closed-badge {
     margin-bottom: 10px;
     width: 100%;
   }
+}
+.professional-banker.without-discription {
+  min-height: auto;
 }
 
 .course-info {

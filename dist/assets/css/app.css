@@ -7053,6 +7053,9 @@ ul {
     width: 100%;
   }
 }
+.professional-banker.without-description {
+  min-height: auto;
+}
 
 .course-info {
   padding-top: 40px;

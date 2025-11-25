@@ -1726,6 +1726,14 @@ textarea.form-control {
   padding-top: 0.5rem !important;
 }
 
+.pt-4 {
+  padding-top: 1.5rem !important;
+}
+
+.pb-0 {
+  padding-bottom: 0 !important;
+}
+
 .gap-0 {
   gap: 0 !important;
 }
@@ -1822,6 +1830,12 @@ textarea.form-control {
   }
   .justify-content-md-start {
     justify-content: flex-start !important;
+  }
+  .pt-md-5 {
+    padding-top: 3rem !important;
+  }
+  .pb-md-4 {
+    padding-bottom: 1.5rem !important;
   }
 }
 @media (min-width: 992px) {
@@ -19598,6 +19612,11 @@ html[dir=rtl] .academic-details .bof-bar .bof-bar-wrapper .secondary-btn img {
 .academic-details .arf-main .arf-heading .h3 {
   font-size: 36px;
   color: #000;
+}
+@media (max-width: 767.98px) {
+  .academic-details .arf-main .arf-heading .h3 {
+    font-size: 24px;
+  }
 }
 @media (max-width: 575.98px) {
   .academic-details .arf-main .arf-heading .h3 {

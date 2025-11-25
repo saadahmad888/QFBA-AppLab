@@ -30803,6 +30803,11 @@ html[dir=rtl] .academic-details .bof-bar .bof-bar-wrapper .secondary-btn img {
   font-size: 36px;
   color: #000;
 }
+@media (max-width: 767.98px) {
+  .academic-details .arf-main .arf-heading .h3 {
+    font-size: 24px;
+  }
+}
 @media (max-width: 575.98px) {
   .academic-details .arf-main .arf-heading .h3 {
     font-size: 18px;

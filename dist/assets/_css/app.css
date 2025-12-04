@@ -31171,6 +31171,9 @@ html[dir=rtl] .academic-details .student-testimonial-academic .student-testimoni
   color: #BBBEC4;
 }
 
+.arf-tabs-wrapper {
+  padding-bottom: 40px;
+}
 .arf-tabs-wrapper .nav-tabs {
   border: none;
   background-color: rgba(187, 190, 196, 0.2);

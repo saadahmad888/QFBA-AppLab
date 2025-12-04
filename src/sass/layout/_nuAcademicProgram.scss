@@ -1341,11 +1341,21 @@
 .list-download {
     color: Grey;
     .icon {
+        transition: all 0.3s ease;
         &:before {
             -webkit-mask-image: url(../images/download.svg);
             mask-image: url(../images/download.svg);
             width: 16px;
             height: 20px;
+            transition: all 0.3s ease;
+        }
+    }
+    &:hover {
+        .icon {
+            background: #F26522;
+            &:before {
+                background: $white;
+            }
         }
     }
 }

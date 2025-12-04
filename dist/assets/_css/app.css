@@ -31252,11 +31252,21 @@ html[dir=rtl] .academic-details .student-testimonial-academic .student-testimoni
 .list-download {
   color: Grey;
 }
+.list-download .icon {
+  transition: all 0.3s ease;
+}
 .list-download .icon:before {
   -webkit-mask-image: url(../images/download.svg);
   mask-image: url(../images/download.svg);
   width: 16px;
   height: 20px;
+  transition: all 0.3s ease;
+}
+.list-download:hover .icon {
+  background: #F26522;
+}
+.list-download:hover .icon:before {
+  background: #fff;
 }
 
 .download-wrapper {

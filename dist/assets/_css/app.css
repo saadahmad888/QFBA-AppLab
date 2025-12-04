@@ -34499,6 +34499,15 @@ html[dir=rtl] .iti__flag-container + input[type=tel] {
   margin-bottom: 0;
 }
 
+.section-padding-bottom {
+  padding-bottom: 100px;
+}
+@media (min-width: 1400px) {
+  .section-padding-bottom {
+    padding-bottom: 130px;
+  }
+}
+
 /* purgecss end ignore */
 @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
   .container-header {

@@ -147,52 +147,169 @@ html(lang="en")
                                         h3.h3 
                                             img(src='assets/images/arf-heading-icon.png')
                                             | Admission Requirements & Fees
-                                    .arf-cols
-                                        .arf-col 
-                                            h4.h4 Admission Requirements
-                                            .arf-col-req-wrapper 
-                                                .arf-req-item
-                                                    img.img-fluid(src='assets/images/arf-req-icon1.png')
-                                                    h5.h5 Application Form
-                                                .arf-req-item
-                                                    img.img-fluid(src='assets/images/arf-req-icon2.png')
-                                                    h5.h5 QID & Passport
-                                                .arf-req-item
-                                                    img.img-fluid(src='assets/images/arf-req-icon1.png')
-                                                    h5.h5 College Transcript <br> (If applicable)
-                                                .arf-req-item
-                                                    img.img-fluid(src='assets/images/arf-req-icon3.png')
-                                                    h5.h5 Passport size photo
-                                                .arf-req-item
-                                                    img.img-fluid(src='assets/images/arf-req-icon1.png')
-                                                    h5.h5 High School Transcript
-                                                .arf-req-item
-                                                    img.img-fluid(src='assets/images/arf-req-icon4.png')
-                                                    h5.h5 IELTS <br> (If applicable)
-                                        .arf-col
-                                            h4.h4 Fee
-                                            .arf-col-fees-wrapper 
-                                                .arf-fees-item
-                                                    ul 
-                                                        li
-                                                            img.img-fluid(src='assets/images/arf-fees-icon1.png')
-                                                            |Registration Fee
-                                                            strong 300 QAR
-                                                        li 
-                                                            img.img-fluid(src='assets/images/arf-fees-icon1.png')
-                                                            |Early Registration Discount
-                                                            strong 10%
-                                                        li.highlight
-                                                            img.img-fluid(src='assets/images/arf-fees-icon1.png')
-                                                            |Yearly Fees
-                                                            strong 70,400 QAR
-                                                        li.divider
-                                                        li 
-                                                            img.img-fluid(src='assets/images/arf-fees-icon2.png')
-                                                            |The yearly fee will stay the same every year.
-                                                        li
-                                                            img.img-fluid(src='assets/images/arf-fees-icon3.png')
-                                                            |Early registration fee period is till 1st January 2025.
+                                    .arf-tabs-wrapper
+                                        ul.nav.nav-tabs#arf-tabs(role="tablist")
+                                            li.nav-item(role="presentation")
+                                                button.nav-link.active(id="arf-tab1" data-bs-toggle="tab" href="#arf-tab1-content" role="tab" aria-controls="arf-tab1-content" aria-selected="true") Year 1 
+                                            li.nav-item(role="presentation")
+                                                button.nav-link(id="arf-tab2" data-bs-toggle="tab" href="#arf-tab2-content" role="tab" aria-controls="arf-tab2-content" aria-selected="false") Year 2
+                                            li.nav-item(role="presentation")
+                                                button.nav-link(id="arf-tab3" data-bs-toggle="tab" href="#arf-tab3-content" role="tab" aria-controls="arf-tab3-content" aria-selected="false") Year 3
+                                        .tab-content#arf-tab-content
+                                            .tab-pane.fade.show.active(id="arf-tab1-content" role="tabpanel" aria-labelledby="arf-tab1")
+                                                .arf-cols
+                                                    .arf-col 
+                                                        h4.h4 Admission Requirements
+                                                        .arf-col-req-wrapper 
+                                                            .arf-req-item
+                                                                img.img-fluid(src='assets/images/arf-req-icon1.png')
+                                                                h5.h5 Application Form
+                                                            .arf-req-item
+                                                                img.img-fluid(src='assets/images/arf-req-icon2.png')
+                                                                h5.h5 QID & Passport
+                                                            .arf-req-item
+                                                                img.img-fluid(src='assets/images/arf-req-icon1.png')
+                                                                h5.h5 College Transcript <br> (If applicable)
+                                                            .arf-req-item
+                                                                img.img-fluid(src='assets/images/arf-req-icon3.png')
+                                                                h5.h5 Passport size photo
+                                                            .arf-req-item
+                                                                .download-wrapper
+                                                                    img.img-fluid(src='assets/images/arf-req-icon1.png')
+                                                                    a(href="").download-icon
+                                                                        span Download
+                                                                h5.h5 High School Transcript
+                                                            .arf-req-item
+                                                                img.img-fluid(src='assets/images/arf-req-icon4.png')
+                                                                h5.h5 IELTS <br> (If applicable)
+                                                    .arf-col
+                                                        h4.h4 Fee
+                                                        .arf-col-fees-wrapper.card-white 
+                                                            .arf-fees-item
+                                                                ul 
+                                                                    li.tick-list
+                                                                        span.icon
+                                                                        | Text
+                                                                    li
+                                                                        a.list-download
+                                                                            span.icon
+                                                                            |Download
+                                                        h4.h4 Fee
+                                                        .arf-col-fees-wrapper 
+                                                            .arf-fees-item
+                                                                ul 
+                                                                    li
+                                                                        img.img-fluid(src='assets/images/arf-fees-icon1.png')
+                                                                        |Registration Fee
+                                                                        strong 300 QAR
+                                                                    //- li 
+                                                                    //-     img.img-fluid(src='assets/images/arf-fees-icon1.png')
+                                                                    //-     |Early Registration Discount
+                                                                    //-     strong 10%
+                                                                    li.highlight
+                                                                        img.img-fluid(src='assets/images/arf-fees-icon1.png')
+                                                                        |Yearly Fees
+                                                                        strong 70,400 QAR
+                                                                    li 
+                                                                        img.img-fluid(src='assets/images/arf-fees-icon2.png')
+                                                                        |The yearly fee will stay the same every year.
+                                                                    //- li
+                                                                    //-     img.img-fluid(src='assets/images/arf-fees-icon3.png')
+                                                                    //-     |Early registration fee period is till 1st January 2025.
+                                            .tab-pane.fade(id="arf-tab2-content" role="tabpanel" aria-labelledby="arf-tab2")
+                                                .arf-cols
+                                                    .arf-col 
+                                                        h4.h4 Admission Requirements
+                                                        .arf-col-req-wrapper 
+                                                            .arf-req-item
+                                                                img.img-fluid(src='assets/images/arf-req-icon1.png')
+                                                                h5.h5 Application Form
+                                                            .arf-req-item
+                                                                img.img-fluid(src='assets/images/arf-req-icon2.png')
+                                                                h5.h5 QID & Passport
+                                                            .arf-req-item
+                                                                img.img-fluid(src='assets/images/arf-req-icon1.png')
+                                                                h5.h5 College Transcript <br> (If applicable)
+                                                            .arf-req-item
+                                                                img.img-fluid(src='assets/images/arf-req-icon3.png')
+                                                                h5.h5 Passport size photo
+                                                            .arf-req-item
+                                                                img.img-fluid(src='assets/images/arf-req-icon1.png')
+                                                                h5.h5 High School Transcript
+                                                            .arf-req-item
+                                                                img.img-fluid(src='assets/images/arf-req-icon4.png')
+                                                                h5.h5 IELTS <br> (If applicable)
+                                                    .arf-col
+                                                        h4.h4 Fee
+                                                        .arf-col-fees-wrapper 
+                                                            .arf-fees-item
+                                                                ul 
+                                                                    li
+                                                                        img.img-fluid(src='assets/images/arf-fees-icon1.png')
+                                                                        |Registration Fee
+                                                                        strong 300 QAR
+                                                                    li 
+                                                                        img.img-fluid(src='assets/images/arf-fees-icon1.png')
+                                                                        |Early Registration Discount
+                                                                        strong 10%
+                                                                    li.highlight
+                                                                        img.img-fluid(src='assets/images/arf-fees-icon1.png')
+                                                                        |Yearly Fees
+                                                                        strong 70,400 QAR
+                                                                    li.divider
+                                                                    li 
+                                                                        img.img-fluid(src='assets/images/arf-fees-icon2.png')
+                                                                        |The yearly fee will stay the same every year.
+                                                                    li
+                                                                        img.img-fluid(src='assets/images/arf-fees-icon3.png')
+                                                                        |Early registration fee period is till 1st January 2025.
+                                            .tab-pane.fade(id="arf-tab3-content" role="tabpanel" aria-labelledby="arf-tab3")
+                                                .arf-cols
+                                                    .arf-col 
+                                                        h4.h4 Admission Requirements
+                                                        .arf-col-req-wrapper 
+                                                            .arf-req-item
+                                                                img.img-fluid(src='assets/images/arf-req-icon1.png')
+                                                                h5.h5 Application Form
+                                                            .arf-req-item
+                                                                img.img-fluid(src='assets/images/arf-req-icon2.png')
+                                                                h5.h5 QID & Passport
+                                                            .arf-req-item
+                                                                img.img-fluid(src='assets/images/arf-req-icon1.png')
+                                                                h5.h5 College Transcript <br> (If applicable)
+                                                            .arf-req-item
+                                                                img.img-fluid(src='assets/images/arf-req-icon3.png')
+                                                                h5.h5 Passport size photo
+                                                            .arf-req-item
+                                                                img.img-fluid(src='assets/images/arf-req-icon1.png')
+                                                                h5.h5 High School Transcript
+                                                            .arf-req-item
+                                                                img.img-fluid(src='assets/images/arf-req-icon4.png')
+                                                                h5.h5 IELTS <br> (If applicable)
+                                                    .arf-col
+                                                        h4.h4 Fee
+                                                        .arf-col-fees-wrapper 
+                                                            .arf-fees-item
+                                                                ul 
+                                                                    li
+                                                                        img.img-fluid(src='assets/images/arf-fees-icon1.png')
+                                                                        |Registration Fee
+                                                                        strong 300 QAR
+                                                                    li 
+                                                                        img.img-fluid(src='assets/images/arf-fees-icon1.png')
+                                                                        |Early Registration Discount
+                                                                        strong 10%
+                                                                    li.highlight
+                                                                        img.img-fluid(src='assets/images/arf-fees-icon1.png')
+                                                                        |Yearly Fees
+                                                                        strong 70,400 QAR
+                                                                    li.divider
+                                                                    li 
+                                                                        img.img-fluid(src='assets/images/arf-fees-icon2.png')
+                                                                        |The yearly fee will stay the same every year.
+                                                                    li
+                                                                        img.img-fluid(src='assets/images/arf-fees-icon3.png')
+                                                                        |Early registration fee period is till 1st January 2025.
                         section 
                             .container 
                                 .entry-reqs 

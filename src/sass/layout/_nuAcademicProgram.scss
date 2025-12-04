@@ -1259,3 +1259,151 @@
         }
     }
 }
+
+.arf-tabs-wrapper {
+    .nav-tabs {
+        border: none;
+        background-color: rgba(187, 190, 196, 0.2);
+        border-radius: 50px;
+        align-items: center;
+        display: inline-flex;
+        float: inline-end;
+        margin-bottom: -30px;
+        li {
+            button {
+                border: none;
+                background-color: transparent;
+                border-radius: 50px;
+                color: #000;
+                font-size: 18px;
+                font-weight: 500;
+                padding: 6px 26px;
+                @include media-breakpoint-down(sm) {
+                    padding: 6px 18px;
+                    font-size: 15px;
+                }
+                &.active {
+                    background-color: #000;
+                    color: #fff;
+                }
+            }
+        }
+    }
+    .tab-content {
+        padding-block: 30px;
+        clear: both;
+    }
+    .arf-col-fees-wrapper {
+        min-height: auto !important;
+        &.card-white {
+            background: $white !important;
+            border-color: rgba($black, .08) !important;
+        }
+        li {
+            @include media-breakpoint-up(xxl) {
+                margin-block: 32px !important;
+            }
+        }
+    }
+    .arf-col-req-wrapper {
+        justify-content: center;
+    }
+}
+.tick-list, .list-download {
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+    .icon {
+        width: 26px;
+        height: 26px;
+        display: inline-block;
+        flex-shrink: 0;
+        border-radius: 50%;
+        background: #23408E0D;
+        display: grid;
+        place-content: center;
+        &:before {
+            content: '';
+            -webkit-mask-position: center center;
+            mask-position: center center;
+            -webkit-mask-size: contain;
+            mask-size: contain;
+            -webkit-mask-repeat: no-repeat;
+            mask-repeat: no-repeat;
+            -webkit-mask-image: url(../images/arf-fees-icon1.png);
+            mask-image: url(../images/arf-fees-icon1.png);
+            background: #F26522;
+            width: 20px;
+            height: 20px;
+        }
+    }
+}
+.list-download {
+    color: Grey;
+    .icon {
+        &:before {
+            -webkit-mask-image: url(../images/download.svg);
+            mask-image: url(../images/download.svg);
+            width: 16px;
+            height: 20px;
+        }
+    }
+}
+.download-wrapper {
+    position: relative;
+    display: inline-block;
+    .download-icon {
+        position: absolute;
+        top: -8px;
+        left: -8px;
+        width: 20px;
+        height: 20px;
+        background: #F26522;
+        border-radius: 50%;
+        display: grid;
+        place-content: center;
+        &:before {
+            content: '';
+            -webkit-mask-position: center center;
+            mask-position: center center;
+            -webkit-mask-size: contain;
+            mask-size: contain;
+            -webkit-mask-repeat: no-repeat;
+            mask-repeat: no-repeat;
+            -webkit-mask-image: url(../images/download.svg);
+            mask-image: url(../images/download.svg);
+            background: $white;
+            width: 12px;
+            height: 15px;
+        }
+    }
+    span {
+        position: absolute;
+        opacity: 0;
+        border-radius: 8px;
+        background: #F26522;
+        color: $white;
+        padding: 5px 10px 3px 10px;
+        font-size: 13px;
+        top: -35px;
+        left: 50%;
+        transform: translateX(-50%);
+        transition: opacity 0.3s ease;
+        pointer-events: none;
+        &:after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-width: 9px 5px;
+            border-style: solid;
+            border-color: #F26522 transparent transparent transparent;
+        }
+    }
+}
+.download-icon {
+    &:hover span {
+        opacity: 1;
+    }
+}

@@ -1341,6 +1341,7 @@
 }
 .list-download {
     color: Grey;
+    display: inline-flex;
     .icon {
         transition: all 0.3s ease;
         &:before {

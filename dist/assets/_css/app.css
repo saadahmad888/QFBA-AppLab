@@ -31254,6 +31254,7 @@ html[dir=rtl] .academic-details .student-testimonial-academic .student-testimoni
 
 .list-download {
   color: Grey;
+  display: inline-flex;
 }
 .list-download .icon {
   transition: all 0.3s ease;

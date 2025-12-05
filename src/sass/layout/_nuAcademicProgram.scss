@@ -1290,6 +1290,9 @@
             }
         }
     }
+    .arf-col-req-wrapper {
+        min-height: calc(100% - 47px);
+    }
     .tab-content {
         padding-block: 0;
         clear: both;

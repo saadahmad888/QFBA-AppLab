@@ -31202,6 +31202,9 @@ html[dir=rtl] .academic-details .student-testimonial-academic .student-testimoni
   background-color: #000;
   color: #fff;
 }
+.arf-tabs-wrapper .arf-col-req-wrapper {
+  min-height: calc(100% - 47px);
+}
 .arf-tabs-wrapper .tab-content {
   padding-block: 0;
   clear: both;

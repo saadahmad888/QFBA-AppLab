@@ -31202,9 +31202,6 @@ html[dir=rtl] .academic-details .student-testimonial-academic .student-testimoni
   background-color: #000;
   color: #fff;
 }
-.arf-tabs-wrapper .arf-col-req-wrapper {
-  min-height: calc(100% - 47px);
-}
 .arf-tabs-wrapper .tab-content {
   padding-block: 0;
   clear: both;
@@ -31223,6 +31220,10 @@ html[dir=rtl] .academic-details .student-testimonial-academic .student-testimoni
 }
 .arf-tabs-wrapper .arf-col-req-wrapper {
   justify-content: center;
+}
+
+.academic-details .arf-tabs-wrapper .arf-cols .arf-col .arf-col-req-wrapper {
+  min-height: calc(100% - 47px);
 }
 
 .tick-list, .list-download {

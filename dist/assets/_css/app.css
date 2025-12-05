@@ -31181,7 +31181,7 @@ html[dir=rtl] .academic-details .student-testimonial-academic .student-testimoni
   align-items: center;
   display: inline-flex;
   float: inline-end;
-  margin-bottom: -30px;
+  margin-top: -10px;
 }
 .arf-tabs-wrapper .nav-tabs li button {
   border: none;
@@ -31203,7 +31203,7 @@ html[dir=rtl] .academic-details .student-testimonial-academic .student-testimoni
   color: #fff;
 }
 .arf-tabs-wrapper .tab-content {
-  padding-block: 10px;
+  padding-block: 0;
   clear: both;
 }
 .arf-tabs-wrapper .arf-col-fees-wrapper {

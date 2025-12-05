@@ -1269,7 +1269,7 @@
         align-items: center;
         display: inline-flex;
         float: inline-end;
-        margin-bottom: -30px;
+        margin-top: -10px;
         li {
             button {
                 border: none;
@@ -1291,7 +1291,7 @@
         }
     }
     .tab-content {
-        padding-block: 10px;
+        padding-block: 0;
         clear: both;
     }
     .arf-col-fees-wrapper {

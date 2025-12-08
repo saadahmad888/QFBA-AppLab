@@ -20499,26 +20499,39 @@ table tbody td.not-available::after {
 .form-step .input-wrapper .iti__flag-container .iti__selected-flag {
   border-radius: 32px;
 }
+.form-step .input-wrapper .upload-input-container {
+  border-top: 1px dashed rgba(0, 0, 0, 0.2509803922);
+  border-bottom: 1px dashed rgba(0, 0, 0, 0.2509803922);
+  border-radius: 10px;
+  background-color: #f6f6f7;
+  padding: 32px 12px;
+}
+@media (max-width: 767.98px) {
+  .form-step .input-wrapper .upload-input-container {
+    padding: 16px 8px;
+  }
+}
 .form-step .input-wrapper .upload-input {
   display: flex;
   align-items: center;
   justify-content: space-between;
   background-color: #f6f6f7;
   border-radius: 10px;
-  border-top: 1px dashed rgba(0, 0, 0, 0.2509803922);
-  border-bottom: 1px dashed rgba(0, 0, 0, 0.2509803922);
-  min-height: 100.59px;
-  padding: 32px;
+  padding-inline: 10px;
 }
-@media (max-width: 767.98px) {
-  .form-step .input-wrapper .upload-input {
-    padding: 16px;
-  }
+.form-step .input-wrapper .upload-input.bg-white {
+  background-color: transparent !important;
+}
+.form-step .input-wrapper .upload-input.uploaded {
+  padding-block: 0px;
+  border: none !important;
+  min-height: auto;
 }
 @media (max-width: 575.98px) {
   .form-step .input-wrapper .upload-input {
     flex-direction: column;
     height: auto;
+    align-items: flex-start;
   }
 }
 .form-step .input-wrapper .upload-input .upload-content {
@@ -20528,6 +20541,10 @@ table tbody td.not-available::after {
 .form-step .input-wrapper .upload-input .upload-content .upload-icon,
 .form-step .input-wrapper .upload-input .upload-content .file-icon {
   margin-inline-end: 18px;
+}
+.form-step .input-wrapper .upload-input .upload-content .upload-icon .fa-file-lines,
+.form-step .input-wrapper .upload-input .upload-content .file-icon .fa-file-lines {
+  color: #f26521;
 }
 .form-step .input-wrapper .upload-input .upload-content .upload-text .h6 {
   font-size: 14px;
@@ -20553,9 +20570,22 @@ table tbody td.not-available::after {
   font-weight: 500;
   background-color: #fff;
 }
+@media (max-width: 575.98px) {
+  .form-step .input-wrapper .upload-input .upload-container {
+    width: 100%;
+  }
+}
 .form-step .input-wrapper .upload-input .remove {
   border: none;
   background-color: transparent;
+  color: #f26521;
+  height: auto;
+}
+@media (max-width: 575.98px) {
+  .form-step .input-wrapper .upload-input .remove {
+    margin-inline-start: auto;
+    display: block;
+  }
 }
 .form-step .input-wrapper .upload-input .remove::after {
   content: "×";
@@ -24752,7 +24782,8 @@ html[dir=rtl] .oc-buy-now .register .registration-form .form-container #step1 .d
 .become-trainer .opportunity-card {
   margin-top: -5%;
   width: 349px;
-  height: 202px;
+  max-width: 100%;
+  min-height: 202px;
   border-radius: 6px;
   padding: 32px;
   background-color: #23408E;

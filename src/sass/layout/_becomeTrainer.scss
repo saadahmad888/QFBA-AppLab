@@ -19,7 +19,8 @@
     .opportunity-card{
         margin-top: -5%;
         width: 349px;
-        height: 202px;
+        max-width: 100%;
+        min-height: 202px;
         border-radius: 6px;
         padding: 32px;
         background-color: $secondary;

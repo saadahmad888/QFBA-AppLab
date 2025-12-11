@@ -274,3 +274,69 @@
         }
     }
 }
+.nu-academic-schedule {
+    .nav-tabs {
+        margin-bottom: 20px;
+        background: #ECECF0;
+        border-radius: 20px;
+        display: flex;
+        border: 0;
+        li {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 3px;
+        }
+        button {
+            padding: 10px;
+            font-size: 18px;
+            width: 100%;
+            text-align: center;
+            border-radius: 20px;
+            border: 0;
+            color: #0A0A0A;
+            &.active {
+                color: #fff;
+                background: #F26522;
+            }
+        }
+    }
+    .tab-content {
+        padding: 0;
+    }
+    .accordion-item {
+        margin-bottom: 10px;
+        border-radius: 10px;
+        button {
+            background: #000;
+            color: #fff;
+            border-radius: 10px !important;
+            display: block;
+            position: relative;
+            padding-inline-end: 40px;
+            &:focus {
+                box-shadow: none;
+            }
+            &:after {
+                content: '';
+                width: 25px;
+                height: 25px;
+                position: absolute;
+                inset-inline-end: 10px;
+                top: 50%;
+                transform: translateY(-50%);
+                background: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMiIgaGVpZ2h0PSIxMyIgZmlsbD0ibm9uZSIgdmlld0JveD0iMCAwIDIyIDEzIj48cGF0aCBmaWxsPSIjZmZmIiBkPSJNMS42NjYgMGgxOC42MmExLjY2NyAxLjY2NyAwIDAgMSAxLjE3OSAyLjg0NWwtOS4zMSA5LjMxYTEuNjY2IDEuNjY2IDAgMCAxLTIuMzU3IDBsLTkuMzEtOS4zMUExLjY2NyAxLjY2NyAwIDAgMSAxLjY2NiAwIi8+PC9zdmc+') no-repeat center;
+            }
+            &[aria-expanded="true"] {
+                &:after {
+                    transform: translateY(-50%) rotate(-180deg);
+                }
+            }
+        }
+        h4 {
+            font-size: 18px;
+            margin: 0;
+        }
+    }
+}

@@ -274,543 +274,300 @@
             <div class="ndp-content">
               <div class="ndp-content__details"> 
                 <div class="tab-content" id="pills-tabContent">
-                  <div class="tab-pane fade show active" id="pills-info" role="tabpanel" aria-labelledby="pills-info-tab">
-                    <!--calendar section-->
-                    <div class="extendable__calendar">
-                      <div class="calendar-heading d-flex align-items-center justify-content-between">
-                        <div class="d-flex align-items-center"> 
-                          <div class="heading-icon"><img class="img-fluid" src="assets/images/black-calendar.svg" alt="calendar"></div>
-                          <h2 class="h2 fs-black mb-0">Calendar</h2>
-                        </div>
-                        <button class="expand-btn" id="expand-btn1"> 
-                          <svg width="42" height="42" viewbox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="0.5" width="41.5" height="41.5" rx="20.75" fill="#23408E" fill-opacity="0.05"></rect>
-                            <path d="M15.668 22.3359H19.668V26.3359" stroke="black" stroke-linecap="round" stroke-linejoin="round"></path>
-                            <path d="M26.332 19.6641H22.332V15.6641" stroke="black" stroke-linecap="round" stroke-linejoin="round"></path>
-                            <path d="M22.332 19.6667L26.9987 15" stroke="black" stroke-linecap="round" stroke-linejoin="round"></path>
-                            <path d="M15 27.0026L19.6667 22.3359" stroke="black" stroke-linecap="round" stroke-linejoin="round"></path>
-                          </svg>
-                        </button>
-                      </div>
-                      <div class="calendar-wrapper">
-                        <div class="calendar-details">
-                          <div class="calendar-container" id="calendar-container">
-                            <div class="calendar-header">
-                              <div class="title__content"><span class="prev-month"> <i class="fa fa-angle-left"></i></span>
-                                <h6 class="mb-0" id="calendar-title">January 2024</h6><span class="next-month"> <i class="fa fa-angle-right"></i></span>
-                              </div>
-                              <button class="expand-btn" id="expand-btn"> 
-                                <svg width="42" height="42" viewbox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                  <rect x="0.5" width="41.5" height="41.5" rx="20.75" fill="#23408E" fill-opacity="0.05"></rect>
-                                  <g clip-path="url(#clip0_24592_115528)">
-                                    <path d="M18.3359 27.6641H14.3359V23.6641" stroke="black" stroke-linecap="round" stroke-linejoin="round"></path>
-                                    <path d="M23.6641 14.3359H27.6641V18.3359" stroke="black" stroke-linecap="round" stroke-linejoin="round"></path>
-                                    <path d="M27.6719 14.3333L23.0052 19" stroke="black" stroke-linecap="round" stroke-linejoin="round"></path>
-                                    <path d="M15 27.0026L19.6667 22.3359" stroke="black" stroke-linecap="round" stroke-linejoin="round"></path>
-                                  </g>
-                                  <defs>
-                                    <clippath id="clip0_24592_115528">
-                                      <rect width="16" height="16" fill="white" transform="translate(13 13)"></rect>
-                                    </clippath>
-                                  </defs>
-                                </svg>
-                              </button>
-                            </div>
-                            <div class="calendar-content" id="monthly-view">
-                              <table class="calendar-table">
-                                <thead>
-                                  <tr>
-                                    <th>Mon</th>
-                                    <th>Tue</th>
-                                    <th>Wed</th>
-                                    <th>Thu</th>
-                                    <th>Fri</th>
-                                    <th>Sat</th>
-                                    <th>Sun</th>
-                                  </tr>
-                                </thead>
-                                <tbody id="calendar-body"></tbody>
-                              </table>
-                            </div>
-                          </div>
-                          <div class="calendar__labels"> </div>
-                          <div class="label__icons mt-0">
-                            <div class="label-wrapper"> <span class="circle__icon available"> </span><span class="label__text">Experiential Learning</span></div>
-                            <div class="label-wrapper"> <span class="circle__icon available"> </span><span class="label__text">Experiential Learning</span></div>
-                            <div class="label-wrapper"> <span class="circle__icon available"> </span><span class="label__text">Experiential Learning</span></div>
-                            <div class="label-wrapper"> <span class="circle__icon secondary"> </span><span class="label__text">Career Readiness & Soft Skills</span></div>
-                          </div>
-                        </div>
-                        <div class="yearly-view" id="yearly-view">
-                          <div class="yearly-grid"></div>
-                        </div>
-                        <div class="buttons-labels" id="buttons-labels">
-                          <ul class="nav nav-pills mb-3 labels_wrapper" id="pills-tab" role="tablist">
-                            <li class="nav-item" role="presentation">
-                              <button class="nav-link active" id="pills-twentysix-tab" data-bs-toggle="pill" data-bs-target="#pills-twentysix" type="button" role="tab" aria-controls="pills-twentysix" aria-selected="true">2026</button>
-                            </li>
-                            <li class="nav-item" role="presentation">
-                              <button class="nav-link" id="pills-twentyseven-tab" data-bs-toggle="pill" data-bs-target="#pills-twentyseven" type="button" role="tab" aria-controls="pills-twentyseven" aria-selected="false">2027</button>
-                            </li>
-                          </ul>
-                          <div class="tab-content" id="pills-tabContent">
-                            <div class="tab-pane fade show active" id="pills-twentysix" role="tabpanel" aria-labelledby="pills-twentysix-tab" tabindex="0"> 
-                              <div class="month-buttons" id="month-buttons">
-                                <button class="month-btn active" data-month="2">March 2025</button>
-                                <button class="month-btn" data-month="3">April 2025</button>
-                                <button class="month-btn" data-month="4">May 2025</button>
-                                <button class="month-btn" data-month="5">June 2025</button>
-                                <button class="month-btn" data-month="10">November 2025</button>
-                                <button class="month-btn" data-month="11">December 2025</button>
-                              </div>
-                            </div>
-                            <div class="tab-pane fade" id="pills-twentyseven" role="tabpanel" aria-labelledby="pills-twentyseven-tab" tabindex="0">
-                              <div class="month-buttons" id="month-buttons">
-                                <button class="month-btn active" data-month="2">March 2025</button>
-                                <button class="month-btn" data-month="3">April 2025</button>
-                                <button class="month-btn" data-month="4">May 2025</button>
-                                <button class="month-btn" data-month="5">June 2025</button>
-                                <button class="month-btn" data-month="10">November 2025</button>
-                                <button class="month-btn" data-month="11">December 2025</button>
-                              </div>
-                            </div>
-                          </div>
-                          <div id="labels-wrapper">
-                            <div class="calendar__labels" id="calendar-labels"> 
-                              <div class="available__label"> <span class="label-icon"></span><span class="label-text">Available</span></div>
-                              <div class="not-available__label"> <span class="not-label-icon"></span><span class="label-text">Available</span></div>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="tab-pane" id="pills-eligibility" role="tabpanel" aria-labelledby="pills-eligibility-tab">
-                      <!--application requirements-->
-                    </div>
-                  </div>
-                  <div class="tab-pane fade" id="pills-apply" role="tabpanel" aria-labelledby="pills-apply-tab">
-                    <div class="form-info"> 
-                      <h6 class="h6">Please complete this form accurately so that we can properly assess your profile. </h6>
-                      <p class="p">Completing the form will take approximately 10 minutes. You must complete the form in one session, as you will not be able to save your data and return to it later.</p>
-                    </div>
-                    <div class="stepper">
-                      <div class="d-flex flex-column steps">
-                        <div class="progress-line active"></div>
-                        <div class="progress-content active"> <span class="num">1</span>
-                          <div class="progress-text">Personal info</div>
-                        </div>
-                      </div>
-                      <div class="d-flex flex-column steps">
-                        <div class="progress-line"></div>
-                        <div class="progress-content"> <span class="num">2</span>
-                          <div class="progress-text">Employment details</div>
-                        </div>
-                      </div>
-                      <div class="d-flex flex-column steps">
-                        <div class="progress-line"></div>
-                        <div class="progress-content"> <span class="num">3</span>
-                          <div class="progress-text">Document info</div>
-                        </div>
-                      </div>
-                    </div>
-                    <form id="multiStepForm">
-                      <div class="form-step active">
-                        <div class="input-wrapper">
-                          <label for="name">Full name <span>*</span></label>
-                          <input class="form-control" type="text" id="name" placeholder="Enter your full name">
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="mobile">Mobile <span>*</span></label>
-                          <input class="form-control" id="phoneNum-input" type="tel" placeholder="Enter your mobile number">
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="email">Email address <span>*</span></label>
-                          <input class="form-control" type="email" id="email" placeholder="zulfi@user02.gmail.com">
-                          <div class="error">
-                             Please provide a proper email address </div>
-                        </div>
-                        <div class="name-input custom-select2">
-                          <div class="name-input-wrapper position-relative input-wrapper">
-                            <label for="nationality">Nationality<span>*</span></label>
-                            <div class="name-content input-select2">
-                              <div class="d-flex align-items-center select2-arrow">
-                                <select class="select2-multiple form-select" name="nationality[]" multiple>
-                                  <option value="qatar">Qatar</option>
-                                  <option value="dubai">Dubai</option>
-                                  <option value="saudi">Saudi Arabia</option>
-                                </select>
-                                <div class="arrow-icon"><img src="assets/images/arrow-down.svg" alt="down-arrow"></div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="name">Year of birth <span>*</span></label>
-                          <input class="form-control" type="number" id="name" placeholder="Number must be between 1960 - 1996">
-                        </div>
-                        <div class="d-flex align-items-center">
-                          <button class="secondary-outline-btn" type="button" disabled="">Back</button>
-                          <button class="secondary-btn next-btn" type="button">
-                             Next <img src="assets/images/arrow-right.svg" alt="right-arrow"></button>
-                        </div>
-                      </div>
-                      <div class="form-step">
-                        <div class="input-wrapper">
-                          <label for="employer">Current employer  <span>*</span></label>
-                          <input class="form-control" type="text" id="employer" placeholder="Enter here">
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="job">Current job title <span>*</span></label>
-                          <input class="form-control" type="text" id="job" placeholder="Enter here">
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="location">Are you currently based in Qatar <span>*</span></label>
-                          <select class="form-select" aria-label="Default select example">
-                            <option selected="">Select option</option>
-                            <option value="yes">Yes</option>
-                            <option value="no">No</option>
-                          </select>
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="name">What is your area of expertise ? (Select upto 5 areas that you are most experienced in) <span>*</span></label>
-                          <select class="form-select" aria-label="Default select example">
-                            <option selected="">Select option</option>
-                            <option value="yes">Yes</option>
-                            <option value="no">No</option>
-                          </select>
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="name">How many years of solid professional experience do you have in your area of expertise ? <span>*</span></label>
-                          <select class="form-select" aria-label="Default select example">
-                            <option selected="">Select option</option>
-                            <option value="1">1</option>
-                            <option value="2">2</option>
-                            <option value="3">3</option>
-                          </select>
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="name">What is your highest educational qualification ? (Optional) </label>
-                          <select class="form-select" aria-label="Default select example">
-                            <option selected="">Select option</option>
-                            <option value="1">1</option>
-                            <option value="2">2</option>
-                            <option value="3">3</option>
-                          </select>
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="name">Do you hold any of the following international professional certifications ? (Optional)</label>
-                          <select class="form-select" aria-label="Default select example">
-                            <option selected="">Select option</option>
-                            <option value="1">1</option>
-                            <option value="2">2</option>
-                            <option value="3">3</option>
-                          </select>
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="name">Have you ever worked in any of the following international professional organisations ? (Optional)</label>
-                          <select class="form-select" aria-label="Default select example">
-                            <option selected="">Select option</option>
-                            <option value="1">1</option>
-                            <option value="2">2</option>
-                            <option value="3">3</option>
-                          </select>
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="name">Describe your training experience ? <span>*</span></label>
-                          <select class="form-select" aria-label="Default select example">
-                            <option selected="">Select option</option>
-                            <option value="1">1</option>
-                            <option value="2">2</option>
-                            <option value="3">3</option>
-                          </select>
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="name">How many training programs have you delivered in your area of expertise ? <span>*</span></label>
-                          <select class="form-select" aria-label="Default select example">
-                            <option selected="">Select option</option>
-                            <option value="1">1</option>
-                            <option value="2">2</option>
-                            <option value="3">3</option>
-                          </select>
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="name">What is the seniority level of audience you have previously delivered trainings for ? (Optional)</label>
-                          <select class="form-select" aria-label="Default select example">
-                            <option selected="">Select option</option>
-                            <option value="1">1</option>
-                            <option value="2">2</option>
-                            <option value="3">3</option>
-                          </select>
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="name">Please list the topics or titles of the training programs you have previously delivered (if any)  <span>*</span></label>
-                          <input class="form-control" type="text" id="training" placeholder="Enter here">
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="name">Have you previously completed "Train the Trainer" course or certification? <span>*</span></label>
-                          <select class="form-select" aria-label="Default select example">
-                            <option selected="">Select option</option>
-                            <option value="1">1</option>
-                            <option value="2">2</option>
-                            <option value="3">3</option>
-                          </select>
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="language">Which language of delivery are you confident in? <span>*</span></label>
-                          <select class="form-select" aria-label="Default select example">
-                            <option selected="">Select option</option>
-                            <option value="english">English</option>
-                            <option value="arabic">Arabic</option>
-                            <option value="Urdu">Urdu</option>
-                          </select>
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="name">Which mode of delivery are you confident in ? (Interview mode) <span>*</span></label>
-                          <select class="form-select" aria-label="Default select example">
-                            <option selected="">Select option</option>
-                            <option value="online">Online</option>
-                            <option value="remote">Remote</option>
-                          </select>
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="name">Which level of training are you confident in? (Select all that apply) <span>*</span></label>
-                          <select class="form-select" aria-label="Default select example">
-                            <option selected="">Select option</option>
-                            <option value="online">Online</option>
-                            <option value="remote">Remote</option>
-                          </select>
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="name">Do you have/Can you obtain non-objection letter from your current employer to work as a part-time trainer? <span>*</span></label>
-                          <select class="form-select" aria-label="Default select example">
-                            <option selected="">Select option</option>
-                            <option value="online">Online</option>
-                            <option value="remote">Remote</option>
-                          </select>
-                        </div>
-                        <div class="d-flex align-items-center">
-                          <button class="secondary-outline-btn prev-btn" type="button">Back</button>
-                          <button class="secondary-btn next-btn" type="button">
-                             Next <img src="assets/images/arrow-right.svg" alt="right-arrow"></button>
-                        </div>
-                      </div>
-                      <div class="form-step">
-                        <div class="input-wrapper">
-                          <label for="name">Link to your LinkedIn profile</label>
-                          <input class="form-control" type="text" id="profile" placeholder="Enter URL">
-                        </div>
-                        <div class="input-wrapper"> 
-                          <label for="fileInput1">Upload CV <span>*</span></label>
-                          <div class="upload-input" id="uploadInput1">
-                            <div class="upload-content"> 
-                              <div class="upload-icon" id="uploadIcon"> <img src="assets/images/upload-icon.svg" alt="upload-icon"></div>
-                              <div class="file-icon" id="fileIcon1"><i class="fa-regular fa-file"></i></div>
-                              <div class="upload-text" id="uploadText">
-                                <h6 class="h6 mb-0" id="uploadMessage1">Please upload your recent updated CV here <span>*</span></h6>
-                                <p class="p">PDF, <span class="file-size">File size no more than 3 MB !</span></p>
-                              </div>
-                            </div>
-                            <div class="upload-container">
-                              <input id="fileInput1" type="file" style="display: none;">
-                              <button class="upload-btn" id="uploadBtn1" type="button">Select File</button>
-                            </div>
-                          </div>
-                        </div>
-                        <div class="input-wrapper"> 
-                          <label for="fileInput2">Upload CV <span>*</span></label>
-                          <div class="upload-input" id="uploadInput2">
-                            <div class="upload-content"> 
-                              <div class="upload-icon" id="uploadIcon2"> <img src="assets/images/upload-icon.svg" alt="upload-icon"></div>
-                              <div class="file-icon" id="fileIcon2"><i class="fa-regular fa-file"></i></div>
-                              <div class="upload-text" id="uploadText2">
-                                <h6 class="h6 mb-0" id="uploadMessage2">Please upload your recent updated CV here <span>*</span></h6>
-                                <p class="p">PDF, <span class="file-size">File size no more than 3 MB !</span></p>
-                              </div>
-                            </div>
-                            <div class="upload-container">
-                              <input id="fileInput2" type="file" style="display: none;">
-                              <button class="upload-btn" id="uploadBtn2" type="button">Select File</button>
-                            </div>
-                          </div>
-                        </div>
-                        <div class="input-wrapper"> 
-                          <label for="fileInput3">Upload CV <span>*</span></label>
-                          <div class="upload-input" id="uploadInput3">
-                            <div class="upload-content"> 
-                              <div class="upload-icon" id="uploadIcon3"> <img src="assets/images/upload-icon.svg" alt="upload-icon"></div>
-                              <div class="file-icon" id="fileIcon3"><i class="fa-regular fa-file"></i></div>
-                              <div class="upload-text" id="uploadText3">
-                                <h6 class="h6 mb-0" id="uploadMessage3">Please upload your recent updated CV here <span>*</span></h6>
-                                <p class="p">PDF, <span class="file-size">File size no more than 3 MB !</span></p>
-                              </div>
-                            </div>
-                            <div class="upload-container">
-                              <input id="fileInput3" type="file" style="display: none;">
-                              <button class="upload-btn" id="uploadBtn3" type="button">Select File</button>
-                            </div>
-                          </div>
-                        </div>
-                        <div class="input-wrapper"> 
-                          <label for="fileInput4">Upload CV <span>*</span></label>
-                          <div class="upload-input" id="uploadInput4">
-                            <div class="upload-content"> 
-                              <div class="upload-icon" id="uploadIcon4"> <img src="assets/images/upload-icon.svg" alt="upload-icon"></div>
-                              <div class="file-icon" id="fileIcon4"><i class="fa-regular fa-file"></i></div>
-                              <div class="upload-text" id="uploadText4">
-                                <h6 class="h6 mb-0" id="uploadMessage4">Please upload your recent updated CV here <span>*</span></h6>
-                                <p class="p">PDF, <span class="file-size">File size no more than 3 MB !</span></p>
-                              </div>
-                            </div>
-                            <div class="upload-container">
-                              <input id="fileInput4" type="file" style="display: none;">
-                              <button class="upload-btn" id="uploadBtn4" type="button">Select File</button>
-                            </div>
-                          </div>
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="highlight">Is there anything else you wish to highlight for our consideration? </label>
-                          <div class="lockInput-wrapper position-relative">
-                            <div class="lockInput-icon"><img src="assets/images/lock.svg" alt="lock"></div>
-                            <input class="form-control" type="text" id="highlight" placeholder="(optional)">
-                          </div>
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="name">By submitting this form, you agree that in case of getting shortlisted, you will obtain non-objection letter from your current employer and share with us any other related documents/details requested to finalize the selection process <span>*</span></label>
-                          <div class="lockInput-wrapper position-relative">
-                            <div class="lockInput-icon"><img src="assets/images/lock.svg" alt="lock"></div>
-                            <select class="form-select" aria-label="Default select example">
-                              <option selected="">Select option</option>
-                              <option value="online">Online</option>
-                              <option value="remote">Remote</option>
-                            </select>
-                          </div>
-                        </div>
-                        <div class="input-wrapper">
-                          <label for="name">By submitting this form, you agree that in case of getting selected, you will attend the full program and take proactive role in applying your learning  <span>*</span></label>
-                          <div class="lockInput-wrapper position-relative">
-                            <div class="lockInput-icon"><img src="assets/images/lock.svg" alt="lock"></div>
-                            <select class="form-select" aria-label="Default select example">
-                              <option selected="">Select option</option>
-                              <option value="online">Online</option>
-                              <option value="remote">Remote</option>
-                            </select>
-                          </div>
-                        </div>
-                        <div class="d-flex align-items-center">
-                          <button class="secondary-outline-btn prev-btn" type="button">Back</button>
-                          <button class="secondary-btn next-btn" type="button">
-                             Submit <img src="assets/images/arrow-right.svg" alt="right-arrow"></button>
-                        </div>
-                      </div>
-                    </form>
-                  </div>
+                  <div class="tab-pane fade show active" id="pills-info" role="tabpanel" aria-labelledby="pills-info-tab"></div>
                 </div>
               </div>
             </div>
           </div>
-          <div class="nu-academic-calendar"> 
-            <div class="schedule-title">    
-              <div class="calendar-icon"> <img src="assets/images/calendar-icon.png" alt="" srcset=""></div>
+          <div class="nu-academic-calendar nu-academic-schedule">
+            <div class="schedule-title">
+              <div class="calendar-icon"><img src="assets/images/calendar-icon.png" alt="" srcset=""></div>
               <div class="schedule-title-content"> 
                 <h3>NU Academic Calendar </h3>
                 <p class="p">September Intake 2026/2027</p>
               </div>
             </div>
-            <div class="academic-schedule"> 
-              <h4 class="h4">Semester 1</h4>
-              <table class="w-100"> 
-                <tbody> 
-                  <tr> 
-                    <td>
-                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
-                    <td class="text-dangerDark">
-                       16 August 2026 </td>
-                  </tr>
-                  <tr> 
-                    <td>
-                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
-                    <td>
-                       16 August 2026 </td>
-                  </tr>
-                  <tr> 
-                    <td>
-                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
-                    <td class="text-dangerDark">
-                       16 August 2026 </td>
-                  </tr>
-                  <tr> 
-                    <td>
-                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
-                    <td>
-                       16 August 2026 </td>
-                  </tr>
-                  <tr> 
-                    <td>
-                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
-                    <td class="text-dangerDark">
-                       16 August 2026 </td>
-                  </tr>
-                  <tr> 
-                    <td>
-                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
-                    <td>
-                       16 August 2026 </td>
-                  </tr>
-                  <tr> 
-                    <td>
-                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
-                    <td>
-                       16 August 2026 </td>
-                  </tr>
-                </tbody>
-              </table>
-              <h4 class="h4">Semester 2</h4>
-              <table class="w-100"> 
-                <tbody> 
-                  <tr> 
-                    <td>
-                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
-                    <td class="text-dangerDark">
-                       16 August 2026 </td>
-                  </tr>
-                  <tr> 
-                    <td>
-                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
-                    <td>
-                       16 August 2026 </td>
-                  </tr>
-                  <tr> 
-                    <td>
-                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
-                    <td class="text-dangerDark">
-                       16 August 2026 </td>
-                  </tr>
-                  <tr> 
-                    <td>
-                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
-                    <td>
-                       16 August 2026 </td>
-                  </tr>
-                  <tr> 
-                    <td>
-                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
-                    <td class="text-dangerDark">
-                       16 August 2026 </td>
-                  </tr>
-                  <tr> 
-                    <td>
-                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
-                    <td>
-                       16 August 2026 </td>
-                  </tr>
-                  <tr> 
-                    <td>
-                       Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
-                    <td>
-                       16 August 2026 </td>
-                  </tr>
-                </tbody>
-              </table>
+            <ul class="nav nav-tabs mb-4" id="calendarTabs" role="tablist">
+              <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="january-tab" data-bs-toggle="tab" data-bs-target="#january" type="button" role="tab" aria-controls="january" aria-selected="true">January</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link" id="september-tab" data-bs-toggle="tab" data-bs-target="#september" type="button" role="tab" aria-controls="september" aria-selected="false">September</button>
+              </li>
+            </ul>
+            <div class="tab-content" id="calendarTabContent">
+              <div class="tab-pane fade show active" id="january" role="tabpanel" aria-labelledby="january-tab">
+                <div class="accordion" id="accordionJanuary">
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingJanOne">
+                      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseJanOne" aria-expanded="true" aria-controls="collapseJanOne">
+                        <h4>January Intake</h4>
+                        <div>BSc</div>
+                      </button>
+                    </h2>
+                    <div class="accordion-collapse collapse show" id="collapseJanOne" aria-labelledby="headingJanOne" data-bs-parent="#accordionJanuary">
+                      <div class="accordion-body">
+                        <div class="academic-schedule"> 
+                          <h4 class="h4">Semester 1</h4>
+                          <table class="w-100"> 
+                            <tbody> 
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td class="text-dangerDark">
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td>
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td class="text-dangerDark">
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td>
+                                   16 August 2026 </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <h4 class="h4">Semester 2</h4>
+                          <table class="w-100"> 
+                            <tbody> 
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td class="text-dangerDark">
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td>
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td class="text-dangerDark">
+                                   16 August 2026</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingJanTwo">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseJanTwo" aria-expanded="false" aria-controls="collapseJanTwo">
+                        <h4>January Intake</h4>
+                        <div>BSc</div>
+                      </button>
+                    </h2>
+                    <div class="accordion-collapse collapse" id="collapseJanTwo" aria-labelledby="headingJanTwo" data-bs-parent="#accordionJanuary">
+                      <div class="accordion-body">
+                        <div class="academic-schedule"> 
+                          <h4 class="h4">Semester 1</h4>
+                          <table class="w-100"> 
+                            <tbody> 
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td class="text-dangerDark">
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td>
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td class="text-dangerDark">
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td>
+                                   16 August 2026 </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <h4 class="h4">Semester 2</h4>
+                          <table class="w-100"> 
+                            <tbody> 
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td class="text-dangerDark">
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td>
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td class="text-dangerDark">
+                                   16 August 2026 </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane fade" id="september" role="tabpanel" aria-labelledby="september-tab">
+                <div class="accordion" id="accordionSeptember">
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingSepOne">
+                      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSepOne" aria-expanded="true" aria-controls="collapseSepOne">
+                        <h4>January Intake</h4>
+                        <div>BSc</div>
+                      </button>
+                    </h2>
+                    <div class="accordion-collapse collapse show" id="collapseSepOne" aria-labelledby="headingSepOne" data-bs-parent="#accordionSeptember">
+                      <div class="accordion-body">
+                        <div class="academic-schedule"> 
+                          <h4 class="h4">Semester 1</h4>
+                          <table class="w-100"> 
+                            <tbody> 
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td class="text-dangerDark">
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td>
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td class="text-dangerDark">
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td>
+                                   16 August 2026 </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <h4 class="h4">Semester 2</h4>
+                          <table class="w-100"> 
+                            <tbody> 
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td class="text-dangerDark">
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td>
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td class="text-dangerDark">
+                                   16 August 2026</td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingSepTwo">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSepTwo" aria-expanded="false" aria-controls="collapseSepTwo">
+                        <h4>January Intake</h4>
+                        <div>BSc</div>
+                      </button>
+                    </h2>
+                    <div class="accordion-collapse collapse" id="collapseSepTwo" aria-labelledby="headingSepTwo" data-bs-parent="#accordionSeptember">
+                      <div class="accordion-body">
+                        <div class="academic-schedule"> 
+                          <h4 class="h4">Semester 1</h4>
+                          <table class="w-100"> 
+                            <tbody> 
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td class="text-dangerDark">
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td>
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td class="text-dangerDark">
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td>
+                                   16 August 2026 </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                          <h4 class="h4">Semester 2</h4>
+                          <table class="w-100"> 
+                            <tbody> 
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td class="text-dangerDark">
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td>
+                                   16 August 2026 </td>
+                              </tr>
+                              <tr> 
+                                <td>
+                                   Start of academic semester for faculty members and academic administrators (Fall 2026) </td>
+                                <td class="text-dangerDark">
+                                   16 August 2026 </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </section>

@@ -342,6 +342,9 @@ footer {
     min-width: 132px;
     height: 40px;
     margin-inline-end: 8px;
+    html[dir="rtl"] & {
+        max-width: fit-content;
+    }
 }
 .iti__selected-flag {
     border-radius: 32px;

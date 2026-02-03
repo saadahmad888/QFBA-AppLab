@@ -163,7 +163,8 @@
                 }
 
                 .salutation {
-                    width: 110px;
+                    width: 100%;
+                    max-width: 120px;
 
                     @include media-breakpoint-down(xl) {
                         width: 120px;

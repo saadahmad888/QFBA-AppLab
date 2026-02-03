@@ -12544,7 +12544,8 @@ html[dir=rtl] .register .register-content .heading-wrapper .register-heading h2,
   }
 }
 .register .registration-form .form-container .input-name-wrapper .salutation {
-  width: 110px;
+  width: 100%;
+  max-width: 120px;
 }
 @media (max-width: 1199.98px) {
   .register .registration-form .form-container .input-name-wrapper .salutation {
@@ -25730,6 +25731,21 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     max-height: 300px;
   }
 }
+.form-step .input-wrapper label {
+  font-size: 14px;
+  color: #76787C;
+}
+
+@media (max-width: 1199px) {
+  .form-step .input-wrapper label {
+    font-size: 12px;
+  }
+}
+
+.read-attend.d-flex a.secondary-btn {
+  white-space: nowrap;
+}
+
 @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
   .container {
     max-width: 1140px;

@@ -2559,3 +2559,42 @@
         max-height: 300px;
     }
 }
+
+
+.form-step .input-wrapper label{
+    font-size: 14px;
+    color: #76787C;
+}
+
+@media(max-width:1199px){
+    .form-step .input-wrapper label{
+        font-size: 12px;
+    }
+}
+
+.declaration-text{
+    font-weight: 500;
+    color: #76787C;
+}
+
+.read-attend.d-flex a.secondary-btn {
+    white-space: nowrap;
+}
+
+.terms-and-condition p.text-muted{
+     color: #76787C;
+}
+
+.whistleblowing p.text-muted{
+    color: #76787C;
+}
+ 
+.whistleblowing strong{
+    font-size: 16px;
+    font-weight: 500;
+    color: #000;
+}
+
+.whistleblowing .bullet-lists ul{
+    padding-inline-start: 0;
+}

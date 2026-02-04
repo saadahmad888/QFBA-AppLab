@@ -23528,11 +23528,11 @@ html[dir=rtl] .register .register-content .heading-wrapper .register-heading h2,
 }
 .register .registration-form .form-container .input-name-wrapper .salutation {
   width: 100%;
-  max-width: 120px;
+  max-width: 100px;
 }
 @media (max-width: 1199.98px) {
   .register .registration-form .form-container .input-name-wrapper .salutation {
-    width: 120px;
+    width: 110px;
   }
 }
 .register .registration-form .form-container .input-name-wrapper .salutation .form-select {

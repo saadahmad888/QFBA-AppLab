@@ -301,7 +301,14 @@
     // .about-img .large-img-wrapper {
     //     max-height: 400px;
     // }
-
+    .open-calendar-courses, .training-section, .transforming-section{
+        .h2{
+            font-size: 20px;
+        }
+        p{
+            font-size: 13px !important;
+        }
+    }
     .cp-request-course .cp-form {
         margin-bottom: 166px;
     }
@@ -1030,7 +1037,7 @@
     .service-details .p,
     .design-details .p,
     .our-clients-content .p {
-        font-size: 14px;
+        font-size: 13px;
         line-height: 24px;
         letter-spacing: 0.5px;
     }
@@ -1116,9 +1123,12 @@
     //     width: 150px;
     //     height: 45px;
     // }
+    .area-of-focus .area-of-focus-details .area-of-focus-heading h2, .area-of-focus .area-of-focus-details .area-of-focus-heading .h2{
+        font-size: 20px !important;
+    }
     .area-of-focus .area-of-focus-details .area-of-focus-heading h2,
     .area-of-focus .area-of-focus-details .area-of-focus-heading .h2 {
-        font-size: 26px;
+        font-size: 20px;
     }
     .area-of-focus .area-of-focus-details .area-of-focus-heading p {
         font-size: 12px;

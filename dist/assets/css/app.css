@@ -26014,6 +26014,12 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   .freature-training .content .swiper-container {
     max-height: 540px;
   }
+  .open-calendar-courses .h2, .training-section .h2, .transforming-section .h2 {
+    font-size: 20px;
+  }
+  .open-calendar-courses p, .training-section p, .transforming-section p {
+    font-size: 13px !important;
+  }
   .cp-request-course .cp-form {
     margin-bottom: 166px;
   }
@@ -26638,7 +26644,7 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
   .service-details .p,
   .design-details .p,
   .our-clients-content .p {
-    font-size: 14px;
+    font-size: 13px;
     line-height: 24px;
     letter-spacing: 0.5px;
   }
@@ -26722,9 +26728,12 @@ body .h2, body .h3, body .h4, body .h5, body .h6 {
     margin-bottom: 30px;
     margin-inline-end: 0;
   }
+  .area-of-focus .area-of-focus-details .area-of-focus-heading h2, .area-of-focus .area-of-focus-details .area-of-focus-heading .h2 {
+    font-size: 20px !important;
+  }
   .area-of-focus .area-of-focus-details .area-of-focus-heading h2,
   .area-of-focus .area-of-focus-details .area-of-focus-heading .h2 {
-    font-size: 26px;
+    font-size: 20px;
   }
   .area-of-focus .area-of-focus-details .area-of-focus-heading p {
     font-size: 12px;

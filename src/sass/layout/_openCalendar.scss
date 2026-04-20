@@ -1283,3 +1283,10 @@ ul {
         }
     }
 }
+.btn-wrap {
+    padding-block: 30px 10px;
+    .btn-download {
+        gap: 10px;
+        display: inline-flex;
+    }
+}

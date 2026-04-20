@@ -17050,6 +17050,14 @@ html[dir=rtl] .knowledge-wrapper .select2-dropdown {
   stroke: #F26522;
 }
 
+.btn-wrap {
+  padding-block: 30px 10px;
+}
+.btn-wrap .btn-download {
+  gap: 10px;
+  display: inline-flex;
+}
+
 .gray-label {
   font-size: 16px;
   color: #76787C;

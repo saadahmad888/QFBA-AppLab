@@ -3242,6 +3242,9 @@
         @media (min-width: 1200px) and (max-width: 1399px) {
             font-size: 14px;
         }
+        @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+            min-height: 52px;
+        }
         &::before {
             content: "";
             display: block;

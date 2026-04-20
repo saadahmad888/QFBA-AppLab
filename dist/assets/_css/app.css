@@ -15901,6 +15901,11 @@ html[dir=rtl] .explore-courses .counting-wrapper .counting-content h3.h3, html[d
     font-size: 14px;
   }
 }
+@media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+  .hero-buttons .btn-download {
+    min-height: 52px;
+  }
+}
 .hero-buttons .btn-download::before {
   content: "";
   display: block;

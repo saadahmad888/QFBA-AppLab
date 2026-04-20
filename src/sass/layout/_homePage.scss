@@ -3246,6 +3246,12 @@
             border-radius: 32px;
             background-color: white;
             opacity: 0;
+            @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                width: 100%;
+                inset-inline-start: auto;
+                inset-inline-end: -20px;
+                transform: none;
+            }
         }
         &:after {
             content: '';
@@ -3271,6 +3277,10 @@
             &::before {
                 width: 100%;
                 opacity: 1;
+                @media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+                    inset-inline-start: auto;
+                    inset-inline-end: 0;
+                }
             }
         }
     }

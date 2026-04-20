@@ -15903,6 +15903,14 @@ html[dir=rtl] .explore-courses .counting-wrapper .counting-content h3.h3, html[d
   background-color: white;
   opacity: 0;
 }
+@media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+  .hero-buttons .btn-download::before {
+    width: 100%;
+    inset-inline-start: auto;
+    inset-inline-end: -20px;
+    transform: none;
+  }
+}
 .hero-buttons .btn-download:after {
   content: "";
   width: 20px;
@@ -15928,6 +15936,12 @@ html[dir=rtl] .explore-courses .counting-wrapper .counting-content h3.h3, html[d
 .hero-buttons .btn-download:hover::before {
   width: 100%;
   opacity: 1;
+}
+@media (min-width: 1200px) and (max-width: 1399px), (min-width: 1400px) and (max-width: 1599px) {
+  .hero-buttons .btn-download:hover::before {
+    inset-inline-start: auto;
+    inset-inline-end: 0;
+  }
 }
 
 ul {
